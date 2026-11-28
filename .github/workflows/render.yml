@@ -1,0 +1,92 @@
+name: render
+
+on:
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: "Number of chunks"
+        required: true
+        default: "20"
+
+permissions:
+  contents: write
+
+jobs:
+  prep:
+    runs-on: ubuntu-22.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      tag: ${{ steps.m.outputs.tag }}
+    steps:
+      - id: m
+        run: |
+          echo "matrix=$(python3 -c "import json; print(json.dumps(list(range(int('${{ inputs.chunks }}')))))")" >> "$GITHUB_OUTPUT"
+          echo "tag=render-${{ github.run_id }}" >> "$GITHUB_OUTPUT"
+      - name: Create release to hold chunk files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "render-${{ github.run_id }}" --repo "${{ github.repository }}" --title "Render chunks ${{ github.run_id }}" --notes "Chunked render output for run ${{ github.run_id }}." || true
+
+  smoke:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install --quiet opencv-python-headless==4.9.0.80 numpy==1.26.4 Pillow==10.2.0
+          ls /usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf /usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf
+      - name: Render smoke frame (frame 10000)
+        run: |
+          python3 build/board_engine.py stills 333.34
+          ffmpeg -y -loglevel error -i stills.mp4 -frames:v 1 smoke.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke
+          path: smoke.png
+
+  render:
+    needs: [prep, smoke]
+    runs-on: ubuntu-22.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: ${{ fromJSON(needs.prep.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install --quiet opencv-python-headless==4.9.0.80 numpy==1.26.4 Pillow==10.2.0
+      - name: Render chunk
+        env:
+          CHUNK: ${{ matrix.chunk }}
+          NCH: ${{ inputs.chunks }}
+        run: |
+          python3 - <<'EOF'
+          import os
+          total, n, i = 21405, int(os.environ["NCH"]), int(os.environ["CHUNK"])
+          base, rem = divmod(total, n)
+          start = i * base + min(i, rem)
+          end = start + base + (1 if i < rem else 0)
+          print(f"chunk {i}: frames {start}..{end}", flush=True)
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write(f"START={start}\nEND={end}\n")
+          EOF
+          printf -v TAG "%02d" "$CHUNK"
+          python3 build/board_engine.py chunk "$START" "$END" "chunk_${TAG}.mp4"
+          ls -la "chunk_${TAG}.mp4"
+      - name: Upload chunk to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf -v TAG "%02d" "${{ matrix.chunk }}"
+          gh release upload "${{ needs.prep.outputs.tag }}" "chunk_${TAG}.mp4" --repo "${{ github.repository }}" --clobber
