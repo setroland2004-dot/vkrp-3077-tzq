@@ -1,6 +1,6 @@
 {
- "title": "THE DISAPPEARANCE OF MH370",
- "duration": 806.6,
+ "title": "The Zodiac Killer: The Letters He Sent",
+ "duration": 810.08,
  "world": [
   5000,
   4100
@@ -17,802 +17,1226 @@
   ],
   "maps": [
    {
-    "img": "map_search",
+    "img": "baymap",
     "x": 300,
-    "y": 380,
+    "y": 250,
     "w": 4400,
-    "h": 3318
+    "h": 3600,
+    "dark": [
+     40,
+     38,
+     20
+    ],
+    "light": [
+     150,
+     150,
+     112
+    ]
    }
   ]
  },
  "assets": {
-  "map_board": "../assets/map_board.png",
-  "map_scheduled": "../assets/map_scheduled.png",
-  "map_search": "../assets/map_search.png",
-  "map_reunion": "../assets/map_reunion.png",
-  "map_geomar": "../assets/map_geomar.png",
-  "aircraft": "../assets/aircraft_9m_mro.jpg",
-  "cockpit": "../assets/cockpit_9m_mro.jpg",
-  "klia": "../assets/klia.jpg",
-  "najib": "../assets/people-najib-razak.jpg",
-  "hishammuddin": "../assets/people-hishammuddin-hussein.jpg",
-  "abbott": "../assets/people-tony-abbott.jpg",
-  "pinckney": "../assets/search_pinckney.jpg",
-  "orion_echo": "../assets/search_orion_echo.jpg",
-  "us_navy": "../assets/search_us_navy.jpg",
-  "fugro_towfish": "../assets/fugro_towfish.jpg",
-  "fugro_bow": "../assets/fugro_bow.jpg",
-  "fugro_crew": "../assets/fugro_crew.jpg",
-  "penang": "../assets/penang_aerial.jpg",
-  "reunion_coast": "../assets/reunion_coast.jpg",
-  "inmarsat": "../assets/inmarsat3.jpg"
+  "baymap": "../assets/bay-map.jpg",
+  "vallejo": "../assets/vallejo-aerial.jpg",
+  "letter31": "../assets/letter-july1969.jpg",
+  "z408chron": "../assets/cipher-z408-chronicle.jpg",
+  "z408exam": "../assets/cipher-z408-examiner.jpg",
+  "z408solved": "../assets/cipher-zodiac.png",
+  "berryessa": "../assets/lake-berryessa.jpg",
+  "sketch": "../assets/zodiac-sketch.jpg",
+  "poster": "../assets/wanted-poster.png",
+  "z340": "../assets/dripping-pen-z340.jpg",
+  "bomb": "../assets/bomb-diagram.png",
+  "belli": "../assets/belli-1967.jpg",
+  "belliletter": "../assets/belli-letter.jpg",
+  "z13": "../assets/z13-cipher.png",
+  "mapletter": "../assets/letter-june1970-map.jpg",
+  "allen": "../assets/allen-license.jpg",
+  "toschi": "../assets/toschi.jpg",
+  "z340key": "../assets/z340-key.png"
  },
  "cards": [
   {
-   "img": "map_scheduled",
+   "img": "vallejo",
    "w": 1000,
-   "cx": 530,
-   "cy": 777,
+   "cx": 542,
+   "cy": 720,
    "rot": -1.5,
-   "t": 20.3
+   "t": 18.4
   },
   {
-   "img": "klia",
+   "img": "letter31",
+   "w": 620,
+   "cx": 4120,
+   "cy": 443,
+   "rot": 1.5,
+   "t": 164.1
+  },
+  {
+   "img": "z408chron",
+   "w": 760,
+   "cx": 4120,
+   "cy": 1164,
+   "rot": 2,
+   "t": 185.4
+  },
+  {
+   "img": "z408exam",
+   "w": 760,
+   "cx": 4120,
+   "cy": 1531,
+   "rot": -2,
+   "t": 190.0
+  },
+  {
+   "img": "z408solved",
    "w": 820,
-   "cx": 530,
-   "cy": 1264,
-   "rot": 2,
-   "t": 25.0
-  },
-  {
-   "img": "aircraft",
-   "w": 950,
-   "cx": 530,
-   "cy": 1715,
-   "rot": 1.5,
-   "t": 28.7
-  },
-  {
-   "img": "cockpit",
-   "w": 800,
-   "cx": 1486,
-   "cy": 283,
-   "rot": -2,
-   "t": 48.7
-  },
-  {
-   "img": "map_board",
-   "w": 1080,
-   "cx": 2500,
-   "cy": 1051,
+   "cx": 4120,
+   "cy": 2274,
    "rot": 1,
-   "t": 127.4
+   "t": 246.0
   },
   {
-   "img": "penang",
-   "w": 850,
-   "cx": 2500,
-   "cy": 1364,
+   "img": "berryessa",
+   "w": 1050,
+   "cx": 880,
+   "cy": 1736,
+   "rot": -1,
+   "t": 263.4
+  },
+  {
+   "img": "sketch",
+   "w": 560,
+   "cx": 2490,
+   "cy": 1774,
    "rot": -1.5,
-   "t": 137.4
+   "t": 414.4
   },
   {
-   "img": "inmarsat",
+   "img": "poster",
+   "w": 640,
+   "cx": 2490,
+   "cy": 2340,
+   "rot": 2,
+   "t": 418.5
+  },
+  {
+   "img": "toschi",
+   "w": 640,
+   "cx": 3186,
+   "cy": 1644,
+   "rot": 1.5,
+   "t": 443.1
+  },
+  {
+   "img": "z340",
+   "w": 620,
+   "cx": 3602,
+   "cy": 1400,
+   "rot": -1.5,
+   "t": 456.6
+  },
+  {
+   "img": "bomb",
+   "w": 560,
+   "cx": 3602,
+   "cy": 1960,
+   "rot": -2,
+   "t": 469.6
+  },
+  {
+   "img": "belli",
+   "w": 520,
+   "cx": 4458,
+   "cy": 1236,
+   "rot": 1.5,
+   "t": 481.4
+  },
+  {
+   "img": "belliletter",
+   "w": 600,
+   "cx": 4458,
+   "cy": 1846,
+   "rot": 1,
+   "t": 505.4
+  },
+  {
+   "img": "z13",
    "w": 700,
-   "cx": 4120,
-   "cy": 260,
-   "rot": 2,
-   "t": 187.9
-  },
-  {
-   "img": "map_search",
-   "w": 1060,
-   "cx": 4120,
-   "cy": 1409,
-   "rot": -1,
-   "t": 217.5
-  },
-  {
-   "img": "hishammuddin",
-   "w": 470,
-   "cx": 2372,
-   "cy": 1288,
-   "rot": 2.5,
-   "t": 309.8
-  },
-  {
-   "img": "pinckney",
-   "w": 900,
-   "cx": 480,
-   "cy": 1229,
+   "cx": 4458,
+   "cy": 2186,
    "rot": -1.5,
-   "t": 282.7
+   "t": 520.8
   },
   {
-   "img": "orion_echo",
-   "w": 860,
-   "cx": 480,
-   "cy": 1648,
-   "rot": 1.5,
-   "t": 299.6
+   "img": "mapletter",
+   "w": 980,
+   "cx": 4458,
+   "cy": 2574,
+   "rot": -1,
+   "t": 525.0
   },
   {
-   "img": "abbott",
-   "w": 470,
-   "cx": 1426,
-   "cy": 1231,
-   "rot": -2.5,
-   "t": 300.5
-  },
-  {
-   "img": "fugro_towfish",
+   "img": "allen",
    "w": 880,
-   "cx": 1426,
-   "cy": 1587,
-   "rot": 1,
-   "t": 304.5
-  },
-  {
-   "img": "fugro_crew",
-   "w": 800,
-   "cx": 2372,
-   "cy": 2451,
-   "rot": -2,
-   "t": 367.5
-  },
-  {
-   "img": "fugro_bow",
-   "w": 900,
-   "cx": 2372,
-   "cy": 2057,
+   "cx": 1166,
+   "cy": 3213,
    "rot": 1.5,
-   "t": 353.4
+   "t": 580.0
   },
   {
-   "img": "us_navy",
-   "w": 900,
-   "cx": 2372,
-   "cy": 2871,
-   "rot": -1,
-   "t": 370.1
-  },
-  {
-   "img": "reunion_coast",
-   "w": 800,
-   "cx": 1962,
-   "cy": 1477,
-   "rot": 2,
-   "t": 401.4
-  },
-  {
-   "img": "najib",
-   "w": 470,
-   "cx": 2928,
-   "cy": 1227,
+   "img": "z340",
+   "w": 560,
+   "cx": 2500,
+   "cy": 2796,
    "rot": -2,
-   "t": 422.5
+   "t": 673.0
   },
   {
-   "img": "map_reunion",
-   "w": 1020,
-   "cx": 2928,
-   "cy": 1763,
+   "img": "z340key",
+   "w": 900,
+   "cx": 2500,
+   "cy": 3479,
    "rot": 1,
-   "t": 447.0
-  },
-  {
-   "img": "map_geomar",
-   "w": 960,
-   "cx": 2928,
-   "cy": 2620,
-   "rot": -1.5,
-   "t": 463.6
+   "t": 700.0
   }
  ],
  "papers": [
   {
    "lines": [
     [
-     "8 MARCH 2014",
+     "20 DECEMBER 1968",
      30
     ],
     [
-     "KUALA LUMPUR \u2014 BEIJING",
+     "LAKE HERMAN ROAD, BENICIA",
+     24
+    ],
+    [
+     "DAVID FARADAY, 17",
      26
     ],
     [
-     "ROUTINE NIGHT FLIGHT",
+     "BETTY LOU JENSEN, 16",
      26
+    ],
+    [
+     "BOTH SHOT - NO WITNESSES",
+     24
     ]
    ],
-   "w": 560,
-   "h": 400,
-   "cx": 530,
-   "cy": 230,
-   "rot": -1.5,
-   "t": 16.8
-  },
-  {
-   "lines": [
-    [
-     "FLIGHT MANIFEST",
-     30
-    ],
-    [
-     "227 PASSENGERS",
-     28
-    ],
-    [
-     "12 CREW",
-     28
-    ],
-    [
-     "SOURCE: MANIFEST / ATSB",
-     20
-    ]
-   ],
-   "w": 560,
+   "w": 620,
    "h": 430,
-   "cx": 530,
-   "cy": 2067,
-   "rot": 1.5,
-   "t": 37.2
-  },
-  {
-   "lines": [
-    [
-     "DEPARTURE 00:42",
-     30
-    ],
-    [
-     "KUALA LUMPUR",
-     26
-    ],
-    [
-     "CLEAR NIGHT \u2014 CALM AHEAD",
-     24
-    ]
-   ],
-   "w": 540,
-   "h": 400,
-   "cx": 1486,
-   "cy": 600,
-   "rot": -1,
-   "t": 63.6
-  },
-  {
-   "lines": [
-    [
-     "LAST TRANSMISSION 01:19",
-     28
-    ],
-    [
-     "'GOOD NIGHT.",
-     28
-    ],
-    [
-     "MALAYSIAN 370'",
-     28
-    ]
-   ],
-   "w": 560,
-   "h": 420,
-   "cx": 1486,
-   "cy": 910,
-   "rot": 2,
-   "t": 79.4
-  },
-  {
-   "lines": [
-    [
-     "TRANSPONDER",
-     30
-    ],
-    [
-     "SIGNAL LOST \u2014 01:21",
-     26
-    ],
-    [
-     "WAYPOINT IGARI",
-     26
-    ]
-   ],
-   "w": 540,
-   "h": 400,
-   "cx": 2500,
-   "cy": 230,
-   "rot": -2,
-   "t": 101.2
-  },
-  {
-   "lines": [
-    [
-     "MILITARY PRIMARY RADAR",
-     26
-    ],
-    [
-     "NEEDS NO TRANSPONDER",
-     24
-    ],
-    [
-     "SEES ANY LARGE OBJECT",
-     24
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 2500,
-   "cy": 530,
-   "rot": 1.5,
-   "t": 117.4
-  },
-  {
-   "lines": [
-    [
-     "LAST RADAR CONTACT",
-     28
-    ],
-    [
-     "02:22 \u2014 ANDAMAN SEA",
-     26
-    ],
-    [
-     "200 NM NW OF PENANG",
-     24
-    ]
-   ],
-   "w": 560,
-   "h": 410,
-   "cx": 2500,
-   "cy": 1650,
-   "rot": -1,
-   "t": 145.5
-  },
-  {
-   "lines": [
-    [
-     "RESCUE CENTRE ACTIVATED",
-     24
-    ],
-    [
-     "05:30 \u2014 OVER 4 HOURS",
-     26
-    ],
-    [
-     "AFTER SILENCE BEGAN",
-     24
-    ]
-   ],
-   "w": 580,
-   "h": 410,
-   "cx": 2500,
-   "cy": 1957,
-   "rot": 2,
-   "t": 173.8
-  },
-  {
-   "lines": [
-    [
-     "INMARSAT LOG",
-     30
-    ],
-    [
-     "HOURLY HANDSHAKES",
-     26
-    ],
-    [
-     "NO POSITION \u2014 TIME",
-     24
-    ],
-    [
-     "AND DISTANCE ONLY",
-     24
-    ]
-   ],
-   "w": 560,
-   "h": 450,
-   "cx": 4120,
-   "cy": 595,
+   "cx": 1408,
+   "cy": 560,
    "rot": -1.5,
-   "t": 193.1
+   "t": 26.5
   },
   {
    "lines": [
     [
-     "SATELLITE LOG-ON",
-     28
+     "4 JULY 1969",
+     30
     ],
     [
-     "02:25 \u2014 SYSTEM BACK",
-     26
-    ],
-    [
-     "OVER THE ANDAMAN SEA",
-     24
-    ]
-   ],
-   "w": 560,
-   "h": 410,
-   "cx": 4120,
-   "cy": 908,
-   "rot": 1.5,
-   "t": 209.5
-  },
-  {
-   "lines": [
-    [
-     "SATELLITE CALLS x2",
-     28
-    ],
-    [
-     "ACKNOWLEDGED BY",
+     "BLUE ROCK SPRINGS, VALLEJO",
      24
     ],
     [
-     "THE AIRCRAFT",
+     "DARLENE FERRIN, 22 - KILLED",
      24
     ],
     [
-     "NOBODY ANSWERED",
-     26
-    ]
-   ],
-   "w": 540,
-   "h": 450,
-   "cx": 4120,
-   "cy": 1798,
-   "rot": -2,
-   "t": 234.8
-  },
-  {
-   "lines": [
-    [
-     "FINAL LOG-ON 08:19",
-     28
-    ],
-    [
-     "THEN SILENCE",
-     26
-    ],
-    [
-     "FUEL EXHAUSTED",
-     26
-    ]
-   ],
-   "w": 540,
-   "h": 410,
-   "cx": 4120,
-   "cy": 2111,
-   "rot": 1,
-   "t": 246.3
-  },
-  {
-   "lines": [
-    [
-     "MALAYSIAN GOVERNMENT",
+     "MICHAEL MAGEAU, 19 - SURVIVED",
      24
     ],
     [
-     "24 MARCH 2014",
-     28
-    ],
-    [
-     "'ENDED IN THE SOUTHERN",
-     24
-    ],
-    [
-     "INDIAN OCEAN'",
-     24
-    ]
-   ],
-   "w": 580,
-   "h": 450,
-   "cx": 4120,
-   "cy": 2438,
-   "rot": -1.5,
-   "t": 262.1
-  },
-  {
-   "lines": [
-    [
-     "29 JANUARY 2015",
-     28
-    ],
-    [
-     "FLIGHT DECLARED",
-     26
-    ],
-    [
-     "AN ACCIDENT",
-     26
-    ],
-    [
-     "239 PRESUMED DEAD",
-     26
-    ]
-   ],
-   "w": 560,
-   "h": 450,
-   "cx": 2372,
-   "cy": 1664,
-   "rot": 1.5,
-   "t": 317.8
-  },
-  {
-   "lines": [
-    [
-     "EXAMINATION \u2014 FRANCE",
-     24
-    ],
-    [
-     "COMPONENT: FLAPERON",
-     28
-    ],
-    [
-     "BOEING 777 WING PART",
-     24
-    ],
-    [
-     "SERIAL NO. MATCHES 9M-MRO",
+     "HEAVYSET, 5 FT 8, LARGE FACE",
      22
+    ]
+   ],
+   "w": 640,
+   "h": 430,
+   "cx": 2500,
+   "cy": 545,
+   "rot": 1.5,
+   "t": 87.3
+  },
+  {
+   "lines": [
+    [
+     "VALLEJO PD - 12:40 A.M.",
+     28
+    ],
+    [
+     "'I WANT TO REPORT",
+     26
+    ],
+    [
+     "A DOUBLE MURDER...'",
+     26
+    ],
+    [
+     "'I ALSO KILLED THOSE",
+     26
+    ],
+    [
+     "KIDS LAST YEAR. GOODBYE.'",
+     26
     ]
    ],
    "w": 600,
    "h": 460,
-   "cx": 1962,
-   "cy": 1935,
+   "cx": 2500,
+   "cy": 880,
    "rot": -1,
-   "t": 413.1
+   "t": 123.4
   },
   {
    "lines": [
     [
-     "DEBRIS RECOVERED",
-     28
+     "31 JULY 1969",
+     30
     ],
     [
-     "ABOUT 20 PIECES",
+     "LETTERS SENT TO:",
      26
     ],
     [
-     "BY OCTOBER 2017",
-     24
+     "VALLEJO TIMES-HERALD",
+     26
     ],
     [
-     "CONFIRMED OR LIKELY",
-     24
+     "SAN FRANCISCO CHRONICLE",
+     26
+    ],
+    [
+     "SAN FRANCISCO EXAMINER",
+     26
     ]
    ],
-   "w": 560,
-   "h": 450,
-   "cx": 2928,
-   "cy": 2148,
-   "rot": 2,
-   "t": 457.0
+   "w": 600,
+   "h": 460,
+   "cx": 4120,
+   "cy": 841,
+   "rot": 1,
+   "t": 165.9
   },
   {
    "lines": [
     [
-     "NOT RECOVERED",
+     "THE 408 - SOLVED IN DAYS",
+     26
+    ],
+    [
+     "BY DONALD & BETTYE HARDEN",
+     26
+    ],
+    [
+     "SCHOOLTEACHER, SALINAS",
+     24
+    ],
+    [
+     "SHE GUESSED THE WORD 'KILL'",
+     22
+    ],
+    [
+     "THE CIPHER HELD NO NAME",
+     24
+    ]
+   ],
+   "w": 620,
+   "h": 460,
+   "cx": 4120,
+   "cy": 1881,
+   "rot": -1.5,
+   "t": 244.3
+  },
+  {
+   "lines": [
+    [
+     "WRITTEN ON THE CAR DOOR:",
+     24
+    ],
+    [
+     "VALLEJO 12-20-68",
+     26
+    ],
+    [
+     "7-4-69",
+     26
+    ],
+    [
+     "9-27-69",
+     26
+    ],
+    [
+     "BY KNIFE",
      28
-    ],
-    [
-     "FUSELAGE",
-     24
-    ],
-    [
-     "FLIGHT RECORDERS \u2014",
-     24
-    ],
-    [
-     "THE BLACK BOXES",
-     24
     ]
    ],
    "w": 540,
-   "h": 450,
-   "cx": 2928,
-   "cy": 2998,
-   "rot": -2,
-   "t": 488.5
+   "h": 460,
+   "cx": 880,
+   "cy": 2099,
+   "rot": 1.5,
+   "t": 306.0
   },
   {
    "lines": [
     [
-     "SAFETY INVESTIGATION",
+     "NAPA PAYPHONE - 7:40 P.M.",
+     26
+    ],
+    [
+     "HE REPORTS IT HIMSELF,",
      24
     ],
     [
-     "REPORT \u2014 JULY 2018",
-     28
+     "LEAVES THE PHONE DANGLING",
+     24
     ],
     [
-     "19 EXPERTS",
-     26
+     "A WET PALM PRINT IS LIFTED -",
+     24
     ],
     [
-     "SEVEN COUNTRIES",
-     26
+     "NEVER MATCHED TO ANYONE",
+     24
     ]
    ],
-   "w": 580,
-   "h": 450,
-   "cx": 4120,
-   "cy": 1732,
+   "w": 620,
+   "h": 460,
+   "cx": 880,
+   "cy": 2438,
+   "rot": -1,
+   "t": 332.3
+  },
+  {
+   "lines": [
+    [
+     "11 OCTOBER 1969",
+     30
+    ],
+    [
+     "WASHINGTON & CHERRY, S.F.",
+     24
+    ],
+    [
+     "PAUL STINE, 29, TAXI DRIVER",
+     24
+    ],
+    [
+     "SHOT - WALLET & KEYS TAKEN",
+     24
+    ],
+    [
+     "A PIECE OF HIS SHIRT TORN",
+     24
+    ]
+   ],
+   "w": 620,
+   "h": 460,
+   "cx": 1804,
+   "cy": 1592,
    "rot": 1,
-   "t": 509.6
+   "t": 353.1
   },
   {
    "lines": [
     [
-     "THE TEAM'S CONCLUSION",
-     24
-    ],
-    [
-     "'UNABLE TO DETERMINE",
-     26
-    ],
-    [
-     "THE REAL CAUSE'",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 420,
-   "cx": 4120,
-   "cy": 2383,
-   "rot": -1.5,
-   "t": 583.9
-  },
-  {
-   "lines": [
-    [
-     "CARGO CHECKED",
+     "THE RADIO ERROR",
      28
     ],
     [
-     "LITHIUM-ION BATTERIES",
+     "SUSPECT BROADCAST AS",
      24
     ],
     [
-     "NO EXPLANATION",
+     "A BLACK MAN - HE WAS WHITE",
      24
     ],
     [
-     "THE EVIDENCE SUPPORTS",
+     "OFFICERS STOP A WHITE MAN,",
+     24
+    ],
+    [
+     "ACCEPT HIS STORY, DRIVE ON",
+     24
+    ]
+   ],
+   "w": 620,
+   "h": 460,
+   "cx": 1804,
+   "cy": 1931,
+   "rot": -1.5,
+   "t": 382.4
+  },
+  {
+   "lines": [
+    [
+     "OCTOBER 1969 - LIVE TV",
+     28
+    ],
+    [
+     "A CALLER NAMED 'SAM'",
+     26
+    ],
+    [
+     "DEMANDS MELVIN BELLI",
+     24
+    ],
+    [
+     "'SAM' IS ERIC WEILL,",
+     24
+    ],
+    [
+     "A PATIENT - NOT THE ZODIAC",
+     24
+    ]
+   ],
+   "w": 620,
+   "h": 460,
+   "cx": 3602,
+   "cy": 2346,
+   "rot": 1,
+   "t": 478.2
+  },
+  {
+   "lines": [
+    [
+     "27 OCT 1970 - HALLOWEEN CARD",
+     24
+    ],
+    [
+     "TO CHRONICLE REPORTER",
+     24
+    ],
+    [
+     "PAUL AVERY:",
+     26
+    ],
+    [
+     "'PEEK-A-BOO,",
+     26
+    ],
+    [
+     "YOU ARE DOOMED'",
+     26
+    ]
+   ],
+   "w": 600,
+   "h": 460,
+   "cx": 4458,
+   "cy": 2937,
+   "rot": -1,
+   "t": 531.6
+  },
+  {
+   "lines": [
+    [
+     "THE EVIDENCE - PAINFULLY THIN",
+     24
+    ],
+    [
+     "TAXI FINGERPRINTS - NO MATCH",
+     22
+    ],
+    [
+     "PAYPHONE PALM PRINT - NO MATCH",
+     22
+    ],
+    [
+     "HANDWRITING - NEVER",
+     22
+    ],
+    [
+     "CONCLUSIVELY TIED TO ANYONE",
      22
     ]
    ],
-   "w": 580,
-   "h": 450,
-   "cx": 4120,
-   "cy": 2065,
-   "rot": 2,
-   "t": 574.7
-  },
-  {
-   "lines": [
-    [
-     "HOME FLIGHT SIMULATOR",
-     24
-    ],
-    [
-     "WAYPOINT DATA CITED",
-     24
-    ],
-    [
-     "REPORT: NO ROUTE LIKE",
-     24
-    ],
-    [
-     "THE FLIGHT \u2014 DISPUTED",
-     24
-    ]
-   ],
-   "w": 580,
-   "h": 450,
-   "cx": 880,
-   "cy": 3214,
-   "rot": -2,
-   "t": 619.7
-  },
-  {
-   "lines": [
-    [
-     "THEORY \u2014 FAILURE OR FIRE",
-     24
-    ],
-    [
-     "CARGO / ELECTRONICS",
-     26
-    ],
-    [
-     "NO FAILURE EVER",
-     24
-    ],
-    [
-     "IDENTIFIED",
-     24
-    ]
-   ],
-   "w": 560,
-   "h": 450,
-   "cx": 880,
-   "cy": 3546,
+   "w": 640,
+   "h": 460,
+   "cx": 350,
+   "cy": 3146,
    "rot": 1.5,
-   "t": 661.7
+   "t": 566.7
   },
   {
    "lines": [
     [
-     "NEW RULES AFTER MH370",
+     "THE CASE FOR ALLEN",
+     28
+    ],
+    [
+     "A ZODIAC-BRAND WATCH",
      24
     ],
     [
-     "POSITION REPORTING",
+     "SAID TO SPEAK OF HUNTING",
+     24
+    ],
+    [
+     "PEOPLE - HEARSAY",
+     24
+    ],
+    [
+     "LIVED IN VALLEJO",
+     24
+    ],
+    [
+     "1991 LINE-UP PICK - IN DARK",
+     22
+    ]
+   ],
+   "w": 600,
+   "h": 500,
+   "cx": 1166,
+   "cy": 3594,
+   "rot": -1.5,
+   "t": 596.8
+  },
+  {
+   "lines": [
+    [
+     "ROBERT GRAYSMITH",
+     30
+    ],
+    [
+     "CHRONICLE CARTOONIST",
+     24
+    ],
+    [
+     "DEVOTED HIS LIFE TO THE CASE",
+     22
+    ],
+    [
+     "HIS BOOKS NAME ALLEN -",
+     24
+    ],
+    [
+     "HIS CASE, NO ONE ELSE'S",
+     24
+    ],
+    [
+     "NO AGENCY HAS ADOPTED IT",
+     22
+    ]
+   ],
+   "w": 620,
+   "h": 500,
+   "cx": 1972,
+   "cy": 3166,
+   "rot": 1,
+   "t": 658.8
+  },
+  {
+   "lines": [
+    [
+     "SOLVED - 5 DECEMBER 2020",
      26
     ],
     [
-     "LONGER RECORDERS",
+     "DAVID ORANCHAK - USA",
      24
     ],
     [
-     "LONGER BEACONS",
+     "SAM BLAKE - AUSTRALIA",
+     24
+    ],
+    [
+     "JARL VAN EYCKE - BELGIUM",
+     24
+    ],
+    [
+     "THE FBI VERIFIED IT",
      24
     ]
    ],
-   "w": 580,
-   "h": 450,
+   "w": 620,
+   "h": 460,
    "cx": 2500,
-   "cy": 3380,
-   "rot": -1,
-   "t": 711.1
+   "cy": 3197,
+   "rot": -1.5,
+   "t": 690.4
+  },
+  {
+   "lines": [
+    [
+     "CONFIRMED DEAD - FIVE",
+     28
+    ],
+    [
+     "DAVID FARADAY",
+     22
+    ],
+    [
+     "BETTY LOU JENSEN",
+     22
+    ],
+    [
+     "DARLENE FERRIN",
+     22
+    ],
+    [
+     "CECELIA SHEPARD - PAUL STINE",
+     22
+    ],
+    [
+     "SURVIVED: MAGEAU - HARTNELL",
+     22
+    ]
+   ],
+   "w": 640,
+   "h": 500,
+   "cx": 2500,
+   "cy": 3820,
+   "rot": 1,
+   "t": 765.9
   }
+ ],
+ "stamps": [
+  {
+   "text": "NEVER CHARGED",
+   "cx": 2096,
+   "cy": 3316,
+   "rot": -10,
+   "t": 629.3
+  },
+  {
+   "text": "SOLVED 2020",
+   "cx": 2680,
+   "cy": 3582,
+   "rot": -8,
+   "t": 707.3
+  },
+  {
+   "text": "UNSOLVED",
+   "cx": 2628,
+   "cy": 3970,
+   "rot": -11,
+   "t": 795.5
+  }
+ ],
+ "camera": [
+  [
+   0,
+   2500,
+   2050,
+   0.5,
+   0
+  ],
+  [
+   9,
+   1600,
+   1000,
+   0.95,
+   0
+  ],
+  [
+   16.9,
+   880,
+   720,
+   0.8,
+   0
+  ],
+  [
+   18.4,
+   542,
+   720,
+   1.12,
+   0
+  ],
+  [
+   25.35,
+   880,
+   532,
+   0.895,
+   0
+  ],
+  [
+   26.5,
+   1408,
+   560,
+   1.3,
+   0
+  ],
+  [
+   85.8,
+   2500,
+   720,
+   0.8,
+   0
+  ],
+  [
+   87.3,
+   2500,
+   545,
+   1.3,
+   0
+  ],
+  [
+   123.4,
+   2500,
+   880,
+   1.3,
+   0
+  ],
+  [
+   129.4,
+   2546,
+   908,
+   1.3,
+   0
+  ],
+  [
+   162.6,
+   4120,
+   1294,
+   0.453,
+   0
+  ],
+  [
+   164.1,
+   4120,
+   443,
+   1.3,
+   0
+  ],
+  [
+   165.9,
+   4120,
+   841,
+   1.3,
+   0
+  ],
+  [
+   171.9,
+   4166,
+   869,
+   1.3,
+   0
+  ],
+  [
+   185.4,
+   4120,
+   1164,
+   1.3,
+   0
+  ],
+  [
+   187.47,
+   4166,
+   1192,
+   1.3,
+   0
+  ],
+  [
+   190.0,
+   4120,
+   1531,
+   1.3,
+   0
+  ],
+  [
+   196.0,
+   4166,
+   1559,
+   1.3,
+   0
+  ],
+  [
+   244.3,
+   4120,
+   1881,
+   1.3,
+   0
+  ],
+  [
+   246.0,
+   4120,
+   2274,
+   1.3,
+   0
+  ],
+  [
+   252.0,
+   4166,
+   2302,
+   1.3,
+   0
+  ],
+  [
+   261.9,
+   880,
+   2050,
+   0.8,
+   0
+  ],
+  [
+   263.4,
+   880,
+   1736,
+   1.067,
+   0
+  ],
+  [
+   306.0,
+   880,
+   2099,
+   1.3,
+   0
+  ],
+  [
+   312.0,
+   926,
+   2127,
+   1.3,
+   0
+  ],
+  [
+   332.3,
+   880,
+   2438,
+   1.3,
+   0
+  ],
+  [
+   338.3,
+   926,
+   2466,
+   1.3,
+   0
+  ],
+  [
+   351.6,
+   2500,
+   2050,
+   0.8,
+   0
+  ],
+  [
+   353.1,
+   1804,
+   1592,
+   1.3,
+   0
+  ],
+  [
+   382.4,
+   1804,
+   1931,
+   1.3,
+   0
+  ],
+  [
+   388.4,
+   1850,
+   1959,
+   1.3,
+   0
+  ],
+  [
+   413.25,
+   2500,
+   1692,
+   0.746,
+   0
+  ],
+  [
+   414.4,
+   2490,
+   1774,
+   1.3,
+   0
+  ],
+  [
+   418.5,
+   2490,
+   2340,
+   1.3,
+   0
+  ],
+  [
+   424.5,
+   2536,
+   2368,
+   1.3,
+   0
+  ],
+  [
+   441.95,
+   2500,
+   1692,
+   0.746,
+   0
+  ],
+  [
+   443.1,
+   3186,
+   1644,
+   1.3,
+   0
+  ],
+  [
+   455.1,
+   4120,
+   2050,
+   0.512,
+   0
+  ],
+  [
+   456.6,
+   3602,
+   1400,
+   1.3,
+   0
+  ],
+  [
+   469.6,
+   3602,
+   1960,
+   1.3,
+   0
+  ],
+  [
+   473.47,
+   3648,
+   1988,
+   1.3,
+   0
+  ],
+  [
+   478.2,
+   3602,
+   2346,
+   1.3,
+   0
+  ],
+  [
+   479.64,
+   3648,
+   2374,
+   1.3,
+   0
+  ],
+  [
+   480.25,
+   4120,
+   1263,
+   0.906,
+   0
+  ],
+  [
+   481.4,
+   4458,
+   1236,
+   1.3,
+   0
+  ],
+  [
+   505.4,
+   4458,
+   1846,
+   1.3,
+   0
+  ],
+  [
+   511.4,
+   4504,
+   1874,
+   1.3,
+   0
+  ],
+  [
+   520.8,
+   4458,
+   2186,
+   1.3,
+   0
+  ],
+  [
+   522.69,
+   4504,
+   2214,
+   1.3,
+   0
+  ],
+  [
+   525.0,
+   4458,
+   2574,
+   1.143,
+   0
+  ],
+  [
+   527.97,
+   4504,
+   2602,
+   1.143,
+   0
+  ],
+  [
+   531.6,
+   4458,
+   2937,
+   1.3,
+   0
+  ],
+  [
+   537.6,
+   4504,
+   2965,
+   1.3,
+   0
+  ],
+  [
+   565.2,
+   1156,
+   3380,
+   0.8,
+   0
+  ],
+  [
+   566.7,
+   350,
+   3146,
+   1.3,
+   0
+  ],
+  [
+   578.85,
+   1156,
+   3148,
+   0.666,
+   0
+  ],
+  [
+   580.0,
+   1166,
+   3213,
+   1.273,
+   0
+  ],
+  [
+   596.8,
+   1166,
+   3594,
+   1.3,
+   0
+  ],
+  [
+   602.8,
+   1212,
+   3622,
+   1.3,
+   0
+  ],
+  [
+   657.65,
+   1156,
+   3148,
+   0.666,
+   0
+  ],
+  [
+   658.8,
+   1972,
+   3166,
+   1.3,
+   0
+  ],
+  [
+   671.5,
+   2500,
+   3222,
+   0.675,
+   0
+  ],
+  [
+   673.0,
+   2500,
+   2796,
+   1.3,
+   0
+  ],
+  [
+   690.4,
+   2500,
+   3197,
+   1.3,
+   0
+  ],
+  [
+   694.72,
+   2546,
+   3225,
+   1.3,
+   0
+  ],
+  [
+   700.0,
+   2500,
+   3479,
+   1.244,
+   0
+  ],
+  [
+   706.0,
+   2546,
+   3507,
+   1.244,
+   0
+  ],
+  [
+   765.9,
+   2500,
+   3820,
+   1.3,
+   0
+  ],
+  [
+   769.5,
+   2546,
+   3848,
+   1.3,
+   0
+  ],
+  [
+   797.08,
+   2500,
+   2050,
+   0.45,
+   0
+  ],
+  [
+   810.08,
+   2500,
+   2050,
+   0.45,
+   0
+  ]
  ],
  "tags": [
   {
    "anchor": [
-    530,
-    517
+    542,
+    720
    ],
-   "text": "KUALA LUMPUR",
-   "t": 21.0,
+   "text": "LAKE HERMAN ROAD",
+   "t": 20.68,
    "off": [
-    -140,
-    -70
-   ]
-  },
-  {
-   "anchor": [
-    530,
-    1445
-   ],
-   "text": "9M-MRO \u2014 THE AIRCRAFT",
-   "t": 29.5,
-   "off": [
-    -160,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    530,
-    1917
-   ],
-   "text": "239 ABOARD",
-   "t": 38.0,
-   "off": [
-    60,
+    -280,
     -60
    ]
   },
   {
    "anchor": [
-    1486,
-    33
+    242,
+    570
    ],
-   "text": "CAPT. ZAHARIE AHMAD SHAH",
-   "t": 49.7,
+   "text": "BENICIA, CALIFORNIA",
+   "t": 23.32,
    "off": [
     -40,
     -90
@@ -820,11 +1244,35 @@
   },
   {
    "anchor": [
-    1486,
-    533
+    542,
+    1020
    ],
-   "text": "F/O FARIQ ABDUL HAMID",
-   "t": 58.5,
+   "text": "NO WITNESSES",
+   "t": 36.28,
+   "off": [
+    60,
+    40
+   ]
+  },
+  {
+   "anchor": [
+    842,
+    470
+   ],
+   "text": "HE WANTED AN AUDIENCE",
+   "t": 61.44,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    2250,
+    345
+   ],
+   "text": "BLUE ROCK SPRINGS PARK",
+   "t": 87.25,
    "off": [
     -40,
     60
@@ -832,59 +1280,23 @@
   },
   {
    "anchor": [
-    1486,
-    740
+    1708,
+    460
    ],
-   "text": "'GOOD NIGHT' \u2014 01:19",
-   "t": 80.0,
+   "text": "TWO MILES FROM LAKE HERMAN RD",
+   "t": 90.5,
    "off": [
-    -120,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    1636,
-    1160
-   ],
-   "text": "HO CHI MINH \u2014 NO CHECK-IN",
-   "t": 91.5,
-   "off": [
-    -160,
-    40
-   ]
-  },
-  {
-   "anchor": [
-    1526,
-    1131
-   ],
-   "text": "TRANSPONDER LOST",
-   "t": 102.0,
-   "off": [
-    -180,
-    50
+    -320,
+    30
    ]
   },
   {
    "anchor": [
     2500,
-    821
+    880
    ],
-   "text": "THE TURN BACK",
-   "t": 128.0,
-   "off": [
-    -100,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    2500,
-    1194
-   ],
-   "text": "PENANG",
-   "t": 138.0,
+   "text": "THE CALLER WAS THE KILLER",
+   "t": 135.97,
    "off": [
     -40,
     -80
@@ -892,83 +1304,359 @@
   },
   {
    "anchor": [
-    2500,
-    1500
+    4120,
+    841
    ],
-   "text": "ANDAMAN SEA \u2014 LAST RADAR",
-   "t": 146.0,
+   "text": "THREE NEWSPAPERS \u2014 ONE LETTER EACH",
+   "t": 165.85,
    "off": [
-    -160,
+    -420,
     -70
    ]
   },
   {
    "anchor": [
     4120,
-    -20
+    63
    ],
-   "text": "INMARSAT SATELLITE",
-   "t": 188.5,
+   "text": "'I AM THE KILLER\u2026'",
+   "t": 173.19,
    "off": [
-    -120,
-    -80
+    -160,
+    -60
    ]
   },
   {
    "anchor": [
     4120,
-    395
+    1164
    ],
-   "text": "THE HANDSHAKES",
-   "t": 200.7,
+   "text": "408 SYMBOLS \u2014 HIS 'IDENTITY'",
+   "t": 185.43,
    "off": [
-    -100,
-    -80
+    -380,
+    40
    ]
   },
   {
    "anchor": [
     4120,
-    1149
+    1974
    ],
-   "text": "SOUTH \u2014 NOT NORTH",
-   "t": 228.0,
+   "text": "PRINT IT \u2014 OR I KILL",
+   "t": 193.89,
    "off": [
-    -140,
-    -80
+    -40,
+    50
    ]
   },
   {
    "anchor": [
     4120,
-    1861
+    1101
    ],
-   "text": "FINAL LOG-ON \u2014 08:19",
-   "t": 247.0,
+   "text": "CHIEF STILTZ DOUBTED IT",
+   "t": 206.07,
    "off": [
-    -140,
+    -380,
+    20
+   ]
+  },
+  {
+   "anchor": [
+    4120,
+    63
+   ],
+   "text": "THIS IS THE ZODIAC SPEAKING",
+   "t": 221.71,
+   "off": [
+    -160,
     60
    ]
   },
   {
    "anchor": [
-    480,
-    979
+    4120,
+    2274
    ],
-   "text": "USS PINCKNEY \u2014 US NAVY",
-   "t": 283.5,
+   "text": "'PARADICE' \u2014 HIS AFTERLIFE",
+   "t": 253.27,
    "off": [
-    -180,
+    -380,
+    60
+   ]
+  },
+  {
+   "anchor": [
+    880,
+    1336
+   ],
+   "text": "LAKE BERRYESSA, NAPA COUNTY",
+   "t": 271.89,
+   "off": [
+    -300,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    880,
+    2136
+   ],
+   "text": "A BLACK HOOD \u2014 THE SYMBOL ON HIS CHEST",
+   "t": 276.45,
+   "off": [
+    -520,
+    30
+   ]
+  },
+  {
+   "anchor": [
+    880,
+    2099
+   ],
+   "text": "'BY KNIFE' \u2014 ON THE CAR DOOR",
+   "t": 317.41,
+   "off": [
+    -440,
+    -60
+   ]
+  },
+  {
+   "anchor": [
+    1258,
+    510
+   ],
+   "text": "PRESIDIO HEIGHTS, SAN FRANCISCO",
+   "t": 365.84,
+   "off": [
+    -40,
     -80
    ]
   },
   {
    "anchor": [
-    2450,
-    2157
+    1804,
+    1892
    ],
-   "text": "AUSTRALIA LEADS THE SEARCH",
-   "t": 300.0,
+   "text": "THREE TEENAGERS SAW HIS FACE",
+   "t": 372.34,
+   "off": [
+    -40,
+    40
+   ]
+  },
+  {
+   "anchor": [
+    2490,
+    1374
+   ],
+   "text": "THE COMPOSITE SKETCH",
+   "t": 414.44,
+   "off": [
+    -340,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    3186,
+    1294
+   ],
+   "text": "INSPECTORS ARMSTRONG & TOSCHI",
+   "t": 443.12,
+   "off": [
+    -420,
+    50
+   ]
+  },
+  {
+   "anchor": [
+    3186,
+    1944
+   ],
+   "text": "EIGHT FILING CABINETS OF SUSPECTS",
+   "t": 448.6,
+   "off": [
+    -460,
+    20
+   ]
+  },
+  {
+   "anchor": [
+    4070,
+    2474
+   ],
+   "text": "THE DRIPPING PEN CARD",
+   "t": 456.58,
+   "off": [
+    -360,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    4308,
+    1596
+   ],
+   "text": "340 SYMBOLS",
+   "t": 460.62,
+   "off": [
+    60,
+    40
+   ]
+  },
+  {
+   "anchor": [
+    3652,
+    2546
+   ],
+   "text": "THE BOMB THAT NEVER WAS",
+   "t": 469.62,
+   "off": [
+    -420,
+    -60
+   ]
+  },
+  {
+   "anchor": [
+    4458,
+    886
+   ],
+   "text": "ATTORNEY MELVIN BELLI",
+   "t": 481.42,
+   "off": [
+    -360,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    3752,
+    1700
+   ],
+   "text": "'PLEASE HELP ME\u2026'",
+   "t": 510.66,
+   "off": [
+    -300,
+    -80
+   ]
+  },
+  {
+   "anchor": [
+    4458,
+    1336
+   ],
+   "text": "'MY NAME IS \u2014' + 13 SYMBOLS",
+   "t": 520.78,
+   "off": [
+    -420,
+    -60
+   ]
+  },
+  {
+   "anchor": [
+    1922,
+    2966
+   ],
+   "text": "THE MAP CIPHER \u2014 MOUNT DIABLO",
+   "t": 525.5,
+   "off": [
+    -420,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    4458,
+    2637
+   ],
+   "text": "'PEEK-A-BOO, YOU ARE DOOMED'",
+   "t": 531.6,
+   "off": [
+    -440,
+    30
+   ]
+  },
+  {
+   "anchor": [
+    1130,
+    2199
+   ],
+   "text": "ARTHUR LEIGH ALLEN",
+   "t": 580.5,
+   "off": [
+    -340,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    1166,
+    3563
+   ],
+   "text": "SUSPECT \u2014 NEVER CHARGED",
+   "t": 629.27,
+   "off": [
+    -380,
+    40
+   ]
+  },
+  {
+   "anchor": [
+    350,
+    3496
+   ],
+   "text": "2002 DNA TEST: NO MATCH",
+   "t": 635.75,
+   "off": [
+    -380,
+    50
+   ]
+  },
+  {
+   "anchor": [
+    880,
+    2188
+   ],
+   "text": "TOSCHI: 'ALL TURNED OUT NEGATIVE'",
+   "t": 645.75,
+   "off": [
+    -520,
+    -60
+   ]
+  },
+  {
+   "anchor": [
+    3702,
+    2160
+   ],
+   "text": "GRAYSMITH'S CASE \u2014 HIS BOOKS",
+   "t": 658.75,
+   "off": [
+    -420,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    4458,
+    2937
+   ],
+   "text": "UNREAD FOR 51 YEARS",
+   "t": 671.23,
+   "off": [
+    -340,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    4608,
+    2186
+   ],
+   "text": "THE 2020 KEY",
+   "t": 700.5,
    "off": [
     -220,
     -80
@@ -976,754 +1664,470 @@
   },
   {
    "anchor": [
-    730,
-    2017
+    2500,
+    3879
    ],
-   "text": "PM TONY ABBOTT",
-   "t": 301.2,
+   "text": "'NOT AFRAID OF THE GAS CHAMBER'",
+   "t": 719.89,
    "off": [
-    -120,
-    -80
+    -440,
+    30
    ]
   },
   {
    "anchor": [
-    1426,
-    1327
+    4708,
+    1996
    ],
-   "text": "FUGRO DISCOVERY \u2014 TOWFISH",
-   "t": 305.5,
+   "text": "Z13 & Z32 \u2014 STILL UNSOLVED",
+   "t": 738.77,
    "off": [
-    -200,
-    -80
+    -420,
+    -70
    ]
   },
   {
    "anchor": [
-    2372,
-    1038
+    2750,
+    3146
    ],
-   "text": "HISHAMMUDDIN HUSSEIN",
-   "t": 310.5,
+   "text": "THE CASE REMAINS OPEN",
+   "t": 746.31,
    "off": [
-    -160,
-    -90
+    -340,
+    40
    ]
   },
   {
    "anchor": [
-    2372,
-    1807
+    3202,
+    1250
    ],
-   "text": "SOUTHERN INDIAN OCEAN",
-   "t": 354.0,
+   "text": "THE ONLY NAME HE EVER GAVE US",
+   "t": 795.51,
    "off": [
-    -180,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    2372,
-    2621
-   ],
-   "text": "BLUEFIN-21 SEARCH",
-   "t": 371.0,
-   "off": [
-    -140,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    3870,
-    2211
-   ],
-   "text": "SAINT-ANDRE, REUNION",
-   "t": 402.0,
-   "off": [
-    -140,
-    -90
-   ]
-  },
-  {
-   "anchor": [
-    1962,
-    1735
-   ],
-   "text": "THE FLAPERON",
-   "t": 414.0,
-   "off": [
-    -120,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    4000,
-    858
-   ],
-   "text": "PM NAJIB RAZAK",
-   "t": 423.5,
-   "off": [
-    -60,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    2928,
-    2350
-   ],
-   "text": "DRIFT MODELLING \u2014 GEOMAR",
-   "t": 464.5,
-   "off": [
-    -180,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    4120,
-    1532
-   ],
-   "text": "THE REPORT \u2014 JULY 2018",
-   "t": 510.5,
-   "off": [
-    -180,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    880,
-    3014
-   ],
-   "text": "THE SIMULATOR \u2014 DISPUTED",
-   "t": 622.0,
-   "off": [
-    -160,
+    -420,
     -80
    ]
   }
  ],
- "stamps": [
-  {
-   "text": "TRANSPONDER LOST",
-   "cx": 2608,
-   "cy": 350,
-   "rot": -10,
-   "t": 107.6
-  },
-  {
-   "text": "UNANSWERED",
-   "cx": 4228,
-   "cy": 2234,
-   "rot": -8,
-   "t": 241.7
-  },
-  {
-   "text": "SUSPENDED",
-   "cx": 2552,
-   "cy": 3051,
-   "rot": -10,
-   "t": 381.5
-  },
-  {
-   "text": "CONFIRMED",
-   "cx": 3022,
-   "cy": 1438,
-   "rot": -9,
-   "t": 427.5
-  },
-  {
-   "text": "UNDETERMINED",
-   "cx": 4236,
-   "cy": 2509,
-   "rot": -11,
-   "t": 583.9
-  }
- ],
+ "finale_t": 797.08,
  "lines": [
   {
    "a": [
-    530,
-    430
-   ],
-   "b": [
-    530,
-    330
-   ],
-   "t": 20.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    530,
-    430
-   ],
-   "b": [
-    530,
-    956
-   ],
-   "t": 25.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    530,
-    430
-   ],
-   "b": [
-    530,
-    1398
-   ],
-   "t": 28.7,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    530,
-    430
-   ],
-   "b": [
-    530,
-    1852
-   ],
-   "t": 37.2,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1486,
-    536
-   ],
-   "b": [
-    1486,
-    400
-   ],
-   "t": 63.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1486,
-    536
-   ],
-   "b": [
-    1486,
-    700
-   ],
-   "t": 79.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
     2500,
-    430
+    760
    ],
    "b": [
     2500,
-    330
+    650
    ],
-   "t": 117.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2500,
-    430
-   ],
-   "b": [
-    2500,
-    630
-   ],
-   "t": 127.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2500,
-    430
-   ],
-   "b": [
-    2500,
-    1222
-   ],
-   "t": 137.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2500,
-    430
-   ],
-   "b": [
-    2500,
-    1445
-   ],
-   "t": 145.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2500,
-    430
-   ],
-   "b": [
-    2500,
-    1752
-   ],
-   "t": 173.8,
+   "t": 123.4,
    "dur": 0.9
   },
   {
    "a": [
     4120,
-    490
+    855
    ],
    "b": [
     4120,
-    370
+    611
    ],
-   "t": 193.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4120,
-    490
-   ],
-   "b": [
-    4120,
-    703
-   ],
-   "t": 209.5,
+   "t": 165.9,
    "dur": 0.9
   },
   {
    "a": [
     4120,
-    490
+    855
    ],
    "b": [
     4120,
-    1009
+    950
    ],
-   "t": 217.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4120,
-    490
-   ],
-   "b": [
-    4120,
-    1573
-   ],
-   "t": 234.8,
+   "t": 185.4,
    "dur": 0.9
   },
   {
    "a": [
     4120,
-    490
+    855
    ],
    "b": [
     4120,
-    1906
+    1268
    ],
-   "t": 246.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4120,
-    490
-   ],
-   "b": [
-    4120,
-    2213
-   ],
-   "t": 262.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    480,
-    1229
-   ],
-   "b": [
-    1426,
-    1231
-   ],
-   "t": 300.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1426,
-    1231
-   ],
-   "b": [
-    2372,
-    1288
-   ],
-   "t": 309.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    480,
-    1529
-   ],
-   "b": [
-    480,
-    1361
-   ],
-   "t": 299.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1426,
-    1532
-   ],
-   "b": [
-    1426,
-    1363
-   ],
-   "t": 304.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2372,
-    1647
-   ],
-   "b": [
-    2372,
-    1439
-   ],
-   "t": 317.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2372,
-    1647
-   ],
-   "b": [
-    2372,
-    1772
-   ],
-   "t": 353.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2372,
-    1647
-   ],
-   "b": [
-    2372,
-    2184
-   ],
-   "t": 367.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2372,
-    1647
-   ],
-   "b": [
-    2372,
-    2572
-   ],
-   "t": 370.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1962,
-    2077
-   ],
-   "b": [
-    1962,
-    1705
-   ],
-   "t": 413.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2928,
-    1578
-   ],
-   "b": [
-    2928,
-    1376
-   ],
-   "t": 447.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2928,
-    1578
-   ],
-   "b": [
-    2928,
-    1923
-   ],
-   "t": 457.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2928,
-    1578
-   ],
-   "b": [
-    2928,
-    2256
-   ],
-   "t": 463.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    2928,
-    1578
-   ],
-   "b": [
-    2928,
-    2773
-   ],
-   "t": 488.5,
+   "t": 190.0,
    "dur": 0.9
   },
   {
    "a": [
     4120,
-    1957
+    855
    ],
    "b": [
     4120,
-    1840
+    1651
    ],
-   "t": 574.7,
+   "t": 244.3,
    "dur": 0.9
   },
   {
    "a": [
     4120,
-    1957
+    855
    ],
    "b": [
     4120,
-    2173
+    1991
    ],
-   "t": 583.9,
+   "t": 246.0,
    "dur": 0.9
   },
   {
    "a": [
     880,
-    3438
+    2039
    ],
    "b": [
     880,
-    3322
+    1869
    ],
-   "t": 661.7,
+   "t": 306.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    880,
+    2039
+   ],
+   "b": [
+    880,
+    2208
+   ],
+   "t": 332.3,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2490,
+    1774
+   ],
+   "b": [
+    3186,
+    1644
+   ],
+   "t": 443.1,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1804,
+    1822
+   ],
+   "b": [
+    1804,
+    1701
+   ],
+   "t": 382.4,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2490,
+    2185
+   ],
+   "b": [
+    2490,
+    1941
+   ],
+   "t": 418.5,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3602,
+    1867
+   ],
+   "b": [
+    3602,
+    1586
+   ],
+   "t": 469.6,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3602,
+    1867
+   ],
+   "b": [
+    3602,
+    2116
+   ],
+   "t": 478.2,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    4458,
+    1539
+   ],
+   "b": [
+    4458,
+    1369
+   ],
+   "t": 505.4,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    4458,
+    1539
+   ],
+   "b": [
+    4458,
+    2035
+   ],
+   "t": 520.8,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    4458,
+    1539
+   ],
+   "b": [
+    4458,
+    2270
+   ],
+   "t": 525.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    4458,
+    1539
+   ],
+   "b": [
+    4458,
+    2707
+   ],
+   "t": 531.6,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1166,
+    3213
+   ],
+   "b": [
+    1972,
+    3166
+   ],
+   "t": 658.8,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1166,
+    3509
+   ],
+   "b": [
+    1166,
+    3344
+   ],
+   "t": 596.8,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2500,
+    3218
+   ],
+   "b": [
+    2500,
+    2967
+   ],
+   "t": 690.4,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2500,
+    3218
+   ],
+   "b": [
+    2500,
+    3306
+   ],
+   "t": 700.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2500,
+    3218
+   ],
+   "b": [
+    2500,
+    3570
+   ],
+   "t": 765.9,
    "dur": 0.9
   }
  ],
  "ells": [
   {
    "c": [
-    780,
-    1695
+    4120,
+    403
    ],
-   "rx": 320,
-   "ry": 110,
-   "t": 33.9,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    2550,
-    180
-   ],
-   "rx": 150,
-   "ry": 80,
-   "t": 95.0,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    2500,
-    1364
-   ],
-   "rx": 380,
-   "ry": 120,
-   "t": 139.5,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    4220,
-    1449
-   ],
-   "rx": 420,
-   "ry": 150,
-   "t": 231.0,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    1426,
-    1587
-   ],
-   "rx": 360,
-   "ry": 130,
-   "t": 303.5,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    1962,
-    1477
-   ],
-   "rx": 340,
-   "ry": 150,
-   "t": 411.0,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    2062,
-    2065
-   ],
-   "rx": 240,
-   "ry": 60,
-   "t": 432.0,
+   "rx": 260,
+   "ry": 55,
+   "t": 176.0,
    "dur": 0.5
   },
   {
    "c": [
     4120,
-    1782
+    1164
    ],
-   "rx": 260,
-   "ry": 70,
-   "t": 521.5,
+   "rx": 300,
+   "ry": 105,
+   "t": 187.5,
    "dur": 0.5
   },
   {
    "c": [
-    880,
-    3264
+    3602,
+    1400
    ],
-   "rx": 250,
-   "ry": 60,
-   "t": 623.0,
+   "rx": 230,
+   "ry": 290,
+   "t": 462.0,
    "dur": 0.5
   },
   {
    "c": [
-    2928,
-    1763
+    2490,
+    1774
    ],
-   "rx": 430,
-   "ry": 140,
-   "t": 449.0,
+   "rx": 165,
+   "ry": 215,
+   "t": 416.0,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    2200,
+    3092
+   ],
+   "rx": 235,
+   "ry": 42,
+   "t": 510.7,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    2252,
+    3316
+   ],
+   "rx": 90,
+   "ry": 90,
+   "t": 527.0,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    876,
+    3273
+   ],
+   "rx": 105,
+   "ry": 135,
+   "t": 582.0,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    2500,
+    3479
+   ],
+   "rx": 320,
+   "ry": 85,
+   "t": 702.0,
    "dur": 0.5
   }
  ],
  "route": {
   "points": [
    [
-    3570,
-    -151
+    5158,
+    774
    ],
    [
-    4770,
-    -351
+    4758,
+    1024
    ],
    [
-    5470,
-    49
-   ],
-   [
-    4670,
-    1049
-   ],
-   [
-    4470,
-    1749
-   ],
-   [
-    4970,
-    2149
+    4358,
+    1174
    ]
   ],
-  "t": 230.3,
-  "dur": 2.2
+  "t": 320.0,
+  "dur": 1.2
  },
  "highlights": [
   {
    "a": [
-    1256,
-    860
-   ],
-   "b": [
-    1716,
-    860
-   ],
-   "t": 84.4,
-   "dur": 0.5,
-   "kind": "swipe"
-  },
-  {
-   "a": [
-    3900,
-    2061
-   ],
-   "b": [
-    4340,
-    2061
-   ],
-   "t": 255.0,
-   "dur": 0.5,
-   "kind": "swipe"
-  },
-  {
-   "a": [
-    3880,
-    2388
-   ],
-   "b": [
-    4360,
-    2388
-   ],
-   "t": 269.5,
-   "dur": 0.5,
-   "kind": "swipe"
-  },
-  {
-   "a": [
     3870,
-    2333
+    473
    ],
    "b": [
     4370,
-    2333
+    473
    ],
-   "t": 585.8,
+   "t": 193.9,
+   "dur": 0.5,
+   "kind": "swipe"
+  },
+  {
+   "a": [
+    3790,
+    2054
+   ],
+   "b": [
+    4450,
+    2054
+   ],
+   "t": 248.0,
+   "dur": 0.5,
+   "kind": "swipe"
+  },
+  {
+   "a": [
+    2260,
+    2040
+   ],
+   "b": [
+    2720,
+    2040
+   ],
+   "t": 420.0,
+   "dur": 0.5,
+   "kind": "swipe"
+  },
+  {
+   "a": [
+    1970,
+    3147
+   ],
+   "b": [
+    2430,
+    3147
+   ],
+   "t": 512.0,
    "dur": 0.5,
    "kind": "swipe"
   }
@@ -1731,39 +2135,39 @@
  "counters": [
   {
    "c": [
-    530,
-    2359
+    350,
+    3459
    ],
-   "t": 40.0,
-   "dur": 2.5,
-   "from": 0,
-   "to": 239,
-   "label": "PEOPLE ABOARD \u2014 MANIFEST",
-   "size": 140
-  },
-  {
-   "c": [
-    2372,
-    1966
-   ],
-   "t": 329.9,
-   "dur": 2.5,
-   "from": 0,
-   "to": 26,
-   "label": "COUNTRIES IN THE SEARCH",
-   "size": 140
-  },
-  {
-   "c": [
-    2372,
-    3242
-   ],
-   "t": 370.1,
+   "t": 561.0,
    "dur": 3.0,
    "from": 0,
-   "to": 120000,
-   "label": "SQ KM OF SEABED SURVEYED \u2014 ATSB",
-   "size": 130
+   "to": 2500,
+   "label": "SUSPECTS INVESTIGATED - SFPD",
+   "size": 150
+  },
+  {
+   "c": [
+    350,
+    3459
+   ],
+   "t": 551.3,
+   "dur": 2.0,
+   "from": 0,
+   "to": 37,
+   "label": "HIS CLAIM: ME = 37",
+   "size": 150
+  },
+  {
+   "c": [
+    2500,
+    4152
+   ],
+   "t": 765.9,
+   "dur": 2.0,
+   "from": 0,
+   "to": 5,
+   "label": "CONFIRMED DEAD - POLICE",
+   "size": 150
   }
  ],
  "overlays": {
@@ -1779,11 +2183,10 @@
   },
   "disclaimer": {
    "lines": [
-    "This film documents the disappearance of",
-    "Malaysia Airlines Flight 370, as recorded by",
-    "the Malaysian ICAO safety investigation",
-    "report, the ATSB and international",
-    "news agencies. The events are told in full.",
+    "This film documents the Zodiac murders and the",
+    "search for the killer, as recorded by the San Francisco",
+    "Police Department, the FBI and the San Francisco Chronicle.",
+    "The events are told in full.",
     "Viewer discretion is advised."
    ],
    "t0": 4.2,
@@ -1792,705 +2195,106 @@
   },
   "year_cards": [
    {
-    "t0": 16.8,
-    "t1": 19.6,
-    "top": "8 MARCH",
-    "year": "2014"
+    "t0": 17.5,
+    "t1": 20.3,
+    "top": "20 DECEMBER",
+    "year": "1968"
    },
    {
-    "t0": 317.8,
-    "t1": 320.6,
+    "t0": 81.9,
+    "t1": 84.7,
+    "top": "4 JULY",
+    "year": "1969"
+   },
+   {
+    "t0": 163.7,
+    "t1": 166.5,
+    "top": "31 JULY",
+    "year": "1969"
+   },
+   {
+    "t0": 262.5,
+    "t1": 265.3,
+    "top": "27 SEPTEMBER",
+    "year": "1969"
+   },
+   {
+    "t0": 350.0,
+    "t1": 352.8,
+    "top": "11 OCTOBER",
+    "year": "1969"
+   },
+   {
+    "t0": 451.0,
+    "t1": 453.8,
+    "top": "8 NOVEMBER",
+    "year": "1969"
+   },
+   {
+    "t0": 543.5,
+    "t1": 546.3,
     "top": "29 JANUARY",
-    "year": "2015"
+    "year": "1974"
    },
    {
-    "t0": 381.5,
-    "t1": 384.3,
-    "top": "JANUARY",
-    "year": "2017"
-   },
-   {
-    "t0": 401.4,
-    "t1": 404.2,
-    "top": "29 JULY",
-    "year": "2015"
-   },
-   {
-    "t0": 500.7,
-    "t1": 503.5,
-    "top": "JULY",
-    "year": "2018"
-   },
-   {
-    "t0": 689.7,
-    "t1": 692.5,
-    "top": "JANUARY",
-    "year": "2018"
+    "t0": 684.8,
+    "t1": 687.6,
+    "top": "5 DECEMBER",
+    "year": "2020"
    }
   ],
   "thesis": {
-   "t0": 779.5,
-   "t1": 789.0,
-   "line1": "THE LARGEST SEARCH IN HISTORY.",
-   "strike_t": 781.7,
-   "line2": "STILL NO ANSWER",
-   "line2_t": 783.2
+   "t0": 783.0,
+   "t1": 796.0,
+   "line1": "HE PROMISED US HIS NAME.",
+   "strike_t": 786.5,
+   "line2": "IT WAS NEVER HIS",
+   "line2_t": 788.0
   },
   "end_title": {
-   "t0": 798.1,
-   "title": "MH370",
-   "sub": "THE DISAPPEARANCE OF FLIGHT 370 \u2014 8 MARCH 2014"
+   "t0": 801.58,
+   "title": "THE ZODIAC KILLER",
+   "sub": "THE LETTERS HE SENT"
   }
  },
- "finale_t": 793.6,
- "camera": [
-  [
-   0,
-   1250,
-   950,
-   0.95,
-   0
-  ],
-  [
-   9,
-   1250,
-   950,
-   1.05,
-   0
-  ],
-  [
-   15.3,
-   958,
-   1156,
-   0.508,
-   0
-  ],
-  [
-   16.8,
-   530,
-   230,
-   1.3,
-   0
-  ],
-  [
-   20.3,
-   530,
-   777,
-   1.12,
-   0
-  ],
-  [
-   22.41,
-   576,
-   805,
-   1.12,
-   0
-  ],
-  [
-   25.0,
-   530,
-   1264,
-   1.3,
-   0
-  ],
-  [
-   26.66,
-   576,
-   1292,
-   1.3,
-   0
-  ],
-  [
-   28.7,
-   530,
-   1715,
-   1.179,
-   0
-  ],
-  [
-   32.52,
-   576,
-   1743,
-   1.179,
-   0
-  ],
-  [
-   37.2,
-   530,
-   2067,
-   1.3,
-   0
-  ],
-  [
-   42.38,
-   576,
-   2095,
-   1.3,
-   0
-  ],
-  [
-   47.55,
-   958,
-   360,
-   0.808,
-   0
-  ],
-  [
-   48.7,
-   1486,
-   283,
-   1.3,
-   0
-  ],
-  [
-   63.6,
-   1486,
-   600,
-   1.3,
-   0
-  ],
-  [
-   69.6,
-   1532,
-   628,
-   1.3,
-   0
-  ],
-  [
-   79.4,
-   1486,
-   910,
-   1.3,
-   0
-  ],
-  [
-   85.4,
-   1532,
-   938,
-   1.3,
-   0
-  ],
-  [
-   99.7,
-   2500,
-   1096,
-   0.537,
-   0
-  ],
-  [
-   101.2,
-   2500,
-   230,
-   1.3,
-   0
-  ],
-  [
-   117.4,
-   2500,
-   530,
-   1.3,
-   0
-  ],
-  [
-   121.9,
-   2546,
-   558,
-   1.3,
-   0
-  ],
-  [
-   127.4,
-   2500,
-   1051,
-   1.037,
-   0
-  ],
-  [
-   131.9,
-   2546,
-   1079,
-   1.037,
-   0
-  ],
-  [
-   137.4,
-   2500,
-   1364,
-   1.3,
-   0
-  ],
-  [
-   141.05,
-   2546,
-   1392,
-   1.3,
-   0
-  ],
-  [
-   145.5,
-   2500,
-   1650,
-   1.3,
-   0
-  ],
-  [
-   151.5,
-   2546,
-   1678,
-   1.3,
-   0
-  ],
-  [
-   173.8,
-   2500,
-   1957,
-   1.3,
-   0
-  ],
-  [
-   179.8,
-   2546,
-   1985,
-   1.3,
-   0
-  ],
-  [
-   186.4,
-   4120,
-   1346,
-   0.435,
-   0
-  ],
-  [
-   187.9,
-   4120,
-   260,
-   1.3,
-   0
-  ],
-  [
-   193.1,
-   4120,
-   595,
-   1.3,
-   0
-  ],
-  [
-   199.1,
-   4166,
-   623,
-   1.3,
-   0
-  ],
-  [
-   209.5,
-   4120,
-   908,
-   1.3,
-   0
-  ],
-  [
-   213.1,
-   4166,
-   936,
-   1.3,
-   0
-  ],
-  [
-   217.5,
-   4120,
-   1409,
-   1.057,
-   0
-  ],
-  [
-   223.5,
-   4166,
-   1437,
-   1.057,
-   0
-  ],
-  [
-   234.8,
-   4120,
-   1798,
-   1.3,
-   0
-  ],
-  [
-   239.98,
-   4166,
-   1826,
-   1.3,
-   0
-  ],
-  [
-   246.3,
-   4120,
-   2111,
-   1.3,
-   0
-  ],
-  [
-   252.3,
-   4166,
-   2139,
-   1.3,
-   0
-  ],
-  [
-   262.1,
-   4120,
-   2438,
-   1.3,
-   0
-  ],
-  [
-   268.1,
-   4166,
-   2466,
-   1.3,
-   0
-  ],
-  [
-   281.2,
-   1426,
-   2050,
-   0.511,
-   0
-  ],
-  [
-   282.7,
-   480,
-   1229,
-   1.244,
-   0
-  ],
-  [
-   299.6,
-   480,
-   1648,
-   1.3,
-   0
-  ],
-  [
-   300.5,
-   1426,
-   1231,
-   1.3,
-   0
-  ],
-  [
-   304.5,
-   1426,
-   1587,
-   1.273,
-   0
-  ],
-  [
-   306.88,
-   1472,
-   1615,
-   1.273,
-   0
-  ],
-  [
-   308.65,
-   1426,
-   1259,
-   0.55,
-   0
-  ],
-  [
-   309.8,
-   2372,
-   1288,
-   1.3,
-   0
-  ],
-  [
-   317.8,
-   2372,
-   1664,
-   1.3,
-   0
-  ],
-  [
-   323.8,
-   2418,
-   1692,
-   1.3,
-   0
-  ],
-  [
-   353.4,
-   2372,
-   2057,
-   1.244,
-   0
-  ],
-  [
-   359.4,
-   2418,
-   2085,
-   1.244,
-   0
-  ],
-  [
-   367.5,
-   2372,
-   2451,
-   1.3,
-   0
-  ],
-  [
-   370.1,
-   2372,
-   2871,
-   1.244,
-   0
-  ],
-  [
-   376.1,
-   2418,
-   2899,
-   1.244,
-   0
-  ],
-  [
-   399.9,
-   2500,
-   2050,
-   0.488,
-   0
-  ],
-  [
-   401.4,
-   1962,
-   1477,
-   1.3,
-   0
-  ],
-  [
-   413.1,
-   1962,
-   1935,
-   1.3,
-   0
-  ],
-  [
-   417.33,
-   2008,
-   1963,
-   1.3,
-   0
-  ],
-  [
-   421.35,
-   2500,
-   1207,
-   0.8,
-   0
-  ],
-  [
-   422.5,
-   2928,
-   1227,
-   1.3,
-   0
-  ],
-  [
-   447.0,
-   2928,
-   1763,
-   1.098,
-   0
-  ],
-  [
-   451.5,
-   2974,
-   1791,
-   1.098,
-   0
-  ],
-  [
-   457.0,
-   2928,
-   2148,
-   1.3,
-   0
-  ],
-  [
-   459.97,
-   2974,
-   2176,
-   1.3,
-   0
-  ],
-  [
-   463.6,
-   2928,
-   2620,
-   1.167,
-   0
-  ],
-  [
-   469.6,
-   2974,
-   2648,
-   1.167,
-   0
-  ],
-  [
-   488.5,
-   2928,
-   2998,
-   1.3,
-   0
-  ],
-  [
-   494.5,
-   2974,
-   3026,
-   1.3,
-   0
-  ],
-  [
-   508.1,
-   4120,
-   2050,
-   0.8,
-   0
-  ],
-  [
-   509.6,
-   4120,
-   1732,
-   1.3,
-   0
-  ],
-  [
-   574.7,
-   4120,
-   2065,
-   1.3,
-   0
-  ],
-  [
-   578.84,
-   4166,
-   2093,
-   1.3,
-   0
-  ],
-  [
-   583.9,
-   4120,
-   2383,
-   1.3,
-   0
-  ],
-  [
-   589.9,
-   4166,
-   2411,
-   1.3,
-   0
-  ],
-  [
-   618.2,
-   880,
-   3380,
-   0.8,
-   0
-  ],
-  [
-   619.7,
-   880,
-   3214,
-   1.3,
-   0
-  ],
-  [
-   661.7,
-   880,
-   3546,
-   1.3,
-   0
-  ],
-  [
-   667.7,
-   926,
-   3574,
-   1.3,
-   0
-  ],
-  [
-   709.6,
-   2500,
-   3380,
-   0.8,
-   0
-  ],
-  [
-   711.1,
-   2500,
-   3380,
-   1.3,
-   0
-  ],
-  [
-   793.6,
-   2500,
-   2050,
-   0.45,
-   0
-  ],
-  [
-   806.6,
-   2500,
-   2050,
-   0.45,
-   0
-  ]
- ],
  "shakes": [
-  107.6
+  629.3,
+  795.5
  ],
  "flashes": [],
  "captions": {
   "words": [
    {
-    "file": "../voice/part1_v03_words.json",
+    "file": "../voice/part1_v01_words.json",
     "offset": 9.0
    },
    {
-    "file": "../voice/part2_v02_words.json",
-    "offset": 88.705
+    "file": "../voice/part2_v03_words.json",
+    "offset": 81.814
    },
    {
-    "file": "../voice/part3_v01_words.json",
-    "offset": 182.782
+    "file": "../voice/part3_v02_words.json",
+    "offset": 163.609
    },
    {
-    "file": "../voice/part4_v01_words.json",
-    "offset": 278.353
+    "file": "../voice/part4_v03_words.json",
+    "offset": 259.308
    },
    {
-    "file": "../voice/part5_v01_words.json",
-    "offset": 399.262
+    "file": "../voice/part5_v02_words.json",
+    "offset": 349.844
    },
    {
     "file": "../voice/part6_v01_words.json",
-    "offset": 498.331
+    "offset": 450.599
    },
    {
-    "file": "../voice/part7_v01_words.json",
-    "offset": 593.88
+    "file": "../voice/part7_v03_words.json",
+    "offset": 557.775
    },
    {
-    "file": "../voice/part8_v01_words.json",
-    "offset": 702.181
+    "file": "../voice/part8_v03_words.json",
+    "offset": 671.153
    }
   ],
   "style": "sans",
@@ -2500,75 +2304,86 @@
   "y": 0.93
  },
  "sound_cues": {
-  "duration": 806.6,
+  "duration": 810.08,
   "whoosh": [
-   88.0,
-   183.0,
-   279.0,
-   400.0,
-   499.0,
-   594.0,
-   702.0,
-   793.0
+   163.6,
+   259.3,
+   349.8,
+   450.6,
+   557.8,
+   671.2,
+   783.0
   ],
   "type": [
-   21.0,
-   29.5,
-   38.0,
-   49.7,
-   58.5,
-   80.0,
-   91.5,
-   102.0,
-   128.0,
-   138.0,
-   146.0,
-   188.5,
-   200.7,
-   228.0,
-   247.0,
-   283.5,
-   300.0,
-   301.2,
-   305.5,
-   310.5,
-   354.0,
-   371.0,
-   402.0,
-   414.0,
-   423.5,
-   464.5,
-   510.5,
-   622.0
+   20.68,
+   23.32,
+   36.28,
+   61.44,
+   87.25,
+   90.5,
+   135.97,
+   165.85,
+   173.19,
+   185.43,
+   193.89,
+   206.07,
+   221.71,
+   253.27,
+   271.89,
+   276.45,
+   317.41,
+   365.84,
+   372.34,
+   414.44,
+   443.12,
+   448.6,
+   456.58,
+   460.62,
+   469.62,
+   481.42,
+   510.66,
+   520.78,
+   525.5,
+   531.6,
+   580.5,
+   629.27,
+   635.75,
+   645.75,
+   658.75,
+   671.23,
+   700.5,
+   719.89,
+   738.77,
+   746.31,
+   795.51
   ],
   "thud": [
-   107.6,
-   241.7,
-   381.5,
-   427.5,
-   583.9
+   629.3,
+   707.3,
+   795.5
   ],
-  "shot": [],
+  "shot": [
+   35.2,
+   95.4,
+   365.8
+  ],
   "scratch": [
-   33.9,
-   95.0,
-   139.5,
-   231.0,
-   303.5,
-   411.0,
-   432.0,
-   449.0,
-   521.5,
-   623.0
+   176.0,
+   187.5,
+   462.0,
+   416.0,
+   510.7,
+   527.0,
+   582.0,
+   702.0
   ],
   "tension": [
-   88.7,
-   182.8,
-   278.4,
-   399.3,
-   498.3,
-   593.9,
-   702.2
+   81.8,
+   259.3,
+   349.8,
+   557.8,
+   671.2,
+   746.3
   ]
  }
 }
