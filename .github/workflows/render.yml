@@ -41,7 +41,7 @@ jobs:
           ls /usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf /usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf
       - name: Render smoke frame (frame 10000)
         run: |
-          python3 build/board_engine.py stills 333.34
+          python3 build/board_engine.py stills build/episode.json 333.34
           ffmpeg -y -loglevel error -i stills.mp4 -frames:v 1 smoke.png
       - uses: actions/upload-artifact@v4
         with:
@@ -73,7 +73,7 @@ jobs:
         run: |
           read -r START END <<< "$(python3 -c "
           import os
-          total, n, i = 21525, int(os.environ['NCH']), int(os.environ['CHUNK'])
+          total, n, i = 24493, int(os.environ['NCH']), int(os.environ['CHUNK'])
           base, rem = divmod(total, n)
           start = i * base + min(i, rem)
           end = start + base + (1 if i < rem else 0)
@@ -81,7 +81,7 @@ jobs:
           ")"
           printf -v TAG "%02d" "$CHUNK"
           echo "chunk $CHUNK: frames $START..$END"
-          python3 build/board_engine.py chunk "$START" "$END" "chunk_${TAG}.mp4"
+          python3 build/board_engine.py chunk build/episode.json "$START" "$END" "chunk_${TAG}.mp4"
           ls -la "chunk_${TAG}.mp4"
       - name: Upload chunk to release
         env:

@@ -1,0 +1,1747 @@
+{
+ "title": "THE HUNT FOR D.B. COOPER",
+ "duration": 816.43,
+ "world": [
+  5000,
+  4100
+ ],
+ "fonts": {
+  "mono": null,
+  "serif": null
+ },
+ "background": {
+  "color_bgr": [
+   42,
+   40,
+   22
+  ],
+  "maps": [
+   {
+    "img": "map",
+    "x": 150,
+    "y": 250,
+    "w": 2300,
+    "h": 3600,
+    "dark": [
+     40,
+     38,
+     20
+    ],
+    "light": [
+     150,
+     150,
+     112
+    ]
+   }
+  ]
+ },
+ "assets": {
+  "map": "../assets/map-flightpath.png",
+  "sketch_a": "../assets/cooper-sketch-a.jpg",
+  "sketch_b": "../assets/cooper-sketch-b-1973.jpg",
+  "sketch_b_orig": "../assets/cooper-sketch-b-original.jpg",
+  "composite72": "../assets/cooper-composite-1972.jpg",
+  "wanted": "../assets/cooper-wanted-poster.jpg",
+  "ticket": "../assets/cooper-ticket.jpg",
+  "n467us": "../assets/boeing727-n467us.jpg",
+  "n494us": "../assets/boeing727-n494us.jpg",
+  "river1": "../assets/columbia-river-1286-salmon-trap-fish-wheel-columbia-river-22.jpg",
+  "river2": "../assets/columbia-river-bald-eagle-along-the-columbia-river-541196595.jpg",
+  "mccoy": "../assets/people-richard-mccoy-jr.jpg",
+  "rackstraw": "../assets/people-robert-rackstraw-1970.jpg",
+  "crew": "../assets/people-flight305-crew-reno-1971-b.jpg",
+  "crew_wide": "../assets/people-flight305-crew-reno-1971.jpg",
+  "sr71": "../assets/sr71-blackbird.jpg"
+ },
+ "cards": [
+  {
+   "img": "sketch_a",
+   "w": 560,
+   "cx": 1250,
+   "cy": 900,
+   "rot": -2,
+   "t": 10.9
+  },
+  {
+   "img": "ticket",
+   "w": 820,
+   "cx": 2050,
+   "cy": 820,
+   "rot": 2,
+   "t": 26.0
+  },
+  {
+   "img": "n467us",
+   "w": 980,
+   "cx": 1500,
+   "cy": 1500,
+   "rot": -1,
+   "t": 39.3
+  },
+  {
+   "img": "sketch_b",
+   "w": 520,
+   "cx": 700,
+   "cy": 1550,
+   "rot": 3,
+   "t": 49.9
+  },
+  {
+   "img": "crew",
+   "w": 900,
+   "cx": 3350,
+   "cy": 800,
+   "rot": 1,
+   "t": 96.8
+  },
+  {
+   "img": "n494us",
+   "w": 900,
+   "cx": 2650,
+   "cy": 1450,
+   "rot": -2,
+   "t": 193.4
+  },
+  {
+   "img": "crew_wide",
+   "w": 1000,
+   "cx": 2650,
+   "cy": 900,
+   "rot": 1,
+   "t": 274.0
+  },
+  {
+   "img": "sr71",
+   "w": 950,
+   "cx": 3950,
+   "cy": 1450,
+   "rot": -1,
+   "t": 342.2
+  },
+  {
+   "img": "river1",
+   "w": 1000,
+   "cx": 1250,
+   "cy": 2100,
+   "rot": -1,
+   "t": 382.9
+  },
+  {
+   "img": "river2",
+   "w": 950,
+   "cx": 2050,
+   "cy": 2650,
+   "rot": 2,
+   "t": 411.6
+  },
+  {
+   "img": "mccoy",
+   "w": 430,
+   "cx": 2500,
+   "cy": 2050,
+   "rot": -2,
+   "t": 438.3
+  },
+  {
+   "img": "rackstraw",
+   "w": 430,
+   "cx": 3750,
+   "cy": 2050,
+   "rot": 2,
+   "t": 536.5
+  },
+  {
+   "img": "wanted",
+   "w": 500,
+   "cx": 4400,
+   "cy": 1450,
+   "rot": -3,
+   "t": 669.2
+  },
+  {
+   "img": "sketch_b_orig",
+   "w": 480,
+   "cx": 1750,
+   "cy": 3300,
+   "rot": 2,
+   "t": 669.5
+  },
+  {
+   "img": "composite72",
+   "w": 480,
+   "cx": 3300,
+   "cy": 3300,
+   "rot": -2,
+   "t": 727.5
+  }
+ ],
+ "papers": [
+  {
+   "lines": [
+    [
+     "THE NOTE",
+     30
+    ],
+    [
+     "I HAVE A BOMB",
+     28
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 700,
+   "cy": 900,
+   "rot": -2,
+   "t": 57.5
+  },
+  {
+   "lines": [
+    [
+     "THE DEMANDS",
+     30
+    ],
+    [
+     "$200,000 IN $20 BILLS",
+     26
+    ],
+    [
+     "4 PARACHUTES",
+     26
+    ],
+    [
+     "FUEL TRUCK \u2014 SEATTLE",
+     26
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1500,
+   "cy": 950,
+   "rot": 1,
+   "t": 75.1
+  },
+  {
+   "lines": [
+    [
+     "COOPERATE",
+     30
+    ],
+    [
+     "AIRLINE PRESIDENT'S ORDER",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3950,
+   "cy": 1500,
+   "rot": -1,
+   "t": 100.0
+  },
+  {
+   "lines": [
+    [
+     "EVERY BILL RECORDED",
+     28
+    ],
+    [
+     "SERIAL BY SERIAL \u2014 FBI",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1250,
+   "cy": 2650,
+   "rot": 2,
+   "t": 125.1
+  },
+  {
+   "lines": [
+    [
+     "36 PASSENGERS FREED",
+     28
+    ],
+    [
+     "NOBODY HURT",
+     26
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2050,
+   "cy": 2100,
+   "rot": -2,
+   "t": 144.3
+  },
+  {
+   "lines": [
+    [
+     "NEW ORDERS",
+     30
+    ],
+    [
+     "MEXICO CITY",
+     26
+    ],
+    [
+     "REFUEL \u2014 RENO, NEVADA",
+     26
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2900,
+   "cy": 2100,
+   "rot": 1,
+   "t": 157.4
+  },
+  {
+   "lines": [
+    [
+     "HOW TO FLY THE 727",
+     28
+    ],
+    [
+     "GEAR DOWN \u2014 FLAPS 15",
+     24
+    ],
+    [
+     "BELOW 10,000 FT",
+     24
+    ],
+    [
+     "CABIN UNPRESSURISED",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1500,
+   "cy": 2150,
+   "rot": -1,
+   "t": 172.8
+  },
+  {
+   "lines": [
+    [
+     "THE REAR STAIRCASE",
+     28
+    ],
+    [
+     "LOWERED IN FLIGHT",
+     26
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3400,
+   "cy": 1500,
+   "rot": 2,
+   "t": 197.2
+  },
+  {
+   "lines": [
+    [
+     "8:00 PM",
+     32
+    ],
+    [
+     "MUCKLOW GOES FORWARD",
+     24
+    ],
+    [
+     "LAST TO SEE HIM",
+     26
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2300,
+   "cy": 800,
+   "rot": -1,
+   "t": 225.5
+  },
+  {
+   "lines": [
+    [
+     "LEFT BEHIND",
+     30
+    ],
+    [
+     "2 PARACHUTES UNUSED",
+     24
+    ],
+    [
+     "BLACK CLIP-ON TIE",
+     24
+    ],
+    [
+     "MOTHER-OF-PEARL CLIP",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3200,
+   "cy": 1500,
+   "rot": 1,
+   "t": 284.6
+  },
+  {
+   "lines": [
+    [
+     "NORJAK",
+     34
+    ],
+    [
+     "NORTHWEST HIJACKING",
+     26
+    ],
+    [
+     "FBI CASE NAME",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3400,
+   "cy": 850,
+   "rot": -2,
+   "t": 296.0
+  },
+  {
+   "lines": [
+    [
+     "THE SEARCH",
+     30
+    ],
+    [
+     "LEWIS RIVER \u2014 ARIEL, WA",
+     24
+    ],
+    [
+     "LAKE MERWIN",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3950,
+   "cy": 800,
+   "rot": 1,
+   "t": 317.9
+  },
+  {
+   "lines": [
+    [
+     "SEARCH REDRAWN",
+     28
+    ],
+    [
+     "LA CENTER, WASHINGTON",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 4400,
+   "cy": 2100,
+   "rot": -1,
+   "t": 336.8
+  },
+  {
+   "lines": [
+    [
+     "1978 \u2014 CASTLE ROCK",
+     28
+    ],
+    [
+     "AIRSTAIR PLACARD FOUND",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1250,
+   "cy": 1450,
+   "rot": 2,
+   "t": 352.6
+  },
+  {
+   "lines": [
+    [
+     "TENA BAR \u2014 THE FIND",
+     28
+    ],
+    [
+     "3 PACKETS \u2014 $20 BILLS",
+     24
+    ],
+    [
+     "SERIALS MATCH RANSOM",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1250,
+   "cy": 2700,
+   "rot": -1,
+   "t": 389.8
+  },
+  {
+   "lines": [
+    [
+     "HOW DID IT GET THERE?",
+     26
+    ],
+    [
+     "RIVER? DREDGER 1974?",
+     24
+    ],
+    [
+     "BURIED \u2014 NEVER RECLAIMED?",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2900,
+   "cy": 2700,
+   "rot": 1,
+   "t": 410.3
+  },
+  {
+   "lines": [
+    [
+     "McCOY'S DEMANDS",
+     28
+    ],
+    [
+     "$500,000 \u2014 4 PARACHUTES",
+     24
+    ],
+    [
+     "7 APRIL 1972 \u2014 UTAH",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3100,
+   "cy": 1500,
+   "rot": -2,
+   "t": 443.1
+  },
+  {
+   "lines": [
+    [
+     "1972 \u2014 THE COPYCATS",
+     28
+    ],
+    [
+     "A WAVE OF SKYJACKINGS",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2050,
+   "cy": 1500,
+   "rot": 1,
+   "t": 466.9
+  },
+  {
+   "lines": [
+    [
+     "WEBER \u2014 ELIMINATED",
+     28
+    ],
+    [
+     "FINGERPRINTS 1998: NO MATCH",
+     22
+    ],
+    [
+     "DNA 2001: NO MATCH",
+     22
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3300,
+   "cy": 2100,
+   "rot": -1,
+   "t": 522.2
+  },
+  {
+   "lines": [
+    [
+     "CHRISTIANSEN",
+     30
+    ],
+    [
+     "NORTHWEST PURSER",
+     24
+    ],
+    [
+     "PROPOSED BY BROTHER LYLE",
+     22
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 4400,
+   "cy": 2700,
+   "rot": 2,
+   "t": 562.2
+  },
+  {
+   "lines": [
+    [
+     "THE DUMMY CHUTE",
+     28
+    ],
+    [
+     "NON-FUNCTIONAL RESERVE",
+     24
+    ],
+    [
+     "SUPPLIED IN ERROR \u2014 FBI",
+     22
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1250,
+   "cy": 3300,
+   "rot": -1,
+   "t": 593.4
+  },
+  {
+   "lines": [
+    [
+     "THE TIE \u2014 DNA",
+     30
+    ],
+    [
+     "PARTIAL PROFILE, 2001",
+     24
+    ],
+    [
+     "EXCLUDES \u2014 NEVER IDENTIFIES",
+     22
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2050,
+   "cy": 3300,
+   "rot": 1,
+   "t": 603.5
+  },
+  {
+   "lines": [
+    [
+     "TOM KAYE TEAM 2007\u201309",
+     26
+    ],
+    [
+     "BILLS \u2014 SAND \u2014 RIVER DATA",
+     22
+    ],
+    [
+     "DIATOM FINDING: CONTESTED",
+     22
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2900,
+   "cy": 3300,
+   "rot": -2,
+   "t": 623.9
+  },
+  {
+   "lines": [
+    [
+     "INGRAM BILLS \u2014 2008",
+     26
+    ],
+    [
+     "15 BILLS AT AUCTION",
+     24
+    ],
+    [
+     "$37,000",
+     28
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 3600,
+   "cy": 2700,
+   "rot": 1,
+   "t": 650.5
+  },
+  {
+   "lines": [
+    [
+     "FBI VIEW \u2014 2007",
+     28
+    ],
+    [
+     "PROBABLY DID NOT SURVIVE",
+     24
+    ],
+    [
+     "A VIEW, NOT A FACT",
+     22
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 2900,
+   "cy": 1500,
+   "rot": -1,
+   "t": 681.9
+  },
+  {
+   "lines": [
+    [
+     "THE COOPER VANE",
+     28
+    ],
+    [
+     "727 AIRSTAIR LOCK",
+     24
+    ],
+    [
+     "SCREENING FROM 1973",
+     24
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 1250,
+   "cy": 900,
+   "rot": 1,
+   "t": 761.2
+  }
+ ],
+ "stamps": [
+  {
+   "text": "I HAVE A BOMB",
+   "cx": 700,
+   "cy": 1150,
+   "rot": -10,
+   "t": 58.2
+  },
+  {
+   "text": "NO MATCH",
+   "cx": 3350,
+   "cy": 2350,
+   "rot": -10,
+   "t": 526.5
+  },
+  {
+   "text": "DISPUTED",
+   "cx": 3750,
+   "cy": 2350,
+   "rot": -8,
+   "t": 552.2
+  },
+  {
+   "text": "NOT VIABLE",
+   "cx": 4400,
+   "cy": 3000,
+   "rot": -10,
+   "t": 576.6
+  },
+  {
+   "text": "UNSOLVED",
+   "cx": 2500,
+   "cy": 3650,
+   "rot": -8,
+   "t": 723.0
+  },
+  {
+   "text": "CASE REDIRECTED",
+   "cx": 3300,
+   "cy": 1500,
+   "rot": -10,
+   "t": 703.1
+  }
+ ],
+ "camera": [
+  [
+   2,
+   2500,
+   2050,
+   0.55,
+   0
+  ],
+  [
+   9,
+   1250,
+   950,
+   1.15,
+   0
+  ],
+  [
+   18,
+   1500,
+   1000,
+   1.0,
+   0
+  ],
+  [
+   27,
+   2050,
+   850,
+   1.2,
+   0
+  ],
+  [
+   40,
+   1500,
+   1450,
+   1.1,
+   0
+  ],
+  [
+   50,
+   800,
+   1400,
+   1.25,
+   0
+  ],
+  [
+   62,
+   900,
+   1000,
+   1.1,
+   0
+  ],
+  [
+   76,
+   1500,
+   1000,
+   1.15,
+   0
+  ],
+  [
+   97,
+   3300,
+   850,
+   1.15,
+   0
+  ],
+  [
+   116,
+   1400,
+   1200,
+   1.0,
+   0
+  ],
+  [
+   129,
+   1300,
+   2500,
+   1.1,
+   0
+  ],
+  [
+   145,
+   2100,
+   2000,
+   1.1,
+   0
+  ],
+  [
+   160,
+   2850,
+   2050,
+   1.1,
+   0
+  ],
+  [
+   175,
+   1600,
+   2100,
+   1.1,
+   0
+  ],
+  [
+   198,
+   3200,
+   1500,
+   1.1,
+   0
+  ],
+  [
+   212,
+   2600,
+   1000,
+   1.1,
+   0
+  ],
+  [
+   226,
+   2400,
+   900,
+   1.2,
+   0
+  ],
+  [
+   243,
+   2600,
+   1000,
+   1.25,
+   0
+  ],
+  [
+   275,
+   2700,
+   950,
+   1.1,
+   0
+  ],
+  [
+   285,
+   3150,
+   1450,
+   1.1,
+   0
+  ],
+  [
+   297,
+   3350,
+   900,
+   1.15,
+   0
+  ],
+  [
+   318,
+   3900,
+   900,
+   1.15,
+   0
+  ],
+  [
+   343,
+   3900,
+   1400,
+   1.1,
+   0
+  ],
+  [
+   363,
+   3900,
+   1000,
+   1.0,
+   0
+  ],
+  [
+   380,
+   1300,
+   2100,
+   1.15,
+   0
+  ],
+  [
+   394,
+   1300,
+   2650,
+   1.1,
+   0
+  ],
+  [
+   411,
+   2700,
+   2600,
+   1.1,
+   0
+  ],
+  [
+   439,
+   2550,
+   2050,
+   1.2,
+   0
+  ],
+  [
+   467,
+   2100,
+   1600,
+   1.1,
+   0
+  ],
+  [
+   484,
+   2600,
+   2100,
+   1.1,
+   0
+  ],
+  [
+   512,
+   900,
+   2300,
+   1.1,
+   0
+  ],
+  [
+   537,
+   3750,
+   2050,
+   1.2,
+   0
+  ],
+  [
+   563,
+   4350,
+   2650,
+   1.1,
+   0
+  ],
+  [
+   594,
+   1400,
+   3250,
+   1.1,
+   0
+  ],
+  [
+   624,
+   2850,
+   3250,
+   1.1,
+   0
+  ],
+  [
+   651,
+   3550,
+   2650,
+   1.1,
+   0
+  ],
+  [
+   670,
+   2500,
+   2000,
+   0.8,
+   0
+  ],
+  [
+   688,
+   3900,
+   1100,
+   1.0,
+   0
+  ],
+  [
+   704,
+   3200,
+   1600,
+   1.1,
+   0
+  ],
+  [
+   728,
+   3250,
+   3250,
+   1.15,
+   0
+  ],
+  [
+   762,
+   1400,
+   1000,
+   1.1,
+   0
+  ],
+  [
+   784,
+   2500,
+   3300,
+   1.0,
+   0
+  ],
+  [
+   803.43,
+   2500,
+   2050,
+   0.5,
+   0
+  ],
+  [
+   816.43,
+   2500,
+   2050,
+   0.5,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "anchor": [
+    1250,
+    620
+   ],
+   "text": "DAN COOPER",
+   "t": 10.9,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    2050,
+    480
+   ],
+   "text": "THE TICKET \u2014 'DAN COOPER'",
+   "t": 26.0,
+   "off": [
+    -220,
+    -80
+   ]
+  },
+  {
+   "anchor": [
+    1500,
+    1150
+   ],
+   "text": "BOEING 727 \u2014 FLIGHT 305",
+   "t": 39.3,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    700,
+    1150
+   ],
+   "text": "FLORENCE SCHAFFNER",
+   "t": 49.9,
+   "off": [
+    -140,
+    -80
+   ]
+  },
+  {
+   "anchor": [
+    3350,
+    480
+   ],
+   "text": "CAPT. WILLIAM SCOTT",
+   "t": 96.8,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    1250,
+    2300
+   ],
+   "text": "10,000 BILLS RECORDED",
+   "t": 128.7,
+   "off": [
+    -200,
+    -80
+   ]
+  },
+  {
+   "anchor": [
+    2050,
+    1750
+   ],
+   "text": "TINA MUCKLOW",
+   "t": 138.0,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    2650,
+    1100
+   ],
+   "text": "THE 727'S TAIL STAIR",
+   "t": 197.2,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    3950,
+    480
+   ],
+   "text": "LEWIS RIVER \u2014 ARIEL",
+   "t": 317.9,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    3950,
+    1150
+   ],
+   "text": "SR-71 \u2014 HOOVER'S ORDER",
+   "t": 342.2,
+   "off": [
+    -240,
+    -80
+   ]
+  },
+  {
+   "anchor": [
+    1250,
+    1750
+   ],
+   "text": "COLUMBIA RIVER",
+   "t": 382.9,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    1250,
+    2400
+   ],
+   "text": "BRIAN INGRAM \u2014 AGE 8",
+   "t": 379.4,
+   "off": [
+    -200,
+    60
+   ]
+  },
+  {
+   "anchor": [
+    2500,
+    1750
+   ],
+   "text": "RICHARD McCOY JR.",
+   "t": 438.3,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    700,
+    2400
+   ],
+   "text": "DUANE WEBER",
+   "t": 512.4,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    3750,
+    1750
+   ],
+   "text": "ROBERT RACKSTRAW",
+   "t": 536.5,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    4400,
+    2400
+   ],
+   "text": "KENNETH CHRISTIANSEN",
+   "t": 562.2,
+   "off": [
+    -260,
+    -80
+   ]
+  },
+  {
+   "anchor": [
+    4400,
+    1150
+   ],
+   "text": "FBI APPEAL \u2014 2007",
+   "t": 669.2,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    1750,
+    2950
+   ],
+   "text": "SKETCHES RELEASED",
+   "t": 669.5,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    3300,
+    2950
+   ],
+   "text": "WHO WAS HE?",
+   "t": 727.5,
+   "off": [
+    -160,
+    -90
+   ]
+  },
+  {
+   "anchor": [
+    2650,
+    2400
+   ],
+   "text": "RENO \u2014 10:15 PM",
+   "t": 274.0,
+   "off": [
+    -160,
+    -90
+   ]
+  }
+ ],
+ "finale_t": 803.43,
+ "lines": [
+  {
+   "a": [
+    1250,
+    900
+   ],
+   "b": [
+    2050,
+    820
+   ],
+   "t": 29.2,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2050,
+    820
+   ],
+   "b": [
+    1500,
+    1500
+   ],
+   "t": 41.4,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1500,
+    1500
+   ],
+   "b": [
+    2650,
+    900
+   ],
+   "t": 211.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2650,
+    900
+   ],
+   "b": [
+    1250,
+    2100
+   ],
+   "t": 378.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1250,
+    2100
+   ],
+   "b": [
+    2500,
+    2050
+   ],
+   "t": 435.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2500,
+    2050
+   ],
+   "b": [
+    3750,
+    2050
+   ],
+   "t": 512.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3750,
+    2050
+   ],
+   "b": [
+    2050,
+    3300
+   ],
+   "t": 601.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    2050,
+    3300
+   ],
+   "b": [
+    2500,
+    3350
+   ],
+   "t": 660.0,
+   "dur": 0.9
+  }
+ ],
+ "ells": [
+  {
+   "c": [
+    3950,
+    950
+   ],
+   "rx": 420,
+   "ry": 260,
+   "t": 313.5,
+   "dur": 0.6
+  },
+  {
+   "c": [
+    1250,
+    2100
+   ],
+   "rx": 430,
+   "ry": 280,
+   "t": 382.0,
+   "dur": 0.6
+  },
+  {
+   "c": [
+    1250,
+    900
+   ],
+   "rx": 300,
+   "ry": 430,
+   "t": 11.5,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    2500,
+    2050
+   ],
+   "rx": 240,
+   "ry": 300,
+   "t": 439.0,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    3750,
+    2050
+   ],
+   "rx": 240,
+   "ry": 300,
+   "t": 537.0,
+   "dur": 0.5
+  }
+ ],
+ "route": {
+  "points": [
+   [
+    900,
+    3300
+   ],
+   [
+    1050,
+    2900
+   ],
+   [
+    1150,
+    2450
+   ],
+   [
+    1500,
+    1900
+   ],
+   [
+    2100,
+    1500
+   ],
+   [
+    2650,
+    1100
+   ]
+  ],
+  "t": 220.7,
+  "dur": 1.4
+ },
+ "counters": [
+  {
+   "c": [
+    900,
+    600
+   ],
+   "t": 75.1,
+   "dur": 2.5,
+   "from": 0,
+   "to": 200000,
+   "label": "RANSOM \u2014 FBI",
+   "size": 130
+  },
+  {
+   "c": [
+    900,
+    2950
+   ],
+   "t": 128.7,
+   "dur": 2.5,
+   "from": 0,
+   "to": 10000,
+   "label": "$20 BILLS RECORDED \u2014 FBI",
+   "size": 130
+  },
+  {
+   "c": [
+    1900,
+    2950
+   ],
+   "t": 393.0,
+   "dur": 2.5,
+   "from": 0,
+   "to": 5800,
+   "label": "FOUND AT TENA BAR \u2014 FBI",
+   "size": 130
+  },
+  {
+   "c": [
+    4400,
+    600
+   ],
+   "t": 362.8,
+   "dur": 2.5,
+   "from": 0,
+   "to": 1000,
+   "label": "SUSPECTS \u2014 FBI",
+   "size": 130
+  }
+ ],
+ "overlays": {
+  "warning": {
+   "lines": [
+    "This video contains real images of victims and",
+    "graphic historical material.",
+    "Viewer discretion is advised."
+   ],
+   "t0": 0,
+   "t1": 4.0,
+   "cps": 55
+  },
+  "disclaimer": {
+   "lines": [
+    "This film documents the skyjacking of Northwest Orient",
+    "Flight 305 and the FBI's NORJAK investigation, as recorded",
+    "by the FBI, HistoryLink and Encyclopaedia Britannica.",
+    "The events are told in full.",
+    "Viewer discretion is advised."
+   ],
+   "t0": 4.2,
+   "t1": 8.8,
+   "cps": 55
+  },
+  "year_cards": [
+   {
+    "t0": 14.8,
+    "t1": 17.6,
+    "top": "24 NOVEMBER",
+    "year": "1971"
+   },
+   {
+    "t0": 435.4,
+    "t1": 438.2,
+    "top": "7 APRIL",
+    "year": "1972"
+   },
+   {
+    "t0": 375.3,
+    "t1": 378.1,
+    "top": "10 FEBRUARY",
+    "year": "1980"
+   },
+   {
+    "t0": 660.5,
+    "t1": 663.3,
+    "top": "31 DECEMBER",
+    "year": "2007"
+   },
+   {
+    "t0": 701.2,
+    "t1": 704.0,
+    "top": "JULY",
+    "year": "2016"
+   }
+  ],
+  "thesis": {
+   "t0": 782.0,
+   "t1": 807.0,
+   "line1": "NO BODY. NO PARACHUTE.",
+   "strike_t": 789.5,
+   "line2": "NOT AN ENDING",
+   "line2_t": 800.0
+  },
+  "end_title": {
+   "t0": 807.93,
+   "title": "THE HUNT",
+   "sub": "FOR D.B. COOPER \u2014 THE ONLY UNSOLVED AIR PIRACY IN AVIATION HISTORY"
+  }
+ },
+ "shakes": [
+  244.6
+ ],
+ "flashes": [
+  235.0
+ ],
+ "captions": {
+  "words": [
+   {
+    "file": "../voice/part1_v01_words.json",
+    "offset": 9.0
+   },
+   {
+    "file": "../voice/part2_v01_words.json",
+    "offset": 58.78
+   },
+   {
+    "file": "../voice/part3_v01_words.json",
+    "offset": 114.811
+   },
+   {
+    "file": "../voice/part4_v01_words.json",
+    "offset": 170.543
+   },
+   {
+    "file": "../voice/part5_v01_words.json",
+    "offset": 224.696
+   },
+   {
+    "file": "../voice/part6_v01_words.json",
+    "offset": 292.923
+   },
+   {
+    "file": "../voice/part7_v01_words.json",
+    "offset": 370.153
+   },
+   {
+    "file": "../voice/part8_v01_words.json",
+    "offset": 428.744
+   },
+   {
+    "file": "../voice/part9_v03_words.json",
+    "offset": 501.991
+   },
+   {
+    "file": "../voice/part10_v02_words.json",
+    "offset": 582.256
+   },
+   {
+    "file": "../voice/part11_v01_words.json",
+    "offset": 655.417
+   },
+   {
+    "file": "../voice/part12_v01_words.json",
+    "offset": 726.637
+   }
+  ],
+  "style": "sans",
+  "accent": "red",
+  "base": 54,
+  "chunk_words": 3,
+  "y": 0.93
+ },
+ "sound_cues": {
+  "duration": 816.43,
+  "type": [
+   10.9,
+   26.0,
+   39.3,
+   49.9,
+   96.8,
+   128.7,
+   138.0,
+   197.2,
+   274.0,
+   317.9,
+   342.2,
+   379.4,
+   382.9,
+   438.3,
+   512.4,
+   536.5,
+   562.2,
+   669.2,
+   669.5,
+   727.5
+  ],
+  "scratch": [
+   11.5,
+   313.5,
+   382.0,
+   439.0,
+   537.0
+  ],
+  "whoosh": [
+   212,
+   380,
+   439,
+   537,
+   670,
+   803.43
+  ],
+  "thud": [
+   58.2,
+   526.5,
+   552.2,
+   576.6,
+   703.1,
+   723.0
+  ],
+  "shot": [],
+  "tension": [
+   224.7,
+   292.9,
+   428.7,
+   655.4,
+   782.0
+  ]
+ }
+}

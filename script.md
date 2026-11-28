@@ -1,303 +1,120 @@
-# THE NIGHT THEY TOOK 276 GIRLS
-## Boko Haram — the biggest attacks and the Chibok kidnapping
+# Script — The Hunt for D.B. Cooper
 
-Narration script. Voice: Kokoro am_liam, speed 1.0. Every claim traces to
-research/brief.md. Disputed figures are attributed inside the narration.
-Numbers are spelled as spoken. Film opens with a silent 5-second disclaimer
-card (beat 0); narration begins after it.
+**Format:** Narration for Kokoro male voice (Liam). Plain sentences. All years and numbers spelled as spoken.
+**Length target:** ~1,700–2,000 words (about 11–13 minutes).
+**Structure:** Question-hook opening → date-led storytelling → widening context → closing that lands the mystery.
+**Facts:** Every claim traces to research/brief.md. No suspect is stated to be the hijacker.
+
+> **Editorial note (2026-11-28, series-standard extension):** This script was extended from 8 parts / 1,842 words to 12 parts to meet the series standard (2,600+ words, 10–20 minutes of narration). Four new parts — PART 8 "The copycat", PART 9 "The confessors", PART 10 "The science" and PART 11 "The long hunt winds down" — were written entirely from research/brief.md and inserted before the original closer. No existing part's lines were altered. The original Part 8 is unchanged in wording and remains the film's ending, renumbered PART 12; its narration files were renamed byte-identically (voice/part8.txt → part12.txt, voice/part8_v01.wav → part12_v01.wav, voice/part8_v01_words.json → part12_v01_words.json; MD5-verified identical before and after the rename). New parts 8–11 were recorded as fresh takes (see build/asr_check.md).
 
 ---
 
-## PART 1 — THE HOOK
+## PART 1
 
-How does an armed group walk into a school in the middle of the night and
-take two hundred and seventy-six girls, on the very same day it bombed the
-capital of its own country?
-And how, more than a decade later, are some of those girls still missing?
-The date is the fourteenth of April, two thousand and fourteen.
-At a quarter to seven that morning, as commuters crowded into the Nyanya bus
-station on the edge of Abuja, two bombs tore through the terminal.
-By the time the counting finished, eighty-eight people were dead, and more
-than two hundred were wounded.
-It was the deadliest attack the Nigerian capital had ever seen.
-The city spent the day in shock, and nobody in power was watching the
-north-east.
-That night, hundreds of miles away in the town of Chibok, gunmen loaded two
-hundred and seventy-six schoolgirls onto trucks and drove them into the
-forest.
-By dawn, the girls were gone.
-By the spring of two thousand and fourteen, the group had already been at
-war with the Nigerian state for five years.
-It had bombed churches, police stations and the headquarters of the United
-Nations.
-But nothing it had done had prepared the world for the fourteenth of April.
-This is the story of Boko Haram: how a preaching movement in one poor corner
-of Nigeria became one of the deadliest armed groups on earth, and the night
-that taught the whole world its name.
+How did one man jump out of an airliner with two hundred thousand dollars — and vanish forever?
 
-## PART 2 — THE PREACHER
+It is the afternoon of November the twenty-fourth, nineteen seventy-one. The day before Thanksgiving. At Portland International Airport, in Oregon, a quiet man in a dark business suit walks up to the Northwest Orient Airlines counter and pays cash for a one-way ticket to Seattle. The name he gives is Dan Cooper. It is not his real name. Nobody — not the Federal Bureau of Investigation, not anyone — has ever learned what his real name was.
 
-The story begins in two thousand and two, in Maiduguri, the capital of Borno
-State in Nigeria's far north-east.
-A preacher named Mohammed Yusuf built a mosque and a school there, and began
-to draw a following.
-His message was simple, and it landed in a region of deep poverty and deeper
-anger at a corrupt state.
-Western education, Yusuf taught, pulls people away from true Islam.
-The state and its schools were rotten, and the faithful should withdraw from
-both.
-Local people gave his movement a nickname in the Hausa language.
-Boko, from the word for the book, meaning Western learning.
-Haram, forbidden.
-Boko Haram: Western education is forbidden.
-His mosque and his school drew in some of the poorest people in the city,
-and young men with no work and no prospects found teaching, purpose and
-belonging there.
-Yusuf himself lived well, and preached that the wealth and the ways of the
-Westernised elite were a corruption of Islam.
-For seven years the movement mostly preached, and poor and unemployed young
-men flocked to it.
-It was not entirely peaceful: there were clashes with the security forces,
-and at one point the group set up its own small settlement near the border
-with Niger, and called it Afghanistan.
-But the explosion, when it came, came from a spark no one could have
-predicted.
-Then came two thousand and nine.
-In June, police stopped members of the group in a funeral procession over a
-motorcycle helmet law, and opened fire.
-In July, the group rose in open revolt, and for days the fighting spread
-across the north-east.
-The army crushed the uprising.
-Yusuf was captured alive, handed over to the police, and killed in custody
-on the thirtieth of July, outside the police headquarters in Maiduguri.
-The government announced that the group was finished.
-It was the opposite of the truth.
-Within a year, a mass prison break at Bauchi freed the group's detained
-members, and a video appeared.
-In it, Yusuf's deputy, a man named Abubakar Shekau, announced that he was
-the new leader, and he promised revenge.
+He takes a seat at the very back of the aircraft, a Boeing seven twenty-seven, Northwest Orient Flight three oh five. He orders a bourbon and soda. And shortly after three o'clock, as the jet climbs away from Portland, he hands a note to a flight attendant named Florence Schaffner. She thinks it is a phone number, and slips it into her pocket. Cooper leans closer. Miss, he says — you had better look at that note. I have a bomb.
 
-## PART 3 — THE ESCALATION
+## PART 2
 
-Under Shekau, the movement changed its character completely.
-Preaching gave way to spectacle, and spectacle to terror.
-In June, two thousand and eleven, Boko Haram carried out what is believed to
-be the first suicide bombing in Nigeria's history, at the national police
-headquarters in Abuja.
-Two months later, on the twenty-sixth of August, a bomber forced his car
-through two security gates and into the headquarters of the United Nations
-in Abuja, and detonated it.
-More than twenty people were killed, staff and visitors alike.
-The Secretary-General of the United Nations called it an assault on those
-who devote themselves to helping others.
-It was the group's first attack on an international target, and it was a
-message: Boko Haram was no longer a local problem.
-By the end of that year, by Human Rights Watch's count, the group had killed
-at least five hundred and fifty people in a hundred and fifteen attacks.
-Then, on the twentieth of January, two thousand and twelve, came Kano.
-Kano is Nigeria's second city, and that Friday, after prayers, around a
-hundred fighters struck it all at once.
-Bombs and gunfire hit five police buildings, two immigration offices and
-the headquarters of the secret police.
-Inmates were freed from the cells, and letters written in Hausa were left
-behind at the scenes, saying the attacks protested the detention of the
-group's members.
-When the shooting stopped, a hundred and eighty-five people were dead.
-A hundred and fifty of them were civilians.
-It was the deadliest single day of the insurgency so far.
-And all the while, the group had begun to aim at a softer target.
-From two thousand and ten, Boko Haram had been attacking schools, and
-killing students by the hundred.
-The logic was written into its very name.
-If Western education is forbidden, then the classroom itself is the enemy.
+Florence Schaffner sits down beside him. Cooper opens his black attaché case, just for a moment. Inside, she sees red cylinders, a tangle of wires, and a large battery. It looks real enough. Then he tells her exactly what he wants, and she writes it down and carries it to the captain.
 
-## PART 4 — THE FOURTEENTH OF APRIL
+The demands are simple, and they are precise. Two hundred thousand dollars, in twenty-dollar bills. Four parachutes — two main parachutes, and two reserves. And a fuel truck, standing by when they land in Seattle.
 
-So return to the fourteenth of April, two thousand and fourteen, and look at
-it whole, because the day was a single statement made in two places.
-In the morning, the capital.
-Nyanya bus station was packed with workers heading into Abuja when the two
-bombs went off among the buses.
-Officials first counted seventy-one dead.
-Within days, the toll had climbed to eighty-eight, with more than two
-hundred injured.
-Six days later, Shekau released a video and claimed the bombing for Boko
-Haram.
-But the morning was only half of it.
-That same night, in Chibok, in the south of Borno State, the girls'
-secondary school stood quiet.
-The school had been closed for four weeks, because the security situation
-had become too dangerous.
-But final examinations in physics had been called, and girls from several
-schools, five hundred and thirty registered in all, had come back to sleep
-in the dormitories and sit their exams.
-In the night, armed men arrived at the school dressed as soldiers.
-They told the girls they had come to protect them.
-Then the shooting started.
-A soldier guarding the school was killed, houses in the town were set
-alight, and the girls were loaded onto trucks.
-Fifty-seven of them jumped from the moving trucks and escaped into the
-darkness.
-Two hundred and nineteen did not.
-In total, two hundred and seventy-six girls were taken that night, aged
-sixteen to eighteen, most of them Christians, in the final year of their
-schooling.
-Chibok is a farming town in the hills of southern Borno, close to the border
-with Cameroon, a place the war had touched but never yet consumed.
-The trucks drove toward the Sambisa Forest, a vast reserve where the group
-kept its fortified camps.
-On the fifth of May, Shekau appeared on video again, and this time he
-claimed the kidnapping too.
+Think about those demands. The money is untraceable everyday currency. And the parachutes? A hijacker who asks for four of them might be planning to take a hostage with him — which means the authorities cannot dare give him a faulty one. Whether Cooper meant that or not, it worked. In the cockpit, Captain William Scott radios Seattle. The airline's president gives the order every hijacker hopes for: cooperate. So Flight three oh five begins to circle — for almost two hours it turns over the city, burning fuel, while down on the ground the race begins: to gather ten thousand twenty-dollar bills, and four parachutes, before the plane has to land.
 
-## PART 5 — THE WORLD ANSWERS
+## PART 3
 
-What happened next is, at first, almost nothing.
-For days, there was little reaction, in Nigeria or anywhere else.
-It was the parents who searched, fathers riding motorbikes down forest roads
-looking for their daughters.
-Then, on the twenty-third of April in Abuja, a former vice-president of the
-World Bank, Oby Ezekwesili, demanded that the government act, and used four
-words: bring back our girls.
-A lawyer in the capital, Ibrahim Abdullahi, put those words on Twitter as a
-hashtag.
-Within about two weeks, the hashtag Bring Back Our Girls had been posted
-more than a million times.
-There were marches in Abuja, in Washington, in New York and in London.
-On the seventh of May, the First Lady of the United States, Michelle Obama,
-held up a handwritten sign bearing the hashtag, and the photograph circled
-the earth.
-America, Britain and other countries sent experts to help, and foreign
-drones and satellites joined the hunt over the Sambisa Forest.
-In the end, seven foreign nations poured soldiers, spies, aircraft and
-money into the search for the missing girls.
-A hashtag had turned a forgotten corner of Nigeria into the centre of a
-global war, almost overnight.
-But attention is not the same as rescue, and the months turned into years.
-Amnesty International counted at least two thousand women and girls
-abducted by the group since the start of two thousand and fourteen.
-Chibok was the largest single case.
-It was never the only one.
-Two years after the kidnapping, in May, two thousand and sixteen, the first
-of the Chibok girls was found alive.
-That October, after negotiations brokered by Switzerland and the Red Cross,
-twenty-one of the girls were released.
-And in May, two thousand and seventeen, eighty-two more walked free, in an
-exchange for prisoners.
-Count them up, and a pattern appears: some escaped, some were freed.
-But count carefully, and the numbers refuse to add up to two hundred and
-seventy-six.
-Hold that thought, because while the world was counting girls, the group
-was reaching the height of its power.
+At twenty minutes to six, Flight three oh five lands at Seattle–Tacoma International Airport. What Cooper does not know is that the money has been assembled from several Seattle banks — and that before it was bagged, every single bill was recorded, serial number by serial number. Ten thousand bills. Ten thousand chances to catch him, if he ever spends one.
 
-## PART 6 — BAGA
+A ground crewman carries the knapsack of cash and the four parachutes out to the aircraft. Flight attendant Tina Mucklow brings them aboard. Cooper inspects everything, calmly, like a man checking his luggage. Then he keeps his word. All thirty-six passengers walk free, along with two of the flight attendants. Nobody has been hurt. Nobody has even been shouted at.
 
-In January, two thousand and fifteen, Boko Haram struck the town of Baga,
-on the shore of Lake Chad.
-Baga mattered because of what stood in it: a military base, the headquarters
-of a multinational force drawn from Nigeria, Niger and Chad.
-On the third of January, the base fell.
-What followed lasted five days, in Baga and in the villages around it.
-Sixteen towns and villages were burned to the ground, and some thirty-five
-thousand people fled for their lives.
-Some of them took to the water, trying to swim or paddle across Lake Chad to
-safety in Chad itself, and some of those drowned on the way.
-The destruction was so complete that it could be seen from space.
-Amnesty International published satellite photographs, taken before and
-after, showing some six hundred and twenty structures destroyed in Baga
-itself, and more than three thousand one hundred in the neighbouring town
-of Doron Baga.
-But how many people died at Baga?
-Here the record breaks down, and it has never been repaired.
-Amnesty International said the attack could be the deadliest in the group's
-history, and carried reports of as many as two thousand people killed.
-The Nigerian military answered that no more than a hundred and fifty people
-had died, including the attackers themselves.
-Two thousand, or a hundred and fifty.
-Both numbers cannot be true, and to this day, no agreed figure exists.
-What is certain is the result.
-After Baga, Boko Haram held an estimated seventy percent of Borno State.
-A group that had begun as one preacher's school now ruled a territory, and
-it stood at the very peak of its power.
-Which is, of course, when it began to tear itself apart.
+But the night is not over. Cooper now gives the crew their new orders — and this is where the polite passenger becomes something else entirely. Refuel the aircraft, he says. We are flying to Mexico City. And on the way, we stop at Reno, Nevada, for more fuel. Then he tells them exactly how to fly their own aeroplane. And that is the moment the crew understands: this man knows the seven twenty-seven.
 
-## PART 7 — THE SPLIT, AND DAPCHI
+## PART 4
 
-In March, two thousand and fifteen, Shekau had pledged his group's
-allegiance to the Islamic State, and taken its name: the Islamic State's
-West Africa Province.
-But the alliance did not hold.
-In August, two thousand and sixteen, the Islamic State announced a new
-leader for the province: Abu Musab al-Barnawi.
-Barnawi was no outsider.
-He was a son of the founder, Mohammed Yusuf, and he had once been the
-group's spokesman.
-The Islamic State had turned against Shekau for his brutality, above all
-for his indiscriminate killing of Muslims, and for refusing its orders.
-Shekau refused to step aside.
-From that moment there were two Boko Harams.
-Shekau's faction kept the old name and the Sambisa Forest.
-Barnawi's faction kept the Islamic State's name, ISWAP, and based itself
-around Lake Chad.
-And it was Barnawi's faction, not Shekau's, that repeated the Chibok pattern
-four years later.
-On the nineteenth of February, two thousand and eighteen, fighters arrived
-in the town of Dapchi, in Yobe State, in the early evening.
-They took one hundred and ten girls, aged eleven to nineteen, from the
-Government Girls' Science and Technical College.
-Five of the girls died during the month that followed.
-Then Dapchi produced something Chibok never had: an ending, or most of one.
-On the twenty-first of March, after negotiations with the government, the
-fighters drove back into Dapchi in a convoy of vehicles, in the open, and
-handed over a hundred and six children, among them a hundred and four of
-the schoolgirls.
-But one girl was not among them.
-Her name is Leah Sharibu, and she was the only Christian taken from Dapchi.
-Her freed schoolmates told her parents why she had been kept behind.
-She had been offered her freedom if she would convert, and she had refused.
-So the fighters kept her.
-She remains in captivity to this day.
+Because Cooper's instructions are not guesses. Fly as slowly as you can, he tells them. Leave the landing gear down. Lower the flaps to fifteen degrees. Stay below ten thousand feet, and keep the cabin unpressurised. He even asks them to take off with the rear staircase already lowered. The crew refuses that one — it is not safe — and Cooper accepts it without argument. He can lower the stairs himself, once they are airborne.
 
-## PART 8 — THE COUNT THAT REMAINS
+Why does all of this matter? Because the Boeing seven twenty-seven has something almost no other airliner has: a staircase built into its tail, which can be lowered in flight. At low speed, at low altitude, a man can walk down those stairs and step off into the sky. Cooper knew that. He had chosen his aircraft the way a locksmith chooses a lock.
 
-Abubakar Shekau had been reported dead so many times that the reports had
-become a joke.
-Again and again the Nigerian army announced his death, and again and again
-he returned on video, alive and mocking them.
-In May, two thousand and twenty-one, the end came for him, and it came from
-his own side.
-Fighters of the rival faction invaded the Sambisa Forest, overran his
-guards and cornered him.
-They offered him terms of surrender.
-Shekau answered by detonating a suicide vest, killing himself rather than
-submit.
-This time, the confirmation came from every direction at once.
-The rival faction announced his death.
-Nigerian officials confirmed it.
-Even Shekau's own loyalists admitted that their leader was gone.
-The war he leaves behind is bigger than any one man.
-Since two thousand and nine, the insurgency has killed tens of thousands of
-people and driven more than two million from their homes.
-The faction that killed Shekau now dominates the Lake Chad region, and the
-fighting goes on.
-His own loyalists fight on too, under new commanders, in the marshes and
-islands of the lake.
-And for the Chibok girls who did come home, the United Nations found lives
-still marked by trauma and by stigma, with far too little help offered to
-them.
-But return, one last time, to the count from Chibok.
-Two hundred and seventy-six girls were taken on a single night in April,
-two thousand and fourteen.
-Eighty-two of them escaped, by their own courage, over the years.
-A hundred and three were freed through negotiation.
-And the rest?
-In September, two thousand and twenty-five, a committee of the United
-Nations reported that at least ninety-one of the Chibok girls are still in
-captivity, or their fate is simply unknown.
-Other counts give other numbers, and no official list has ever been matched
-against the families' own.
-The committee added one more figure.
-Since Chibok, at least one thousand four hundred more students have been
-kidnapped from schools across Nigeria.
-The hashtag circled the earth in a fortnight.
-A decade later, the schoolgirls it named are grown women.
-And at least ninety-one of them have never come home.
+At around twenty minutes to eight, Flight three oh five lifts off from Seattle into the dark, with just five people on board: three pilots, one flight attendant, and Dan Cooper. Two Air Force jets shadow it through the night, staying out of sight. The aeroplane turns south, toward Reno, toward Mexico — and toward a storm.
+
+## PART 5
+
+At eight o'clock, Cooper tells Tina Mucklow to go forward and join the crew in the cockpit. She is the last person ever to see him. She closes the door behind her.
+
+Minutes later, a warning light glows in the cockpit: the rear staircase has been opened. The crew calls back through the intercom and asks if he needs anything. One word comes back. No.
+
+Then, at about thirteen minutes past eight, the crew feels it — a bump. A shudder of pressure through the whole aircraft, and the tail kicks upward, just slightly, as if a great weight has suddenly left it. Years later, investigators would recreate that moment, sliding a two-hundred-pound weight out of the same aircraft's stairs, and feel the same bump. That, they concluded, was the second Dan Cooper stepped off the stairs.
+
+Picture it. Ten thousand feet up. A freezing rainstorm, in total darkness. A man in a business suit and slip-on shoes, with two parachutes and a knapsack of money tied to his body, falling toward black forest. At fifteen minutes past ten, the jet lands safely at Reno, its staircase still dragging sparks on the runway. The police surround it. They search it, cabin by cabin. Cooper is gone. What he leaves behind can be held in two hands: two parachutes he did not use — and a black clip-on tie, with a mother-of-pearl clip, forgotten on his seat. That cheap little tie would outlast everyone who ever hunted him.
+
+## PART 6
+
+By morning, the Federal Bureau of Investigation has given the case a name: NORJAK — short for Northwest hijacking. It would become one of the longest and most exhaustive investigations in the Bureau's entire history.
+
+First, they had to answer a question of geography. Where did he come down? Working from the flight path, the winds, and that pressure bump at thirteen minutes past eight, investigators drew a landing zone over the wildest country in the American Northwest: the forested valleys of the Lewis River, in southwestern Washington, near the little town of Ariel and the dark water of Lake Merwin. Agents, sheriff's deputies and soldiers combed those woods on foot and by helicopter. Boats patrolled the lakes. Farmhouses were visited, one by one. They found nothing. No body. No parachute. No money. No man.
+
+Months later, the Bureau redrew the map and searched again, nearer the town of La Center. Still nothing. The Director of the FBI, J. Edgar Hoover, even sent an SR seventy-one spy plane to photograph the entire flight path from the edge of space. The forest kept its secret. Seven years later, a deer hunter would find one small piece of the aeroplane itself — a plastic instruction placard from the rear staircase, lying in the woods near Castle Rock. It proved the stairs had opened over Washington. It did not prove what happened next. And as the years passed, the Bureau worked through more than one thousand suspects — paratroopers, aircrew, ex-convicts, and men denounced by their own families. Every single one of them was eliminated.
+
+## PART 7
+
+For more than eight years, there was nothing. Not one of the ten thousand recorded bills was ever spent. Then, on February the tenth, nineteen eighty, the case broke open — on a riverbank.
+
+Eight-year-old Brian Ingram is on a family picnic at a sandy beach called Tena Bar, on the Columbia River, near Vancouver, Washington. Raking the sand flat for a campfire, his hand strikes something soft. He digs. Three packets of twenty-dollar bills, rotting, bound with rubber bands. Five thousand eight hundred dollars.
+
+The serial numbers match Cooper's ransom exactly. The packets are even arranged the way the bank arranged them in nineteen seventy-one. It is the first — and to this day, the only — trace of the money ever found.
+
+But look at the map again. Tena Bar is some twenty miles from where the FBI searched, downstream, on a different river. How did the money get there? Did the river carry it down from the mountains? Did a dredger dump it there with a load of sand in nineteen seventy-four? Or did a living man bury it on that beach — and never come back? Scientists have tested the bills, the sand, even the microscopic algae in the fibres. The FBI has never reached a conclusion. The money answered one question, and asked a bigger one.
+
+## PART 8
+
+Could the answer have been hiding in plain sight — in a man who did almost exactly the same thing, less than five months later?
+
+On April the seventh, nineteen seventy-two, a man named Richard Floyd McCoy Junior hijacked a United Airlines Boeing seven twenty-seven. His demands could have been copied straight from Cooper's note: five hundred thousand dollars, and four parachutes. That night, McCoy jumped from the rear staircase over Utah, with the money strapped to his body. He survived the jump. He did not survive the manhunt. Within days, McCoy was caught, and arrested. For a moment, it looked as if Cooper had simply done it again.
+
+And McCoy was not alone. Cooper's jump had shown every desperate man in America a way out of an aeroplane, and nineteen seventy-two brought a wave of copycat parachute hijackings. McCoy's was simply the closest copy of them all — so close that the Bureau investigated him for NORJAK itself. Each copycat raised the same uncomfortable question: if one man could do it once, why not twice?
+
+The answer was no. McCoy was twenty-nine years old; the Flight three oh five crew had described a man in his mid-forties. The record placed McCoy at home in Utah that Thanksgiving. And McCoy himself denied it. In nineteen seventy-four he escaped from prison — and was killed that same year, in a shootout with FBI agents. The copycat was dead. And he was not Cooper.
+
+## PART 9
+
+If the hijacker never came forward, other men eventually did — in confessions, in family stories, and in books. Every one of them had to answer to the evidence.
+
+In nineteen ninety-five, a career criminal named Duane Weber lay dying. According to his wife, Jo, his last confession was simple: I am Dan Cooper. It was a powerful story — until the Bureau tested it. In nineteen ninety-eight, Weber's fingerprints were compared with the prints recovered from Flight three oh five. They did not match. In two thousand and one, his DNA was compared with the partial profile lifted from Cooper's tie. That did not match either. The deathbed confession was eliminated.
+
+Robert Rackstraw was a former Army paratrooper, investigated back in the nineteen seventies — and cleared by the FBI in nineteen seventy-nine. Decades later, a private team led by filmmaker Thomas Colbert argued that coded letters from the nineteen seventies point to Rackstraw. That claim is a disputed theory, presented by that team alone. Rackstraw denied being Cooper until his death in two thousand and nineteen, and the FBI has never endorsed the claim.
+
+Kenneth Christiansen was a Northwest Orient purser, and a wartime paratrooper. His brother Lyle proposed him from two thousand and three, and a two thousand and seven magazine article carried the theory to the world. FBI agent Larry Carr said publicly that Christiansen was not a viable suspect: he was shorter than the crew's description, with hazel eyes and a fair complexion.
+
+## PART 10
+
+When the names ran out, the case turned to science — to a tie, a river, and three rotting packets of money.
+
+Start with the parachutes. Of the four delivered in Seattle, Cooper took two — and one of them, according to the FBI file, was a dummy: a non-functional training reserve, supplied to the aircraft in error. A man who knew parachutes might have spotted it.
+
+Then there is the tie. In two thousand and one, scientists lifted a partial DNA profile from the black clip-on tie Cooper left on his seat. That profile has been used to exclude suspects — never to identify one. And the Bureau itself cautions that the tie was handled by other people, so whose DNA it truly carries cannot be certain.
+
+Between two thousand and seven and two thousand and nine, a citizen-science team led by palaeontologist Tom Kaye examined the Tena Bar bills, the sand, and the river data, testing how the money could have reached that beach. Later, a study of diatoms — microscopic algae found in the fibres of one bill — argued that the money entered the water months after November nineteen seventy-one. That finding is contested, and it remains one team's argument, not a settled fact.
+
+Brian Ingram, the boy who found the money, received part of it in the nineteen eighty-six division of the recovered bills. In two thousand and eight, fifteen of those bills sold at auction for thirty-seven thousand dollars.
+
+## PART 11
+
+So how does the longest hunt in the Bureau's history end? Slowly — and without a name.
+
+On December the thirty-first, two thousand and seven, the Federal Bureau of Investigation did something unusual: it publicly revived its own cold case. The Bureau released the sketches, the airline ticket, and fact sheets about Flight three oh five, asking the public to look again — to jog a memory, to find the one witness who had never come forward. With that appeal came the Bureau's stated view, and it is a view, not a proven fact: Cooper probably did not survive the jump.
+
+Consider what forty-five years of hunting had produced. More than one thousand suspects, worked through one by one — paratroopers, aircrew, ex-convicts, and men reported by their own families. Hundreds of interviews. A partial DNA profile that could only say who Cooper was not. And a riverbank's worth of rotting money.
+
+In July two thousand and sixteen, the Bureau formally redirected the resources of NORJAK to other priorities, and the active investigation wound down. The door was not closed: the FBI said it would still evaluate any credible physical evidence, tied to the parachutes or to the ransom money, if such evidence ever surfaced. But the hunt, as a hunt, was over. The file remains what it was on the first morning: the only unsolved air piracy in the history of commercial aviation.
+
+## PART 12
+
+So who was he? The names have come and gone. Richard McCoy, who pulled an almost identical hijacking five months later — the FBI ruled him out; he did not match the crew's descriptions, and he was home in Utah that Thanksgiving. Duane Weber, who told his wife on his deathbed, I am Dan Cooper — the DNA lifted from the tie Cooper left behind did not match him. Others were cleared by fingerprints, by build, by their own biographies. The tie gave science one partial DNA profile, and that profile has only ever told investigators who Cooper was not.
+
+The case changed the world he vanished from. Within two years, every passenger in America was being screened before boarding, and Boeing fitted its seven twenty-sevens with a little locking device that stops the rear stairs opening in flight. Engineers named it after him: the Cooper vane. In two thousand and sixteen, forty-five years after the jump, the FBI finally redirected the case to other work — the only unsolved air piracy in the history of commercial aviation. The Bureau's own judgement is that Cooper probably died that night, in the storm, in the trees. Probably. Because here is what nobody can explain away: no body was ever found, in one of the most searched forests in America. And no parachute. And no briefcase. And one hundred and ninety-four thousand, two hundred dollars that has never surfaced anywhere on Earth.
+
+Somewhere south of Seattle, on a rainy night in nineteen seventy-one, a staircase opened, a man stepped out — and the story simply stops. The money that washed up on a riverbank is still the only ending anyone has ever found. And it is not an ending at all.
