@@ -1,259 +1,360 @@
-# Script v2 — Jonestown: The Cult That Ended in the Jungle
+# Script v2 — The Gardner Museum Heist: The Empty Frames
 
 **Format:** Narration for Kokoro male voice (Liam). Plain sentences. All years and numbers spelled as spoken.
 **Length target:** ~2,600+ words.
-**Facts:** Every claim traces to research/brief.md only. Death tolls are attributed to their sources and broken down by location. Jones's death and the defector count are carried with the brief's uncertainty intact. Deborah Layton's account is attributed to her throughout.
+**Structure:** Stage 0 — cold open in scene → question hook → pull-back → date-led storytelling → closing echo.
+**Facts:** Every claim traces to research/brief.md. The thieves were never conclusively identified in public; no one was ever charged and no work was ever recovered. Suspects are suspects only.
 
 ---
 
 ## PART 1
 
-The loudspeaker crackles.
+The bell rings.
 
-Heat hangs over a clearing in the jungle.
+It is past one in the morning. The street is quiet. The museum is dark.
 
-A voice comes through the speakers. Calm. Familiar. Everywhere at once.
+Two men stand at the side door. Police uniforms. Hats. Badges.
 
-It is the voice this settlement was built around. The voice that reads the news of the world. The voice that calls the people together.
+They say they are responding to a disturbance. They say: let us in.
 
-It is the evening of November the eighteenth, nineteen seventy-eight. The place is Jonestown, in Guyana. And the voice is calling the community to the central pavilion for the last time.
+Inside, a young guard hears them. He looks at the uniforms. He looks at the door.
 
-How does a movement that preached racial equality end here, in a jungle clearing, on a single evening?
+He opens it.
 
-That is the question of this film.
+How do two men walk into a museum in police uniforms — and walk out with thirteen works of art that are never seen again?
 
-And the dilemma is there from the start. The people who followed that voice believed in something real. Equality. Dignity. A fairer world. The cost of that belief, by the end, was everything they had surrendered to keep it — their money, their passports, their way out.
+Boston, Massachusetts. The early hours of Sunday, March the eighteenth, nineteen ninety. The night after Saint Patrick's Day.
 
-Another man hears the same reports and makes the opposite choice. Congressman Leo Ryan of California travels to Guyana to see Jonestown for himself. Fact-finding, he calls it. A duty to the families who asked him to go.
+The city has been celebrating. Bars have been full. Police have been spread across Boston.
 
-Belief on one side. Scrutiny on the other. Both are walking toward the same clearing.
+And at the Isabella Stewart Gardner Museum, two night guards are on duty. Only two.
 
-The count, when it comes, will be counted by place. The Jonestown Institute breaks the day down by location, and this film will follow its breakdown exactly. Nine hundred and eighteen people died in Guyana on November the eighteenth. That total is not one number dropped from the sky. It is three places. Three separate counts. Added together only at the end.
+The guard at the door is Rick Abath. He is twenty-three years old.
 
-So who was right about Jonestown — the people inside it, or the people trying to get in?
+Here is his dilemma. Plain and cruel.
+
+The uniforms say trust us. Museum policy says do not.
+
+Policy required confirming the officers first. No opening the door on a uniform alone.
+
+Abath does not make that confirmation. At about twenty-four minutes past one, he lets the men in.
+
+Was it tiredness? Was it the uniform? Was it the story — a disturbance, on the loudest night of the year — sounding too ordinary to doubt?
+
+The record does not answer that. The record shows the choice. And the cost.
+
+Because these men are not police.
+
+And once that door opens, the museum is theirs.
+
+Behind that door stands a private collection built over a lifetime. Paintings. Sculpture. Furniture. Tapestries. Room after room, arranged exactly as one woman wanted them.
+
+Tonight there is no crowd to protect it. No line of visitors. No staff filling the halls.
+
+Just two guards. A dark building. And two strangers already inside.
+
+The night has barely begun. The clock is already running.
 
 ## PART 2
 
-Indiana, nineteen thirty-one.
+The men move fast.
 
-James Warren Jones is born on May the thirteenth, in Crete, Indiana.
+They order Abath away from his desk. Then they tell him to call the other guard.
 
-Pull back further. America in his childhood is a segregated country. Churches are divided by race. So are neighbourhoods. So is opportunity.
+His name is Randy Hestand. He is twenty-five.
 
-Jones builds the opposite.
+Hestand comes. The trap closes.
 
-In nineteen fifty-five, in Indianapolis, he founds his own independent church. First it is called Wings of Deliverance. Soon it is the Peoples Temple.
+One of the men says it out loud: "Gentlemen, this is a robbery."
 
-It is deliberately racially integrated. That is the point of it. The Temple runs a free restaurant. It helps the poor. It helps the elderly. In nineteen sixty, it affiliates with the Christian Church, the Disciples of Christ.
+No shouting needed. The uniforms did the shouting for them.
 
-What Jones preaches, he calls apostolic socialism. Complete equality. Shared property. Communal living.
+Both guards are overpowered. Bound with duct tape. Handcuffed.
 
-No one owns alone. No one eats alone. No one is left alone in old age or in illness. That is the structure as Jones preaches it — a community that carries its members, in place of a society that, in his telling, has failed to carry them at all.
+They are taken down to the basement. One is secured to a pipe. The other to a workbench.
 
-Hear the appeal plainly. This was not a trick played on empty lives. It was an offer of community, food, care, and respect — offered to people their own country had too often denied all four.
+They will stay there for hours.
 
-But there is a second current, and it runs from early on. Accusations grow around the Temple. Financial fraud. Mistreatment of members. Staged faith healings.
+And upstairs? Silence.
 
-Can both things be true at once — a congregation that genuinely feeds people, and a leader whose control keeps tightening?
+The museum is now empty of anyone who can stop what happens next. The galleries are dark. The rooms are still. The art is exactly where it has hung for years.
 
-The record says yes. Both were true. And for years, the first truth hid the second.
+For eighty-one minutes, the thieves move through the building. Motion detectors record their movements. Room by room. Step by step.
 
-In nineteen seventy-five, a religious magazine names Jones among America's top one hundred clergymen. In nineteen seventy-six, the Los Angeles Herald names him humanitarian of the year.
+A record of a crime. But not a face. Not a name.
 
-Honours on the outside. Allegations underneath. Which one would California choose to look at?
+What does a detector prove? That someone was there. That someone moved from this room to that room, at this minute, then that minute.
+
+It cannot say who. It cannot say why these rooms. It cannot say where the art will go when the doors close again.
+
+The thieves make two trips out to their car with the art. Two trips. In. Out. In. Out.
+
+Before leaving, they remove the videotape from the closed-circuit television system.
+
+Think about that order of work. First the guards. Then the galleries. Then the tape.
+
+Control the people. Take the pictures. Take the evidence of yourselves.
+
+Was this improvisation? Or rehearsal?
+
+The brief facts do not settle it. What they show is control of the opening minutes — the one part of the night that had to work.
+
+If the door stays shut, there is no heist. If the guards raise the alarm, there is no eighty-one minutes.
+
+Instead, the basement door closes. The guards are bound below. And above them, unseen, unheard, the thieves begin with the greatest room in the house.
 
 ## PART 3
 
-California, nineteen sixty-five.
+They go to the second floor. To the Dutch Room.
 
-Jones warns of a coming nuclear holocaust. And he moves the Temple west, to Ukiah, in northern California.
+This is the crown of the collection. The great Dutch paintings. The room Isabella Stewart Gardner filled with masters of the sixteen hundreds.
 
-Branches follow. San Francisco. Los Angeles.
+The thieves go to work.
 
-The Temple becomes a political force in San Francisco. A congregation that can turn out disciplined volunteers matters to politicians. Jones matters with it.
+Johannes Vermeer's The Concert. Painted around sixteen sixty-four. A man and two women making music in a quiet room.
 
-That force is built in the open. In churches. In neighbourhoods. In the work the Temple does for the poor and the elderly — the same work it began in Indianapolis, now carried on a California scale, in San Francisco and in Los Angeles as well as in Ukiah.
+Vermeer left only a few dozen paintings in the world. This one is widely described as the most valuable unrecovered painting in the world.
 
-Power changes the questions people ask. Or stops them asking.
+It is removed from its frame.
 
-Because the accusations do not stop. They grow. Financial fraud. Mistreatment of members. Staged faith healings. Britannica records all three as the charges gathering through these years.
+Then Rembrandt van Rijn. Christ in the Storm on the Sea of Galilee. Sixteen thirty-three. A boat. A violent sea. Rembrandt's only known seascape.
 
-So why did the honours keep coming while the warnings kept growing?
+It is cut from its frame.
 
-Part of the answer is simple. The Temple's public work was visible. Its discipline was useful. Its internal life was closed.
+Another Rembrandt follows. A Lady and Gentleman in Black. Also sixteen thirty-three.
 
-Jones preaches equality in public. In private, the movement becomes more authoritarian. More apocalyptic. Those are Britannica's terms for the direction of his leadership in the nineteen seventies — increasingly authoritarian, abusive, and apocalyptic in outlook.
+Cut from its frame.
 
-Then Jones looks beyond America altogether.
+A third Rembrandt is tiny. Portrait of the Artist as a Young Man. A small self-portrait etching. No bigger than a postage stamp. Taken from beside a chest. Removed from its frame.
 
-In nineteen seventy-four, the Temple leases land from the government of Guyana. A small country on the northern coast of South America. Jungle. Distance. A place beyond the reach of American newspapers.
+Then Landscape with an Obelisk. By Govert Flinck. At the time of the theft, it was long attributed to Rembrandt.
 
-There the Temple founds the Peoples Temple Agricultural Project.
+Removed from its frame.
 
-Jonestown.
+And one object that is not a painting at all. An ancient Chinese bronze gu. A beaker. A ritual vessel. Lifted from a table.
 
-A settlement named after its founder. Built, at first, as a promise. Watched, from the start, as an escape.
+Count them. Six works. One room.
 
-Was it a refuge from scrutiny — or the beginning of a new community? In nineteen seventy-four, even the people clearing that ground could not have settled the question.
+Is this the work of men who know art? Or men who know a list?
+
+The cutting argues one way. The choosing argues another.
+
+Cutting a canvas is rough work. It risks the edges. It risks the painting itself. Men stealing beauty, damaging it as they take it.
+
+And yet the selection is not random. Vermeer. Rembrandt. Rembrandt again. The heart of the Dutch Room, taken in the dark.
+
+Frames are left behind. Empty. One frame is later found left on the security director's office chair.
+
+A message? A mistake? A piece of contempt dropped on a chair?
+
+No verified answer survives. Only the fact. A frame, on a chair, in an emptied room.
+
+Six works are gone. The thieves are not finished.
 
 ## PART 4
 
-Nineteen seventy-seven.
+They stay on the second floor. The Short Gallery is next.
 
-The scrutiny Jones feared arrives in print. A damaging investigation appears in New West magazine. Other press investigations follow.
+Here the haul changes character. Smaller. Quieter. Works on paper.
 
-Jones leaves California for Guyana. For good.
+Five works by Edgar Degas. Studies and drawings. Horses. Jockeys. Roads. Movement caught in a few lines.
 
-And hundreds of followers go with him. To Jonestown.
+Among them are two studies titled Study for the Programme. Leaving the Paddock. Procession on a Road near Florence. Three Mounted Jockeys.
 
-Now the promise is tested by the place itself. Passports are confiscated. Money is confiscated. Control tightens. Britannica lists those facts plainly, alongside long work days and loyalty tests.
+Five works on paper. Delicate things. Easy to carry. Easy to hide.
 
-Long days building and working a settlement in the jungle. Loyalty tests set by the leader. And around the work, a perimeter with only one direction through it — through Jones himself, and through the organisation he controls. The settlement is remote by design. That remoteness, chosen as protection, becomes the mechanism of control.
+Then something stranger.
 
-Consider what confiscation means, in practice. A passport is not a document. In the jungle, it is the road home. Money is not savings. It is choice.
+A bronze eagle. A finial. The small ornament from the top of a flag — the standard of Napoleon's Imperial Guard, the First Regiment of Grenadiers.
 
-Take both away, and a settlement stops being a choice you renew each day. It becomes a place you cannot easily leave.
+The thieves try to unscrew the flag itself. They fail. So they take only the eagle.
 
-Then there are the rehearsals.
+Why take that? Beside a Vermeer, it is worth almost nothing.
 
-Jones calls them White Nights. Rehearsals of a collective suicide. The community is gathered. The crisis is announced. The loyalty of the community is tested against the final act itself — rehearsed, in advance, as if it were a drill.
+And the questions keep coming. Downstairs, in the Blue Room, on the first floor, they take one more painting. Chez Tortoni. By Édouard Manet. A man at a café table.
 
-Jones calls the act he is rehearsing revolutionary suicide. Those are his words. His term. Not his followers' description of their own lives.
+Its frame is left behind.
 
-So ask the question his followers were never free to ask out loud. If a community rehearses its own end, again and again, at its leader's command — is it still rehearsing? Or is it waiting?
+Thirteen works. That is the total now. Six from the Dutch Room. Six from the Short Gallery — the five Degas works and the eagle. One from the Blue Room.
 
-By nineteen seventy-eight, one senior member has decided the answer. And she decides the outside world has to hear it from someone who was there.
+But look at what they leave.
+
+They take down Rembrandt's Self-Portrait, Age Twenty-Three. Then they leave it. Leaning against a cabinet.
+
+They never touch Titian's The Rape of Europa. The museum's most valuable single painting. Untouched.
+
+So which is it? A shopping list, followed to the letter? Or men grabbing what catches the eye, in the dark, against the clock?
+
+Experts have argued both ways ever since. The facts support the argument. They do not end it.
+
+At forty-five minutes to three, the eighty-one minutes end. The second trip to the car is made. The videotape is gone with them.
+
+And the value? Put it carefully, because attribution matters here.
+
+The FBI values the haul at over five hundred million dollars. The FBI calls it the largest property crime in United States history.
+
+Later reporting has cited higher estimates. This film does not. The figure that stands is the FBI's.
+
+Over five hundred million dollars. Carried out of a side door. In two trips. In the dark.
 
 ## PART 5
 
-Spring, nineteen seventy-eight.
+To understand the empty walls, you have to understand the woman.
 
-Deborah Layton escapes.
+Isabella Stewart Gardner. Eighteen forty to nineteen twenty-four. A Boston art collector. Bold. Determined. Exact.
 
-Layton is not a casual defector. She is a trusted senior member. She has served the Temple for seven years. She has lived at Jonestown.
+She built the museum to house her personal collection. She opened it to the public in nineteen oh three.
 
-According to her own account — and this is her account, given under oath — she gets out via Georgetown and Trinidad, with the help of the United States embassy.
+And she placed each piece exactly where she wanted it. This room. This wall. This light. Nothing by accident.
 
-Then she does the thing Jones most feared. She signs a sworn affidavit.
+The building was not a warehouse. It was a composition. She composed it herself, picture by picture, object by object.
 
-In that affidavit, Layton describes armed guards. She describes the suicide rehearsals. And she describes, in her account, Jones's plan for a mass death if the community were threatened.
+Then she protected it. In her will.
 
-Attribute it exactly as the record carries it. This is Deborah Layton's sworn account. Her warning. Her description of what she had seen and what she believed Jones could do.
+Her will stipulated that the arrangement of the collection should not be altered. That no items were to be sold from the collection. That none were to be purchased into it.
 
-She is, the Jonestown Institute notes, one of the very few people to live at Jonestown and not be there on November the eighteenth. In nineteen ninety-eight, she would set the account down in full in her memoir, Seductive Poison.
+Read that again. Not altered. Nothing sold. Nothing bought in.
 
-But in nineteen seventy-eight, would anyone act on a defector's affidavit?
+So a theft here is not like a theft anywhere else. Take a painting from an ordinary gallery, and another can hang in its place.
 
-Someone was already trying to make them. A group of former members and relatives — the Concerned Relatives — is campaigning for an official investigation. Their claim is direct. People are being held at Jonestown against their will.
+Take one here? The space itself is frozen by her instruction.
 
-Layton's affidavit gives that campaign a witness from inside.
+The holes the thieves cut into the Dutch Room cannot simply be filled. The composition has a missing Vermeer in it. Forever — unless the Vermeer comes back.
 
-And the campaign gives the affidavit somewhere to land. In Washington. In California. In the office of a congressman whose constituents are among the families asking for help.
+But here, precision matters. A popular claim says the will alone forces the empty frames to stay on the walls.
 
-The Concerned Relatives do not campaign in general terms. Their reports are specific in kind. Relatives say their loved ones are held in the jungle against their will. Former members support the call for an official investigation. Britannica and History both carry that campaign as the pressure that brings Ryan to Guyana.
+The museum's own account is simpler. And sadder.
 
-A warning on paper. A campaign behind it. What was still missing was a man willing to go and look.
+The museum itself states it has chosen to display the empty frames since nineteen ninety-four. As a reminder of what was lost. And in hope the works will return.
+
+The FBI confirms the empty frames have hung in the Dutch Room since nineteen ninety-four.
+
+Chosen. Not merely compelled. Chosen.
+
+Is there a difference? There is. A rule can be obeyed without feeling. A choice is renewed every morning the doors open.
+
+Every visitor who stops in that room renews it. Every child told the story in front of an empty frame renews it.
+
+The frames say two things at once. This was here. And this may come back.
+
+Loss. And hope. Hung side by side, in gold, on the same wall.
 
 ## PART 6
 
-Guyana, November the fourteenth, nineteen seventy-eight.
+The discovery comes late. Cruelly late.
 
-Congressman Leo Ryan arrives in Georgetown.
+At about a quarter past eight that morning, the next guards arrive. They call the police. In the basement, Abath and Hestand are found. Bound. Where the thieves left them.
 
-He comes with journalists. He comes with an NBC crew. He comes with relatives of Temple members. He comes because the Concerned Relatives pressed the case that brought him here.
+Six hours. That is the head start.
 
-His mission is fact-finding. Nothing more dramatic than that. Go. Look. Ask whether people are free to leave.
+Six hours for a car to vanish into Boston. For paintings to change hands. For a trail to go cold before anyone even knows to follow it.
 
-Three days later, the visit reaches the jungle.
+And what do investigators have? Less than the night promised.
 
-November the seventeenth. Ryan's party reaches Jonestown. The visit is carefully staged by the Temple. At first, it appears to go well.
+No videotape. The thieves took it. Thin physical evidence. The FBI itself has had to work a case that lacks strong physical evidence.
 
-Ryan announces that, on what he has seen, many residents seem content.
+So how do you investigate a crime with almost nothing left behind?
 
-But appearances are the one product Jonestown is organised to produce. So what happens when the staged visit meets the unstaged truth?
+The Bureau's answer, over decades, has been people. Interrogations. Informants. Undercover work.
 
-It happens quietly. Privately. Notes pass from residents to visitors. The notes ask for help to leave.
+The FBI's Boston Field Office continues to investigate. In partnership with the museum. And with the Massachusetts United States Attorney's Office. Following leads around the world.
 
-Hold those two facts together, because both are in the record. A congressman saying, in public, that many seem content. And residents, in private, asking to be taken out.
+The stolen works are listed in the FBI's National Stolen Art File. Thirteen entries. Still open.
 
-By the next day, a group of defectors has stepped forward. The brief for this film uses those words deliberately — a group of defectors. Other accounts give different exact counts for the departing party. Britannica counts fourteen preparing to depart. Other accounts say fifteen, or sixteen. The sources do not agree on the number, so this film does not pretend they do.
+The Bureau has focused substantially on Boston-area organised crime. That focus is a fact. What it has produced is another matter.
 
-On the way out of Jonestown, a Temple loyalist attacks Ryan with a knife. Ryan is unharmed.
+And suspicion, inevitably, circles back to the door. To Abath.
 
-Unharmed. But no longer in any doubt.
+He was investigated for years. Reporting notes he was the only person the motion sensors tracked in the Blue Room area that night.
 
-If people must pass notes in secret to leave a place that calls itself paradise, what is the place actually for?
+Investigated. For years. Under that shadow.
 
-Ryan now carries that question six miles down the track. To a small airstrip. Port Kaituma.
+But investigated is not charged. And Abath was never charged.
+
+Say it plainly, because the record demands it. In this telling, Rick Abath is a victim of the crime. A young guard who opened a door he should have kept shut — and who was then bound in a basement while the museum was emptied above him.
+
+Was he careless? The policy breach says yes. Was he a thief? No charge has ever said so.
+
+Between those two sentences lies a man's whole life after one night. One decision at a door. And an investigation that never quite lets go of the person who made it.
 
 ## PART 7
 
-Port Kaituma airstrip, November the eighteenth. About twenty past five in the afternoon.
+Twenty-three years pass. Then the Bureau speaks.
 
-Two parties are leaving. Ryan's party. And the group of defectors travelling with it, bound for the aircraft and for Georgetown.
+March the eighteenth, twenty thirteen. The same date as the theft. Twenty-three years to the day.
 
-Among those posing as a defector is Larry Layton. Deborah Layton's brother.
+FBI Special Agent in Charge Richard DesLauriers announces that the Bureau has identified the thieves. With high confidence.
 
-Then a tractor and trailer arrive at the airstrip. Temple gunmen are on it. They open fire on the departing party.
+Identified as what? As members of a criminal organisation based in New England and the mid-Atlantic.
 
-Five people are killed at Port Kaituma. Their names are established fact, and they are named here in full.
+And the art? According to the FBI, it had been moved to Connecticut. And to the Philadelphia area. Some works, the Bureau said, had been offered for sale there, years earlier.
 
-Congressman Leo Ryan. NBC reporter Don Harris. NBC cameraman Bob Brown. San Francisco Examiner photographer Greg Robinson. And Temple defector Patricia Parks.
+Then the announcement stops. Deliberately.
 
-Eleven others are wounded. Britannica and History both carry that figure — five killed, eleven wounded.
+The FBI does not publicly name the thieves. Not at that announcement. Not in the words the Bureau puts on the record.
 
-An NBC camera, still recording, captures the attack.
+So the public learns this: the Bureau believes it knows who. And the public is not told who.
 
-Ryan is the first member of the United States Congress killed in the line of duty. That is established fact, in the House record and in Britannica.
+Can a case be solved and unsolved at the same time? This one manages it.
 
-Larry Layton is arrested at the airstrip. He is later convicted in the United States for his part in the attack. He is the only person prosecuted for the events of that day.
+In twenty fifteen, reporting added a further update. The FBI stated the two individuals it believed carried out the robbery were deceased.
 
-Now stop on that fact. Only one prosecution. For an airstrip. For a murdered congressman. For five dead.
+Believed. Stated. Reported. Hold those words. They are the load-bearing words of this entire case.
 
-And the airstrip is not the end of the day. It is the trigger for it.
+Names have appeared in press coverage over the years. Men investigated. Men discussed. Suspects. Persons of interest. Associates of organised-crime figures.
 
-Because six miles away, in Jonestown, Jones now knows the congressman is dead. He knows the outside world will come. And he has rehearsed his community, again and again, for exactly the moment he says has arrived.
+None of them was ever charged with the heist. None is named here as a thief. Because the public record does not carry that proof.
 
-What does a rehearsal become, when the man who wrote it decides it is no longer a rehearsal?
+And time, meanwhile, has closed its own door.
+
+The statute of limitations for prosecuting the theft itself expired in nineteen ninety-five. Five years after the night itself.
+
+Possession of stolen art remains chargeable. That door is still open. And prosecutors have indicated immunity would be considered for the art's return.
+
+Hear what that means. The law is no longer mainly offering punishment. It is offering a bargain.
+
+Bring the paintings back. Talk about immunity. Let the walls be filled.
+
+And still — nothing. No Vermeer at the door. No Rembrandt in a crate. No eagle, no gu, no Degas drawings laid on a table.
+
+Knowing who, it turns out, is not knowing where. And knowing where the art once was — Connecticut, Philadelphia, offered for sale years ago — is not knowing where it is now.
+
+That is where the trail ends in public. Not with an arrest. With a silence.
 
 ## PART 8
 
-Jonestown, that same evening.
+So the museum does the one thing left to it. It asks. In public. With money.
 
-Jones announces the final White Night.
+The museum offers up to ten million dollars. For information leading directly to the recovery of all thirteen works. In good condition.
 
-What follows is described by investigators as a mass murder-suicide. This film uses those words, and it states the scale in numbers, attributed, and nothing more.
+It is described as the largest bounty ever offered by a private institution.
 
-A fruit drink laced with cyanide and sedatives is given to the community. The drink was Flavor Aid, a fruit drink, as Britannica's record clarifies. Some drank willingly. Many were coerced. Some were injected. That is the record, as Britannica and the Jonestown Institute carry it.
+A share is available. For any individual work. For any group of works. And there is a separate reward of one hundred thousand dollars for the eagle finial alone.
 
-Nine hundred and nine people died at Jonestown. All but two from cyanide poisoning, according to the official record cited by Wikipedia, with the Jonestown Institute concurring on the nine hundred and nine figure. Of the nine hundred and nine who died at Jonestown, about a third were children — History's summary of the toll, carried here in attributed form. Britannica, counting the Temple dead at Jonestown and Georgetown together at nine hundred and thirteen, places three hundred and four of them at younger than eighteen.
+The little bronze eagle. One hundred thousand dollars. That is what a clue is worth now.
 
-Jim Jones was one of the two at Jonestown who died by gunshot. His death is generally described as a gunshot wound, possibly self-inflicted. Possibly. Britannica keeps that word, and so does this film. The sources do not settle it further.
+The reward has grown as the years have failed. One million dollars at first. Five million in nineteen ninety-seven. Then, in May twenty seventeen, doubled to ten million.
 
-The same day, in Georgetown, at the Temple headquarters, four more people died. Temple member Sharon Amos and her three children. The Jonestown Institute carries those four deaths as part of the same day.
+The deadline was later removed. There is no deadline now.
 
-Add the locations together, exactly as the Jonestown Institute breaks them down. Nine hundred and nine at Jonestown. Five at Port Kaituma. Four in Georgetown.
+Why remove a deadline? Because a deadline admits an ending. And the museum refuses to name one.
 
-Nine hundred and eighteen people died in Guyana on November the eighteenth, nineteen seventy-eight.
+Tips come. Rumours come. Claims come and go — Ireland, warehouses, secret hands, famous gangsters. None verified by the FBI or the museum. None carried in this film as fact.
 
-And thirty-three people who began that day in Jonestown survived it. That figure is History's and CNN's accounting, used by the Jonestown Institute in its narrower sense. Eleven of them walked out through the jungle that morning, in a party led by Richard Clark. Others escaped during the deaths, hid, or were away on Temple errands. Under a broader definition, the Institute counts eighty-seven Temple members in or near Guyana who survived, including those in Georgetown. Both figures are in the record. They count different things.
+Because after more than three decades, the verified facts are these. And only these.
 
-On November the nineteenth, Guyanese troops reach Jonestown. The scale of the deaths becomes clear to the world.
+Thirteen works were taken. No work has ever been recovered. No one has ever been charged. The thieves have never been conclusively identified in public. The works' whereabouts remain unresolved.
 
-Afterwards come the investigations. The House Select Committee. The Federal Bureau of Investigation's inquiry, known as RYMUR. They document the Temple's finances. Jones's control. The failures of oversight.
+Somewhere, perhaps, the paintings still exist. Rolled. Wrapped. Hidden in the dark. Or perhaps they do not. Nobody outside the secret can say — and those inside it have not.
 
-The dead are flown to Dover Air Force Base, in Delaware. Most are eventually buried or commemorated at Evergreen Cemetery, in Oakland, California.
+What can be seen is in Boston. On the walls. In the Dutch Room and beyond.
 
-That is where this film ends. Not in the clearing. In Oakland.
+The empty frames. Hung since nineteen ninety-four. A reminder of what was lost. A sign of hope that it will return.
 
-At Evergreen Cemetery, the Jonestown Memorial lists the names of the nine hundred and eighteen. On the thirtieth anniversary, those names were read aloud. Name by name. All nine hundred and eighteen.
+Visitors stop in front of them. They look at gold. At wall. At nothing where a masterpiece should be.
 
-Read aloud — not announced. Not ordered. Not rehearsed.
+And the strangest part? The emptiness now tells the story better than any label could.
 
-So return, one last time, to the question the opening asked. How does a movement that preached equality end in a single evening in the jungle?
+It began with a bell in the dark. Two men in police uniforms, at a side door, asking to be let in.
 
-It ends the way it was built. One surrendered freedom at a time. One warning unanswered at a time. One rehearsal at a time — until the rehearsal was the thing itself.
-
-The memorial answers it differently. A name is not a follower. A name is a person. And nine hundred and eighteen names take a long time to read.
-
-At Evergreen, no loudspeaker crackles — only names, read aloud, one by one.
+It ends with the frames those men left behind — still hanging, still empty, still waiting for what walked out.
