@@ -1,602 +1,275 @@
-# Script v2 — The Somerton Man: The Body on the Beach
+# Script v2 — The Kennedy Assassination
 
-**Format:** Narration for Kokoro male voice (Liam). Plain sentences. All years and numbers spelled as spoken.
-**Length target:** ~2,600+ words.
-**Structure:** Stage 0 — cold open in scene, pull-back, short sentences, rhetorical turn per part, attributed uncertainty in the line, closing echo.
-**Facts:** Every claim traces to research/brief.md only. The 2022 identification is a researchers' claim announced by University of Adelaide researchers — South Australia Police have not verified it. Spy and poison explanations are labelled theories. Cause of death has never been established.
+**Format:** Narration only. All facts trace to research/brief.md, and to nothing else. The Warren Commission's conclusions are stated as the Commission's conclusions. The House Select Committee on Assassinations' conclusions are stated as its conclusions. Theories are named as theories. Oswald was charged, never tried, and denied the killings. His motive is stated as unknown, because it has never been established.
 
 ---
 
 ## PART 1
 
-Evening is coming down on the beach.
+The limousine turns.
 
-A man lies against the seawall.
+Houston Street gives way to Elm. The car slows for the corner. Slows almost to walking pace. The Texas sun is high. The crowd is thick on the grass. People are cheering. People are waving. Some are holding cameras. Some are simply standing in the warmth, watching a president pass within reach of their hands.
 
-He is well dressed. A double-breasted jacket. A tie. Polished shoes.
+In the rear seat sits John F. Kennedy. Thirty-fifth President of the United States. Beside him, his wife, Jacqueline Kennedy. In the jump seats in front of them, the Governor of Texas, John Connally, and his wife, Nellie. At the wheel, Secret Service agent William Greer. Beside Greer, agent Roy Kellerman.
 
-His legs stretch out in front of him. His head rests back against the concrete.
+The car is open. No roof between the President and the sky. No barrier between the President and the crowd.
 
-A couple walks past. About seven o'clock.
+Nellie Connally turns to him. She speaks the sentence Dallas will remember. "Mr. President, they can't make you believe now there are not some in Dallas who love and appreciate you, can they?"
 
-The man lifts his right arm. Slowly. To its full length.
+Kennedy answers. "No, they sure can't."
 
-Then the arm falls. Limp. Back into the sand.
+They are recorded as his last words.
 
-The couple walks on.
+It is twelve thirty. Friday. The twenty-second of November, nineteen sixty-three. Dealey Plaza, Dallas, Texas.
 
-Another couple watches later. Between half past seven and eight.
+So here is the question this film will not put down. How does a president ride in daylight, through a cheering crowd, on a route printed in the newspapers — and not come home? And why, more than sixty years later, does America still argue about who is responsible?
 
-No movement. None at all.
+Part of the answer is a dilemma. And the dilemma is there before anything happens.
 
-They think he is drunk. They think he is asleep.
+Kennedy has come to Texas because he needs Texas. The trip is political. Its purpose, on the record, is to smooth over frictions inside the state's Democratic Party. And informally, to begin his effort for re-election in nineteen sixty-four. A president who needs a state cannot hide from it. He has to be seen. He has to be close. He has to ride through its cities in the open, waving, within reach.
 
-Why would they think anything else?
+But closeness has a price. Visibility is exposure. The same openness that wins a crowd leaves a man unprotected in it.
 
-A man asleep on a summer beach. That is the most ordinary sight in the world.
+That is the bargain at the centre of this story. A president who must be near the people. A route anyone could read. An open car under a high sun.
 
-Except he is not asleep.
+Hold that image. The turning car. The cheering grass. The waving hand.
 
-Who was the well-dressed man found on an Australian beach — with no name, no wallet, and every label removed from his clothes?
-
-Pull back.
-
-Somerton Park. A beach suburb of Adelaide, South Australia. Near Glenelg.
-
-The evening is the thirtieth of November, nineteen forty-eight.
-
-The spot is across from the Crippled Children's Home. At the corner of the Esplanade and Bickford Terrace. About eleven kilometres south-west of the city.
-
-Next morning, the first of December, the man is still there.
-
-Police are contacted at half past six. The body has been discovered in the same spot.
-
-The pathologist's estimated time of death is about two o'clock that morning.
-
-And now the dilemma lands. In the first minutes.
-
-Investigators have a man. They have a beach. They have witnesses.
-
-What they do not have is a name.
-
-No identification on the body. No wallet. Nothing to say who he was.
-
-A man cannot simply vanish from his own life. Can he?
-
-This one appears to have done exactly that.
-
-For seventy-four years, the question will not move.
-
-Who was he? And how did he die?
+Because everything that follows — every inquiry, every argument, every doubt — begins in the next few seconds in this plaza.
 
 ## PART 2
 
-Start with what the record says about the man himself.
+Now pull back.
 
-He is about forty to forty-five years old. About one hundred and eighty centimetres tall. Five feet eleven inches.
+Texas, November nineteen sixty-three. A president on the road in his own country, looking toward another election.
 
-Grey eyes. Fair to ginger hair. Greying at the temples.
+Kennedy arrives in Fort Worth on the evening of the twenty-first. The next morning, at about twenty minutes to twelve, the presidential plane lands at Love Field, in Dallas. The motorcade sets out. Its destination is the Trade Mart. Kennedy is to speak there at a luncheon.
 
-Broad shoulders. A narrow waist. In top physical condition.
+Nothing about the route is secret. That matters. The motorcade route through Dallas had been finalised on the eighteenth of November. It had been published in newspapers days in advance. Anyone who wanted to know where the President would be, and when, could simply read it.
 
-That phrase comes from the pathologist, John Burton Cleland.
+Is that carelessness? Or is that simply what a public presidency looked like in nineteen sixty-three?
 
-His calf muscles are pronounced. His toes are wedge-shaped.
+The record gives the fact. It does not give the judgement. The route was public. The car was open. The crowds were expected, and the crowds came.
 
-Those features are noted at the time. They are much speculated about later.
+On a concrete pergola beside Elm Street, a clothing-store manager stands with a camera. His name is Abraham Zapruder. He is an amateur filmmaker. He has come to film the motorcade on eight-millimetre film. What his camera records will run to twenty-six point six seconds. It will become, in the words the record keeps returning to, the most examined film of the event.
 
-The record simply records them.
+Behind the limousine rides another Secret Service agent. His name is Clint Hill. Remember him. When the moment comes, he will run.
 
-He also has a congenital condition. Hypodontia. He is missing his upper lateral incisors.
+The motorcade moves through Dallas. Street by street. Crowd by crowd. Toward the plaza where this film began.
 
-A rare feature. It will matter later. In the DNA debate.
+And here the story does something strange. It narrows. A national event, witnessed by a crowd, filmed by cameras, heard by thousands — narrows down to one building. One window. One man the country had never heard of.
 
-Now the clothes.
+A warehouse stands over Dealey Plaza. The Texas School Book Depository. A place where school books are stored and shipped. An ordinary workplace, on an ordinary street, above an extraordinary route.
 
-A white shirt. A red, white and blue tie. Brown trousers.
+The limousine turns from Houston Street onto Elm Street. It passes the Depository.
 
-A brown knitted pullover. A grey-and-brown double-breasted jacket.
+Then, at twelve thirty, shots are fired.
 
-The jacket is described as of American tailoring.
+This narration will carry what happened next in plain words, and in plain words only. The President is struck. Governor Connally is struck. A bystander, James Tague, receives a minor cheek wound — apparently, the record says, from a fragment or a curb strike. Agent Clint Hill runs to the limousine and climbs onto it as it speeds away, toward Parkland Memorial Hospital.
 
-He is clean-shaven. He has no hat. No wallet. No identification.
+At one o'clock, Kennedy is pronounced dead at Parkland. Connally is seriously wounded. Connally will recover.
 
-And every label on his clothes has been removed.
-
-Every single one.
-
-So what is left in his pockets?
-
-An unused second-class rail ticket. From Adelaide to Henley Beach.
-
-A bus ticket. A narrow aluminium comb, made in the United States.
-
-A half-empty packet of Juicy Fruit chewing gum.
-
-An Army Club cigarette packet. Inside it, seven cigarettes of a different brand. Kensitas.
-
-A quarter-full box of Bryant and May matches.
-
-And a half-smoked cigarette. Rested on his coat collar.
-
-Small things. Ordinary things.
-
-But ordinary things should lead somewhere. Shouldn't they?
-
-A ticket leads to a journey. A comb leads to a shop. A name leads to a man.
-
-Here, they lead nowhere.
-
-On the tenth of December, police still have no positive identification.
-
-The body is embalmed.
-
-The man stays unknown. The file stays open.
-
-Consider what the removal of the labels really means.
-
-Clothing labels are trivial things. Nobody notices them. Nobody reads them twice.
-
-Until they are gone.
-
-Then their absence becomes the loudest fact in the room.
-
-Someone took the time. Someone went through a wardrobe, item by item.
-
-Or the man did it himself. The record does not say who.
-
-It only says the labels were removed. All of them.
-
-An investigation can work with a stranger. It does it every day.
-
-But a stranger who has been prepared to stay a stranger?
-
-That is a different kind of problem entirely.
+Thirty minutes. That is all it takes. A luncheon speech that will never be given. A president gone. And a question opened that two official investigations will answer differently.
 
 ## PART 3
 
-Then the autopsy speaks. And it does not settle the case.
+A president is dead. So what does a country do first?
 
-It deepens it.
+It continues. That is the brutal, necessary answer. It continues within the hour.
 
-Pathologist John Dwyer examines the body.
+At thirty-eight minutes past two that afternoon, aboard the presidential plane at Love Field, Vice President Lyndon B. Johnson is sworn in as President. The oath is administered by Judge Sarah T. Hughes. The government does not pause. It cannot pause. One presidency ends in a hospital. Another begins on an aircraft, on the ground, in the same city.
 
-The heart is normal.
+But Dallas is not finished. Not with the dying. Not with the questions.
 
-But there is congestion. Of the brain. The stomach. The duodenum. The kidneys. The liver.
+At about a quarter past one — roughly forty-five minutes after the shots in Dealey Plaza — a Dallas police officer is shot and killed in the Oak Cliff district of Dallas. His name is J. D. Tippit. He is not a president. He is a patrolman, doing an ordinary job, on an ordinary street. His death is the second killing of the day. And it is the killing that leads the police to a name.
 
-The spleen is about three times its normal size.
+Witnesses identify a gunman. The Warren Commission will later conclude that the gunman was the same man accused of killing the President. But hold the order of events clearly. First, there are witnesses. First, there is a description. First, there is a search moving through Oak Cliff.
 
-His last meal was a pasty. Eaten about three to four hours before death.
+At some time between a quarter to two and two o'clock, police arrest a man at the Texas Theatre, in Oak Cliff. A cinema. A man taken out of the dark of a picture house, into the daylight of the worst day in Dallas history.
 
-Tests are done.
+His name is Lee Harvey Oswald.
 
-The tests find no foreign substance. No poison.
+He is twenty-four years old. He works at the Texas School Book Depository — the building the motorcade had just passed. The building above the plaza.
 
-Read that again. No poison found.
+Here is the reversal at the heart of this part. An hour earlier, nobody in that cheering crowd knew Oswald's name. Nobody in America knew it. By nightfall, it is the only name anyone is saying.
 
-And yet Dwyer concludes the death could not have been natural.
+Can a man that obscure really be the whole story? That is not this film's question to settle. It is the question the investigations were created to answer. And their answers, as we will see, do not entirely agree with each other.
 
-He suspects a barbiturate. Or a soluble hypnotic.
+On the twenty-third of November, Oswald is charged with the murder of President Kennedy. He had already been charged, on the twenty-second, with the murder of Officer Tippit.
 
-That is a pathologist's suspicion. It is not a finding.
+Charged. Not tried. Not convicted. The distinction matters, and this film will keep it.
 
-There is a difference. This case will live in that difference.
+In custody, Oswald denies shooting anyone. He tells reporters that he is a "patsy."
 
-A healthy man dies. In top physical condition. For no cause anyone can prove.
-
-If the body will not explain itself, perhaps his belongings will.
-
-Six weeks later, a suitcase appears.
-
-On the fourteenth of January, nineteen forty-nine, staff at Adelaide railway station find it.
-
-A brown suitcase. Unclaimed. Its label removed.
-
-It was checked into the cloakroom on the thirtieth of November. After eleven o'clock in the morning.
-
-The day before the body was found.
-
-Police later conclude it belonged to the dead man.
-
-Inside is a red checked dressing gown. Red felt slippers. Underpants. Pyjamas.
-
-Shaving items. A light-brown pair of trousers. With sand in the cuffs.
-
-Then stranger items.
-
-An electrician's screwdriver. A table knife cut down into a short sharp instrument.
-
-Scissors with sharpened points. A small square of zinc, used as a sheath.
-
-And a stencilling brush. The kind used by merchant-ship third officers. For stencilling cargo.
-
-Tools tell a story. But which story is this?
-
-One small object settles whose case it is.
-
-A card of Barbour orange waxed thread. Of a type not available in Australia.
-
-It matches the thread used to repair the lining of a pocket. In the trousers the dead man was wearing.
-
-So police treat the suitcase as his.
+His word. Recorded as his word. Nothing more, and nothing less.
 
 ## PART 4
 
-The suitcase should name him.
+So who is Lee Harvey Oswald?
 
-It refuses.
+Not a powerful man. Not a connected man, on any evidence the official record establishes. A young man with a strange, restless biography — a biography that will invite suspicion for decades, precisely because of where it went.
 
-Almost every mark has been removed there too.
+He is born on the eighteenth of October, nineteen thirty-nine, in New Orleans, Louisiana.
 
-Three name traces survive.
+At seventeen, he joins the United States Marines. He serves in Japan and the Philippines, as a radar operator. He is court-martialled twice. He receives a dependency discharge in September nineteen fifty-nine.
 
-T. Keane, on a tie. Keane, on a laundry bag. Kean, on a singlet.
+But the Marines are only half of it. Oswald had read Marx from his teens. He had taught himself Russian. And in October nineteen fifty-nine, at the height of the Cold War, this former American Marine does something extraordinary.
 
-Plus three dry-cleaning marks.
+He defects to the Soviet Union.
 
-So police search for T. Keane.
+Consider that. A radar operator. American-trained. Walking away from his own country, into the country his country regarded as its enemy. If you were looking for a life that would raise questions later, you could hardly invent a louder one.
 
-They find no missing T. Keane. In any English-speaking country.
+The Soviets send him to work in a factory in Minsk. There, in nineteen sixty-one, he marries Marina Prusakova. And then the defection sours, as the record shows it did, and in June nineteen sixty-two Oswald returns to the United States — with Marina, and with their child — and settles in the Dallas–Fort Worth area.
 
-None.
+A defector who came back. A Marine who left. A young father filling book orders in a warehouse.
 
-Police believe the Keane names were either overlooked. Or deliberately left.
+Which of those men is he? The investigations would ask that question in their own way. What they found, and what they did not find, comes later in this film.
 
-Deliberately left because Keane was not the dead man's name.
+Nineteen sixty-three moves him in circles. In April, he moves to New Orleans. There he runs a one-man chapter of the pro-Castro Fair Play for Cuba Committee, handing out leaflets. One man. One chapter. His own protest, staffed by himself.
 
-Think about that logic.
+In late September, he travels to Mexico City. He visits the Cuban and Soviet embassies, seeking visas. He gets none. Without success, the record says. The doors he knocks on do not open.
 
-A trace that survives may not be a mistake. It may be a decoy.
+On the third of October, nineteen sixty-three, he returns to Dallas. Soon afterwards, he begins work at the Texas School Book Depository.
 
-Or it may be nothing at all.
+The building above Dealey Plaza.
 
-That is the cruelty of this evidence. It points. And it points away.
+And one more attribution must be kept exact. The Warren Commission concluded — on Marina's testimony, on a note Oswald left, and on ballistic evidence — that in March nineteen sixty-three, Oswald attempted to shoot General Edwin Walker, at Walker's Dallas home. The bullet narrowly missed. That is the Commission's attribution, stated here as the Commission's attribution.
 
-What about the journey itself?
-
-A man believed to be him buys a train ticket to Henley Beach.
-
-The ticket is found unused in his pocket.
-
-Police believe he apparently travelled by bus instead. Toward Glenelg. Toward Somerton Park.
-
-Believed. Apparently. Those words matter.
-
-That reconstruction is police inference about the dead man. Made before any identification.
-
-It is not a proven biography. Not then. Not now.
-
-So by early nineteen forty-nine, investigators hold a suitcase full of objects.
-
-Objects without an owner. Names without a man.
-
-How do you identify someone whose belongings have been cleaned of identity?
-
-You wait for the one thing the cleaning missed.
-
-It is already on the body.
-
-Hidden. In a pocket inside a pocket.
-
-And notice the pattern now. It will not break.
-
-The clothes are cleaned of labels. The suitcase is cleaned of labels.
-
-The ticket is unused. The names that survive may not be his names.
-
-Every ordinary route back to an identity has been cut. One by one.
-
-What remains is not ordinary at all.
-
-A scrap of printed paper. Rolled tight. Sewn away where a casual search would miss it.
-
-If everything else was stripped away, why was that left?
-
-Was it missed? Was it meant to be found? Was it personal, and nothing more?
-
-The brief gives the facts. It does not give the intention.
-
-This film will not invent one.
+So the circles close. New Orleans. Minsk. Mexico City. And then a job, filling orders for school books, in a warehouse on a motorcade route that the newspapers had printed for anyone to read.
 
 ## PART 5
 
-Months pass.
+The morning of the twenty-second of November.
 
-Around the inquest period, in nineteen forty-nine, examiners find it.
+Oswald carries a long package into the Depository. A co-worker sees it. Oswald tells the co-worker that the package contains curtain rods.
 
-A tiny fob pocket. Sewn inside the man's trousers.
+The Warren Commission concluded that the package contained his disassembled rifle.
 
-Inside it, a tiny rolled scrap of paper.
+Two accounts of one package. Curtain rods, says the man carrying it. A rifle, concludes the Commission. The film reports both, each under its own name.
 
-Printed on the scrap are two words.
+After the shooting, Oswald leaves the Depository. He goes to his rooming house. He retrieves a pistol. Officer Tippit is shot shortly afterwards, in Oak Cliff. Oswald is arrested at the Texas Theatre.
 
-Tamám Shud.
+That is the sequence the record establishes. What it does not establish is a reason.
 
-Library officials identify the words as Persian. For ended. Or finished.
+Why would he do it? Ask the record, and the record is silent. Oswald's motive has never been established. Not by the Commission. Not by anyone since. This film will not invent one.
 
-It is ended. It is finished.
+What, then, did the Commission conclude about the shooting itself? Its account is specific, and it is stated here as its account.
 
-The words come from the last page of a book. The Rubáiyát of Omar Khayyám.
+About eighty percent of witnesses recalled hearing three shots. The Commission concluded that three shots were fired. It concluded they were fired from the sixth-floor window, at the southeast corner of the Texas School Book Depository. It concluded that one shot probably missed — though it could not determine which one.
 
-A scrap that small should mean nothing. Should it?
+The Commission's single-bullet conclusion runs as follows. One bullet struck Kennedy in the upper back, exited his throat, then struck Connally — causing Connally's chest, wrist and thigh wounds. A separate bullet struck Kennedy in the head. That wound was fatal.
 
-Instead, it becomes the name of the whole case.
+Critics later gave that conclusion a nickname. They called it the "magic bullet theory." The nickname is a critics' label. It is recorded here as a critics' label — not as the Commission's name for its own finding, and not as a finding of this film.
 
-Police make a public appeal. Find the book the scrap was torn from.
+On the sixth floor of the Depository, investigators found a rifle. A six point five millimetre Italian Carcano, Model ninety-one thirty-eight, bolt-action. Serial number C2766. Three spent cartridge cases were found near the southeast corner window. Purchase records and ballistics linked the rifle to Oswald.
 
-A man produces a copy.
+That is the physical record, at the level the Commission published it. A window. A rifle. Three cartridge cases. Three shots, on the Commission's conclusion.
 
-He says he found it in the back seat of his unlocked car. Near Glenelg. Around the night of the death.
+And yet. A record can be complete on paper and still fail to persuade a country. Why?
 
-The torn page matches the scrap.
-
-This is that book.
-
-Now look at the inside back cover.
-
-Detectives read indentations there. Marks left by earlier handwriting.
-
-A local telephone number. Another number, unidentified.
-
-And several lines of capital letters. Resembling a coded message.
-
-Resembling. That word matters too.
-
-The text has not been deciphered. Not in a way that satisfies authorities.
-
-Readings of individual letters differ between sources.
-
-So is it a code?
-
-It is not established that it is a code at all.
-
-Seventy years of looking have not settled that simple question.
-
-A book of poems. A torn final page. Letters that may mean everything.
-
-Or may mean nothing investigators can prove.
-
-Which is worse for an investigation?
-
-A clue that is missing. Or a clue that will not speak?
+Because the man at the centre of it will never answer questions in a courtroom. Because within two days, he will be dead himself — killed, in public, by a man nobody had connected to him at all.
 
 ## PART 6
 
-The telephone number speaks first.
+Sunday. The twenty-fourth of November. Two days later.
 
-It leads to a young nurse. Living near Glenelg.
+Oswald is to be transferred. From the city jail to the county jail. The transfer takes place in the basement of Dallas police headquarters. And it takes place in front of live television cameras.
 
-In later reporting she is identified as Jessica Thomson.
+At twenty-one minutes past eleven that morning, a Dallas nightclub operator steps forward and fires a single shot.
 
-In most contemporary accounts she is called by a pseudonym. Jestyn.
+His name is Jack Ruby. Born Jacob Rubenstein.
 
-She tells police a story about another copy of the book.
+Oswald is pronounced dead at Parkland Hospital at seven minutes past one that afternoon. The same hospital where the President had been pronounced dead, two days before, at one o'clock.
 
-During the war, she says, she gave a copy of the Rubáiyát to a man she knew.
+Consider what has just happened to the case. The accused man is dead. There will be no trial. No cross-examination. No verdict. The central legal event of the decade — the trial of the man accused of killing a president — has been removed from history before it could begin.
 
-Lieutenant Alfred Boxall.
+So who is Jack Ruby, and why did he do it?
 
-So police follow that lead. It looks promising. For a moment.
+Ruby operated nightclubs in Dallas. That is his occupation, on the record. His own stated reason for the killing is also on the record, and it is stated here as his stated reason: that he acted on impulse, and to spare Mrs. Kennedy a trial.
 
-Then police find Boxall. Alive. In Sydney.
+The Warren Commission examined the question of whether Ruby was part of something larger. Its finding is plain. The Commission found no evidence that Ruby was part of a conspiracy. It concluded that he acted alone in killing Oswald.
 
-His copy is intact. Its final page is still present.
+Ruby's legal story runs on, briefly, and then stops. He is indicted for Oswald's murder on the twenty-sixth of November, nineteen sixty-three. He is convicted on the fourteenth of March, nineteen sixty-four. The conviction is overturned on appeal. A new trial is ordered.
 
-That lead is eliminated.
+The new trial never happens. Jack Ruby dies on the third of January, nineteen sixty-seven, before the retrial begins.
 
-One book is accounted for. The dead man's book is not Boxall's.
+Another door closes. Another witness — if witness is even the word — is gone.
 
-And Thomson herself?
+So Dallas, in three days, gives the country this sequence. A president killed. A police officer killed. The accused man killed, on live television, inside police headquarters. And the man who killed him dead before he can be tried again.
 
-She denies knowing the dead man.
+Is it any wonder the questions outlived the answers?
 
-Her reported reaction, on being shown the plaster cast, was noted by police.
-
-But that is a reported detail. It is not a fact about identity.
-
-She dies in two thousand and seven. Without changing that account.
-
-She denied knowing him. That is the record.
-
-No evidence in the consulted sources proves a connection.
-
-So the nearest door closes. Quietly. For good.
-
-If the woman near the beach did not know him, who did?
-
-In June nineteen forty-nine, the law tries to answer the larger questions.
-
-A coronial inquest. Under Coroner Thomas Erskine Cleland.
-
-It concludes on the seventeenth of June.
-
-It determines neither identity nor cause of death.
-
-Neither. After months of work.
-
-Cleland notes one detail. The man's shoes were remarkably clean and polished.
-
-He raises a possibility. As speculation.
-
-That the body had been carried to the beach. After death elsewhere.
-
-Speculation. He labels it that way. So does this film.
-
-Before burial, a plaster cast is made. Of the man's head and shoulders.
-
-He is buried at West Terrace Cemetery, Adelaide.
-
-Still unknown.
+That is not rhetoric for its own sake. It is, as the next part will show, close to the official explanation for why this case still divides opinion. A trial that never happened leaves a space. And into that space, doubt moves in.
 
 ## PART 7
 
-The inquest also hears about poison.
+A country that cannot hold a trial holds inquiries instead.
 
-Professor Cedric Stanton Hicks. Of the University of Adelaide.
+On the twenty-ninth of November, nineteen sixty-three — one week after the assassination — President Johnson creates the President's Commission on the Assassination of President Kennedy. The Warren Commission. It is chaired by Chief Justice Earl Warren. It has seven members. It hears five hundred and fifty-two witnesses.
 
-He testifies about certain drugs. Extremely toxic in small doses.
+On the twenty-fourth of September, nineteen sixty-four, it delivers its report. Eight hundred and eighty-eight pages.
 
-And extremely difficult to detect.
+Its conclusions, as the National Archives' copy of the report states them, are these.
 
-He cannot make a frank conclusion.
+The shots that killed Kennedy and wounded Connally were fired from the sixth-floor, southeast-corner window of the Texas School Book Depository. The weight of the evidence indicates that three shots were fired. The shots were fired by Lee Harvey Oswald — who also, the Commission concluded, killed Officer Tippit. Oswald acted alone.
 
-The drug names are withheld from the public until the nineteen eighties.
+And on conspiracy, the Commission's words carry their own careful limit. It found no evidence that either Oswald or Ruby was part of any conspiracy, domestic or foreign — while acknowledging that a negative can never be proved with complete certainty.
 
-Later they are publicly identified as digitalis and ouabain. Cardiac glycosides.
+No evidence found. Not the same sentence as certainty. The Commission itself knew the difference, and said so.
 
-Those are Hicks's examples of hard-to-detect drugs.
+It also criticised the presidential-protection arrangements of the day, and recommended reforms to the Secret Service.
 
-They are not findings in this body.
+That should have been the end of it. An official report. Eight hundred and eighty-eight pages. Case closed.
 
-No poison was ever found. That fact does not move.
+It was not the end of it.
 
-And yet a theory grows. Of course it grows.
+Later official reviews followed. The Rockefeller Commission and the Church Committee broadly agreed with the Warren Commission's general findings. Broadly agreed. Then, in nineteen seventy-nine, came a different note.
 
-The theory says he was poisoned. With an undetectable poison.
+The House Select Committee on Assassinations — the HSCA — agreed that Oswald's shots caused the wounds. But it concluded that Kennedy was probably assassinated as a result of a conspiracy. It found a high probability of a second gunman. It identified no conspirators.
 
-It is a suspicion. Recorded by the pathologist. Raised by the coroner.
+Probably. A high probability. No names.
 
-It is not an established cause of death.
+And here the attribution must be complete, because the HSCA's conclusion rests on a foundation that later collapsed. Its second-gunman finding rested largely on a police Dictabelt acoustic recording. The United States Justice Department later debunked that acoustic evidence.
 
-Then a bigger theory grows on top of it.
+So the official record now contains two conclusions that do not sit together. Nineteen sixty-four: no evidence of conspiracy. Nineteen seventy-nine: probably a conspiracy — on evidence later debunked.
 
-The theory says he was a spy.
+Which one is a citizen supposed to keep? The record does not answer that. The record simply holds both.
 
-Look at its ingredients. Nineteen forty-eight. The Cold War timing.
+One trial did happen. Not Oswald's. In nineteen sixty-seven, New Orleans District Attorney Jim Garrison prosecuted a businessman, Clay Shaw, for conspiracy to murder Kennedy. In nineteen sixty-nine, Shaw was acquitted. The prosecution is a historical event. It is reported here as a historical event, and as nothing more.
 
-Labels removed. An apparent code. A death no one can explain.
+And the paper kept coming. In nineteen ninety-two, the JFK Assassination Records Collection Act sent the assassination records to the National Archives, and created a review board. Large releases followed, over decades. Further releases came in twenty twenty-five, under executive order.
 
-Ingredients are not evidence. Are they?
+And the result of all that paper? As of the sources behind this film, the released records have not overturned the finding that Oswald fired the shots. No alternative account has been established from them.
 
-No documentary evidence of espionage by this man has been produced. In the sources consulted.
-
-None.
-
-Professor Derek Abbott himself once favoured a spy explanation. At one time.
-
-He later moved away from it.
-
-Other speculation follows the objects.
-
-The calf muscles suggest a ballet dancer to some. The stencilling brush suggests a merchant seaman to others.
-
-The Thomson connection suggests a jilted lover to others still.
-
-None of it is established.
-
-The script of this case is full of theories wearing the clothes of facts.
-
-Strip them back. What remains?
-
-A man. A beach. No cause of death. No name.
-
-For more than seventy years, that is all anyone truly has.
-
-Until the hairs in the plaster cast are tested.
+Thousands of pages. Decades of releases. And the central finding stands where the Commission left it — disputed, but not displaced.
 
 ## PART 8
 
-The plaster cast is kept by the South Australia Police Museum.
+So why does this case still divide opinion?
 
-Trapped in it are hairs. From the dead man himself.
+Not because the record is empty. The record is enormous. It divides opinion, on the analysis the record itself supports, for reasons that can be named — one by one.
 
-In two thousand and eleven, Professor Derek Abbott is permitted access to it.
+First. The accused never faced a trial. Jack Ruby's shot removed the possibility of a court verdict on Oswald. A courtroom tests evidence in public, under rules, with an ending. This case never got one.
 
-Abbott is at the University of Adelaide. He has worked this case for years.
+Second. The nineteen seventy-nine conclusion differed from the nineteen sixty-four conclusion on the single biggest question — conspiracy. That difference gave later debate an official hook. Even though the acoustic basis for it was later debunked, the conclusion itself remains in the record, in an official report, in official words.
 
-In two thousand and eighteen, the Australian Centre for Ancient DNA, at the University of Adelaide, recovers the man's mitochondrial genome. From the hair.
+Third. The film of the event, and the single-bullet conclusion, remain the most contested pieces of the visual and physical record. A camera was running in that plaza. Its twenty-six point six seconds have been argued over ever since. And the Commission's account of one bullet's path has been argued over with them.
 
-Then, in twenty twenty-two, an autosomal DNA profile is built.
+Fourth. Oswald's biography. A Marine who defected to the Soviet Union at the height of the Cold War. That fact, on its own, invites a suspicion that the record cannot fully extinguish — even though the investigations found no evidence that any government directed him.
 
-That profile enables investigative genetic genealogy.
+And around all of it, the theories. They must be named as what they are. Theories. Polls over decades have repeatedly found that a majority of Americans believe there was a conspiracy. The grassy-knoll theory holds that shots also came from the grassy knoll in Dealey Plaza. Other theories propose organised-crime, Cuban, Soviet, or United States government involvement. None of them has been established by evidence accepted by the official investigations. The "magic bullet" critique argues that the single-bullet conclusion is physically impossible — it is a critique of the Commission, not an alternative established account. And theories built on Oswald's own word, "patsy," rest on a remark that is a fact, while the theories built on it are not established.
 
-Meanwhile, a separate official path runs in parallel.
+Belief is a fact about the public. It is not evidence about the plaza. This film keeps those two things apart, because the record keeps them apart.
 
-On the nineteenth of May, twenty twenty-one, the man's remains are exhumed in Adelaide. For official DNA testing.
+What remains, then?
 
-Separate from the death-mask work. Keep those two paths apart.
+An eight hundred and eighty-eight page report. A second inquiry that partly disagreed with it, on evidence later debunked. A trial that never happened, and one that ended in acquittal. A defector's biography that explains nothing and suggests everything. A motive that has never been established. And a majority of a country that has never quite believed the official answer.
 
-Abbott works with forensic genealogist Colleen Fitzpatrick.
+Is that a failure of the evidence? Or a failure of the ending? A case with a verdict can close. A case closed by two more killings cannot. It can only be argued.
 
-Matches appear through investigative genetic genealogy, on GEDmatch. On both sides. Paternal and maternal.
+Which brings the story back to where it started. It always comes back to the plaza.
 
-They narrow a family tree of roughly four thousand people.
+The limousine turns. Houston Street gives way to Elm. The car slows for the corner, under a high Texas sun. The crowd is cheering on the grass. A governor's wife is telling a president that Dallas loves him. And he is smiling, and answering her — no, they sure can't.
 
-Down to one candidate. With no recorded death.
+Everything after that moment has been investigated, reported, disputed, released and argued for more than sixty years.
 
-On the twenty-sixth of July, twenty twenty-two, Abbott and Fitzpatrick announce their claim.
-
-The researchers claim the Somerton Man was Carl Webb. Known as Charles Webb.
-
-That is the researchers' claim. Announced by University of Adelaide researchers in twenty twenty-two.
-
-It is not a police verification.
-
-South Australia Police and Forensic Science South Australia have not verified the identification.
-
-A police spokesperson says the department is cautiously optimistic. That this may provide a breakthrough.
-
-Cautiously optimistic. Not confirmed.
-
-Every statement of that name in this film carries that attribution. Because it must.
-
-Who is the man in the researchers' claim?
-
-Carl Charles Webb. Born the sixteenth of November, nineteen oh five. In Footscray, a suburb of Melbourne, Victoria.
-
-His parents were Richard August Webb and Eliza Amelia Morris Grace.
-
-By profession, an electrical engineer and instrument maker.
-
-That fits the electrician's screwdriver in the suitcase. It fits. Fitting is not proving.
-
-He married Dorothy Jean Robertson in nineteen forty-one.
-
-The couple separated.
-
-Webb disappears from the documentary record in April nineteen forty-seven.
-
-The identification team offers one more supporting detail.
-
-Webb's sister Freda was married to a man named Thomas Keane.
-
-A possible explanation for the Keane names in the suitcase. If the clothes had a family connection.
-
-That is the team's supporting argument. Not an independent finding.
-
-The same DNA work also excludes a long-running theory.
-
-Robin Thomson was Jessica Thomson's son. He shared rare ear and dental features with the Somerton Man.
-
-The DNA shows no link to Webb.
-
-So, under the researchers' claim, he was not Webb's son.
-
-A name that fits the DNA. A biography that fits the timeline. Tools that fit a trade.
-
-And still the state has not put its stamp on it.
-
-Even if the researchers' claim is correct, what does it solve?
-
-Not the cause of death. Never established. No poison ever identified.
-
-Not why he was in Adelaide. His movements after April nineteen forty-seven are undocumented.
-
-Not the letters in the Rubáiyát. Never deciphered to authorities' satisfaction.
-
-Not any connection to Jessica Thomson. She denied knowing him. None is proved.
-
-And not official confirmation. Still outstanding.
-
-So return to the beach.
-
-Evening is coming down on Somerton Park.
-
-A well-dressed man lies against the seawall. His arm lifts once. And falls.
-
-The passers-by think he is asleep.
-
-Seventy-four years later, researchers say they have found his name.
-
-The seawall is still there. The question lying against it is still not finished.
+But the moment itself never changes. The car keeps turning into Dealey Plaza. And America keeps standing on that grass, in that sun, asking who else — if anyone — was there.
