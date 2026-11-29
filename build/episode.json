@@ -1,9 +1,9 @@
 {
- "title": "JONESTOWN \u2014 THE CULT THAT ENDED IN THE JUNGLE",
- "duration": 850.33,
+ "title": "THE GARDNER HEIST \u2014 THE EMPTY FRAMES",
+ "duration": 835.5,
  "world": [
-  9240,
-  7700
+  5000,
+  5600
  ],
  "fonts": {
   "mono": null,
@@ -15,4209 +15,3607 @@
    40,
    22
   ],
-  "maps": [
-   {
-    "img": "map_guyana",
-    "x": 82.5,
-    "y": 82.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 82.5,
-    "y": 2557.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 82.5,
-    "y": 5032.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 3162.5,
-    "y": 82.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 3162.5,
-    "y": 2557.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 3162.5,
-    "y": 5032.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 6242.5,
-    "y": 82.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 6242.5,
-    "y": 2557.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   },
-   {
-    "img": "map_guyana",
-    "x": 6242.5,
-    "y": 5032.5,
-    "w": 2915.0,
-    "h": 2365.0,
-    "dark": [
-     40,
-     38,
-     20
-    ],
-    "light": [
-     150,
-     150,
-     112
-    ]
-   }
-  ]
+  "maps": []
  },
  "assets": {
-  "map_guyana": "../assets/map-guyana-detailed.png",
-  "map_loc": "../assets/map-guyana-location.png",
-  "map_ca": "../assets/map-california-temple.png",
-  "jones": "../assets/people-jim-jones-1977.jpg",
-  "jones2": "../assets/people-jim-jones-portrait-1977.jpg",
-  "ryan": "../assets/people-leo-ryan.jpg",
-  "entrance": "../assets/jonestown-entrance.jpg",
-  "airstrip": "../assets/kaituma-airstrip.jpg",
-  "plane": "../assets/guyana-airways-plane.jpg",
-  "houses": "../assets/jonestown-houses.jpg",
-  "bldg": "../assets/jonestown-building-central.jpg",
-  "office": "../assets/jonestown-office-building.jpg",
-  "cleared": "../assets/jonestown-cleared-area.jpg",
-  "church": "../assets/first-church-indianapolis.jpg",
-  "geary": "../assets/peoples-temple-geary.jpg",
-  "rally": "../assets/temple-members-rally-1977.jpg",
-  "memorial": "../assets/memorial-gravesite.jpg",
-  "plaque": "../assets/memorial-plaque-roses.jpg",
-  "memservice": "../assets/memorial-service-2011.jpg"
+  "exterior": "../assets/museum-exterior.jpg",
+  "interior": "../assets/museum-interior.jpg",
+  "courtyard": "../assets/museum-courtyard.jpg",
+  "isabella": "../assets/isabella-sargent.jpg",
+  "emptyframes": "../assets/dutch-room-empty-frames.jpg",
+  "stolenframes": "../assets/stolen-rembrandt-frames.jpg",
+  "vermeer": "../assets/art-concert-vermeer.jpg",
+  "storm": "../assets/art-storm-galilee.jpg",
+  "lady": "../assets/art-lady-gentleman-black.jpg",
+  "etching": "../assets/art-rembrandt-etching.jpg",
+  "flinck": "../assets/art-landscape-obelisk.jpg",
+  "degas_paddock": "../assets/degas-paddock.jpg",
+  "degas_jockeys": "../assets/degas-jockeys.jpg",
+  "degas_procession": "../assets/degas-procession.jpg",
+  "degas_prog1": "../assets/degas-programme-1.jpg",
+  "degas_prog2": "../assets/degas-programme-2.jpg",
+  "manet": "../assets/art-chez-tortoni.jpg",
+  "age23": "../assets/art-rembrandt-age23.jpg",
+  "titian": "../assets/art-titian-europa.jpg",
+  "fbi_degas": "../assets/fbi-poster-degas.jpg",
+  "fbi_paintings": "../assets/fbi-poster-paintings.jpg"
  },
  "cards": [
   {
-   "img": "cleared",
-   "w": 440.0,
-   "cx": 374.0,
-   "cy": 412.5,
-   "rot": -2,
-   "t": 0.5
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 1391.5,
-   "cy": 412.5,
+   "img": "exterior",
+   "w": 950,
+   "cx": 650,
+   "cy": 640,
    "rot": -1.5,
-   "t": 13.2,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
+   "t": 0.6
   },
   {
-   "img": "cleared",
-   "w": 440.0,
-   "cx": 2524.5,
-   "cy": 412.5,
-   "rot": -1,
-   "t": 13.7
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 489.5,
-   "cy": 896.5,
-   "rot": 2.5,
-   "t": 16.4,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "jones2",
-   "w": 308.0,
-   "cx": 1507.0,
-   "cy": 896.5,
-   "rot": -2.5,
-   "t": 31.7
-  },
-  {
-   "img": "ryan",
-   "w": 253.0,
-   "cx": 2524.5,
-   "cy": 896.5,
+   "img": "interior",
+   "w": 760,
+   "cx": 1900,
+   "cy": 1920,
    "rot": 1.5,
-   "t": 46.5
-  },
-  {
-   "img": "entrance",
-   "w": 352.0,
-   "cx": 330.0,
-   "cy": 1380.5,
-   "rot": -2,
-   "t": 68.4,
+   "t": 119.77,
    "crop": [
     0,
-    0,
-    1650,
-    1353
+    650,
+    1920,
+    1760
    ]
   },
   {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 1391.5,
-   "cy": 1380.5,
-   "rot": 2,
-   "t": 74.6
-  },
-  {
-   "img": "jones",
-   "w": 418.0,
-   "cx": 3569.5,
-   "cy": 412.5,
-   "rot": 1,
-   "t": 85.1
-  },
-  {
-   "img": "jones2",
-   "w": 308.0,
-   "cx": 4471.5,
-   "cy": 412.5,
+   "img": "stolenframes",
+   "w": 600,
+   "cx": 3150,
+   "cy": 1955,
    "rot": -1,
-   "t": 87.0
+   "t": 266.64
   },
   {
-   "img": "church",
-   "w": 440.0,
-   "cx": 5604.5,
-   "cy": 412.5,
-   "rot": -2.5,
-   "t": 89.5
-  },
-  {
-   "img": "church",
-   "w": 440.0,
-   "cx": 3454.0,
-   "cy": 896.5,
+   "img": "emptyframes",
+   "w": 540,
+   "cx": 4060,
+   "cy": 1720,
    "rot": 1.5,
-   "t": 97.0
+   "t": 338.66
   },
   {
-   "img": "rally",
-   "w": 308.0,
-   "cx": 4587.0,
-   "cy": 896.5,
+   "img": "isabella",
+   "w": 400,
+   "cx": 4050,
+   "cy": 4020,
    "rot": 2,
-   "t": 104.7,
+   "t": 392.32
+  },
+  {
+   "img": "courtyard",
+   "w": 700,
+   "cx": 4050,
+   "cy": 4760,
+   "rot": -1.5,
+   "t": 410.0,
    "crop": [
-    280,
-    140,
-    980,
-    1024
+    0,
+    500,
+    1920,
+    1580
    ]
   },
   {
-   "img": "rally",
-   "w": 308.0,
-   "cx": 5489.0,
-   "cy": 896.5,
-   "rot": -1.5,
-   "t": 107.7,
-   "crop": [
-    280,
-    140,
-    980,
-    1024
-   ]
+   "img": "exterior",
+   "w": 800,
+   "cx": 3150,
+   "cy": 3960,
+   "rot": 1,
+   "t": 494.6
   },
   {
-   "img": "geary",
-   "w": 236.5,
-   "cx": 3454.0,
-   "cy": 1380.5,
+   "img": "emptyframes",
+   "w": 480,
+   "cx": 650,
+   "cy": 5130,
    "rot": -1,
-   "t": 111.4
+   "t": 764.6
   },
   {
-   "img": "jones",
-   "w": 418.0,
-   "cx": 4471.5,
-   "cy": 1380.5,
-   "rot": -2.5,
-   "t": 118.0
-  },
-  {
-   "img": "rally",
-   "w": 308.0,
-   "cx": 5489.0,
-   "cy": 1380.5,
-   "rot": -2,
-   "t": 147.7,
-   "crop": [
-    280,
-    140,
-    980,
-    1024
-   ]
-  },
-  {
-   "img": "jones2",
-   "w": 308.0,
-   "cx": 3454.0,
-   "cy": 1864.5,
+   "img": "vermeer",
+   "w": 520,
+   "cx": 2900,
+   "cy": 2500,
    "rot": -1.5,
-   "t": 164.7
+   "t": 193.34
   },
   {
-   "img": "map_ca",
-   "w": 253.0,
-   "cx": 6649.5,
-   "cy": 412.5,
-   "rot": -1,
-   "t": 186.8
-  },
-  {
-   "img": "geary",
-   "w": 236.5,
-   "cx": 7667.0,
-   "cy": 412.5,
-   "rot": 2.5,
-   "t": 189.5
-  },
-  {
-   "img": "map_ca",
-   "w": 253.0,
-   "cx": 8569.0,
-   "cy": 412.5,
-   "rot": -2.5,
-   "t": 203.5
-  },
-  {
-   "img": "geary",
-   "w": 236.5,
-   "cx": 6534.0,
-   "cy": 896.5,
-   "rot": -2,
-   "t": 210.6
-  },
-  {
-   "img": "map_loc",
-   "w": 440.0,
-   "cx": 7551.5,
-   "cy": 896.5,
-   "rot": -1.5,
-   "t": 239.3
-  },
-  {
-   "img": "map_loc",
-   "w": 440.0,
-   "cx": 8684.5,
-   "cy": 896.5,
-   "rot": -1,
-   "t": 249.2
-  },
-  {
-   "img": "houses",
-   "w": 440.0,
-   "cx": 6534.0,
-   "cy": 1380.5,
-   "rot": 2.5,
-   "t": 256.0
-  },
-  {
-   "img": "houses",
-   "w": 440.0,
-   "cx": 7667.0,
-   "cy": 1380.5,
+   "img": "storm",
+   "w": 520,
+   "cx": 3550,
+   "cy": 2520,
    "rot": 1.5,
-   "t": 263.0
+   "t": 209.08
   },
   {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 374.0,
-   "cy": 2887.5,
+   "img": "lady",
+   "w": 480,
+   "cx": 4200,
+   "cy": 2520,
+   "rot": 2,
+   "t": 218.66
+  },
+  {
+   "img": "etching",
+   "w": 420,
+   "cx": 4750,
+   "cy": 2520,
    "rot": -2,
-   "t": 281.6
+   "t": 225.72
   },
   {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 1507.0,
-   "cy": 2887.5,
-   "rot": -1.5,
-   "t": 291.5
-  },
-  {
-   "img": "office",
-   "w": 440.0,
-   "cx": 2409.0,
-   "cy": 2887.5,
+   "img": "flinck",
+   "w": 540,
+   "cx": 3200,
+   "cy": 3120,
    "rot": 1,
-   "t": 293.9
+   "t": 232.48
   },
   {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 374.0,
-   "cy": 3371.5,
-   "rot": 2.5,
-   "t": 297.6
+   "img": "emptyframes",
+   "w": 540,
+   "cx": 3950,
+   "cy": 3120,
+   "rot": -1,
+   "t": 266.64
   },
   {
-   "img": "office",
-   "w": 440.0,
-   "cx": 1507.0,
-   "cy": 3371.5,
+   "img": "degas_paddock",
+   "w": 460,
+   "cx": 700,
+   "cy": 2680,
+   "rot": -1.5,
+   "t": 288.62
+  },
+  {
+   "img": "degas_jockeys",
+   "w": 400,
+   "cx": 1250,
+   "cy": 2600,
    "rot": 1.5,
-   "t": 302.3
+   "t": 303.8
   },
   {
-   "img": "cleared",
-   "w": 440.0,
-   "cx": 2409.0,
-   "cy": 3371.5,
-   "rot": -2,
-   "t": 322.1
-  },
-  {
-   "img": "houses",
-   "w": 440.0,
-   "cx": 374.0,
-   "cy": 3855.5,
-   "rot": -1.5,
-   "t": 335.3
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 1391.5,
-   "cy": 3855.5,
-   "rot": -1,
-   "t": 346.8,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 3454.0,
-   "cy": 2887.5,
-   "rot": -2.5,
-   "t": 373.4,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "map_loc",
-   "w": 440.0,
-   "cx": 4471.5,
-   "cy": 2887.5,
-   "rot": -2,
-   "t": 381.8
-  },
-  {
-   "img": "office",
-   "w": 440.0,
-   "cx": 5489.0,
-   "cy": 2887.5,
-   "rot": -1.5,
-   "t": 391.6
-  },
-  {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 3454.0,
-   "cy": 3371.5,
-   "rot": -1,
-   "t": 396.4
-  },
-  {
-   "img": "houses",
-   "w": 440.0,
-   "cx": 4471.5,
-   "cy": 3371.5,
-   "rot": -2.5,
-   "t": 412.0
-  },
-  {
-   "img": "geary",
-   "w": 236.5,
-   "cx": 5489.0,
-   "cy": 3371.5,
-   "rot": -2,
-   "t": 418.9
-  },
-  {
-   "img": "rally",
-   "w": 308.0,
-   "cx": 3454.0,
-   "cy": 3855.5,
-   "rot": -1.5,
-   "t": 427.5,
-   "crop": [
-    280,
-    140,
-    980,
-    1024
-   ]
-  },
-  {
-   "img": "ryan",
-   "w": 253.0,
-   "cx": 4471.5,
-   "cy": 3855.5,
-   "rot": -1,
-   "t": 463.5
-  },
-  {
-   "img": "map_loc",
-   "w": 440.0,
-   "cx": 6534.0,
-   "cy": 2887.5,
-   "rot": -2.5,
-   "t": 474.0
-  },
-  {
-   "img": "ryan",
-   "w": 253.0,
-   "cx": 7667.0,
-   "cy": 2887.5,
-   "rot": -2,
-   "t": 478.4
-  },
-  {
-   "img": "ryan",
-   "w": 253.0,
-   "cx": 8569.0,
-   "cy": 2887.5,
+   "img": "degas_procession",
+   "w": 460,
+   "cx": 1780,
+   "cy": 2620,
    "rot": 2,
-   "t": 487.4
+   "t": 312.0
   },
   {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 6649.5,
-   "cy": 3371.5,
-   "rot": 1,
-   "t": 495.0,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 7551.5,
-   "cy": 3371.5,
-   "rot": -1,
-   "t": 498.4,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 8569.0,
-   "cy": 3371.5,
-   "rot": -2.5,
-   "t": 502.6,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "houses",
-   "w": 440.0,
-   "cx": 6534.0,
-   "cy": 3855.5,
+   "img": "degas_prog1",
+   "w": 420,
+   "cx": 2250,
+   "cy": 2680,
    "rot": -2,
-   "t": 515.3
+   "t": 316.0
   },
   {
-   "img": "airstrip",
-   "w": 440.0,
-   "cx": 7551.5,
-   "cy": 3855.5,
+   "img": "degas_prog2",
+   "w": 420,
+   "cx": 700,
+   "cy": 3120,
+   "rot": 1,
+   "t": 319.0
+  },
+  {
+   "img": "manet",
+   "w": 500,
+   "cx": 1250,
+   "cy": 3070,
    "rot": -1.5,
-   "t": 537.6,
-   "crop": [
-    0,
-    950,
-    1920,
-    2350
-   ]
+   "t": 322.34
   },
   {
-   "img": "plane",
-   "w": 440.0,
-   "cx": 8569.0,
-   "cy": 3855.5,
+   "img": "age23",
+   "w": 420,
+   "cx": 1800,
+   "cy": 3090,
+   "rot": 2,
+   "t": 344.0
+  },
+  {
+   "img": "titian",
+   "w": 440,
+   "cx": 2400,
+   "cy": 3150,
    "rot": -1,
-   "t": 546.3,
-   "crop": [
-    250,
-    0,
-    1920,
-    1272
-   ]
+   "t": 356.0
   },
   {
-   "img": "airstrip",
-   "w": 440.0,
-   "cx": 489.5,
-   "cy": 5362.5,
-   "rot": -2.5,
-   "t": 565.3,
-   "crop": [
-    0,
-    950,
-    1920,
-    2350
-   ]
+   "img": "fbi_paintings",
+   "w": 430,
+   "cx": 4750,
+   "cy": 3080,
+   "rot": -1.5,
+   "t": 540.0
   },
   {
-   "img": "airstrip",
-   "w": 440.0,
-   "cx": 1391.5,
-   "cy": 5362.5,
+   "img": "interior",
+   "w": 600,
+   "cx": 1240,
+   "cy": 1095,
    "rot": 1.5,
-   "t": 571.0,
+   "t": 91.33,
    "crop": [
     0,
-    950,
+    650,
     1920,
-    2350
+    1760
    ]
   },
   {
-   "img": "plane",
-   "w": 440.0,
-   "cx": 2409.0,
-   "cy": 5362.5,
-   "rot": 2,
-   "t": 576.0,
-   "crop": [
-    250,
-    0,
-    1920,
-    1272
-   ]
-  },
-  {
-   "img": "plane",
-   "w": 440.0,
-   "cx": 489.5,
-   "cy": 5846.5,
+   "img": "stolenframes",
+   "w": 520,
+   "cx": 1500,
+   "cy": 4370,
    "rot": 1,
-   "t": 579.0,
-   "crop": [
-    250,
-    0,
-    1920,
-    1272
-   ]
+   "t": 594.5
   },
   {
-   "img": "plane",
-   "w": 440.0,
-   "cx": 1391.5,
-   "cy": 5846.5,
+   "img": "courtyard",
+   "w": 340,
+   "cx": 2615,
+   "cy": 4950,
    "rot": -1,
-   "t": 582.5,
+   "t": 620.0,
    "crop": [
-    250,
     0,
+    500,
     1920,
-    1272
+    1580
    ]
   },
   {
-   "img": "airstrip",
-   "w": 352.0,
-   "cx": 2365.0,
-   "cy": 5846.5,
-   "rot": -2.5,
-   "t": 586.3,
-   "crop": [
-    0,
-    950,
-    1920,
-    2350
-   ]
-  },
-  {
-   "img": "ryan",
-   "w": 253.0,
-   "cx": 374.0,
-   "cy": 6330.5,
+   "img": "courtyard",
+   "w": 400,
+   "cx": 1150,
+   "cy": 280,
    "rot": 1.5,
-   "t": 591.8
-  },
-  {
-   "img": "airstrip",
-   "w": 440.0,
-   "cx": 1391.5,
-   "cy": 6330.5,
-   "rot": 2,
-   "t": 601.3,
+   "t": 91.33,
    "crop": [
     0,
-    950,
+    500,
     1920,
-    2350
+    1580
    ]
   },
   {
-   "img": "ryan",
-   "w": 253.0,
-   "cx": 2409.0,
-   "cy": 6330.5,
-   "rot": 1,
-   "t": 610.0
-  },
-  {
-   "img": "plane",
-   "w": 440.0,
-   "cx": 374.0,
-   "cy": 6814.5,
-   "rot": 2.5,
-   "t": 617.4,
-   "crop": [
-    250,
-    0,
-    1920,
-    1272
-   ]
-  },
-  {
-   "img": "entrance",
-   "w": 440.0,
-   "cx": 3454.0,
-   "cy": 5362.5,
-   "rot": 1.5,
-   "t": 650.8,
-   "crop": [
-    0,
-    0,
-    1650,
-    1353
-   ]
-  },
-  {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 4471.5,
-   "cy": 5362.5,
-   "rot": 2,
-   "t": 654.6
-  },
-  {
-   "img": "cleared",
-   "w": 440.0,
-   "cx": 5489.0,
-   "cy": 5362.5,
-   "rot": 1,
-   "t": 664.0
-  },
-  {
-   "img": "bldg",
-   "w": 352.0,
-   "cx": 3410.0,
-   "cy": 5846.5,
-   "rot": 2.5,
-   "t": 678.4
-  },
-  {
-   "img": "bldg",
-   "w": 440.0,
-   "cx": 4471.5,
-   "cy": 5846.5,
-   "rot": -2.5,
-   "t": 684.0
-  },
-  {
-   "img": "houses",
-   "w": 440.0,
-   "cx": 5489.0,
-   "cy": 5846.5,
-   "rot": -2,
-   "t": 690.7
-  },
-  {
-   "img": "office",
-   "w": 440.0,
-   "cx": 3454.0,
-   "cy": 6330.5,
+   "img": "fbi_paintings",
+   "w": 340,
+   "cx": 1390,
+   "cy": 3510,
    "rot": -1.5,
-   "t": 697.9
+   "t": 710.0
   },
   {
-   "img": "jones",
-   "w": 418.0,
-   "cx": 4471.5,
-   "cy": 6330.5,
-   "rot": -1,
-   "t": 703.5
-  },
-  {
-   "img": "map_loc",
-   "w": 440.0,
-   "cx": 5489.0,
-   "cy": 6330.5,
-   "rot": -2.5,
-   "t": 719.1
-  },
-  {
-   "img": "memorial",
-   "w": 352.0,
-   "cx": 3410.0,
-   "cy": 6814.5,
-   "rot": -2,
-   "t": 740.0
-  },
-  {
-   "img": "cleared",
-   "w": 440.0,
-   "cx": 4471.5,
-   "cy": 6814.5,
-   "rot": 2,
-   "t": 744.5
-  },
-  {
-   "img": "map_loc",
-   "w": 440.0,
-   "cx": 5489.0,
-   "cy": 6814.5,
-   "rot": 1,
-   "t": 759.6
-  },
-  {
-   "img": "memorial",
-   "w": 462.0,
-   "cx": 6534.0,
-   "cy": 5362.5,
-   "rot": 2.5,
-   "t": 776.0
-  },
-  {
-   "img": "memorial",
-   "w": 462.0,
-   "cx": 7551.5,
-   "cy": 5362.5,
+   "img": "interior",
+   "w": 280,
+   "cx": 3650,
+   "cy": 3575,
    "rot": 1.5,
-   "t": 786.0
+   "t": 410.0
   },
   {
-   "img": "memorial",
-   "w": 462.0,
-   "cx": 8684.5,
-   "cy": 5362.5,
-   "rot": 2,
-   "t": 789.6
-  },
-  {
-   "img": "plaque",
-   "w": 253.0,
-   "cx": 6649.5,
-   "cy": 5846.5,
-   "rot": -1.5,
-   "t": 797.7
-  },
-  {
-   "img": "memservice",
-   "w": 440.0,
-   "cx": 7667.0,
-   "cy": 5846.5,
-   "rot": 1,
-   "t": 802.1
-  },
-  {
-   "img": "plaque",
-   "w": 253.0,
-   "cx": 8569.0,
-   "cy": 5846.5,
+   "img": "stolenframes",
+   "w": 520,
+   "cx": 2300,
+   "cy": 4400,
    "rot": -1,
-   "t": 805.1
+   "t": 513.79
+  },
+  {
+   "img": "emptyframes",
+   "w": 560,
+   "cx": 3150,
+   "cy": 5380,
+   "rot": 1,
+   "t": 552.81
+  },
+  {
+   "img": "stolenframes",
+   "w": 520,
+   "cx": 650,
+   "cy": 2240,
+   "rot": -1,
+   "t": 36.72
   }
  ],
  "papers": [
   {
    "lines": [
     [
-     "HOW DOES A CHURCH",
-     16
+     "18 MARCH 1990",
+     30
     ],
     [
-     "END IN A JUNGLE",
-     15
+     "BOSTON, MASSACHUSETTS",
+     24
     ],
     [
-     "CLEARING?",
-     15
+     "NIGHT AFTER ST PATRICK'S DAY",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 808.5,
-   "cy": 412.5,
-   "rot": 2,
-   "t": 0.5
-  },
-  {
-   "lines": [
-    [
-     "18 NOVEMBER 1978",
-     16
-    ],
-    [
-     "JONESTOWN, GUYANA",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 1826.0,
-   "cy": 412.5,
-   "rot": 1,
-   "t": 13.2
-  },
-  {
-   "lines": [
-    [
-     "THREE PLACES",
-     16
-    ],
-    [
-     "THREE SEPARATE COUNTS",
-     15
-    ],
-    [
-     "ADDED TOGETHER ONLY AT THE END",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 1826.0,
-   "cy": 1380.5,
+   "w": 560,
+   "h": 430,
+   "cx": 645,
+   "cy": 1120,
    "rot": -1.5,
-   "t": 74.6
+   "t": 23.36
   },
   {
    "lines": [
     [
-     "BORN 13 MAY 1931",
-     16
+     "TWO NIGHT GUARDS",
+     28
     ],
     [
-     "CRETE, INDIANA",
-     15
+     "ON DUTY \u2014 ONLY TWO",
+     24
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 412.5,
-   "rot": 2.5,
-   "t": 87.0
+   "w": 700,
+   "h": 240,
+   "cx": 650,
+   "cy": 1480,
+   "rot": 1,
+   "t": 33.06
   },
   {
    "lines": [
     [
-     "1955 \u2014 INDIANAPOLIS",
-     16
+     "RICK ABATH, 23",
+     28
     ],
     [
-     "WINGS OF DELIVERANCE",
-     15
-    ],
-    [
-     "SOON: PEOPLES TEMPLE",
-     15
+     "THE GUARD AT THE DOOR",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 896.5,
+   "w": 520,
+   "h": 430,
+   "cx": 380,
+   "cy": 1830,
    "rot": -2,
-   "t": 97.0
+   "t": 36.72
   },
   {
    "lines": [
     [
-     "A FREE RESTAURANT",
-     16
+     "MUSEUM POLICY",
+     28
     ],
     [
-     "CARE FOR THE POOR",
-     15
+     "CONFIRM THE OFFICERS FIRST",
+     22
     ],
     [
-     "AND THE ELDERLY",
-     15
+     "NO OPENING THE DOOR",
+     22
+    ],
+    [
+     "ON A UNIFORM ALONE",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 896.5,
-   "rot": 1,
-   "t": 107.7
-  },
-  {
-   "lines": [
-    [
-     "1960 \u2014 AFFILIATES WITH",
-     16
-    ],
-    [
-     "THE CHRISTIAN CHURCH",
-     15
-    ],
-    [
-     "(DISCIPLES OF CHRIST)",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 1380.5,
-   "rot": 2.5,
-   "t": 111.4
-  },
-  {
-   "lines": [
-    [
-     "APOSTOLIC SOCIALISM",
-     16
-    ],
-    [
-     "COMPLETE EQUALITY",
-     15
-    ],
-    [
-     "SHARED PROPERTY",
-     15
-    ],
-    [
-     "COMMUNAL LIVING",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 1380.5,
-   "rot": 1.5,
-   "t": 118.0
-  },
-  {
-   "lines": [
-    [
-     "ACCUSATIONS GROW:",
-     16
-    ],
-    [
-     "FINANCIAL FRAUD",
-     15
-    ],
-    [
-     "MISTREATMENT OF MEMBERS",
-     15
-    ],
-    [
-     "STAGED FAITH HEALINGS",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 1380.5,
+   "w": 520,
+   "h": 430,
+   "cx": 920,
+   "cy": 1830,
    "rot": 2,
-   "t": 147.7
+   "t": 44.16
   },
   {
    "lines": [
     [
-     "1975 \u2014 AMONG AMERICA'S",
-     16
-    ],
-    [
-     "TOP 100 CLERGYMEN",
-     15
-    ],
-    [
-     "1976 \u2014 HUMANITARIAN OF THE YEAR",
-     15
-    ],
-    [
-     "LOS ANGELES HERALD",
-     15
+     "THE TWO GUARDS",
+     28
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 1864.5,
-   "rot": 1,
-   "t": 164.7
+   "w": 700,
+   "h": 240,
+   "cx": 1900,
+   "cy": 240,
+   "rot": -1,
+   "t": 91.33
   },
   {
    "lines": [
     [
-     "UKIAH \u2014 SAN FRANCISCO",
-     16
+     "RICK ABATH",
+     28
     ],
     [
-     "LOS ANGELES",
-     15
+     "ORDERED FROM HIS DESK",
+     22
+    ],
+    [
+     "TO CALL THE OTHER GUARD",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 9003.5,
-   "cy": 412.5,
+   "w": 520,
+   "h": 380,
+   "cx": 1620,
+   "cy": 620,
    "rot": 1.5,
-   "t": 203.5
+   "t": 91.4
   },
   {
    "lines": [
     [
-     "ACCUSATIONS GROW:",
-     16
+     "RANDY HESTAND, 25",
+     26
     ],
     [
-     "FRAUD \u2014 MISTREATMENT",
-     15
-    ],
-    [
-     "STAGED FAITH HEALINGS",
-     15
-    ],
-    [
-     "\u2014 BRITANNICA",
-     15
+     "THE SECOND GUARD",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 6968.5,
-   "cy": 896.5,
-   "rot": 2,
-   "t": 210.6
+   "w": 520,
+   "h": 380,
+   "cx": 2180,
+   "cy": 620,
+   "rot": -1.5,
+   "t": 96.03
   },
   {
    "lines": [
     [
-     "AUTHORITARIAN \u2014 ABUSIVE",
-     16
+     "'GENTLEMEN,",
+     30
     ],
     [
-     "APOCALYPTIC IN OUTLOOK",
-     15
-    ],
-    [
-     "\u2014 BRITANNICA'S TERMS",
-     15
+     "THIS IS A ROBBERY.'",
+     30
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 7986.0,
-   "cy": 896.5,
+   "w": 700,
+   "h": 380,
+   "cx": 1905,
+   "cy": 1080,
    "rot": 1,
-   "t": 239.3
+   "t": 100.43
   },
   {
    "lines": [
     [
-     "1974 \u2014 LAND LEASED FROM",
-     16
+     "MOTION DETECTORS",
+     26
     ],
     [
-     "THE GOVERNMENT OF GUYANA",
-     15
+     "ROOM BY ROOM, STEP BY STEP",
+     21
     ],
     [
-     "PEOPLES TEMPLE",
-     15
-    ],
-    [
-     "AGRICULTURAL PROJECT",
-     15
+     "NO FACE. NO NAME.",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 6968.5,
-   "cy": 1380.5,
-   "rot": -2.5,
-   "t": 256.0
+   "w": 520,
+   "h": 380,
+   "cx": 1620,
+   "cy": 1490,
+   "rot": -2,
+   "t": 127.39
   },
   {
    "lines": [
     [
-     "NEW WEST MAGAZINE",
-     16
+     "BOUND IN THE BASEMENT",
+     24
     ],
+    [
+     "DUCT TAPE \u2014 HANDCUFFS",
+     22
+    ],
+    [
+     "ONE TO A PIPE",
+     22
+    ],
+    [
+     "ONE TO A WORKBENCH",
+     22
+    ]
+   ],
+   "w": 520,
+   "h": 380,
+   "cx": 2180,
+   "cy": 1490,
+   "rot": 2,
+   "t": 106.79
+  },
+  {
+   "lines": [
+    [
+     "THE DUTCH ROOM",
+     28
+    ],
+    [
+     "SECOND FLOOR \u2014 THE CROWN",
+     22
+    ]
+   ],
+   "w": 700,
+   "h": 240,
+   "cx": 3150,
+   "cy": 240,
+   "rot": 1,
+   "t": 182.96
+  },
+  {
+   "lines": [
+    [
+     "THE CONCERT \u2014 VERMEER",
+     23
+    ],
+    [
+     "PAINTED c. 1664",
+     22
+    ],
+    [
+     "MOST VALUABLE UNRECOVERED",
+     21
+    ],
+    [
+     "PAINTING IN THE WORLD",
+     21
+    ],
+    [
+     "REMOVED FROM ITS FRAME",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 340,
+   "cx": 2870,
+   "cy": 620,
+   "rot": -1.5,
+   "t": 193.34
+  },
+  {
+   "lines": [
+    [
+     "CHRIST IN THE STORM",
+     23
+    ],
+    [
+     "REMBRANDT \u2014 1633",
+     22
+    ],
+    [
+     "HIS ONLY KNOWN SEASCAPE",
+     21
+    ],
+    [
+     "CUT FROM ITS FRAME",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 340,
+   "cx": 3430,
+   "cy": 620,
+   "rot": 1.5,
+   "t": 209.08
+  },
+  {
+   "lines": [
+    [
+     "A LADY AND GENTLEMAN",
+     23
+    ],
+    [
+     "IN BLACK \u2014 REMBRANDT, 1633",
+     21
+    ],
+    [
+     "CUT FROM ITS FRAME",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 340,
+   "cx": 2870,
+   "cy": 1080,
+   "rot": 2,
+   "t": 218.66
+  },
+  {
+   "lines": [
+    [
+     "PORTRAIT OF THE ARTIST",
+     22
+    ],
+    [
+     "AS A YOUNG MAN \u2014 REMBRANDT",
+     21
+    ],
+    [
+     "AN ETCHING, NO BIGGER",
+     21
+    ],
+    [
+     "THAN A POSTAGE STAMP",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 340,
+   "cx": 3430,
+   "cy": 1080,
+   "rot": -2,
+   "t": 225.72
+  },
+  {
+   "lines": [
+    [
+     "LANDSCAPE WITH",
+     24
+    ],
+    [
+     "AN OBELISK \u2014 FLINCK",
+     22
+    ],
+    [
+     "LONG ATTRIBUTED",
+     22
+    ],
+    [
+     "TO REMBRANDT",
+     22
+    ]
+   ],
+   "w": 520,
+   "h": 340,
+   "cx": 2870,
+   "cy": 1540,
+   "rot": 1,
+   "t": 232.48
+  },
+  {
+   "lines": [
+    [
+     "CHINESE BRONZE GU",
+     24
+    ],
+    [
+     "AN ANCIENT RITUAL VESSEL",
+     21
+    ],
+    [
+     "LIFTED FROM A TABLE",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 340,
+   "cx": 3430,
+   "cy": 1540,
+   "rot": -1,
+   "t": 242.16
+  },
+  {
+   "lines": [
+    [
+     "THE SHORT GALLERY",
+     26
+    ],
+    [
+     "SECOND FLOOR \u2014 ON PAPER",
+     22
+    ]
+   ],
+   "w": 700,
+   "h": 240,
+   "cx": 4400,
+   "cy": 240,
+   "rot": -1,
+   "t": 282.48
+  },
+  {
+   "lines": [
+    [
+     "FIVE WORKS \u2014 DEGAS",
+     24
+    ],
+    [
+     "TWO STUDIES FOR",
+     22
+    ],
+    [
+     "THE PROGRAMME",
+     22
+    ],
+    [
+     "LEAVING THE PADDOCK",
+     21
+    ],
+    [
+     "PROCESSION NEAR FLORENCE",
+     20
+    ],
+    [
+     "THREE MOUNTED JOCKEYS",
+     21
+    ]
+   ],
+   "w": 560,
+   "h": 460,
+   "cx": 4120,
+   "cy": 640,
+   "rot": 1.5,
+   "t": 288.62
+  },
+  {
+   "lines": [
+    [
+     "THE BRONZE EAGLE FINIAL",
+     22
+    ],
+    [
+     "STANDARD OF NAPOLEON'S",
+     21
+    ],
+    [
+     "IMPERIAL GUARD",
+     21
+    ],
+    [
+     "THE FLAG ITSELF \u2014 LEFT",
+     21
+    ]
+   ],
+   "w": 560,
+   "h": 340,
+   "cx": 4680,
+   "cy": 640,
+   "rot": -1.5,
+   "t": 303.8
+  },
+  {
+   "lines": [
+    [
+     "CHEZ TORTONI \u2014 MANET",
+     23
+    ],
+    [
+     "THE BLUE ROOM, FIRST FLOOR",
+     21
+    ],
+    [
+     "ITS FRAME LEFT BEHIND",
+     21
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 4120,
+   "cy": 1180,
+   "rot": 2,
+   "t": 322.34
+  },
+  {
+   "lines": [
+    [
+     "LEFT BEHIND",
+     26
+    ],
+    [
+     "REMBRANDT SELF-PORTRAIT,",
+     21
+    ],
+    [
+     "AGE 23 \u2014 LEFT LEANING",
+     21
+    ],
+    [
+     "TITIAN'S EUROPA \u2014 UNTOUCHED",
+     20
+    ]
+   ],
+   "w": 560,
+   "h": 430,
+   "cx": 4680,
+   "cy": 1180,
+   "rot": -2,
+   "t": 338.66
+  },
+  {
+   "lines": [
+    [
+     "OVER $500 MILLION",
+     26
+    ],
+    [
+     "THE FBI'S VALUATION",
+     22
+    ],
+    [
+     "LARGEST PROPERTY CRIME",
+     21
+    ],
+    [
+     "IN U.S. HISTORY \u2014 FBI",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 380,
+   "cx": 4720,
+   "cy": 1720,
+   "rot": 1,
+   "t": 371.16
+  },
+  {
+   "lines": [
+    [
+     "THE WOMAN WHO BUILT IT",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 240,
+   "cx": 4600,
+   "cy": 3500,
+   "rot": 1,
+   "t": 389.22
+  },
+  {
+   "lines": [
+    [
+     "SHE BUILT THE MUSEUM",
+     23
+    ],
+    [
+     "FOR HER OWN COLLECTION",
+     21
+    ],
+    [
+     "OPENED TO THE PUBLIC",
+     21
+    ],
+    [
+     "IN 1903",
+     22
+    ]
+   ],
+   "w": 520,
+   "h": 430,
+   "cx": 4680,
+   "cy": 3860,
+   "rot": -1.5,
+   "t": 399.32
+  },
+  {
+   "lines": [
+    [
+     "HER WILL",
+     28
+    ],
+    [
+     "NOT ALTERED.",
+     24
+    ],
+    [
+     "NOTHING SOLD.",
+     24
+    ],
+    [
+     "NOTHING BOUGHT IN.",
+     24
+    ]
+   ],
+   "w": 520,
+   "h": 430,
+   "cx": 4680,
+   "cy": 4320,
+   "rot": 1.5,
+   "t": 416.28
+  },
+  {
+   "lines": [
+    [
+     "THE EMPTY FRAMES",
+     24
+    ],
+    [
+     "CHOSEN \u2014 DISPLAYED",
+     21
+    ],
+    [
+     "SINCE 1994",
+     22
+    ],
+    [
+     "A REMINDER. A HOPE.",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 430,
+   "cx": 4680,
+   "cy": 4760,
+   "rot": -1,
+   "t": 453.66
+  },
+  {
+   "lines": [
     [
      "THE INVESTIGATION",
-     15
+     26
     ],
     [
-     "IN PRINT \u2014 1977",
-     15
+     "SIX HOURS LATE",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 808.5,
-   "cy": 2887.5,
-   "rot": 2,
-   "t": 281.6
-  },
-  {
-   "lines": [
-    [
-     "PASSPORTS CONFISCATED",
-     16
-    ],
-    [
-     "MONEY CONFISCATED",
-     15
-    ],
-    [
-     "\u2014 BRITANNICA",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 2843.5,
-   "cy": 2887.5,
+   "w": 640,
+   "h": 240,
+   "cx": 3150,
+   "cy": 3500,
    "rot": -1,
-   "t": 293.9
+   "t": 491.17
   },
   {
    "lines": [
     [
-     "LONG WORK DAYS",
-     16
+     "NO VIDEOTAPE",
+     26
     ],
     [
-     "LOYALTY TESTS",
-     15
+     "THIN PHYSICAL EVIDENCE",
+     21
     ],
     [
-     "\u2014 BRITANNICA",
-     15
+     "THE FBI HAS WORKED A CASE",
+     20
+    ],
+    [
+     "WITHOUT IT FOR DECADES",
+     20
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 808.5,
-   "cy": 3371.5,
-   "rot": -2.5,
-   "t": 297.6
-  },
-  {
-   "lines": [
-    [
-     "A PASSPORT IN THE JUNGLE",
-     16
-    ],
-    [
-     "IS THE ROAD HOME",
-     15
-    ],
-    [
-     "MONEY IS CHOICE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 2843.5,
-   "cy": 3371.5,
-   "rot": 2,
-   "t": 322.1
-  },
-  {
-   "lines": [
-    [
-     "'WHITE NIGHTS'",
-     16
-    ],
-    [
-     "REHEARSALS OF",
-     15
-    ],
-    [
-     "A COLLECTIVE SUICIDE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 808.5,
-   "cy": 3855.5,
-   "rot": 1,
-   "t": 335.3
-  },
-  {
-   "lines": [
-    [
-     "'REVOLUTIONARY SUICIDE'",
-     16
-    ],
-    [
-     "\u2014 JONES'S OWN WORDS",
-     15
-    ],
-    [
-     "HIS TERM",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 1826.0,
-   "cy": 3855.5,
-   "rot": 2.5,
-   "t": 346.8
-  },
-  {
-   "lines": [
-    [
-     "DEBORAH LAYTON",
-     16
-    ],
-    [
-     "SENIOR MEMBER \u2014 SEVEN YEARS",
-     15
-    ],
-    [
-     "LIVED AT JONESTOWN",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 2887.5,
+   "w": 520,
+   "h": 430,
+   "cx": 2870,
+   "cy": 4510,
    "rot": 1.5,
-   "t": 373.4
+   "t": 513.79
   },
   {
    "lines": [
     [
-     "ESCAPED \u2014 SPRING 1978",
-     16
+     "NATIONAL STOLEN ART FILE",
+     21
     ],
     [
-     "VIA GEORGETOWN AND TRINIDAD",
-     15
+     "FBI \u2014 13 ENTRIES",
+     22
     ],
     [
-     "U.S. EMBASSY HELP",
-     15
+     "STILL OPEN",
+     22
     ],
     [
-     "\u2014 HER OWN ACCOUNT",
-     15
+     "BOSTON FIELD OFFICE",
+     21
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 2887.5,
-   "rot": 2,
-   "t": 381.8
-  },
-  {
-   "lines": [
-    [
-     "SWORN AFFIDAVIT",
-     16
-    ],
-    [
-     "SIGNED UNDER OATH",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 2887.5,
-   "rot": 1,
-   "t": 391.6
-  },
-  {
-   "lines": [
-    [
-     "IN HER ACCOUNT:",
-     16
-    ],
-    [
-     "ARMED GUARDS",
-     15
-    ],
-    [
-     "SUICIDE REHEARSALS",
-     15
-    ],
-    [
-     "A PLAN FOR MASS DEATH",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 3371.5,
-   "rot": 2.5,
-   "t": 396.4
-  },
-  {
-   "lines": [
-    [
-     "ONE OF THE VERY FEW",
-     16
-    ],
-    [
-     "TO LIVE AT JONESTOWN AND",
-     15
-    ],
-    [
-     "NOT BE THERE ON 18 NOVEMBER",
-     15
-    ],
-    [
-     "\u2014 JONESTOWN INSTITUTE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 3371.5,
-   "rot": 1.5,
-   "t": 412.0
-  },
-  {
-   "lines": [
-    [
-     "SEDUCTIVE POISON",
-     16
-    ],
-    [
-     "HER MEMOIR \u2014 1998",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 3371.5,
-   "rot": 2,
-   "t": 418.9
-  },
-  {
-   "lines": [
-    [
-     "THE CONCERNED RELATIVES",
-     16
-    ],
-    [
-     "FORMER MEMBERS AND FAMILIES",
-     15
-    ],
-    [
-     "'HELD AGAINST THEIR WILL'",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 3855.5,
-   "rot": 1,
-   "t": 427.5
-  },
-  {
-   "lines": [
-    [
-     "BRITANNICA AND HISTORY",
-     16
-    ],
-    [
-     "CARRY THE CAMPAIGN AS THE",
-     15
-    ],
-    [
-     "PRESSURE THAT BRINGS",
-     15
-    ],
-    [
-     "RYAN TO GUYANA",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 3855.5,
-   "rot": 2.5,
-   "t": 463.5
-  },
-  {
-   "lines": [
-    [
-     "14 NOVEMBER 1978",
-     16
-    ],
-    [
-     "RYAN ARRIVES",
-     15
-    ],
-    [
-     "IN GEORGETOWN",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 6968.5,
-   "cy": 2887.5,
-   "rot": 1.5,
-   "t": 474.0
-  },
-  {
-   "lines": [
-    [
-     "FACT-FINDING",
-     16
-    ],
-    [
-     "GO. LOOK. ASK WHETHER",
-     15
-    ],
-    [
-     "PEOPLE ARE FREE TO LEAVE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 9003.5,
-   "cy": 2887.5,
+   "w": 520,
+   "h": 430,
+   "cx": 3425,
+   "cy": 4510,
    "rot": -1.5,
-   "t": 487.4
+   "t": 539.97
   },
   {
    "lines": [
     [
-     "17 NOVEMBER 1978",
-     16
+     "RICK ABATH",
+     28
     ],
     [
-     "THE VISIT \u2014 CAREFULLY STAGED",
-     15
+     "INVESTIGATED FOR YEARS",
+     22
     ],
     [
-     "BY THE TEMPLE",
-     15
+     "NEVER CHARGED",
+     24
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 7986.0,
-   "cy": 3371.5,
-   "rot": 2.5,
-   "t": 498.4
-  },
-  {
-   "lines": [
-    [
-     "'MANY SEEM CONTENT'",
-     16
-    ],
-    [
-     "\u2014 RYAN, ON WHAT",
-     15
-    ],
-    [
-     "HE HAD SEEN",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 9003.5,
-   "cy": 3371.5,
-   "rot": 1.5,
-   "t": 502.6
-  },
-  {
-   "lines": [
-    [
-     "NOTES PASSED IN SECRET",
-     16
-    ],
-    [
-     "'HELP US.",
-     15
-    ],
-    [
-     "WE WANT TO LEAVE.'",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 6968.5,
-   "cy": 3855.5,
-   "rot": 2,
-   "t": 515.3
-  },
-  {
-   "lines": [
-    [
-     "THE DEPARTING GROUP:",
-     16
-    ],
-    [
-     "BRITANNICA \u2014 14",
-     15
-    ],
-    [
-     "OTHER ACCOUNTS \u2014 15 OR 16",
-     15
-    ],
-    [
-     "THE SOURCES DO NOT AGREE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 7986.0,
-   "cy": 3855.5,
+   "w": 700,
+   "h": 430,
+   "cx": 3150,
+   "cy": 4960,
    "rot": 1,
-   "t": 537.6
+   "t": 552.81
   },
   {
    "lines": [
     [
-     "ATTACKED WITH A KNIFE",
-     16
+     "THE FBI SPEAKS",
+     26
     ],
     [
-     "ON THE WAY OUT",
-     15
-    ],
-    [
-     "RYAN UNHARMED",
-     15
+     "18 MARCH 2013",
+     24
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 9003.5,
-   "cy": 3855.5,
-   "rot": 2.5,
-   "t": 546.3
+   "w": 640,
+   "h": 240,
+   "cx": 1900,
+   "cy": 3500,
+   "rot": 1,
+   "t": 594.54
   },
   {
    "lines": [
     [
-     "18 NOVEMBER 1978",
-     16
+     "RICHARD DESLAURIERS",
+     23
     ],
     [
-     "ABOUT 5:20 P.M.",
-     15
+     "FBI SPECIAL AGENT",
+     21
     ],
     [
-     "TWO PARTIES LEAVING",
-     15
+     "IN CHARGE",
+     21
+    ],
+    [
+     "'IDENTIFIED \u2014 WITH",
+     21
+    ],
+    [
+     "HIGH CONFIDENCE'",
+     21
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 1826.0,
-   "cy": 5362.5,
+   "w": 520,
+   "h": 430,
+   "cx": 1620,
+   "cy": 3960,
+   "rot": -1.5,
+   "t": 602.2
+  },
+  {
+   "lines": [
+    [
+     "NOT NAMED",
+     28
+    ],
+    [
+     "THE FBI PUBLICLY",
+     22
+    ],
+    [
+     "NAMED NO ONE",
+     22
+    ]
+   ],
+   "w": 520,
+   "h": 430,
+   "cx": 2180,
+   "cy": 3960,
+   "rot": 1.5,
+   "t": 624.28
+  },
+  {
+   "lines": [
+    [
+     "2015 \u2014 REPORTED",
+     24
+    ],
+    [
+     "BOTH MEN BELIEVED",
+     22
+    ],
+    [
+     "DECEASED",
+     24
+    ],
+    [
+     "BELIEVED. STATED. REPORTED.",
+     19
+    ]
+   ],
+   "w": 520,
+   "h": 430,
+   "cx": 1620,
+   "cy": 4860,
+   "rot": 2,
+   "t": 639.06
+  },
+  {
+   "lines": [
+    [
+     "STATUTE OF LIMITATIONS",
+     21
+    ],
+    [
+     "EXPIRED 1995",
+     24
+    ],
+    [
+     "POSSESSION OF STOLEN ART",
+     20
+    ],
+    [
+     "STILL CHARGEABLE",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 430,
+   "cx": 2170,
+   "cy": 4860,
    "rot": -2,
-   "t": 571.0
+   "t": 668.42
   },
   {
    "lines": [
     [
-     "LARRY LAYTON",
-     16
+     "THE REWARD",
+     28
     ],
     [
-     "DEBORAH'S BROTHER",
-     15
-    ],
-    [
-     "POSING AS A DEFECTOR",
-     15
+     "THE MUSEUM ASKS \u2014 IN PUBLIC",
+     21
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 2843.5,
-   "cy": 5362.5,
-   "rot": -1.5,
-   "t": 576.0
-  },
-  {
-   "lines": [
-    [
-     "A TRACTOR AND TRAILER",
-     16
-    ],
-    [
-     "TEMPLE GUNMEN",
-     15
-    ],
-    [
-     "OPEN FIRE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 1826.0,
-   "cy": 5846.5,
-   "rot": 2.5,
-   "t": 582.5
-  },
-  {
-   "lines": [
-    [
-     "THE FIVE KILLED:",
-     16
-    ],
-    [
-     "LEO RYAN \u2014 CONGRESSMAN",
-     15
-    ],
-    [
-     "DON HARRIS \u2014 NBC REPORTER",
-     15
-    ],
-    [
-     "BOB BROWN \u2014 NBC CAMERAMAN",
-     15
-    ],
-    [
-     "GREG ROBINSON \u2014 EXAMINER",
-     15
-    ],
-    [
-     "PATRICIA PARKS \u2014 DEFECTOR",
-     15
-    ]
-   ],
-   "w": 341.0,
-   "h": 308.0,
-   "cx": 808.5,
-   "cy": 6330.5,
-   "rot": -2,
-   "t": 591.8
-  },
-  {
-   "lines": [
-    [
-     "11 OTHERS WOUNDED",
-     16
-    ],
-    [
-     "\u2014 BRITANNICA / HISTORY",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 1826.0,
-   "cy": 6330.5,
-   "rot": -1.5,
-   "t": 601.3
-  },
-  {
-   "lines": [
-    [
-     "FIRST MEMBER OF CONGRESS",
-     16
-    ],
-    [
-     "KILLED IN THE LINE OF DUTY",
-     15
-    ],
-    [
-     "\u2014 HOUSE RECORD / BRITANNICA",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 2843.5,
-   "cy": 6330.5,
+   "w": 640,
+   "h": 240,
+   "cx": 650,
+   "cy": 3500,
    "rot": -1,
-   "t": 610.0
+   "t": 710.08
   },
   {
    "lines": [
     [
-     "LARRY LAYTON \u2014 ARRESTED",
-     16
+     "UP TO $10 MILLION",
+     26
     ],
     [
-     "LATER CONVICTED IN THE U.S.",
-     15
+     "FOR ALL 13 WORKS",
+     22
     ],
     [
-     "THE ONLY PERSON PROSECUTED",
-     15
+     "IN GOOD CONDITION",
+     21
+    ],
+    [
+     "LARGEST BOUNTY EVER OFFERED",
+     19
+    ],
+    [
+     "BY A PRIVATE INSTITUTION",
+     20
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 808.5,
-   "cy": 6814.5,
-   "rot": -2.5,
-   "t": 617.4
-  },
-  {
-   "lines": [
-    [
-     "THE FINAL WHITE NIGHT",
-     16
-    ],
-    [
-     "ANNOUNCED THAT EVENING",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 5362.5,
-   "rot": -2,
-   "t": 650.8
-  },
-  {
-   "lines": [
-    [
-     "'MASS MURDER-SUICIDE'",
-     16
-    ],
-    [
-     "\u2014 INVESTIGATORS' WORDS",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 5362.5,
-   "rot": -1.5,
-   "t": 654.6
-  },
-  {
-   "lines": [
-    [
-     "A FRUIT DRINK \u2014 FLAVOR AID",
-     16
-    ],
-    [
-     "LACED WITH CYANIDE",
-     15
-    ],
-    [
-     "AND SEDATIVES",
-     15
-    ],
-    [
-     "\u2014 BRITANNICA",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 5362.5,
-   "rot": -1,
-   "t": 664.0
-  },
-  {
-   "lines": [
-    [
-     "ALL BUT TWO FROM CYANIDE",
-     16
-    ],
-    [
-     "OFFICIAL RECORD VIA WIKIPEDIA",
-     15
-    ],
-    [
-     "INSTITUTE CONCURS: 909",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 5846.5,
+   "w": 700,
+   "h": 430,
+   "cx": 650,
+   "cy": 3855,
    "rot": 1.5,
-   "t": 684.0
+   "t": 714.52
   },
   {
    "lines": [
     [
-     "ABOUT A THIRD WERE CHILDREN",
-     16
+     "$100,000",
+     28
     ],
     [
-     "OF THE 909 AT JONESTOWN",
-     15
+     "FOR THE EAGLE FINIAL",
+     21
     ],
     [
-     "\u2014 HISTORY",
-     15
+     "ALONE",
+     22
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 5846.5,
+   "w": 520,
+   "h": 420,
+   "cx": 380,
+   "cy": 4280,
+   "rot": -2,
+   "t": 726.06
+  },
+  {
+   "lines": [
+    [
+     "THE REWARD GREW",
+     23
+    ],
+    [
+     "$1 MILLION AT FIRST",
+     21
+    ],
+    [
+     "$5 MILLION \u2014 1997",
+     21
+    ],
+    [
+     "$10 MILLION \u2014 MAY 2017",
+     20
+    ],
+    [
+     "DEADLINE REMOVED",
+     21
+    ]
+   ],
+   "w": 520,
+   "h": 420,
+   "cx": 920,
+   "cy": 4280,
    "rot": 2,
-   "t": 690.7
+   "t": 738.18
   },
   {
    "lines": [
     [
-     "913 \u2014 JONESTOWN + GEORGETOWN",
-     16
+     "THE VERIFIED FACTS",
+     24
     ],
     [
-     "304 YOUNGER THAN 18",
-     15
+     "13 TAKEN \u2014 NONE RECOVERED",
+     20
     ],
     [
-     "\u2014 BRITANNICA",
-     15
+     "NO ONE EVER CHARGED",
+     21
+    ],
+    [
+     "WHEREABOUTS UNRESOLVED",
+     21
     ]
    ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 3888.5,
-   "cy": 6330.5,
-   "rot": 1,
-   "t": 697.9
-  },
-  {
-   "lines": [
-    [
-     "JIM JONES \u2014 GUNSHOT WOUND",
-     16
-    ],
-    [
-     "'POSSIBLY SELF-INFLICTED'",
-     15
-    ],
-    [
-     "\u2014 BRITANNICA",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 6330.5,
-   "rot": 2.5,
-   "t": 703.5
-  },
-  {
-   "lines": [
-    [
-     "GEORGETOWN \u2014 FOUR MORE DIED",
-     16
-    ],
-    [
-     "SHARON AMOS AND",
-     15
-    ],
-    [
-     "HER THREE CHILDREN",
-     15
-    ],
-    [
-     "\u2014 JONESTOWN INSTITUTE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 6330.5,
-   "rot": 1.5,
-   "t": 719.1
-  },
-  {
-   "lines": [
-    [
-     "33 SURVIVED \u2014 BEGAN THE DAY",
-     16
-    ],
-    [
-     "IN JONESTOWN",
-     15
-    ],
-    [
-     "\u2014 HISTORY / CNN VIA INSTITUTE",
-     15
-    ],
-    [
-     "11 WALKED OUT \u2014 RICHARD CLARK",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 4906.0,
-   "cy": 6814.5,
-   "rot": -1.5,
-   "t": 744.5
-  },
-  {
-   "lines": [
-    [
-     "87 \u2014 THE BROADER COUNT",
-     16
-    ],
-    [
-     "IN OR NEAR GUYANA",
-     15
-    ],
-    [
-     "\u2014 JONESTOWN INSTITUTE",
-     15
-    ],
-    [
-     "THEY COUNT DIFFERENT THINGS",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 5923.5,
-   "cy": 6814.5,
+   "w": 700,
+   "h": 420,
+   "cx": 650,
+   "cy": 4700,
    "rot": -1,
-   "t": 759.6
-  },
-  {
-   "lines": [
-    [
-     "INVESTIGATIONS FOLLOWED",
-     16
-    ],
-    [
-     "HOUSE SELECT COMMITTEE",
-     15
-    ],
-    [
-     "FBI INQUIRY \u2014 RYMUR",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 6968.5,
-   "cy": 5362.5,
-   "rot": -2.5,
-   "t": 776.0
-  },
-  {
-   "lines": [
-    [
-     "THE DEAD FLOWN HOME",
-     16
-    ],
-    [
-     "DOVER AIR FORCE BASE",
-     15
-    ],
-    [
-     "DELAWARE",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 7986.0,
-   "cy": 5362.5,
-   "rot": -2,
-   "t": 786.0
-  },
-  {
-   "lines": [
-    [
-     "918 NAMES ON THE MEMORIAL",
-     16
-    ],
-    [
-     "READ ALOUD \u2014 NAME BY NAME",
-     15
-    ],
-    [
-     "30TH ANNIVERSARY",
-     15
-    ]
-   ],
-   "w": 308.0,
-   "h": 236.5,
-   "cx": 9003.5,
-   "cy": 5846.5,
-   "rot": 2.5,
-   "t": 805.1
+   "t": 764.6
   }
  ],
  "stamps": [
   {
-   "text": "WHITE NIGHT",
-   "cx": 870.1,
-   "cy": 3926.5,
-   "rot": -9,
-   "t": 336.9
-  },
-  {
-   "text": "UNDER OATH",
-   "cx": 5985.1,
-   "cy": 2958.5,
+   "text": "NEVER CHARGED",
+   "cx": 3150,
+   "cy": 4960,
    "rot": -8,
-   "t": 393.5
+   "t": 571.45
   },
   {
-   "text": "CONVICTED",
-   "cx": 870.1,
-   "cy": 6885.5,
+   "text": "UNSOLVED",
+   "cx": 1900,
+   "cy": 4380,
    "rot": -10,
-   "t": 619.6
+   "t": 635.1
   },
   {
-   "text": "THE FINAL WHITE NIGHT",
-   "cx": 3950.1,
-   "cy": 5433.5,
-   "rot": -7,
-   "t": 654.5
+   "text": "NEVER RECOVERED",
+   "cx": 650,
+   "cy": 4820,
+   "rot": -9,
+   "t": 770.14
   }
+ ],
+ "camera": [
+  [
+   0.0,
+   650,
+   640,
+   1.45,
+   0
+  ],
+  [
+   4.3,
+   695,
+   668,
+   1.552,
+   0
+  ],
+  [
+   4.4,
+   650,
+   640,
+   1.9,
+   0
+  ],
+  [
+   9.767,
+   656.67,
+   644.15,
+   1.91914,
+   0.0
+  ],
+  [
+   15.133,
+   688.33,
+   663.85,
+   2.01272,
+   0.0
+  ],
+  [
+   20.5,
+   695,
+   668,
+   2.033,
+   0
+  ],
+  [
+   21.0,
+   650,
+   750,
+   0.95,
+   0
+  ],
+  [
+   25.2,
+   695,
+   778,
+   1.016,
+   0
+  ],
+  [
+   25.4,
+   650,
+   808,
+   1.3,
+   0
+  ],
+  [
+   29.1,
+   672.5,
+   822.0,
+   1.34473,
+   0.0
+  ],
+  [
+   32.8,
+   695,
+   836,
+   1.391,
+   0
+  ],
+  [
+   33.1,
+   650,
+   934,
+   1.25,
+   0
+  ],
+  [
+   36.6,
+   695,
+   962,
+   1.338,
+   0
+  ],
+  [
+   36.7,
+   650,
+   2240,
+   1.55,
+   0
+  ],
+  [
+   40.35,
+   672.5,
+   2254.0,
+   1.60406,
+   0.0
+  ],
+  [
+   44.0,
+   695,
+   2268,
+   1.66,
+   0
+  ],
+  [
+   44.2,
+   650,
+   2240,
+   1.55,
+   0
+  ],
+  [
+   48.7,
+   672.5,
+   2254.0,
+   1.60406,
+   0.0
+  ],
+  [
+   53.2,
+   695,
+   2268,
+   1.66,
+   0
+  ],
+  [
+   53.4,
+   650,
+   640,
+   1.6,
+   0
+  ],
+  [
+   58.2,
+   672.5,
+   654.0,
+   1.65505,
+   0.0
+  ],
+  [
+   63.0,
+   695,
+   668,
+   1.712,
+   0
+  ],
+  [
+   64.0,
+   650,
+   800,
+   1.1,
+   0
+  ],
+  [
+   70.75,
+   652.81,
+   801.75,
+   1.10466,
+   0.0
+  ],
+  [
+   77.5,
+   672.5,
+   814.0,
+   1.13785,
+   0.0
+  ],
+  [
+   84.25,
+   692.19,
+   826.25,
+   1.17203,
+   0.0
+  ],
+  [
+   91.0,
+   695,
+   828,
+   1.177,
+   0
+  ],
+  [
+   91.6,
+   1240,
+   1095,
+   2.2,
+   0
+  ],
+  [
+   95.8,
+   1285,
+   1123,
+   2.35,
+   0
+  ],
+  [
+   96.0,
+   1150,
+   280,
+   2.2,
+   0
+  ],
+  [
+   100.2,
+   1195,
+   308,
+   2.35,
+   0
+  ],
+  [
+   100.4,
+   1240,
+   1095,
+   2.2,
+   0
+  ],
+  [
+   106.6,
+   1285,
+   1123,
+   2.35,
+   0
+  ],
+  [
+   106.8,
+   1240,
+   1095,
+   2.2,
+   0
+  ],
+  [
+   113.15,
+   1262.5,
+   1109.0,
+   2.27376,
+   0.0
+  ],
+  [
+   119.5,
+   1285,
+   1123,
+   2.35,
+   0
+  ],
+  [
+   119.8,
+   1900,
+   1920,
+   1.3,
+   0
+  ],
+  [
+   124.6,
+   1945,
+   1948,
+   1.391,
+   0
+  ],
+  [
+   124.8,
+   1900,
+   1920,
+   1.95,
+   0
+  ],
+  [
+   129.15,
+   1922.5,
+   1934.0,
+   2.01734,
+   0.0
+  ],
+  [
+   133.5,
+   1945,
+   1948,
+   2.087,
+   0
+  ],
+  [
+   133.8,
+   1240,
+   1095,
+   2.2,
+   0
+  ],
+  [
+   139.3,
+   1262.5,
+   1109.0,
+   2.27376,
+   0.0
+  ],
+  [
+   144.8,
+   1285,
+   1123,
+   2.35,
+   0
+  ],
+  [
+   145.0,
+   1900,
+   1920,
+   1.25,
+   0
+  ],
+  [
+   149.15,
+   1922.5,
+   1934.0,
+   1.29325,
+   0.0
+  ],
+  [
+   153.3,
+   1945,
+   1948,
+   1.338,
+   0
+  ],
+  [
+   153.5,
+   1900,
+   1920,
+   1.3,
+   0
+  ],
+  [
+   159.34,
+   1901.44,
+   1920.9,
+   1.30282,
+   0.0
+  ],
+  [
+   165.18,
+   1911.52,
+   1927.17,
+   1.32271,
+   0.0
+  ],
+  [
+   171.02,
+   1933.48,
+   1940.83,
+   1.36711,
+   0.0
+  ],
+  [
+   176.86,
+   1943.56,
+   1947.1,
+   1.38799,
+   0.0
+  ],
+  [
+   182.7,
+   1945,
+   1948,
+   1.391,
+   0
+  ],
+  [
+   183.2,
+   3500,
+   2700,
+   0.75,
+   0
+  ],
+  [
+   188.15,
+   3522.5,
+   2714.0,
+   0.7746,
+   0.0
+  ],
+  [
+   193.1,
+   3545,
+   2728,
+   0.8,
+   0
+  ],
+  [
+   193.3,
+   2900,
+   2500,
+   1.35,
+   0
+  ],
+  [
+   198.533,
+   2906.67,
+   2504.15,
+   1.36367,
+   0.0
+  ],
+  [
+   203.767,
+   2938.33,
+   2523.85,
+   1.43052,
+   0.0
+  ],
+  [
+   209.0,
+   2945,
+   2528,
+   1.445,
+   0
+  ],
+  [
+   209.1,
+   3550,
+   2520,
+   1.35,
+   0
+  ],
+  [
+   213.8,
+   3572.5,
+   2534.0,
+   1.39669,
+   0.0
+  ],
+  [
+   218.5,
+   3595,
+   2548,
+   1.445,
+   0
+  ],
+  [
+   218.7,
+   4200,
+   2520,
+   1.35,
+   0
+  ],
+  [
+   225.6,
+   4245,
+   2548,
+   1.445,
+   0
+  ],
+  [
+   225.7,
+   4750,
+   2520,
+   1.35,
+   0
+  ],
+  [
+   232.3,
+   4795,
+   2548,
+   1.445,
+   0
+  ],
+  [
+   232.5,
+   3200,
+   3120,
+   1.35,
+   0
+  ],
+  [
+   237.25,
+   3222.5,
+   3134.0,
+   1.39669,
+   0.0
+  ],
+  [
+   242.0,
+   3245,
+   3148,
+   1.445,
+   0
+  ],
+  [
+   242.2,
+   3508,
+   2177,
+   1.35,
+   0
+  ],
+  [
+   246.2,
+   3553,
+   2205,
+   1.445,
+   0
+  ],
+  [
+   246.3,
+   3400,
+   2100,
+   0.62,
+   0
+  ],
+  [
+   253.0,
+   3406.67,
+   2104.15,
+   0.62577,
+   0.0
+  ],
+  [
+   259.7,
+   3438.33,
+   2123.85,
+   0.65392,
+   0.0
+  ],
+  [
+   266.4,
+   3445,
+   2128,
+   0.66,
+   0
+  ],
+  [
+   266.6,
+   3500,
+   2150,
+   0.68,
+   0
+  ],
+  [
+   271.8,
+   3506.67,
+   2154.15,
+   0.68578,
+   0.0
+  ],
+  [
+   277.0,
+   3538.33,
+   2173.85,
+   0.71393,
+   0.0
+  ],
+  [
+   282.2,
+   3545,
+   2178,
+   0.72,
+   0
+  ],
+  [
+   282.7,
+   1500,
+   2800,
+   0.75,
+   0
+  ],
+  [
+   288.4,
+   1545,
+   2828,
+   0.8,
+   0
+  ],
+  [
+   288.6,
+   700,
+   2680,
+   1.3,
+   0
+  ],
+  [
+   293.6,
+   706.67,
+   2684.15,
+   1.3131,
+   0.0
+  ],
+  [
+   298.6,
+   738.33,
+   2703.85,
+   1.37713,
+   0.0
+  ],
+  [
+   303.6,
+   745,
+   2708,
+   1.391,
+   0
+  ],
+  [
+   303.8,
+   1250,
+   2600,
+   1.3,
+   0
+  ],
+  [
+   309.9,
+   1175.19,
+   2681.19,
+   1.3131,
+   0.0
+  ],
+  [
+   316.0,
+   819.81,
+   3066.81,
+   1.37713,
+   0.0
+  ],
+  [
+   322.1,
+   745,
+   3148,
+   1.391,
+   0
+  ],
+  [
+   322.3,
+   1250,
+   3070,
+   1.3,
+   0
+  ],
+  [
+   326.65,
+   1272.5,
+   3084.0,
+   1.34473,
+   0.0
+  ],
+  [
+   331.0,
+   1295,
+   3098,
+   1.391,
+   0
+  ],
+  [
+   331.2,
+   4400,
+   2020,
+   1.2,
+   0
+  ],
+  [
+   334.8,
+   4422.5,
+   2034.0,
+   1.24129,
+   0.0
+  ],
+  [
+   338.4,
+   4445,
+   2048,
+   1.284,
+   0
+  ],
+  [
+   338.7,
+   4060,
+   1720,
+   1.3,
+   0
+  ],
+  [
+   344.4,
+   4105,
+   1748,
+   1.391,
+   0
+  ],
+  [
+   344.7,
+   4060,
+   1720,
+   2.3,
+   0
+  ],
+  [
+   350.35,
+   4082.5,
+   1734.0,
+   2.37914,
+   0.0
+  ],
+  [
+   356.0,
+   4105,
+   1748,
+   2.461,
+   0
+  ],
+  [
+   356.2,
+   1800,
+   3090,
+   1.3,
+   0
+  ],
+  [
+   361.133,
+   1880.74,
+   3098.59,
+   1.3131,
+   0.0
+  ],
+  [
+   366.067,
+   2264.26,
+   3139.41,
+   1.37713,
+   0.0
+  ],
+  [
+   371.0,
+   2345,
+   3148,
+   1.391,
+   0
+  ],
+  [
+   371.2,
+   4060,
+   1720,
+   1.6,
+   0
+  ],
+  [
+   377.1,
+   4066.67,
+   1724.15,
+   1.61612,
+   0.0
+  ],
+  [
+   383.0,
+   4098.33,
+   1743.85,
+   1.69493,
+   0.0
+  ],
+  [
+   388.9,
+   4105,
+   1748,
+   1.712,
+   0
+  ],
+  [
+   389.5,
+   4300,
+   4200,
+   0.72,
+   0
+  ],
+  [
+   392.1,
+   4345,
+   4228,
+   0.77,
+   0
+  ],
+  [
+   392.3,
+   4050,
+   3760,
+   2.15,
+   0
+  ],
+  [
+   398.2,
+   4056.67,
+   3764.15,
+   2.17159,
+   0.0
+  ],
+  [
+   404.1,
+   4088.33,
+   3783.85,
+   2.27713,
+   0.0
+  ],
+  [
+   410.0,
+   4095,
+   3788,
+   2.3,
+   0
+  ],
+  [
+   410.2,
+   4050,
+   4020,
+   1.35,
+   0
+  ],
+  [
+   416.0,
+   4095,
+   4048,
+   1.445,
+   0
+  ],
+  [
+   416.3,
+   4550,
+   4250,
+   0.72,
+   0
+  ],
+  [
+   420.0,
+   4551.078517856383,
+   4250.67407366024,
+   0.7202396572673749,
+   0.0
+  ],
+  [
+   422.44,
+   4551.44,
+   4250.9,
+   0.7744,
+   0.0
+  ],
+  [
+   423.25,
+   4551.532570043252,
+   4250.957580770952,
+   0.79237,
+   0.0
+  ],
+  [
+   428.58,
+   4561.52,
+   4257.17,
+   0.72255,
+   0.0
+  ],
+  [
+   434.72,
+   4583.48,
+   4270.83,
+   0.72743,
+   0.0
+  ],
+  [
+   440.0,
+   4593.449207397564,
+   4277.031084363366,
+   0.7296552317214261,
+   0.0
+  ],
+  [
+   440.86,
+   4593.56,
+   4277.1,
+   0.74899,
+   0.0
+  ],
+  [
+   443.25,
+   4593.899712144451,
+   4277.312320090282,
+   0.80273,
+   0.0
+  ],
+  [
+   447.0,
+   4595,
+   4278,
+   0.73,
+   0
+  ],
+  [
+   447.2,
+   4450,
+   4300,
+   0.72,
+   0
+  ],
+  [
+   454.15,
+   4452.81,
+   4301.75,
+   0.72123,
+   0.0
+  ],
+  [
+   461.1,
+   4472.5,
+   4314.0,
+   0.72993,
+   0.0
+  ],
+  [
+   468.05,
+   4492.19,
+   4326.25,
+   0.73873,
+   0.0
+  ],
+  [
+   475.0,
+   4495,
+   4328,
+   0.74,
+   0
+  ],
+  [
+   475.2,
+   4050,
+   4760,
+   1.35,
+   0
+  ],
+  [
+   480.433,
+   4056.67,
+   4764.15,
+   1.36367,
+   0.0
+  ],
+  [
+   485.667,
+   4088.33,
+   4783.85,
+   1.43052,
+   0.0
+  ],
+  [
+   490.9,
+   4095,
+   4788,
+   1.445,
+   0
+  ],
+  [
+   491.5,
+   3150,
+   4100,
+   0.8,
+   0
+  ],
+  [
+   494.4,
+   3195,
+   4128,
+   0.856,
+   0
+  ],
+  [
+   494.6,
+   3150,
+   3960,
+   1.3,
+   0
+  ],
+  [
+   497.3,
+   3195,
+   3988,
+   1.391,
+   0
+  ],
+  [
+   497.5,
+   3150,
+   3960,
+   1.95,
+   0
+  ],
+  [
+   501.6,
+   3172.5,
+   3974.0,
+   2.01734,
+   0.0
+  ],
+  [
+   505.7,
+   3195,
+   3988,
+   2.087,
+   0
+  ],
+  [
+   505.9,
+   3150,
+   4100,
+   0.95,
+   0
+  ],
+  [
+   509.75,
+   3172.5,
+   4114.0,
+   0.98245,
+   0.0
+  ],
+  [
+   513.6,
+   3195,
+   4128,
+   1.016,
+   0
+  ],
+  [
+   513.8,
+   2300,
+   4400,
+   1.6,
+   0
+  ],
+  [
+   520.3,
+   2302.81,
+   4401.75,
+   1.60678,
+   0.0
+  ],
+  [
+   526.8,
+   2322.5,
+   4414.0,
+   1.65505,
+   0.0
+  ],
+  [
+   533.3,
+   2342.19,
+   4426.25,
+   1.70478,
+   0.0
+  ],
+  [
+   539.8,
+   2345,
+   4428,
+   1.712,
+   0
+  ],
+  [
+   540.0,
+   2300,
+   4400,
+   1.6,
+   0
+  ],
+  [
+   546.3,
+   2322.5,
+   4414.0,
+   1.65505,
+   0.0
+  ],
+  [
+   552.6,
+   2345,
+   4428,
+   1.712,
+   0
+  ],
+  [
+   552.8,
+   3150,
+   5380,
+   1.3,
+   0
+  ],
+  [
+   558.967,
+   3156.67,
+   5384.15,
+   1.3131,
+   0.0
+  ],
+  [
+   565.133,
+   3188.33,
+   5403.85,
+   1.37713,
+   0.0
+  ],
+  [
+   571.3,
+   3195,
+   5408,
+   1.391,
+   0
+  ],
+  [
+   571.5,
+   3150,
+   5380,
+   1.6,
+   0
+  ],
+  [
+   577.175,
+   3152.81,
+   5381.75,
+   1.60678,
+   0.0
+  ],
+  [
+   582.85,
+   3172.5,
+   5394.0,
+   1.65505,
+   0.0
+  ],
+  [
+   588.525,
+   3192.19,
+   5406.25,
+   1.70478,
+   0.0
+  ],
+  [
+   594.2,
+   3195,
+   5408,
+   1.712,
+   0
+  ],
+  [
+   594.8,
+   1900,
+   4100,
+   0.8,
+   0
+  ],
+  [
+   597.6,
+   1945,
+   4128,
+   0.856,
+   0
+  ],
+  [
+   597.9,
+   1524,
+   4288,
+   1.95,
+   0
+  ],
+  [
+   604.0,
+   1546.5,
+   4302.0,
+   2.01734,
+   0.0
+  ],
+  [
+   610.1,
+   1569,
+   4316,
+   2.087,
+   0
+  ],
+  [
+   610.3,
+   1500,
+   4370,
+   1.6,
+   0
+  ],
+  [
+   617.2,
+   1522.5,
+   4384.0,
+   1.65505,
+   0.0
+  ],
+  [
+   624.1,
+   1545,
+   4398,
+   1.712,
+   0
+  ],
+  [
+   624.3,
+   1500,
+   4370,
+   1.35,
+   0
+  ],
+  [
+   629.65,
+   1522.5,
+   4384.0,
+   1.39669,
+   0.0
+  ],
+  [
+   635.0,
+   1545,
+   4398,
+   1.445,
+   0
+  ],
+  [
+   635.1,
+   1500,
+   4370,
+   1.45,
+   0
+  ],
+  [
+   638.9,
+   1545,
+   4398,
+   1.55,
+   0
+  ],
+  [
+   639.1,
+   1900,
+   4400,
+   0.66,
+   0
+  ],
+  [
+   644.92,
+   1901.44,
+   4400.9,
+   0.66124,
+   0.0
+  ],
+  [
+   650.74,
+   1911.52,
+   4407.17,
+   0.67002,
+   0.0
+  ],
+  [
+   656.56,
+   1933.48,
+   4420.83,
+   0.68953,
+   0.0
+  ],
+  [
+   662.38,
+   1943.56,
+   4427.1,
+   0.69868,
+   0.0
+  ],
+  [
+   668.2,
+   1945,
+   4428,
+   0.7,
+   0
+  ],
+  [
+   668.4,
+   3150,
+   5380,
+   1.35,
+   0
+  ],
+  [
+   674.4,
+   3152.81,
+   5381.75,
+   1.35575,
+   0.0
+  ],
+  [
+   680.4,
+   3172.5,
+   5394.0,
+   1.39669,
+   0.0
+  ],
+  [
+   686.4,
+   3192.19,
+   5406.25,
+   1.43887,
+   0.0
+  ],
+  [
+   692.4,
+   3195,
+   5408,
+   1.445,
+   0
+  ],
+  [
+   692.6,
+   1500,
+   4370,
+   1.3,
+   0
+  ],
+  [
+   698.333,
+   1506.67,
+   4374.15,
+   1.3131,
+   0.0
+  ],
+  [
+   704.067,
+   1538.33,
+   4393.85,
+   1.37713,
+   0.0
+  ],
+  [
+   709.8,
+   1545,
+   4398,
+   1.391,
+   0
+  ],
+  [
+   710.4,
+   1400,
+   3510,
+   1.9,
+   0
+  ],
+  [
+   714.3,
+   1445,
+   3538,
+   2.0,
+   0
+  ],
+  [
+   714.5,
+   1400,
+   3510,
+   1.9,
+   0
+  ],
+  [
+   720.25,
+   1422.5,
+   3524.0,
+   1.94936,
+   0.0
+  ],
+  [
+   726.0,
+   1445,
+   3538,
+   2.0,
+   0
+  ],
+  [
+   726.1,
+   1400,
+   3510,
+   1.9,
+   0
+  ],
+  [
+   732.05,
+   1422.5,
+   3524.0,
+   1.94936,
+   0.0
+  ],
+  [
+   738.0,
+   1445,
+   3538,
+   2.0,
+   0
+  ],
+  [
+   738.2,
+   1400,
+   3510,
+   1.9,
+   0
+  ],
+  [
+   744.75,
+   1402.81,
+   3511.75,
+   1.9061,
+   0.0
+  ],
+  [
+   751.3,
+   1422.5,
+   3524.0,
+   1.94936,
+   0.0
+  ],
+  [
+   757.85,
+   1442.19,
+   3536.25,
+   1.9936,
+   0.0
+  ],
+  [
+   764.4,
+   1445,
+   3538,
+   2.0,
+   0
+  ],
+  [
+   764.6,
+   650,
+   5130,
+   1.35,
+   0
+  ],
+  [
+   770.225,
+   652.81,
+   5131.75,
+   1.35575,
+   0.0
+  ],
+  [
+   775.85,
+   672.5,
+   5144.0,
+   1.39669,
+   0.0
+  ],
+  [
+   781.475,
+   692.19,
+   5156.25,
+   1.43887,
+   0.0
+  ],
+  [
+   787.1,
+   695,
+   5158,
+   1.445,
+   0
+  ],
+  [
+   787.3,
+   650,
+   5130,
+   1.3,
+   0
+  ],
+  [
+   791.0,
+   695,
+   5158,
+   1.391,
+   0
+  ],
+  [
+   791.2,
+   650,
+   5130,
+   3.4,
+   0
+  ],
+  [
+   796.267,
+   656.67,
+   5134.15,
+   3.43425,
+   0.0
+  ],
+  [
+   801.333,
+   688.33,
+   5153.85,
+   3.60172,
+   0.0
+  ],
+  [
+   806.4,
+   695,
+   5158,
+   3.638,
+   0
+  ],
+  [
+   806.5,
+   650,
+   5130,
+   1.5,
+   0
+  ],
+  [
+   812.35,
+   672.5,
+   5144.0,
+   1.54919,
+   0.0
+  ],
+  [
+   818.2,
+   695,
+   5158,
+   1.6,
+   0
+  ],
+  [
+   818.5,
+   2500,
+   2800,
+   0.24,
+   0
+  ],
+  [
+   824.167,
+   2506.67,
+   2804.15,
+   0.24245,
+   0.0
+  ],
+  [
+   829.833,
+   2538.33,
+   2823.85,
+   0.25441,
+   0.0
+  ],
+  [
+   835.5,
+   2545,
+   2828,
+   0.257,
+   0
+  ]
  ],
  "tags": [
   {
    "anchor": [
-    489.5,
-    732.6
+    650,
+    560
    ],
-   "text": "JONESTOWN",
-   "t": 16.6,
+   "text": "ISABELLA STEWART GARDNER MUSEUM",
+   "t": 5.5,
    "off": [
-    -66.0,
-    -33.0
+    -300,
+    -120
    ]
   },
   {
    "anchor": [
-    2524.5,
-    762.5
+    650,
+    640
    ],
-   "text": "LEO RYAN \u2014 U.S. CONGRESSMAN",
-   "t": 46.7,
+   "text": "BUILT OVER A LIFETIME",
+   "t": 71.02,
    "off": [
-    -132.0,
-    -38.5
+    -430,
+    -30
    ]
   },
   {
    "anchor": [
-    3569.5,
-    290.0
+    1900,
+    1920
    ],
-   "text": "JIM JONES",
-   "t": 85.3,
+   "text": "TWO TRIPS TO THE CAR",
+   "t": 145.01,
    "off": [
-    -55.0,
-    -33.0
+    -200,
+    -180
    ]
   },
   {
    "anchor": [
-    3888.5,
-    778.3
+    1900,
+    1920
    ],
-   "text": "INDIANAPOLIS",
-   "t": 97.2,
+   "text": "THE VIDEOTAPE \u2014 REMOVED",
+   "t": 150.5,
    "off": [
-    -66.0,
-    -33.0
+    60,
+    140
    ]
   },
   {
    "anchor": [
-    7667.0,
-    272.5
+    3150,
+    1955
    ],
-   "text": "1859 GEARY BLVD \u2014 SAN FRANCISCO",
-   "t": 189.7,
+   "text": "FRAMES LEFT BEHIND \u2014 EMPTY",
+   "t": 266.64,
    "off": [
-    -154.0,
-    -33.0
+    -220,
+    -180
    ]
   },
   {
    "anchor": [
-    3888.5,
-    2769.2
+    4050,
+    3696
    ],
-   "text": "DEBORAH LAYTON",
-   "t": 373.6,
+   "text": "ISABELLA STEWART GARDNER, 1840-1924",
+   "t": 392.4,
    "off": [
-    -88.0,
-    -38.5
+    80,
+    -40
    ]
   },
   {
    "anchor": [
-    3888.5,
-    3737.3
+    1900,
+    4530
    ],
-   "text": "THE CONCERNED RELATIVES",
-   "t": 427.7,
+   "text": "CONNECTICUT",
+   "t": 613.0,
    "off": [
-    -121.0,
-    -38.5
+    -60,
+    40
    ]
   },
   {
    "anchor": [
-    7667.0,
-    2753.5
+    2300,
+    4380
    ],
-   "text": "LEO RYAN \u2014 U.S. CONGRESSMAN",
-   "t": 478.6,
+   "text": "PHILADELPHIA",
+   "t": 616.5,
    "off": [
-    -132.0,
-    -38.5
+    -40,
+    -70
    ]
   },
   {
    "anchor": [
-    489.5,
-    5218.6
+    920,
+    4280
    ],
-   "text": "PORT KAITUMA AIRSTRIP",
-   "t": 565.5,
+   "text": "NO DEADLINE",
+   "t": 751.0,
    "off": [
-    -110.0,
-    -38.5
+    40,
+    90
    ]
   },
   {
    "anchor": [
-    2843.5,
-    5244.2
+    650,
+    4990
    ],
-   "text": "LARRY LAYTON",
-   "t": 576.2,
+   "text": "THE EMPTY FRAMES \u2014 SINCE 1994",
+   "t": 791.2,
    "off": [
-    -77.0,
-    -38.5
-   ]
-  },
-  {
-   "anchor": [
-    8684.5,
-    5205.8
-   ],
-   "text": "EVERGREEN CEMETERY \u2014 OAKLAND",
-   "t": 789.8,
-   "off": [
-    -143.0,
-    -38.5
+    -240,
+    -60
    ]
   }
  ],
- "finale_t": 837.4,
+ "finale_t": 818.5,
  "lines": [
   {
    "a": [
-    385.0,
-    280.5
+    650,
+    1600
    ],
    "b": [
-    374.0,
-    258.6
+    380,
+    1615
    ],
-   "t": 0.5,
+   "t": 36.72,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    650,
+    1600
    ],
    "b": [
-    808.5,
-    286.0
+    920,
+    1615
    ],
-   "t": 0.5,
+   "t": 44.16,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    1900,
+    360
    ],
    "b": [
-    1391.5,
-    223.9
+    1620,
+    430
    ],
-   "t": 13.2,
+   "t": 91.4,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    1900,
+    360
    ],
    "b": [
-    1826.0,
-    286.0
+    2180,
+    430
    ],
-   "t": 13.2,
+   "t": 96.03,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    1900,
+    810
    ],
    "b": [
-    2524.5,
-    258.6
+    2180,
+    1310
    ],
-   "t": 13.7,
+   "t": 106.79,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    3150,
+    360
    ],
    "b": [
-    489.5,
-    707.9
+    2870,
+    450
    ],
-   "t": 16.4,
+   "t": 193.34,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    3150,
+    360
    ],
    "b": [
-    1507.0,
-    770.3
+    3430,
+    450
    ],
-   "t": 31.7,
+   "t": 209.08,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    3150,
+    360
    ],
    "b": [
-    2524.5,
-    737.7
+    2870,
+    910
    ],
-   "t": 46.5,
+   "t": 218.66,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    3150,
+    360
    ],
    "b": [
-    330.0,
-    1227.9
+    3430,
+    910
    ],
-   "t": 68.4,
+   "t": 225.72,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    3150,
+    360
    ],
    "b": [
-    1391.5,
-    1227.5
+    2870,
+    1370
    ],
-   "t": 74.6,
+   "t": 232.48,
    "dur": 0.9
   },
   {
    "a": [
-    385.0,
-    280.5
+    3150,
+    360
    ],
    "b": [
-    1826.0,
-    1254.0
+    3430,
+    1370
    ],
-   "t": 74.6,
+   "t": 242.16,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4400,
+    360
    ],
    "b": [
-    3569.5,
-    265.3
+    4120,
+    410
    ],
-   "t": 85.1,
+   "t": 288.62,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4400,
+    360
    ],
    "b": [
-    4471.5,
-    286.3
+    4680,
+    470
    ],
-   "t": 87.0,
+   "t": 303.8,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4400,
+    360
    ],
    "b": [
-    4906.0,
-    286.0
+    4120,
+    965
    ],
-   "t": 87.0,
+   "t": 322.34,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4400,
+    360
    ],
    "b": [
-    5604.5,
-    239.3
+    4680,
+    965
    ],
-   "t": 89.5,
+   "t": 338.66,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4300,
+    3620
    ],
    "b": [
-    3454.0,
-    723.3
+    4080,
+    3600
    ],
-   "t": 97.0,
+   "t": 392.32,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4600,
+    3620
    ],
    "b": [
-    3888.5,
-    770.0
+    4680,
+    3645
    ],
-   "t": 97.0,
+   "t": 399.32,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4600,
+    3620
    ],
    "b": [
-    4587.0,
-    693.8
+    4680,
+    4105
    ],
-   "t": 104.7,
+   "t": 416.28,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    4600,
+    3620
    ],
    "b": [
-    5489.0,
-    693.8
+    4680,
+    4545
    ],
-   "t": 107.7,
+   "t": 453.66,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    3150,
+    3620
    ],
    "b": [
-    5923.5,
-    770.0
+    3150,
+    3837
    ],
-   "t": 107.7,
+   "t": 494.6,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    3000,
+    4083
    ],
    "b": [
-    3454.0,
-    1215.8
+    2870,
+    4295
    ],
-   "t": 111.4,
+   "t": 513.79,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    3300,
+    4083
    ],
    "b": [
-    3888.5,
-    1254.0
+    3430,
+    4295
    ],
-   "t": 111.4,
+   "t": 539.97,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    3150,
+    3620
    ],
    "b": [
-    4471.5,
-    1233.3
+    3150,
+    4745
    ],
-   "t": 118.0,
+   "t": 552.81,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    1900,
+    3620
    ],
    "b": [
-    4906.0,
-    1254.0
+    1620,
+    3745
    ],
-   "t": 118.0,
+   "t": 602.2,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    1900,
+    3620
    ],
    "b": [
-    5489.0,
-    1177.8
+    2180,
+    3745
    ],
-   "t": 147.7,
+   "t": 624.28,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    1620,
+    4175
    ],
    "b": [
-    5923.5,
-    1254.0
+    1620,
+    4645
    ],
-   "t": 147.7,
+   "t": 639.06,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    1900,
+    3620
    ],
    "b": [
-    3454.0,
-    1738.3
+    2180,
+    4645
    ],
-   "t": 164.7,
+   "t": 668.42,
    "dur": 0.9
   },
   {
    "a": [
-    3465.0,
-    280.5
+    650,
+    3620
    ],
    "b": [
-    3888.5,
-    1738.0
+    650,
+    3680
    ],
-   "t": 164.7,
+   "t": 714.52,
    "dur": 0.9
   },
   {
    "a": [
-    6545.0,
-    280.5
+    500,
+    4140
    ],
    "b": [
-    6649.5,
-    258.5
+    380,
+    4070
    ],
-   "t": 186.8,
+   "t": 726.06,
    "dur": 0.9
   },
   {
    "a": [
-    6545.0,
-    280.5
+    800,
+    4140
    ],
    "b": [
-    7667.0,
-    247.8
+    920,
+    4070
    ],
-   "t": 189.5,
+   "t": 738.18,
    "dur": 0.9
   },
   {
    "a": [
-    6545.0,
-    280.5
+    650,
+    3620
    ],
    "b": [
-    8569.0,
-    258.5
+    650,
+    4490
    ],
-   "t": 203.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    9003.5,
-    286.0
-   ],
-   "t": 203.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    6534.0,
-    731.8
-   ],
-   "t": 210.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    6968.5,
-    770.0
-   ],
-   "t": 210.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    7551.5,
-    732.8
-   ],
-   "t": 239.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    7986.0,
-    770.0
-   ],
-   "t": 239.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    8684.5,
-    732.8
-   ],
-   "t": 249.2,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    6534.0,
-    1222.0
-   ],
-   "t": 256.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    6968.5,
-    1254.0
-   ],
-   "t": 256.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    280.5
-   ],
-   "b": [
-    7667.0,
-    1222.0
-   ],
-   "t": 263.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    374.0,
-    2734.5
-   ],
-   "t": 281.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    808.5,
-    2761.0
-   ],
-   "t": 281.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    1507.0,
-    2734.5
-   ],
-   "t": 291.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    2409.0,
-    2733.8
-   ],
-   "t": 293.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    2843.5,
-    2761.0
-   ],
-   "t": 293.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    374.0,
-    3218.5
-   ],
-   "t": 297.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    808.5,
-    3245.0
-   ],
-   "t": 297.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    1507.0,
-    3217.8
-   ],
-   "t": 302.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    2409.0,
-    3217.6
-   ],
-   "t": 322.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    2843.5,
-    3245.0
-   ],
-   "t": 322.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    374.0,
-    3697.0
-   ],
-   "t": 335.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    808.5,
-    3729.0
-   ],
-   "t": 335.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    1391.5,
-    3666.9
-   ],
-   "t": 346.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    2755.5
-   ],
-   "b": [
-    1826.0,
-    3729.0
-   ],
-   "t": 346.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    3454.0,
-    2698.9
-   ],
-   "t": 373.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    3888.5,
-    2761.0
-   ],
-   "t": 373.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    4471.5,
-    2723.8
-   ],
-   "t": 381.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    4906.0,
-    2761.0
-   ],
-   "t": 381.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    5489.0,
-    2733.8
-   ],
-   "t": 391.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    5923.5,
-    2761.0
-   ],
-   "t": 391.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    3454.0,
-    3218.5
-   ],
-   "t": 396.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    3888.5,
-    3245.0
-   ],
-   "t": 396.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    4471.5,
-    3213.0
-   ],
-   "t": 412.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    4906.0,
-    3245.0
-   ],
-   "t": 412.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    5489.0,
-    3206.8
-   ],
-   "t": 418.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    5923.5,
-    3245.0
-   ],
-   "t": 418.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    3454.0,
-    3652.8
-   ],
-   "t": 427.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    3888.5,
-    3729.0
-   ],
-   "t": 427.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    4471.5,
-    3696.7
-   ],
-   "t": 463.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    2755.5
-   ],
-   "b": [
-    4906.0,
-    3729.0
-   ],
-   "t": 463.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    6534.0,
-    2723.8
-   ],
-   "t": 474.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    6968.5,
-    2761.0
-   ],
-   "t": 474.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    7667.0,
-    2728.7
-   ],
-   "t": 478.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    8569.0,
-    2728.7
-   ],
-   "t": 487.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    9003.5,
-    2761.0
-   ],
-   "t": 487.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    6649.5,
-    3182.9
-   ],
-   "t": 495.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    7551.5,
-    3182.9
-   ],
-   "t": 498.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    7986.0,
-    3245.0
-   ],
-   "t": 498.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    8569.0,
-    3182.9
-   ],
-   "t": 502.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    9003.5,
-    3245.0
-   ],
-   "t": 502.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    6534.0,
-    3697.0
-   ],
-   "t": 515.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    6968.5,
-    3729.0
-   ],
-   "t": 515.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    7551.5,
-    3686.8
-   ],
-   "t": 537.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    7986.0,
-    3729.0
-   ],
-   "t": 537.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    8569.0,
-    3679.7
-   ],
-   "t": 546.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    2755.5
-   ],
-   "b": [
-    9003.5,
-    3729.0
-   ],
-   "t": 546.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    489.5,
-    5193.8
-   ],
-   "t": 565.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    1391.5,
-    5193.8
-   ],
-   "t": 571.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    1826.0,
-    5236.0
-   ],
-   "t": 571.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    2409.0,
-    5186.7
-   ],
-   "t": 576.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    2843.5,
-    5236.0
-   ],
-   "t": 576.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    489.5,
-    5670.7
-   ],
-   "t": 579.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    1391.5,
-    5670.7
-   ],
-   "t": 582.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    1826.0,
-    5720.0
-   ],
-   "t": 582.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    2365.0,
-    5709.9
-   ],
-   "t": 586.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    374.0,
-    6171.7
-   ],
-   "t": 591.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    808.5,
-    6168.3
-   ],
-   "t": 591.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    1391.5,
-    6161.8
-   ],
-   "t": 601.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    1826.0,
-    6204.0
-   ],
-   "t": 601.3,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    2409.0,
-    6171.7
-   ],
-   "t": 610.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    2843.5,
-    6204.0
-   ],
-   "t": 610.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    374.0,
-    6638.7
-   ],
-   "t": 617.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    385.0,
-    5230.5
-   ],
-   "b": [
-    808.5,
-    6688.0
-   ],
-   "t": 617.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    3454.0,
-    5173.9
-   ],
-   "t": 650.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    3888.5,
-    5236.0
-   ],
-   "t": 650.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4471.5,
-    5209.5
-   ],
-   "t": 654.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4906.0,
-    5236.0
-   ],
-   "t": 654.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5489.0,
-    5208.6
-   ],
-   "t": 664.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5923.5,
-    5236.0
-   ],
-   "t": 664.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    3410.0,
-    5722.5
-   ],
-   "t": 678.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4471.5,
-    5693.5
-   ],
-   "t": 684.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4906.0,
-    5720.0
-   ],
-   "t": 684.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5489.0,
-    5688.0
-   ],
-   "t": 690.7,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5923.5,
-    5720.0
-   ],
-   "t": 690.7,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    3454.0,
-    6176.8
-   ],
-   "t": 697.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    3888.5,
-    6204.0
-   ],
-   "t": 697.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4471.5,
-    6183.3
-   ],
-   "t": 703.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4906.0,
-    6204.0
-   ],
-   "t": 703.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5489.0,
-    6166.8
-   ],
-   "t": 719.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5923.5,
-    6204.0
-   ],
-   "t": 719.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    3410.0,
-    6674.3
-   ],
-   "t": 740.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4471.5,
-    6660.6
-   ],
-   "t": 744.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    4906.0,
-    6688.0
-   ],
-   "t": 744.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5489.0,
-    6650.8
-   ],
-   "t": 759.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3465.0,
-    5230.5
-   ],
-   "b": [
-    5923.5,
-    6688.0
-   ],
-   "t": 759.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    6534.0,
-    5181.0
-   ],
-   "t": 776.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    6968.5,
-    5236.0
-   ],
-   "t": 776.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    7551.5,
-    5181.0
-   ],
-   "t": 786.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    7986.0,
-    5236.0
-   ],
-   "t": 786.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    8684.5,
-    5181.0
-   ],
-   "t": 789.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    6649.5,
-    5693.3
-   ],
-   "t": 797.7,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    7667.0,
-    5691.0
-   ],
-   "t": 802.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    8569.0,
-    5693.3
-   ],
-   "t": 805.1,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6545.0,
-    5230.5
-   ],
-   "b": [
-    9003.5,
-    5720.0
-   ],
-   "t": 805.1,
+   "t": 764.6,
    "dur": 0.9
   }
  ],
  "ells": [
   {
    "c": [
-    3623.4,
-    397.1
+    4050,
+    3696
    ],
-   "rx": 63.3,
-   "ry": 74.2,
-   "t": 85.6,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    7667.0,
-    2819.3
-   ],
-   "rx": 66.0,
-   "ry": 82.5,
-   "t": 478.9,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    6649.5,
-    5846.5
-   ],
-   "rx": 93.5,
-   "ry": 126.5,
-   "t": 805.2,
-   "dur": 0.5
+   "rx": 58,
+   "ry": 88,
+   "t": 392.4,
+   "dur": 0.6
   }
  ],
  "route": {
   "points": [
    [
-    6649.5,
-    3371.5
+    1500,
+    4380
    ],
    [
-    4493.5,
-    4068.4
+    1900,
+    4530
    ],
    [
-    2337.5,
-    4765.2
-   ],
-   [
-    489.5,
-    5362.5
+    2300,
+    4380
    ]
   ],
-  "t": 559.8,
-  "dur": 1.4
+  "t": 610.3,
+  "dur": 2.5
  },
- "highlights": [],
+ "highlights": [
+  {
+   "a": [
+    4496,
+    1602
+   ],
+   "b": [
+    4765,
+    1602
+   ],
+   "t": 371.16,
+   "dur": 0.6
+  },
+  {
+   "a": [
+    4456,
+    4223
+   ],
+   "b": [
+    4900,
+    4223
+   ],
+   "t": 425.84,
+   "dur": 0.6
+  },
+  {
+   "a": [
+    680,
+    4358
+   ],
+   "b": [
+    1160,
+    4358
+   ],
+   "t": 744.5,
+   "dur": 0.6
+  }
+ ],
  "counters": [
   {
    "c": [
-    814.0,
-    1380.5
+    1900,
+    1760
    ],
-   "t": 68.4,
+   "t": 124.77,
    "dur": 3.0,
    "from": 0,
-   "to": 918,
-   "label": "DIED IN GUYANA \u2014 18 NOV 1978 \u2014 JONESTOWN INSTITUTE",
-   "size": 82.5
+   "to": 81,
+   "label": "MINUTES INSIDE",
+   "size": 130
   },
   {
    "c": [
-    2849.0,
-    5846.5
+    2600,
+    1830
    ],
-   "t": 586.3,
-   "dur": 3.0,
+   "t": 246.3,
+   "dur": 2.5,
    "from": 0,
-   "to": 5,
-   "label": "KILLED AT PORT KAITUMA \u2014 18 NOV 1978",
-   "size": 82.5
+   "to": 6,
+   "label": "WORKS \u2014 ONE ROOM",
+   "size": 120
   },
   {
    "c": [
-    3894.0,
-    5846.5
+    4400,
+    2020
    ],
-   "t": 678.4,
-   "dur": 3.0,
+   "t": 331.24,
+   "dur": 2.5,
    "from": 0,
-   "to": 909,
-   "label": "DIED AT JONESTOWN \u2014 JONESTOWN INSTITUTE",
-   "size": 82.5
+   "to": 13,
+   "label": "WORKS TAKEN",
+   "size": 110
   },
   {
    "c": [
-    3894.0,
-    6814.5
+    3150,
+    3960
    ],
-   "t": 740.0,
-   "dur": 3.0,
+   "t": 497.51,
+   "dur": 2.5,
    "from": 0,
-   "to": 918,
-   "label": "DIED IN GUYANA \u2014 909 + 5 + 4 \u2014 JONESTOWN INSTITUTE",
-   "size": 82.5
+   "to": 6,
+   "label": "HOURS \u2014 THE HEAD START",
+   "size": 110
   }
  ],
  "overlays": {
   "year_cards": [
    {
-    "t0": 16.2,
-    "t1": 19.7,
-    "top": "JONESTOWN, GUYANA",
-    "year": "1978"
+    "t0": 21.9,
+    "t1": 25.2,
+    "top": "BOSTON, MASSACHUSETTS",
+    "year": "1990"
    },
    {
-    "t0": 84.0,
-    "t1": 87.5,
-    "top": "INDIANA",
-    "year": "1931"
+    "t0": 91.6,
+    "t1": 94.6,
+    "top": "INSIDE THE MUSEUM",
+    "year": "1:24 AM"
    },
    {
-    "t0": 97.4,
-    "t1": 100.9,
-    "top": "INDIANAPOLIS",
-    "year": "1955"
+    "t0": 183.2,
+    "t1": 186.2,
+    "top": "18 MARCH 1990",
+    "year": "DUTCH ROOM"
    },
    {
-    "t0": 111.9,
-    "t1": 115.4,
-    "top": "INDIANAPOLIS",
-    "year": "1960"
+    "t0": 192.82,
+    "t1": 195.62,
+    "top": "VERMEER'S THE CONCERT",
+    "year": "1664"
    },
    {
-    "t0": 165.1,
-    "t1": 168.6,
-    "top": "UNITED STATES",
-    "year": "1975"
+    "t0": 210.08,
+    "t1": 212.88,
+    "top": "CHRIST IN THE STORM",
+    "year": "1633"
    },
    {
-    "t0": 169.6,
-    "t1": 173.1,
-    "top": "LOS ANGELES",
-    "year": "1976"
+    "t0": 219.14,
+    "t1": 221.94,
+    "top": "A LADY AND GENTLEMAN IN BLACK",
+    "year": "1633"
    },
    {
-    "t0": 179.8,
-    "t1": 183.3,
-    "top": "CALIFORNIA",
-    "year": "1965"
+    "t0": 282.7,
+    "t1": 285.7,
+    "top": "SECOND FLOOR",
+    "year": "SHORT GALLERY"
    },
    {
-    "t0": 249.7,
-    "t1": 253.2,
-    "top": "GUYANA",
-    "year": "1974"
+    "t0": 390.2,
+    "t1": 395.6,
+    "top": "THE WOMAN WHO BUILT IT",
+    "year": "1840-1924"
    },
    {
-    "t0": 273.5,
-    "t1": 277.0,
-    "top": "GUYANA",
-    "year": "1974"
+    "t0": 403.6,
+    "t1": 406.4,
+    "top": "OPENED TO THE PUBLIC",
+    "year": "1903"
    },
    {
-    "t0": 278.5,
-    "t1": 282.0,
-    "top": "GUYANA",
-    "year": "1977"
+    "t0": 460.02,
+    "t1": 462.82,
+    "top": "THE EMPTY FRAMES - CHOSEN",
+    "year": "1994"
    },
    {
-    "t0": 365.0,
-    "t1": 368.5,
-    "top": "JONESTOWN",
-    "year": "1978"
+    "t0": 467.9,
+    "t1": 470.7,
+    "top": "THE EMPTY FRAMES \u2014 FBI CONFIRMS",
+    "year": "1994"
    },
    {
-    "t0": 372.1,
-    "t1": 375.6,
-    "top": "SPRING",
-    "year": "1978"
+    "t0": 491.5,
+    "t1": 494.5,
+    "top": "THAT MORNING",
+    "year": "8:15 AM"
    },
    {
-    "t0": 419.5,
-    "t1": 423.0,
-    "top": "THE MEMOIR",
-    "year": "1998"
+    "t0": 594.8,
+    "t1": 597.8,
+    "top": "18 MARCH",
+    "year": "2013"
    },
    {
-    "t0": 424.5,
-    "t1": 428.0,
-    "top": "GUYANA",
-    "year": "1978"
+    "t0": 639.34,
+    "t1": 642.14,
+    "top": "REPORTED - BOTH MEN BELIEVED DECEASED",
+    "year": "2015"
    },
    {
-    "t0": 474.6,
-    "t1": 478.1,
-    "top": "GEORGETOWN, GUYANA",
-    "year": "1978"
+    "t0": 672.16,
+    "t1": 674.96,
+    "top": "STATUTE OF LIMITATIONS EXPIRES",
+    "year": "1995"
    },
    {
-    "t0": 565.9,
-    "t1": 569.4,
-    "top": "PORT KAITUMA",
-    "year": "1978"
+    "t0": 710.4,
+    "t1": 713.4,
+    "top": "THE MUSEUM OFFERS",
+    "year": "$10 MILLION"
    },
    {
-    "t0": 651.4,
-    "t1": 654.9,
-    "top": "JONESTOWN",
-    "year": "1978"
+    "t0": 743.42,
+    "t1": 745.12,
+    "top": "THE REWARD GREW",
+    "year": "1997"
    },
    {
-    "t0": 742.1,
-    "t1": 745.6,
-    "top": "GUYANA",
-    "year": "1978"
+    "t0": 745.2,
+    "t1": 748.0,
+    "top": "REWARD DOUBLED - MAY",
+    "year": "2017"
+   },
+   {
+    "t0": 792.4,
+    "t1": 795.2,
+    "top": "THE EMPTY FRAMES",
+    "year": "1994"
    }
   ],
   "thesis": {
-   "t0": 818.3,
-   "t1": 833.0,
-   "line1": "ONE FREEDOM AT A TIME.",
-   "strike_t": 823.0,
-   "line2": "ONE NAME AT A TIME",
-   "line2_t": 823.6
+   "t0": 820.5,
+   "t1": 831.5,
+   "line1": "THE PAINTINGS ARE GONE.",
+   "strike_t": 824.0,
+   "line2": "THE FRAMES WAIT",
+   "line2_t": 826.0
   },
   "end_title": {
-   "t0": 841.8,
-   "title": "JONESTOWN",
-   "sub": "THE CULT THAT ENDED IN THE JUNGLE \u2014 918 NAMES, EVERGREEN CEMETERY, OAKLAND"
+   "t0": 832.5,
+   "title": "THE EMPTY FRAMES",
+   "sub": "THE GARDNER HEIST \u2014 UNSOLVED SINCE 1990"
   }
  },
- "shakes": [],
+ "shakes": [
+  15.2
+ ],
  "flashes": [],
  "captions": {
   "words": [
@@ -4227,31 +3625,31 @@
    },
    {
     "file": "../voice/part2_v2_words.json",
-    "offset": 83.39
+    "offset": 91.331
    },
    {
     "file": "../voice/part3_v2_words.json",
-    "offset": 179.18
+    "offset": 182.961
    },
    {
     "file": "../voice/part4_v2_words.json",
-    "offset": 277.85
+    "offset": 282.484
    },
    {
     "file": "../voice/part5_v2_words.json",
-    "offset": 371.52
+    "offset": 389.218
    },
    {
     "file": "../voice/part6_v2_words.json",
-    "offset": 473.98
+    "offset": 491.173
    },
    {
     "file": "../voice/part7_v2_words.json",
-    "offset": 565.25
+    "offset": 594.536
    },
    {
     "file": "../voice/part8_v2_words.json",
-    "offset": 650.84
+    "offset": 710.081
    }
   ],
   "style": "sans",
@@ -4260,1229 +3658,89 @@
   "chunk_words": 3,
   "y": 0.93
  },
- "camera": [
-  [
-   0.0,
-   4620.0,
-   3850.0,
-   0.13,
-   0
-  ],
-  [
-   0.5,
-   591.2,
-   412.5,
-   1.12,
-   0
-  ],
-  [
-   9.39,
-   607.8,
-   422.4,
-   1.18,
-   0
-  ],
-  [
-   13.2,
-   1608.8,
-   412.5,
-   1.12,
-   0
-  ],
-  [
-   13.7,
-   2524.5,
-   412.5,
-   1.3,
-   0
-  ],
-  [
-   16.25,
-   2541.0,
-   422.4,
-   1.36,
-   0
-  ],
-  [
-   16.4,
-   489.5,
-   896.5,
-   1.5,
-   0
-  ],
-  [
-   27.11,
-   506.0,
-   906.4,
-   1.56,
-   0
-  ],
-  [
-   31.7,
-   1507.0,
-   896.5,
-   1.3,
-   0
-  ],
-  [
-   42.06,
-   1523.5,
-   906.4,
-   1.36,
-   0
-  ],
-  [
-   46.5,
-   2524.5,
-   896.5,
-   1.3,
-   0
-  ],
-  [
-   61.83,
-   2541.0,
-   906.4,
-   1.36,
-   0
-  ],
-  [
-   68.4,
-   489.5,
-   1380.5,
-   1.12,
-   0
-  ],
-  [
-   74.4,
-   506.0,
-   1390.4,
-   1.18,
-   0
-  ],
-  [
-   74.6,
-   1608.8,
-   1380.5,
-   1.12,
-   0
-  ],
-  [
-   81.95,
-   1625.3,
-   1390.4,
-   1.18,
-   0
-  ],
-  [
-   85.1,
-   3569.5,
-   412.5,
-   1.5,
-   0
-  ],
-  [
-   86.85,
-   3586.0,
-   422.4,
-   1.56,
-   0
-  ],
-  [
-   87.0,
-   4688.8,
-   412.5,
-   1.12,
-   0
-  ],
-  [
-   89.35,
-   4705.2,
-   422.4,
-   1.18,
-   0
-  ],
-  [
-   89.5,
-   5604.5,
-   412.5,
-   1.3,
-   0
-  ],
-  [
-   95.5,
-   5621.0,
-   422.4,
-   1.36,
-   0
-  ],
-  [
-   97.0,
-   3671.3,
-   896.5,
-   1.12,
-   0
-  ],
-  [
-   103.0,
-   3687.8,
-   906.4,
-   1.18,
-   0
-  ],
-  [
-   104.7,
-   4587.0,
-   896.5,
-   1.3,
-   0
-  ],
-  [
-   107.55,
-   4603.5,
-   906.4,
-   1.36,
-   0
-  ],
-  [
-   107.7,
-   5706.3,
-   896.5,
-   1.12,
-   0
-  ],
-  [
-   111.25,
-   5722.8,
-   906.4,
-   1.18,
-   0
-  ],
-  [
-   111.4,
-   3671.3,
-   1380.5,
-   1.12,
-   0
-  ],
-  [
-   117.4,
-   3687.8,
-   1390.4,
-   1.18,
-   0
-  ],
-  [
-   118.0,
-   4587.0,
-   1347.5,
-   0.58,
-   0
-  ],
-  [
-   140.27,
-   4730.6,
-   1362.4,
-   0.75,
-   0
-  ],
-  [
-   147.7,
-   5706.3,
-   1380.5,
-   1.12,
-   0
-  ],
-  [
-   159.6,
-   5722.8,
-   1390.4,
-   1.18,
-   0
-  ],
-  [
-   164.7,
-   3671.3,
-   1864.5,
-   1.12,
-   0
-  ],
-  [
-   180.17,
-   3687.8,
-   1874.4,
-   1.18,
-   0
-  ],
-  [
-   186.8,
-   6649.5,
-   412.5,
-   1.3,
-   0
-  ],
-  [
-   189.35,
-   6666.0,
-   422.4,
-   1.36,
-   0
-  ],
-  [
-   189.5,
-   7667.0,
-   412.5,
-   1.45,
-   0
-  ],
-  [
-   199.3,
-   7683.5,
-   422.4,
-   1.51,
-   0
-  ],
-  [
-   203.5,
-   8786.2,
-   412.5,
-   1.12,
-   0
-  ],
-  [
-   209.5,
-   8802.8,
-   422.4,
-   1.18,
-   0
-  ],
-  [
-   210.6,
-   6649.5,
-   863.5,
-   0.58,
-   0
-  ],
-  [
-   232.12,
-   6793.1,
-   878.4,
-   0.75,
-   0
-  ],
-  [
-   239.3,
-   7768.8,
-   896.5,
-   1.12,
-   0
-  ],
-  [
-   246.23,
-   7785.3,
-   906.4,
-   1.18,
-   0
-  ],
-  [
-   249.2,
-   8684.5,
-   896.5,
-   1.3,
-   0
-  ],
-  [
-   255.2,
-   8701.0,
-   906.4,
-   1.36,
-   0
-  ],
-  [
-   256.0,
-   6751.3,
-   1380.5,
-   1.12,
-   0
-  ],
-  [
-   262.0,
-   6767.8,
-   1390.4,
-   1.18,
-   0
-  ],
-  [
-   263.0,
-   7667.0,
-   1380.5,
-   1.3,
-   0
-  ],
-  [
-   276.02,
-   7683.5,
-   1390.4,
-   1.36,
-   0
-  ],
-  [
-   281.6,
-   591.2,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   288.53,
-   607.8,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   291.5,
-   1507.0,
-   2887.5,
-   1.45,
-   0
-  ],
-  [
-   293.75,
-   1523.5,
-   2897.4,
-   1.51,
-   0
-  ],
-  [
-   293.9,
-   2626.2,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   297.45,
-   2642.8,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   297.6,
-   591.2,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   302.15,
-   607.8,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   302.3,
-   1507.0,
-   3371.5,
-   1.3,
-   0
-  ],
-  [
-   316.16,
-   1523.5,
-   3381.4,
-   1.36,
-   0
-  ],
-  [
-   322.1,
-   2626.2,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   331.34,
-   2642.8,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   335.3,
-   591.2,
-   3855.5,
-   1.12,
-   0
-  ],
-  [
-   343.35,
-   607.8,
-   3865.4,
-   1.18,
-   0
-  ],
-  [
-   346.8,
-   1608.8,
-   3855.5,
-   1.12,
-   0
-  ],
-  [
-   365.42,
-   1625.3,
-   3865.4,
-   1.18,
-   0
-  ],
-  [
-   373.4,
-   3671.3,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   379.4,
-   3687.8,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   381.8,
-   4688.8,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   388.66,
-   4705.2,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   391.6,
-   5706.3,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   396.25,
-   5722.8,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   396.4,
-   3671.3,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   407.32,
-   3687.8,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   412.0,
-   4688.8,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   418.0,
-   4705.2,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   418.9,
-   5706.3,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   424.92,
-   5722.8,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   427.5,
-   3569.5,
-   3822.5,
-   0.58,
-   0
-  ],
-  [
-   454.5,
-   3713.1,
-   3837.4,
-   0.75,
-   0
-  ],
-  [
-   463.5,
-   4688.8,
-   3855.5,
-   1.12,
-   0
-  ],
-  [
-   470.85,
-   4705.2,
-   3865.4,
-   1.18,
-   0
-  ],
-  [
-   474.0,
-   6751.3,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   478.25,
-   6767.8,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   478.4,
-   7667.0,
-   2887.5,
-   1.5,
-   0
-  ],
-  [
-   484.7,
-   7683.5,
-   2897.4,
-   1.56,
-   0
-  ],
-  [
-   487.4,
-   8786.2,
-   2887.5,
-   1.12,
-   0
-  ],
-  [
-   493.4,
-   8802.8,
-   2897.4,
-   1.18,
-   0
-  ],
-  [
-   495.0,
-   6649.5,
-   3371.5,
-   1.3,
-   0
-  ],
-  [
-   498.25,
-   6666.0,
-   3381.4,
-   1.36,
-   0
-  ],
-  [
-   498.4,
-   7768.8,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   502.45,
-   7785.3,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   502.6,
-   8786.2,
-   3371.5,
-   1.12,
-   0
-  ],
-  [
-   511.49,
-   8802.8,
-   3381.4,
-   1.18,
-   0
-  ],
-  [
-   515.3,
-   6751.3,
-   3855.5,
-   1.12,
-   0
-  ],
-  [
-   530.91,
-   6767.8,
-   3865.4,
-   1.18,
-   0
-  ],
-  [
-   537.6,
-   7768.8,
-   3855.5,
-   1.12,
-   0
-  ],
-  [
-   543.69,
-   7785.3,
-   3865.4,
-   1.18,
-   0
-  ],
-  [
-   546.3,
-   8786.2,
-   3855.5,
-   1.12,
-   0
-  ],
-  [
-   559.6,
-   8802.8,
-   3865.4,
-   1.18,
-   0
-  ],
-  [
-   565.3,
-   489.5,
-   5362.5,
-   1.5,
-   0
-  ],
-  [
-   570.85,
-   506.0,
-   5372.4,
-   1.56,
-   0
-  ],
-  [
-   571.0,
-   1608.8,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   575.85,
-   1625.3,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   576.0,
-   2626.2,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   578.85,
-   2642.8,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   579.0,
-   489.5,
-   5846.5,
-   1.3,
-   0
-  ],
-  [
-   582.35,
-   506.0,
-   5856.4,
-   1.36,
-   0
-  ],
-  [
-   582.5,
-   1608.8,
-   5846.5,
-   1.12,
-   0
-  ],
-  [
-   586.15,
-   1625.3,
-   5856.4,
-   1.18,
-   0
-  ],
-  [
-   586.3,
-   2524.5,
-   5846.5,
-   1.12,
-   0
-  ],
-  [
-   591.65,
-   2541.0,
-   5856.4,
-   1.18,
-   0
-  ],
-  [
-   591.8,
-   591.2,
-   6330.5,
-   1.12,
-   0
-  ],
-  [
-   598.45,
-   607.8,
-   6340.4,
-   1.18,
-   0
-  ],
-  [
-   601.3,
-   1608.8,
-   6330.5,
-   1.12,
-   0
-  ],
-  [
-   607.39,
-   1625.3,
-   6340.4,
-   1.18,
-   0
-  ],
-  [
-   610.0,
-   2626.2,
-   6330.5,
-   1.12,
-   0
-  ],
-  [
-   616.0,
-   2642.8,
-   6340.4,
-   1.18,
-   0
-  ],
-  [
-   617.4,
-   489.5,
-   6781.5,
-   0.58,
-   0
-  ],
-  [
-   642.45,
-   633.1,
-   6796.4,
-   0.75,
-   0
-  ],
-  [
-   650.8,
-   3671.3,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   654.45,
-   3687.8,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   654.6,
-   4688.8,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   661.18,
-   4705.2,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   664.0,
-   5706.3,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   674.08,
-   5722.8,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   678.4,
-   3569.5,
-   5846.5,
-   1.12,
-   0
-  ],
-  [
-   683.85,
-   3586.0,
-   5856.4,
-   1.18,
-   0
-  ],
-  [
-   684.0,
-   4688.8,
-   5846.5,
-   1.12,
-   0
-  ],
-  [
-   690.0,
-   4705.2,
-   5856.4,
-   1.18,
-   0
-  ],
-  [
-   690.7,
-   5706.3,
-   5846.5,
-   1.12,
-   0
-  ],
-  [
-   696.7,
-   5722.8,
-   5856.4,
-   1.18,
-   0
-  ],
-  [
-   697.9,
-   3671.3,
-   6330.5,
-   1.12,
-   0
-  ],
-  [
-   703.35,
-   3687.8,
-   6340.4,
-   1.18,
-   0
-  ],
-  [
-   703.5,
-   4688.8,
-   6330.5,
-   1.12,
-   0
-  ],
-  [
-   714.42,
-   4705.2,
-   6340.4,
-   1.18,
-   0
-  ],
-  [
-   719.1,
-   5706.3,
-   6330.5,
-   1.12,
-   0
-  ],
-  [
-   733.73,
-   5722.8,
-   6340.4,
-   1.18,
-   0
-  ],
-  [
-   740.0,
-   3569.5,
-   6814.5,
-   1.12,
-   0
-  ],
-  [
-   744.35,
-   3586.0,
-   6824.4,
-   1.18,
-   0
-  ],
-  [
-   744.5,
-   4688.8,
-   6814.5,
-   1.12,
-   0
-  ],
-  [
-   755.07,
-   4705.2,
-   6824.4,
-   1.18,
-   0
-  ],
-  [
-   759.6,
-   5706.3,
-   6814.5,
-   1.12,
-   0
-  ],
-  [
-   771.08,
-   5722.8,
-   6824.4,
-   1.18,
-   0
-  ],
-  [
-   776.0,
-   6751.3,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   783.0,
-   6767.8,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   786.0,
-   7768.8,
-   5362.5,
-   1.12,
-   0
-  ],
-  [
-   789.45,
-   7785.3,
-   5372.4,
-   1.18,
-   0
-  ],
-  [
-   789.6,
-   8684.5,
-   5362.5,
-   1.3,
-   0
-  ],
-  [
-   795.6,
-   8701.0,
-   5372.4,
-   1.36,
-   0
-  ],
-  [
-   797.7,
-   6649.5,
-   5846.5,
-   1.5,
-   0
-  ],
-  [
-   801.95,
-   6666.0,
-   5856.4,
-   1.56,
-   0
-  ],
-  [
-   802.1,
-   7667.0,
-   5846.5,
-   1.3,
-   0
-  ],
-  [
-   804.95,
-   7683.5,
-   5856.4,
-   1.36,
-   0
-  ],
-  [
-   805.1,
-   8786.2,
-   5846.5,
-   1.12,
-   0
-  ],
-  [
-   827.71,
-   8802.8,
-   5856.4,
-   1.18,
-   0
-  ],
-  [
-   837.4,
-   4620.0,
-   3850.0,
-   0.13,
-   0
-  ],
-  [
-   850.33,
-   4620.0,
-   3850.0,
-   0.13,
-   0
-  ]
- ],
  "sound_cues": {
-  "duration": 850.33,
+  "duration": 835.5,
   "whoosh": [
-   83.4,
-   179.2,
-   277.9,
-   371.5,
-   474.0,
-   565.3,
-   650.8,
-   776.0,
-   837.4
+   21.0,
+   91.6,
+   183.2,
+   282.7,
+   389.5,
+   491.5,
+   594.8,
+   710.4,
+   818.5
   ],
   "type": [
-   0.5,
-   13.2,
-   16.6,
-   46.7,
-   74.6,
-   85.3,
-   87.0,
-   97.0,
-   97.2,
-   107.7,
-   111.4,
-   118.0,
-   147.7,
-   164.7,
-   189.7,
-   203.5,
-   210.6,
-   239.3,
-   256.0,
-   281.6,
-   293.9,
-   297.6,
-   322.1,
-   335.3,
-   346.8,
-   373.4,
-   373.6,
-   381.8,
-   391.6,
-   396.4,
-   412.0,
-   418.9,
-   427.5,
-   427.7,
-   463.5,
-   474.0,
-   478.6,
-   487.4,
-   498.4,
-   502.6,
-   515.3,
-   537.6,
-   546.3,
-   565.5,
-   571.0,
-   576.0,
-   576.2,
-   582.5,
-   591.8,
-   601.3,
-   610.0,
-   617.4,
-   650.8,
-   654.6,
-   664.0,
-   684.0,
-   690.7,
-   697.9,
-   703.5,
-   719.1,
-   744.5,
-   759.6,
-   776.0,
-   786.0,
-   789.8,
-   805.1
+   5.5,
+   23.36,
+   33.06,
+   36.72,
+   44.16,
+   71.02,
+   91.33,
+   91.4,
+   96.03,
+   100.43,
+   106.79,
+   127.39,
+   145.01,
+   150.5,
+   182.96,
+   193.34,
+   209.08,
+   218.66,
+   225.72,
+   232.48,
+   242.16,
+   266.64,
+   282.48,
+   288.62,
+   303.8,
+   322.34,
+   338.66,
+   371.16,
+   389.22,
+   392.4,
+   399.32,
+   416.28,
+   453.66,
+   491.17,
+   513.79,
+   539.97,
+   552.81,
+   594.54,
+   602.2,
+   613.0,
+   616.5,
+   624.28,
+   639.06,
+   668.42,
+   710.08,
+   714.52,
+   726.06,
+   738.18,
+   751.0,
+   764.6,
+   791.2
   ],
   "thud": [
-   336.9,
-   393.5,
-   619.6,
-   654.5
+   571.45,
+   635.1,
+   770.14
   ],
   "shot": [],
   "scratch": [
-   85.6,
-   478.9,
-   805.2
+   392.4
   ],
   "tension": [
-   277.9,
-   335.3,
-   474.0,
-   565.3,
-   582.5,
-   650.8,
-   678.4
+   91.331,
+   182.961,
+   282.484,
+   389.218,
+   491.173,
+   594.536,
+   710.081
   ]
  }
 }
