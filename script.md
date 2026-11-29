@@ -1,360 +1,128 @@
-# Script v2 — The Gardner Museum Heist: The Empty Frames
+# Script v2 — The Manhunt for Pablo Escobar
 
 **Format:** Narration for Kokoro male voice (Liam). Plain sentences. All years and numbers spelled as spoken.
 **Length target:** ~2,600+ words.
-**Structure:** Stage 0 — cold open in scene → question hook → pull-back → date-led storytelling → closing echo.
-**Facts:** Every claim traces to research/brief.md. The thieves were never conclusively identified in public; no one was ever charged and no work was ever recovered. Suspects are suspects only.
+**Structure:** Cold open inside the final scene → question-hook → time/place pull-back → date-led storytelling → closing echo of the opening.
+**Facts:** Every claim traces to research/brief.md only. Casualty and wealth figures are attributed where sources vary. Who fired the fatal shot is presented as disputed; the official account is the Search Bloc's.
 
 ---
 
 ## PART 1
 
-The bell rings.
+A man runs across a roof in Medellín.
 
-It is past one in the morning. The street is quiet. The museum is dark.
+Below him, a door gives way. Boots are in the house. Shouts rise up the stairwell. He keeps moving, rooftop to rooftop, looking for the gap that is not there.
 
-Two men stand at the side door. Police uniforms. Hats. Badges.
+Minutes earlier, he was on a telephone. Talking to his family. Talking too long. He knew the rule about telephones — never stay on the line long enough to be traced. He had lived by that rule for sixteen months. This time, he broke it.
 
-They say they are responding to a disturbance. They say: let us in.
+So here is the question this film has to answer. How do you hunt a man who can offer every hunter the same choice — plata o plomo, silver or lead, a bribe or a bullet — and who has spent years making sure both offers are real?
 
-Inside, a young guard hears them. He looks at the uniforms. He looks at the door.
+And here is the human knot at the centre of it. The call that gives him away is not a business call. It is a call to his wife and children, held under police guard in Bogotá. The one thing he will not give up is the one thing that can find him. Which does a man like that protect — his family, or himself? In the end, he could not protect both.
 
-He opens it.
-
-How do two men walk into a museum in police uniforms — and walk out with thirteen works of art that are never seen again?
-
-Boston, Massachusetts. The early hours of Sunday, March the eighteenth, nineteen ninety. The night after Saint Patrick's Day.
-
-The city has been celebrating. Bars have been full. Police have been spread across Boston.
-
-And at the Isabella Stewart Gardner Museum, two night guards are on duty. Only two.
-
-The guard at the door is Rick Abath. He is twenty-three years old.
-
-Here is his dilemma. Plain and cruel.
-
-The uniforms say trust us. Museum policy says do not.
-
-Policy required confirming the officers first. No opening the door on a uniform alone.
-
-Abath does not make that confirmation. At about twenty-four minutes past one, he lets the men in.
-
-Was it tiredness? Was it the uniform? Was it the story — a disturbance, on the loudest night of the year — sounding too ordinary to doubt?
-
-The record does not answer that. The record shows the choice. And the cost.
-
-Because these men are not police.
-
-And once that door opens, the museum is theirs.
-
-Behind that door stands a private collection built over a lifetime. Paintings. Sculpture. Furniture. Tapestries. Room after room, arranged exactly as one woman wanted them.
-
-Tonight there is no crowd to protect it. No line of visitors. No staff filling the halls.
-
-Just two guards. A dark building. And two strangers already inside.
-
-The night has barely begun. The clock is already running.
+Now pull back. Colombia. The second of December, nineteen ninety-three. One day after the fugitive's forty-fourth birthday. The city is Medellín, the district is Los Olivos, and the man on the roof is Pablo Emilio Escobar Gaviria — founder of the Medellín cartel, once the most powerful cocaine trafficker in the world. By the end of this afternoon, the sixteen-month manhunt is over. But it does not begin on this roof. It begins forty-four years earlier, in a farming town in the hills of Antioquia, with a farmer's son who learned early that everything — and everyone — had a price.
 
 ## PART 2
 
-The men move fast.
+Pablo Emilio Escobar Gaviria is born on December the first, nineteen forty-nine, in Rionegro, Antioquia. His father is a farmer. His mother is a schoolteacher. The family moves to Envigado, a suburb of Medellín, and it is there that the boy grows up.
 
-They order Abath away from his desk. Then they tell him to call the other guard.
+Crime comes early, and it comes small. Britannica's account lists the teenage years plainly: fake diplomas. Smuggled goods. Stolen tombstones, resold. Car theft. In nineteen seventy-four, car theft brings his first arrest. Nothing in that list predicts an empire. So what changes? The product changes.
 
-His name is Randy Hestand. He is twenty-five.
+In the middle of the nineteen seventies, Escobar helps found the organisation that becomes the Medellín cartel. His partners include the Ochoa brothers — Juan David, Jorge Luis, and Fabio. The cartel produces cocaine. It transports cocaine. It sells cocaine, chiefly into the United States. And it does all of it at a scale nobody has attempted before.
 
-Hestand comes. The trap closes.
+By the middle of the nineteen eighties, the Medellín cartel dominates the cocaine trade. The money stops sounding real. Britannica reports the cartel's earnings estimated at four hundred and twenty million dollars a week at the peak. Escobar's own wealth is put at roughly twenty-five billion dollars by Britannica. Other estimates place his fortune nearer thirty billion. Every one of those figures is an estimate, and they are given here as estimates — but even the lowest of them makes a farmer's son one of the richest men on Earth.
 
-One of the men says it out loud: "Gentlemen, this is a robbery."
+He spends like it. Between Bogotá and Medellín he builds Hacienda Nápoles, a seven-thousand-acre estate with a private zoo. And in Medellín, he spends on the poor as well — building projects in the districts nobody else builds in. The spending earns him something money is not supposed to buy. In nineteen eighty-two, he is elected as an alternate member of Colombia's Chamber of Representatives. The poor of Medellín give him a name from an old story. Robin Hood.
 
-No shouting needed. The uniforms did the shouting for them.
-
-Both guards are overpowered. Bound with duct tape. Handcuffed.
-
-They are taken down to the basement. One is secured to a pipe. The other to a workbench.
-
-They will stay there for hours.
-
-And upstairs? Silence.
-
-The museum is now empty of anyone who can stop what happens next. The galleries are dark. The rooms are still. The art is exactly where it has hung for years.
-
-For eighty-one minutes, the thieves move through the building. Motion detectors record their movements. Room by room. Step by step.
-
-A record of a crime. But not a face. Not a name.
-
-What does a detector prove? That someone was there. That someone moved from this room to that room, at this minute, then that minute.
-
-It cannot say who. It cannot say why these rooms. It cannot say where the art will go when the doors close again.
-
-The thieves make two trips out to their car with the art. Two trips. In. Out. In. Out.
-
-Before leaving, they remove the videotape from the closed-circuit television system.
-
-Think about that order of work. First the guards. Then the galleries. Then the tape.
-
-Control the people. Take the pictures. Take the evidence of yourselves.
-
-Was this improvisation? Or rehearsal?
-
-The brief facts do not settle it. What they show is control of the opening minutes — the one part of the night that had to work.
-
-If the door stays shut, there is no heist. If the guards raise the alarm, there is no eighty-one minutes.
-
-Instead, the basement door closes. The guards are bound below. And above them, unseen, unheard, the thieves begin with the greatest room in the house.
+But hold that image up to the light. A congressman. A benefactor. A zoo owner. Is that the man? Or is it the costume the man wears? The answer is in his own phrase — the phrase he does business by. Plata o plomo. Silver, or lead.
 
 ## PART 3
 
-They go to the second floor. To the Dutch Room.
+Plata o plomo. Take the bribe, or take the bullet. It is not a threat Escobar makes once. It is the system he runs. An official who can be bought is bought. An official who cannot be bought learns what the other half of the offer means.
 
-This is the crown of the collection. The great Dutch paintings. The room Isabella Stewart Gardner filled with masters of the sixteen hundreds.
+On August the eighteenth, nineteen eighty-nine, Luis Carlos Galán is assassinated. Galán is a presidential candidate. He is an opponent of the cartels. The Medellín cartel is widely held responsible for his killing — widely held, and stated here as the record states it.
 
-The thieves go to work.
+Three months later, the violence leaves the ground. On November the twenty-seventh, nineteen eighty-nine, Avianca Flight two zero three is destroyed by a bomb. More than one hundred people are killed. The cartel is blamed. Britannica describes the target as an alleged informant — one alleged informant, and more than one hundred dead. Read those two facts together. That is the arithmetic of plata o plomo when the answer is no.
 
-Johannes Vermeer's The Concert. Painted around sixteen sixty-four. A man and two women making music in a quiet room.
+Days later, on December the sixth, a truck bomb destroys the headquarters of the DAS, Colombia's security police, in Bogotá. Dozens are killed — commonly reported at fifty-two. The standard record attributes the bombing to the Medellín cartel.
 
-Vermeer left only a few dozen paintings in the world. This one is widely described as the most valuable unrecovered painting in the world.
+Why would a trafficker bomb an airliner and a police headquarters? Because the war is not really about cocaine. It is about extradition. The traffickers issue their communiqués under a front name — Los Extraditables, the Extraditables — and the slogan belongs to that group, in its own words: "We prefer a grave in Colombia to a cell in the United States." A grave in Colombia. A cell in the United States. Escobar's whole war sits inside that one choice, and he is determined that Colombia, not America, will do the choosing.
 
-It is removed from its frame.
+Britannica carries one more figure, and it is carried here exactly as Britannica frames it. He reportedly killed some four thousand people — reportedly, across his career, on his orders. Not a settled count. A reported one. Even handled with that care, the number explains what happens next.
 
-Then Rembrandt van Rijn. Christ in the Storm on the Sea of Galilee. Sixteen thirty-three. A boat. A violent sea. Rembrandt's only known seascape.
-
-It is cut from its frame.
-
-Another Rembrandt follows. A Lady and Gentleman in Black. Also sixteen thirty-three.
-
-Cut from its frame.
-
-A third Rembrandt is tiny. Portrait of the Artist as a Young Man. A small self-portrait etching. No bigger than a postage stamp. Taken from beside a chest. Removed from its frame.
-
-Then Landscape with an Obelisk. By Govert Flinck. At the time of the theft, it was long attributed to Rembrandt.
-
-Removed from its frame.
-
-And one object that is not a painting at all. An ancient Chinese bronze gu. A beaker. A ritual vessel. Lifted from a table.
-
-Count them. Six works. One room.
-
-Is this the work of men who know art? Or men who know a list?
-
-The cutting argues one way. The choosing argues another.
-
-Cutting a canvas is rough work. It risks the edges. It risks the painting itself. Men stealing beauty, damaging it as they take it.
-
-And yet the selection is not random. Vermeer. Rembrandt. Rembrandt again. The heart of the Dutch Room, taken in the dark.
-
-Frames are left behind. Empty. One frame is later found left on the security director's office chair.
-
-A message? A mistake? A piece of contempt dropped on a chair?
-
-No verified answer survives. Only the fact. A frame, on a chair, in an emptied room.
-
-Six works are gone. The thieves are not finished.
+In nineteen eighty-nine, President Virgilio Barco creates the answer. The Search Bloc — in Spanish, the Bloque de Búsqueda. An elite unit of the National Police, built for one job only: capturing Escobar and his associates. United States agencies, including the DEA, advise and support it. The hunt has a name now. But can a police unit hunt a man who has already bought or buried half the state around him? The first answer Colombia gets is the strangest one of all. Escobar surrenders — into a prison he builds himself.
 
 ## PART 4
 
-They stay on the second floor. The Short Gallery is next.
+By nineteen ninety-one, the terms of the war shift. Colombia is writing a new constitution. On June the nineteenth, nineteen ninety-one — the very day the constituent assembly votes to ban extradition in that new constitution — Pablo Escobar surrenders.
 
-Here the haul changes character. Smaller. Quieter. Works on paper.
+Look at the timing. The ban is voted. The fugitive walks in. Coincidence? The record simply lays the two events on the same day, and lets them sit there.
 
-Five works by Edgar Degas. Studies and drawings. Horses. Jockeys. Roads. Movement caught in a few lines.
+He is sentenced to five years. And under the surrender deal, he serves them in La Catedral — the Cathedral. A prison he has built himself, on a hillside above Envigado. His home town. His ground.
 
-Among them are two studies titled Study for the Programme. Leaving the Paddock. Procession on a Road near Florence. Three Mounted Jockeys.
+A prison. That is the word on the documents. Now walk through it. A football pitch. A nightclub. A sauna. A waterfall. Telephones. Computers. Fax machines. From inside La Catedral, the head of the Medellín cartel is housed in a building of his own design, above his own town, with the instruments of his business installed around him. Is that a sentence? Or is it the state paying rent on its own surrender?
 
-Five works on paper. Delicate things. Easy to carry. Easy to hide.
+For a year, the arrangement holds. Then it breaks — from the inside. Escobar has two cartel members tortured and killed inside La Catedral itself. Even by the terms of this deal, that is too much. The government moves to transfer him to another prison.
 
-Then something stranger.
+July the twenty-second, nineteen ninety-two. The transfer operation begins. And in the middle of it, Pablo Escobar escapes custody.
 
-A bronze eagle. A finial. The small ornament from the top of a flag — the standard of Napoleon's Imperial Guard, the First Regiment of Grenadiers.
-
-The thieves try to unscrew the flag itself. They fail. So they take only the eagle.
-
-Why take that? Beside a Vermeer, it is worth almost nothing.
-
-And the questions keep coming. Downstairs, in the Blue Room, on the first floor, they take one more painting. Chez Tortoni. By Édouard Manet. A man at a café table.
-
-Its frame is left behind.
-
-Thirteen works. That is the total now. Six from the Dutch Room. Six from the Short Gallery — the five Degas works and the eagle. One from the Blue Room.
-
-But look at what they leave.
-
-They take down Rembrandt's Self-Portrait, Age Twenty-Three. Then they leave it. Leaning against a cabinet.
-
-They never touch Titian's The Rape of Europa. The museum's most valuable single painting. Untouched.
-
-So which is it? A shopping list, followed to the letter? Or men grabbing what catches the eye, in the dark, against the clock?
-
-Experts have argued both ways ever since. The facts support the argument. They do not end it.
-
-At forty-five minutes to three, the eighty-one minutes end. The second trip to the car is made. The videotape is gone with them.
-
-And the value? Put it carefully, because attribution matters here.
-
-The FBI values the haul at over five hundred million dollars. The FBI calls it the largest property crime in United States history.
-
-Later reporting has cited higher estimates. This film does not. The figure that stands is the FBI's.
-
-Over five hundred million dollars. Carried out of a side door. In two trips. In the dark.
+Just like that, the deal is ash. The man Colombia thought it had caged for five years is gone — out of the prison he built, into the country he knows street by street. Think about what the state has spent. A constitutional ban. A five-year sentence. A palace called a prison. And what does it hold at the end of all that spending? Nothing. An empty cell on a hillside, and a manhunt that now has to start again — against a man who has just learned that even surrender ends in a transfer van. The second hunt will offer him no deals. And this time, the hunters reorganise around one commander who cannot be bought.
 
 ## PART 5
 
-To understand the empty walls, you have to understand the woman.
+The Search Bloc is re-formed for the second hunt. Command of it, in its final and decisive phase, sits with Colonel Hugo Martínez Poveda of the National Police.
 
-Isabella Stewart Gardner. Eighteen forty to nineteen twenty-four. A Boston art collector. Bold. Determined. Exact.
+Escobar tests him the way Escobar tests everyone. With the offer. The accounts of the hunt — Mark Bowden's *Killing Pablo* records it — say Escobar offered Martínez six million dollars to call off the hunt. Six million dollars. One man. One refusal is all it takes to end the manhunt and retire rich. Martínez refuses. That refusal is a single-source account, widely repeated, and it is given here as an account — but everything the Search Bloc does next is consistent with it. The offer was made to the wrong man.
 
-She built the museum to house her personal collection. She opened it to the public in nineteen oh three.
+So the hunt becomes a grind. Raids on safe houses across Medellín and the Aburrá Valley. One after another. And raid by raid, the circle shrinks. Escobar's lieutenants are killed or captured. His bodyguards are killed or captured. One by one — that is the phrase the accounts keep using, the phrase his own son's memoir and Bowden's book both support. A shrinking circle.
 
-And she placed each piece exactly where she wanted it. This room. This wall. This light. Nothing by accident.
+Picture the mathematics of it. Every lieutenant taken is a door Escobar can no longer use. Every bodyguard lost is a night he sleeps less safely. The cartel that once dominated a world trade is being reduced, address by address, to the man at its centre. Can money still save him? The money is still there. But money needs people to move it, hide it, spend it — and the people are going.
 
-The building was not a warehouse. It was a composition. She composed it herself, picture by picture, object by object.
+And the hunters hold one more card. His family. In late November nineteen ninety-three, Escobar's wife and children try to leave Colombia. They are refused entry to Germany, and returned. The family is then held under police guard at the Tequendama Residences in Bogotá — held, guarded, and, above all, reachable by telephone. Every telephone there is monitored.
 
-Then she protected it. In her will.
-
-Her will stipulated that the arrangement of the collection should not be altered. That no items were to be sold from the collection. That none were to be purchased into it.
-
-Read that again. Not altered. Nothing sold. Nothing bought in.
-
-So a theft here is not like a theft anywhere else. Take a painting from an ordinary gallery, and another can hang in its place.
-
-Take one here? The space itself is frozen by her instruction.
-
-The holes the thieves cut into the Dutch Room cannot simply be filled. The composition has a missing Vermeer in it. Forever — unless the Vermeer comes back.
-
-But here, precision matters. A popular claim says the will alone forces the empty frames to stay on the walls.
-
-The museum's own account is simpler. And sadder.
-
-The museum itself states it has chosen to display the empty frames since nineteen ninety-four. As a reminder of what was lost. And in hope the works will return.
-
-The FBI confirms the empty frames have hung in the Dutch Room since nineteen ninety-four.
-
-Chosen. Not merely compelled. Chosen.
-
-Is there a difference? There is. A rule can be obeyed without feeling. A choice is renewed every morning the doors open.
-
-Every visitor who stops in that room renews it. Every child told the story in front of an empty frame renews it.
-
-The frames say two things at once. This was here. And this may come back.
-
-Loss. And hope. Hung side by side, in gold, on the same wall.
+There is the trap, and it is not built of wire or steel. It is built of the one loyalty Escobar has never sold. The police do not have to find him. They have to wait beside the telephones of the people he loves, and let him find himself. The question is only whether he will call. Anyone who understood the man knew the answer. He would call.
 
 ## PART 6
 
-The discovery comes late. Cruelly late.
+But the police are not the only hunters. In January nineteen ninety-three, after a car bomb in Bogotá, a new name announces itself. Los Pepes. The name is a sentence in itself: Los Perseguidos por Pablo Escobar — the People Persecuted by Pablo Escobar.
 
-At about a quarter past eight that morning, the next guards arrive. They call the police. In the basement, Abath and Hestand are found. Bound. Where the thieves left them.
+Who are they? Follow the grievances. Defectors from Escobar's own organisation — men who know his houses, his routes, his people, because they were his people. The paramilitary family of Fidel Castaño. Relatives of his victims. And, by most accounts, money from the rival Cali cartel. Persecuted men, armed men, and a competitor's bank account. That is Los Pepes.
 
-Six hours. That is the head start.
+Their campaign runs through nineteen ninety-three, and it is aimed at everything around Escobar. His associates. His lawyers. His family members. His property. Where the Search Bloc raids a house, Los Pepes burn the whole support structure down. The brief record puts it plainly: their attacks stripped Escobar of money, of men, and of hiding places — faster than police raids alone had done.
 
-Six hours for a car to vanish into Boston. For paintings to change hands. For a trail to go cold before anyone even knows to follow it.
+How many did Los Pepes kill? Here, the record refuses to settle, and this film will not settle it either. The figures vary widely by source — from scores of associates, in Bowden's accounting, to more than three hundred in other summaries. Scores. Or hundreds. The range itself is the honest fact, and the range is what you are given.
 
-And what do investigators have? Less than the night promised.
+And then there is the allegation that hangs over the whole hunt. Allegations that members of the Search Bloc shared intelligence with Los Pepes appear in United States documents and in later testimony. Allegations. Not court findings — that distinction matters, and this film keeps it. No court has established them. But consider what even the allegation means. The state hunts a man with warrants and raids, while a death squad hunts the same man with his own methods — and the two hunts run, street by street, through the same city, at the same time.
 
-No videotape. The thieves took it. Thin physical evidence. The FBI itself has had to work a case that lacks strong physical evidence.
-
-So how do you investigate a crime with almost nothing left behind?
-
-The Bureau's answer, over decades, has been people. Interrogations. Informants. Undercover work.
-
-The FBI's Boston Field Office continues to investigate. In partnership with the museum. And with the Massachusetts United States Attorney's Office. Following leads around the world.
-
-The stolen works are listed in the FBI's National Stolen Art File. Thirteen entries. Still open.
-
-The Bureau has focused substantially on Boston-area organised crime. That focus is a fact. What it has produced is another matter.
-
-And suspicion, inevitably, circles back to the door. To Abath.
-
-He was investigated for years. Reporting notes he was the only person the motion sensors tracked in the Blue Room area that night.
-
-Investigated. For years. Under that shadow.
-
-But investigated is not charged. And Abath was never charged.
-
-Say it plainly, because the record demands it. In this telling, Rick Abath is a victim of the crime. A young guard who opened a door he should have kept shut — and who was then bound in a basement while the museum was emptied above him.
-
-Was he careless? The policy breach says yes. Was he a thief? No charge has ever said so.
-
-Between those two sentences lies a man's whole life after one night. One decision at a door. And an investigation that never quite lets go of the person who made it.
+So ask the uncomfortable question plainly. When the law and the lawless hunt the same man, and the man falls — whose victory is it? By the end of nineteen ninety-three, that question is no longer theoretical. Escobar has the police behind him, a death squad beside them, and almost nothing left in front of him. No organisation. A shrinking circle, shrunk. What he has left is a telephone, and a family in Bogotá. And winter is coming for the man on the roof.
 
 ## PART 7
 
-Twenty-three years pass. Then the Bureau speaks.
+Late November, nineteen ninety-three. Escobar's world is now a list of things that are gone.
 
-March the eighteenth, twenty thirteen. The same date as the theft. Twenty-three years to the day.
+The cartel is gone as the power it was. The lieutenants are gone, killed or captured one by one. The safe houses are raided, burned, watched. The family is gone — not dead, but held, under police guard, at the Tequendama Residences in Bogotá, after Germany refused them entry and sent them back. And the telephones at the Tequendama are monitored. Every word into those rooms is a word the hunters can hear.
 
-FBI Special Agent in Charge Richard DesLauriers announces that the Bureau has identified the thieves. With high confidence.
+He calls anyway.
 
-Identified as what? As members of a criminal organisation based in New England and the mid-Atlantic.
+That is the fact the whole manhunt turns on, so say it slowly. Escobar telephones his family in Bogotá. In some of the calls, he poses as a journalist. Think about that performance. The most wanted man in Colombia, pretending to be a reporter, just to hear his family's voices and speak to them in safety. Does the disguise fool the listeners? The listeners are a Search Bloc signals team. And a signals team does not need to believe the voice. It needs the voice to keep talking.
 
-And the art? According to the FBI, it had been moved to Connecticut. And to the Philadelphia area. Some works, the Bureau said, had been offered for sale there, years earlier.
+Because a telephone call, held open, is a signal. And a signal can be followed. In the standard accounts of the hunt, the direction-finding equipment that day is worked by Lieutenant Hugo Martínez Bolívar — the commander's own son. Father and son. One commands the hunt. The other listens for its final sound. The bribe the father refused has become a family duty the son is now finishing.
 
-Then the announcement stops. Deliberately.
+December the first, nineteen ninety-three. Pablo Escobar turns forty-four. He spends his birthday in hiding, in Medellín, in the city he once effectively owned. No estate. No zoo. No Congress seat. A birthday spent in hiding, one day past the summit of the richest criminal career the world had seen — and one day before its end.
 
-The FBI does not publicly name the thieves. Not at that announcement. Not in the words the Bureau puts on the record.
-
-So the public learns this: the Bureau believes it knows who. And the public is not told who.
-
-Can a case be solved and unsolved at the same time? This one manages it.
-
-In twenty fifteen, reporting added a further update. The FBI stated the two individuals it believed carried out the robbery were deceased.
-
-Believed. Stated. Reported. Hold those words. They are the load-bearing words of this entire case.
-
-Names have appeared in press coverage over the years. Men investigated. Men discussed. Suspects. Persons of interest. Associates of organised-crime figures.
-
-None of them was ever charged with the heist. None is named here as a thief. Because the public record does not carry that proof.
-
-And time, meanwhile, has closed its own door.
-
-The statute of limitations for prosecuting the theft itself expired in nineteen ninety-five. Five years after the night itself.
-
-Possession of stolen art remains chargeable. That door is still open. And prosecutors have indicated immunity would be considered for the art's return.
-
-Hear what that means. The law is no longer mainly offering punishment. It is offering a bargain.
-
-Bring the paintings back. Talk about immunity. Let the walls be filled.
-
-And still — nothing. No Vermeer at the door. No Rembrandt in a crate. No eagle, no gu, no Degas drawings laid on a table.
-
-Knowing who, it turns out, is not knowing where. And knowing where the art once was — Connecticut, Philadelphia, offered for sale years ago — is not knowing where it is now.
-
-That is where the trail ends in public. Not with an arrest. With a silence.
+What does a man think about, on that birthday? The record does not say, and this film will not invent it. The record says only what he does next. The next day, he picks up the telephone again. And this time — the last time — he stays on the line.
 
 ## PART 8
 
-So the museum does the one thing left to it. It asks. In public. With money.
+December the second, nineteen ninety-three. The call runs long. Past two minutes. That is enough.
 
-The museum offers up to ten million dollars. For information leading directly to the recovery of all thirteen works. In good condition.
+The Search Bloc signals team traces it to a house in Los Olivos, a district of Medellín. An assault team moves. On the ground, per Colombian accounts, the assault element is led by Lieutenant Colonel Hugo Aguilar. The officers enter the house.
 
-It is described as the largest bounty ever offered by a private institution.
+Escobar's bodyguard is killed — Álvaro de Jesús Agudelo, known as El Limón, the last name in the shrinking circle. And Escobar runs. Up. Onto the roof. Trying to escape across the rooftops. There, on the roof, he is shot. He dies there. One day after his forty-fourth birthday, sixteen months after he walked out of La Catedral, the manhunt is over.
 
-A share is available. For any individual work. For any group of works. And there is a separate reward of one hundred thousand dollars for the eagle finial alone.
+Now — who fired the fatal shot? This film ends the story the way the record demands: with the dispute left standing. The official Colombian account credits the Search Bloc. Escobar's son has claimed his father shot himself, as he had vowed to do rather than be captured. Others have credited Los Pepes, or United States personnel. No version beyond the official one is established. The evidence has never settled it. So it is not settled here. Three claims, one official account, and a rooftop that keeps its secret.
 
-The little bronze eagle. One hundred thousand dollars. That is what a clue is worth now.
+But step back from the dispute, and look at what is not disputed. A farmer's son from Rionegro built an organisation that dominated the world cocaine trade. He sat in his country's Congress. He surrendered into a prison he built himself, and walked out of it. He was hunted by an elite police unit whose commander, on the accounts, refused six million dollars to stop. He was hunted at the same time by a death squad of his own victims and defectors. And he was found, in the end, not by an informant, not by a betrayal, not by money changing hands — but by a telephone call to his family that ran past two minutes.
 
-The reward has grown as the years have failed. One million dollars at first. Five million in nineteen ninety-seven. Then, in May twenty seventeen, doubled to ten million.
+Plata o plomo. Silver or lead. He offered that choice to a whole country, and the country, in the end, refused both halves of it. It would not take his silver. And it answered his lead with a hunt that lasted sixteen months and did not stop.
 
-The deadline was later removed. There is no deadline now.
-
-Why remove a deadline? Because a deadline admits an ending. And the museum refuses to name one.
-
-Tips come. Rumours come. Claims come and go — Ireland, warehouses, secret hands, famous gangsters. None verified by the FBI or the museum. None carried in this film as fact.
-
-Because after more than three decades, the verified facts are these. And only these.
-
-Thirteen works were taken. No work has ever been recovered. No one has ever been charged. The thieves have never been conclusively identified in public. The works' whereabouts remain unresolved.
-
-Somewhere, perhaps, the paintings still exist. Rolled. Wrapped. Hidden in the dark. Or perhaps they do not. Nobody outside the secret can say — and those inside it have not.
-
-What can be seen is in Boston. On the walls. In the Dutch Room and beyond.
-
-The empty frames. Hung since nineteen ninety-four. A reminder of what was lost. A sign of hope that it will return.
-
-Visitors stop in front of them. They look at gold. At wall. At nothing where a masterpiece should be.
-
-And the strangest part? The emptiness now tells the story better than any label could.
-
-It began with a bell in the dark. Two men in police uniforms, at a side door, asking to be let in.
-
-It ends with the frames those men left behind — still hanging, still empty, still waiting for what walked out.
+The man on the roof had one rule left, and he broke it himself, for the people he loved. He stayed on the line too long. And the line, at last, went quiet.
