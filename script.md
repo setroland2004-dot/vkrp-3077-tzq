@@ -1,128 +1,259 @@
-# Script v2 — The Manhunt for Pablo Escobar
+# Script v2 — Jonestown: The Cult That Ended in the Jungle
 
 **Format:** Narration for Kokoro male voice (Liam). Plain sentences. All years and numbers spelled as spoken.
 **Length target:** ~2,600+ words.
-**Structure:** Cold open inside the final scene → question-hook → time/place pull-back → date-led storytelling → closing echo of the opening.
-**Facts:** Every claim traces to research/brief.md only. Casualty and wealth figures are attributed where sources vary. Who fired the fatal shot is presented as disputed; the official account is the Search Bloc's.
+**Facts:** Every claim traces to research/brief.md only. Death tolls are attributed to their sources and broken down by location. Jones's death and the defector count are carried with the brief's uncertainty intact. Deborah Layton's account is attributed to her throughout.
 
 ---
 
 ## PART 1
 
-A man runs across a roof in Medellín.
+The loudspeaker crackles.
 
-Below him, a door gives way. Boots are in the house. Shouts rise up the stairwell. He keeps moving, rooftop to rooftop, looking for the gap that is not there.
+Heat hangs over a clearing in the jungle.
 
-Minutes earlier, he was on a telephone. Talking to his family. Talking too long. He knew the rule about telephones — never stay on the line long enough to be traced. He had lived by that rule for sixteen months. This time, he broke it.
+A voice comes through the speakers. Calm. Familiar. Everywhere at once.
 
-So here is the question this film has to answer. How do you hunt a man who can offer every hunter the same choice — plata o plomo, silver or lead, a bribe or a bullet — and who has spent years making sure both offers are real?
+It is the voice this settlement was built around. The voice that reads the news of the world. The voice that calls the people together.
 
-And here is the human knot at the centre of it. The call that gives him away is not a business call. It is a call to his wife and children, held under police guard in Bogotá. The one thing he will not give up is the one thing that can find him. Which does a man like that protect — his family, or himself? In the end, he could not protect both.
+It is the evening of November the eighteenth, nineteen seventy-eight. The place is Jonestown, in Guyana. And the voice is calling the community to the central pavilion for the last time.
 
-Now pull back. Colombia. The second of December, nineteen ninety-three. One day after the fugitive's forty-fourth birthday. The city is Medellín, the district is Los Olivos, and the man on the roof is Pablo Emilio Escobar Gaviria — founder of the Medellín cartel, once the most powerful cocaine trafficker in the world. By the end of this afternoon, the sixteen-month manhunt is over. But it does not begin on this roof. It begins forty-four years earlier, in a farming town in the hills of Antioquia, with a farmer's son who learned early that everything — and everyone — had a price.
+How does a movement that preached racial equality end here, in a jungle clearing, on a single evening?
+
+That is the question of this film.
+
+And the dilemma is there from the start. The people who followed that voice believed in something real. Equality. Dignity. A fairer world. The cost of that belief, by the end, was everything they had surrendered to keep it — their money, their passports, their way out.
+
+Another man hears the same reports and makes the opposite choice. Congressman Leo Ryan of California travels to Guyana to see Jonestown for himself. Fact-finding, he calls it. A duty to the families who asked him to go.
+
+Belief on one side. Scrutiny on the other. Both are walking toward the same clearing.
+
+The count, when it comes, will be counted by place. The Jonestown Institute breaks the day down by location, and this film will follow its breakdown exactly. Nine hundred and eighteen people died in Guyana on November the eighteenth. That total is not one number dropped from the sky. It is three places. Three separate counts. Added together only at the end.
+
+So who was right about Jonestown — the people inside it, or the people trying to get in?
 
 ## PART 2
 
-Pablo Emilio Escobar Gaviria is born on December the first, nineteen forty-nine, in Rionegro, Antioquia. His father is a farmer. His mother is a schoolteacher. The family moves to Envigado, a suburb of Medellín, and it is there that the boy grows up.
+Indiana, nineteen thirty-one.
 
-Crime comes early, and it comes small. Britannica's account lists the teenage years plainly: fake diplomas. Smuggled goods. Stolen tombstones, resold. Car theft. In nineteen seventy-four, car theft brings his first arrest. Nothing in that list predicts an empire. So what changes? The product changes.
+James Warren Jones is born on May the thirteenth, in Crete, Indiana.
 
-In the middle of the nineteen seventies, Escobar helps found the organisation that becomes the Medellín cartel. His partners include the Ochoa brothers — Juan David, Jorge Luis, and Fabio. The cartel produces cocaine. It transports cocaine. It sells cocaine, chiefly into the United States. And it does all of it at a scale nobody has attempted before.
+Pull back further. America in his childhood is a segregated country. Churches are divided by race. So are neighbourhoods. So is opportunity.
 
-By the middle of the nineteen eighties, the Medellín cartel dominates the cocaine trade. The money stops sounding real. Britannica reports the cartel's earnings estimated at four hundred and twenty million dollars a week at the peak. Escobar's own wealth is put at roughly twenty-five billion dollars by Britannica. Other estimates place his fortune nearer thirty billion. Every one of those figures is an estimate, and they are given here as estimates — but even the lowest of them makes a farmer's son one of the richest men on Earth.
+Jones builds the opposite.
 
-He spends like it. Between Bogotá and Medellín he builds Hacienda Nápoles, a seven-thousand-acre estate with a private zoo. And in Medellín, he spends on the poor as well — building projects in the districts nobody else builds in. The spending earns him something money is not supposed to buy. In nineteen eighty-two, he is elected as an alternate member of Colombia's Chamber of Representatives. The poor of Medellín give him a name from an old story. Robin Hood.
+In nineteen fifty-five, in Indianapolis, he founds his own independent church. First it is called Wings of Deliverance. Soon it is the Peoples Temple.
 
-But hold that image up to the light. A congressman. A benefactor. A zoo owner. Is that the man? Or is it the costume the man wears? The answer is in his own phrase — the phrase he does business by. Plata o plomo. Silver, or lead.
+It is deliberately racially integrated. That is the point of it. The Temple runs a free restaurant. It helps the poor. It helps the elderly. In nineteen sixty, it affiliates with the Christian Church, the Disciples of Christ.
+
+What Jones preaches, he calls apostolic socialism. Complete equality. Shared property. Communal living.
+
+No one owns alone. No one eats alone. No one is left alone in old age or in illness. That is the structure as Jones preaches it — a community that carries its members, in place of a society that, in his telling, has failed to carry them at all.
+
+Hear the appeal plainly. This was not a trick played on empty lives. It was an offer of community, food, care, and respect — offered to people their own country had too often denied all four.
+
+But there is a second current, and it runs from early on. Accusations grow around the Temple. Financial fraud. Mistreatment of members. Staged faith healings.
+
+Can both things be true at once — a congregation that genuinely feeds people, and a leader whose control keeps tightening?
+
+The record says yes. Both were true. And for years, the first truth hid the second.
+
+In nineteen seventy-five, a religious magazine names Jones among America's top one hundred clergymen. In nineteen seventy-six, the Los Angeles Herald names him humanitarian of the year.
+
+Honours on the outside. Allegations underneath. Which one would California choose to look at?
 
 ## PART 3
 
-Plata o plomo. Take the bribe, or take the bullet. It is not a threat Escobar makes once. It is the system he runs. An official who can be bought is bought. An official who cannot be bought learns what the other half of the offer means.
+California, nineteen sixty-five.
 
-On August the eighteenth, nineteen eighty-nine, Luis Carlos Galán is assassinated. Galán is a presidential candidate. He is an opponent of the cartels. The Medellín cartel is widely held responsible for his killing — widely held, and stated here as the record states it.
+Jones warns of a coming nuclear holocaust. And he moves the Temple west, to Ukiah, in northern California.
 
-Three months later, the violence leaves the ground. On November the twenty-seventh, nineteen eighty-nine, Avianca Flight two zero three is destroyed by a bomb. More than one hundred people are killed. The cartel is blamed. Britannica describes the target as an alleged informant — one alleged informant, and more than one hundred dead. Read those two facts together. That is the arithmetic of plata o plomo when the answer is no.
+Branches follow. San Francisco. Los Angeles.
 
-Days later, on December the sixth, a truck bomb destroys the headquarters of the DAS, Colombia's security police, in Bogotá. Dozens are killed — commonly reported at fifty-two. The standard record attributes the bombing to the Medellín cartel.
+The Temple becomes a political force in San Francisco. A congregation that can turn out disciplined volunteers matters to politicians. Jones matters with it.
 
-Why would a trafficker bomb an airliner and a police headquarters? Because the war is not really about cocaine. It is about extradition. The traffickers issue their communiqués under a front name — Los Extraditables, the Extraditables — and the slogan belongs to that group, in its own words: "We prefer a grave in Colombia to a cell in the United States." A grave in Colombia. A cell in the United States. Escobar's whole war sits inside that one choice, and he is determined that Colombia, not America, will do the choosing.
+That force is built in the open. In churches. In neighbourhoods. In the work the Temple does for the poor and the elderly — the same work it began in Indianapolis, now carried on a California scale, in San Francisco and in Los Angeles as well as in Ukiah.
 
-Britannica carries one more figure, and it is carried here exactly as Britannica frames it. He reportedly killed some four thousand people — reportedly, across his career, on his orders. Not a settled count. A reported one. Even handled with that care, the number explains what happens next.
+Power changes the questions people ask. Or stops them asking.
 
-In nineteen eighty-nine, President Virgilio Barco creates the answer. The Search Bloc — in Spanish, the Bloque de Búsqueda. An elite unit of the National Police, built for one job only: capturing Escobar and his associates. United States agencies, including the DEA, advise and support it. The hunt has a name now. But can a police unit hunt a man who has already bought or buried half the state around him? The first answer Colombia gets is the strangest one of all. Escobar surrenders — into a prison he builds himself.
+Because the accusations do not stop. They grow. Financial fraud. Mistreatment of members. Staged faith healings. Britannica records all three as the charges gathering through these years.
+
+So why did the honours keep coming while the warnings kept growing?
+
+Part of the answer is simple. The Temple's public work was visible. Its discipline was useful. Its internal life was closed.
+
+Jones preaches equality in public. In private, the movement becomes more authoritarian. More apocalyptic. Those are Britannica's terms for the direction of his leadership in the nineteen seventies — increasingly authoritarian, abusive, and apocalyptic in outlook.
+
+Then Jones looks beyond America altogether.
+
+In nineteen seventy-four, the Temple leases land from the government of Guyana. A small country on the northern coast of South America. Jungle. Distance. A place beyond the reach of American newspapers.
+
+There the Temple founds the Peoples Temple Agricultural Project.
+
+Jonestown.
+
+A settlement named after its founder. Built, at first, as a promise. Watched, from the start, as an escape.
+
+Was it a refuge from scrutiny — or the beginning of a new community? In nineteen seventy-four, even the people clearing that ground could not have settled the question.
 
 ## PART 4
 
-By nineteen ninety-one, the terms of the war shift. Colombia is writing a new constitution. On June the nineteenth, nineteen ninety-one — the very day the constituent assembly votes to ban extradition in that new constitution — Pablo Escobar surrenders.
+Nineteen seventy-seven.
 
-Look at the timing. The ban is voted. The fugitive walks in. Coincidence? The record simply lays the two events on the same day, and lets them sit there.
+The scrutiny Jones feared arrives in print. A damaging investigation appears in New West magazine. Other press investigations follow.
 
-He is sentenced to five years. And under the surrender deal, he serves them in La Catedral — the Cathedral. A prison he has built himself, on a hillside above Envigado. His home town. His ground.
+Jones leaves California for Guyana. For good.
 
-A prison. That is the word on the documents. Now walk through it. A football pitch. A nightclub. A sauna. A waterfall. Telephones. Computers. Fax machines. From inside La Catedral, the head of the Medellín cartel is housed in a building of his own design, above his own town, with the instruments of his business installed around him. Is that a sentence? Or is it the state paying rent on its own surrender?
+And hundreds of followers go with him. To Jonestown.
 
-For a year, the arrangement holds. Then it breaks — from the inside. Escobar has two cartel members tortured and killed inside La Catedral itself. Even by the terms of this deal, that is too much. The government moves to transfer him to another prison.
+Now the promise is tested by the place itself. Passports are confiscated. Money is confiscated. Control tightens. Britannica lists those facts plainly, alongside long work days and loyalty tests.
 
-July the twenty-second, nineteen ninety-two. The transfer operation begins. And in the middle of it, Pablo Escobar escapes custody.
+Long days building and working a settlement in the jungle. Loyalty tests set by the leader. And around the work, a perimeter with only one direction through it — through Jones himself, and through the organisation he controls. The settlement is remote by design. That remoteness, chosen as protection, becomes the mechanism of control.
 
-Just like that, the deal is ash. The man Colombia thought it had caged for five years is gone — out of the prison he built, into the country he knows street by street. Think about what the state has spent. A constitutional ban. A five-year sentence. A palace called a prison. And what does it hold at the end of all that spending? Nothing. An empty cell on a hillside, and a manhunt that now has to start again — against a man who has just learned that even surrender ends in a transfer van. The second hunt will offer him no deals. And this time, the hunters reorganise around one commander who cannot be bought.
+Consider what confiscation means, in practice. A passport is not a document. In the jungle, it is the road home. Money is not savings. It is choice.
+
+Take both away, and a settlement stops being a choice you renew each day. It becomes a place you cannot easily leave.
+
+Then there are the rehearsals.
+
+Jones calls them White Nights. Rehearsals of a collective suicide. The community is gathered. The crisis is announced. The loyalty of the community is tested against the final act itself — rehearsed, in advance, as if it were a drill.
+
+Jones calls the act he is rehearsing revolutionary suicide. Those are his words. His term. Not his followers' description of their own lives.
+
+So ask the question his followers were never free to ask out loud. If a community rehearses its own end, again and again, at its leader's command — is it still rehearsing? Or is it waiting?
+
+By nineteen seventy-eight, one senior member has decided the answer. And she decides the outside world has to hear it from someone who was there.
 
 ## PART 5
 
-The Search Bloc is re-formed for the second hunt. Command of it, in its final and decisive phase, sits with Colonel Hugo Martínez Poveda of the National Police.
+Spring, nineteen seventy-eight.
 
-Escobar tests him the way Escobar tests everyone. With the offer. The accounts of the hunt — Mark Bowden's *Killing Pablo* records it — say Escobar offered Martínez six million dollars to call off the hunt. Six million dollars. One man. One refusal is all it takes to end the manhunt and retire rich. Martínez refuses. That refusal is a single-source account, widely repeated, and it is given here as an account — but everything the Search Bloc does next is consistent with it. The offer was made to the wrong man.
+Deborah Layton escapes.
 
-So the hunt becomes a grind. Raids on safe houses across Medellín and the Aburrá Valley. One after another. And raid by raid, the circle shrinks. Escobar's lieutenants are killed or captured. His bodyguards are killed or captured. One by one — that is the phrase the accounts keep using, the phrase his own son's memoir and Bowden's book both support. A shrinking circle.
+Layton is not a casual defector. She is a trusted senior member. She has served the Temple for seven years. She has lived at Jonestown.
 
-Picture the mathematics of it. Every lieutenant taken is a door Escobar can no longer use. Every bodyguard lost is a night he sleeps less safely. The cartel that once dominated a world trade is being reduced, address by address, to the man at its centre. Can money still save him? The money is still there. But money needs people to move it, hide it, spend it — and the people are going.
+According to her own account — and this is her account, given under oath — she gets out via Georgetown and Trinidad, with the help of the United States embassy.
 
-And the hunters hold one more card. His family. In late November nineteen ninety-three, Escobar's wife and children try to leave Colombia. They are refused entry to Germany, and returned. The family is then held under police guard at the Tequendama Residences in Bogotá — held, guarded, and, above all, reachable by telephone. Every telephone there is monitored.
+Then she does the thing Jones most feared. She signs a sworn affidavit.
 
-There is the trap, and it is not built of wire or steel. It is built of the one loyalty Escobar has never sold. The police do not have to find him. They have to wait beside the telephones of the people he loves, and let him find himself. The question is only whether he will call. Anyone who understood the man knew the answer. He would call.
+In that affidavit, Layton describes armed guards. She describes the suicide rehearsals. And she describes, in her account, Jones's plan for a mass death if the community were threatened.
+
+Attribute it exactly as the record carries it. This is Deborah Layton's sworn account. Her warning. Her description of what she had seen and what she believed Jones could do.
+
+She is, the Jonestown Institute notes, one of the very few people to live at Jonestown and not be there on November the eighteenth. In nineteen ninety-eight, she would set the account down in full in her memoir, Seductive Poison.
+
+But in nineteen seventy-eight, would anyone act on a defector's affidavit?
+
+Someone was already trying to make them. A group of former members and relatives — the Concerned Relatives — is campaigning for an official investigation. Their claim is direct. People are being held at Jonestown against their will.
+
+Layton's affidavit gives that campaign a witness from inside.
+
+And the campaign gives the affidavit somewhere to land. In Washington. In California. In the office of a congressman whose constituents are among the families asking for help.
+
+The Concerned Relatives do not campaign in general terms. Their reports are specific in kind. Relatives say their loved ones are held in the jungle against their will. Former members support the call for an official investigation. Britannica and History both carry that campaign as the pressure that brings Ryan to Guyana.
+
+A warning on paper. A campaign behind it. What was still missing was a man willing to go and look.
 
 ## PART 6
 
-But the police are not the only hunters. In January nineteen ninety-three, after a car bomb in Bogotá, a new name announces itself. Los Pepes. The name is a sentence in itself: Los Perseguidos por Pablo Escobar — the People Persecuted by Pablo Escobar.
+Guyana, November the fourteenth, nineteen seventy-eight.
 
-Who are they? Follow the grievances. Defectors from Escobar's own organisation — men who know his houses, his routes, his people, because they were his people. The paramilitary family of Fidel Castaño. Relatives of his victims. And, by most accounts, money from the rival Cali cartel. Persecuted men, armed men, and a competitor's bank account. That is Los Pepes.
+Congressman Leo Ryan arrives in Georgetown.
 
-Their campaign runs through nineteen ninety-three, and it is aimed at everything around Escobar. His associates. His lawyers. His family members. His property. Where the Search Bloc raids a house, Los Pepes burn the whole support structure down. The brief record puts it plainly: their attacks stripped Escobar of money, of men, and of hiding places — faster than police raids alone had done.
+He comes with journalists. He comes with an NBC crew. He comes with relatives of Temple members. He comes because the Concerned Relatives pressed the case that brought him here.
 
-How many did Los Pepes kill? Here, the record refuses to settle, and this film will not settle it either. The figures vary widely by source — from scores of associates, in Bowden's accounting, to more than three hundred in other summaries. Scores. Or hundreds. The range itself is the honest fact, and the range is what you are given.
+His mission is fact-finding. Nothing more dramatic than that. Go. Look. Ask whether people are free to leave.
 
-And then there is the allegation that hangs over the whole hunt. Allegations that members of the Search Bloc shared intelligence with Los Pepes appear in United States documents and in later testimony. Allegations. Not court findings — that distinction matters, and this film keeps it. No court has established them. But consider what even the allegation means. The state hunts a man with warrants and raids, while a death squad hunts the same man with his own methods — and the two hunts run, street by street, through the same city, at the same time.
+Three days later, the visit reaches the jungle.
 
-So ask the uncomfortable question plainly. When the law and the lawless hunt the same man, and the man falls — whose victory is it? By the end of nineteen ninety-three, that question is no longer theoretical. Escobar has the police behind him, a death squad beside them, and almost nothing left in front of him. No organisation. A shrinking circle, shrunk. What he has left is a telephone, and a family in Bogotá. And winter is coming for the man on the roof.
+November the seventeenth. Ryan's party reaches Jonestown. The visit is carefully staged by the Temple. At first, it appears to go well.
+
+Ryan announces that, on what he has seen, many residents seem content.
+
+But appearances are the one product Jonestown is organised to produce. So what happens when the staged visit meets the unstaged truth?
+
+It happens quietly. Privately. Notes pass from residents to visitors. The notes ask for help to leave.
+
+Hold those two facts together, because both are in the record. A congressman saying, in public, that many seem content. And residents, in private, asking to be taken out.
+
+By the next day, a group of defectors has stepped forward. The brief for this film uses those words deliberately — a group of defectors. Other accounts give different exact counts for the departing party. Britannica counts fourteen preparing to depart. Other accounts say fifteen, or sixteen. The sources do not agree on the number, so this film does not pretend they do.
+
+On the way out of Jonestown, a Temple loyalist attacks Ryan with a knife. Ryan is unharmed.
+
+Unharmed. But no longer in any doubt.
+
+If people must pass notes in secret to leave a place that calls itself paradise, what is the place actually for?
+
+Ryan now carries that question six miles down the track. To a small airstrip. Port Kaituma.
 
 ## PART 7
 
-Late November, nineteen ninety-three. Escobar's world is now a list of things that are gone.
+Port Kaituma airstrip, November the eighteenth. About twenty past five in the afternoon.
 
-The cartel is gone as the power it was. The lieutenants are gone, killed or captured one by one. The safe houses are raided, burned, watched. The family is gone — not dead, but held, under police guard, at the Tequendama Residences in Bogotá, after Germany refused them entry and sent them back. And the telephones at the Tequendama are monitored. Every word into those rooms is a word the hunters can hear.
+Two parties are leaving. Ryan's party. And the group of defectors travelling with it, bound for the aircraft and for Georgetown.
 
-He calls anyway.
+Among those posing as a defector is Larry Layton. Deborah Layton's brother.
 
-That is the fact the whole manhunt turns on, so say it slowly. Escobar telephones his family in Bogotá. In some of the calls, he poses as a journalist. Think about that performance. The most wanted man in Colombia, pretending to be a reporter, just to hear his family's voices and speak to them in safety. Does the disguise fool the listeners? The listeners are a Search Bloc signals team. And a signals team does not need to believe the voice. It needs the voice to keep talking.
+Then a tractor and trailer arrive at the airstrip. Temple gunmen are on it. They open fire on the departing party.
 
-Because a telephone call, held open, is a signal. And a signal can be followed. In the standard accounts of the hunt, the direction-finding equipment that day is worked by Lieutenant Hugo Martínez Bolívar — the commander's own son. Father and son. One commands the hunt. The other listens for its final sound. The bribe the father refused has become a family duty the son is now finishing.
+Five people are killed at Port Kaituma. Their names are established fact, and they are named here in full.
 
-December the first, nineteen ninety-three. Pablo Escobar turns forty-four. He spends his birthday in hiding, in Medellín, in the city he once effectively owned. No estate. No zoo. No Congress seat. A birthday spent in hiding, one day past the summit of the richest criminal career the world had seen — and one day before its end.
+Congressman Leo Ryan. NBC reporter Don Harris. NBC cameraman Bob Brown. San Francisco Examiner photographer Greg Robinson. And Temple defector Patricia Parks.
 
-What does a man think about, on that birthday? The record does not say, and this film will not invent it. The record says only what he does next. The next day, he picks up the telephone again. And this time — the last time — he stays on the line.
+Eleven others are wounded. Britannica and History both carry that figure — five killed, eleven wounded.
+
+An NBC camera, still recording, captures the attack.
+
+Ryan is the first member of the United States Congress killed in the line of duty. That is established fact, in the House record and in Britannica.
+
+Larry Layton is arrested at the airstrip. He is later convicted in the United States for his part in the attack. He is the only person prosecuted for the events of that day.
+
+Now stop on that fact. Only one prosecution. For an airstrip. For a murdered congressman. For five dead.
+
+And the airstrip is not the end of the day. It is the trigger for it.
+
+Because six miles away, in Jonestown, Jones now knows the congressman is dead. He knows the outside world will come. And he has rehearsed his community, again and again, for exactly the moment he says has arrived.
+
+What does a rehearsal become, when the man who wrote it decides it is no longer a rehearsal?
 
 ## PART 8
 
-December the second, nineteen ninety-three. The call runs long. Past two minutes. That is enough.
+Jonestown, that same evening.
 
-The Search Bloc signals team traces it to a house in Los Olivos, a district of Medellín. An assault team moves. On the ground, per Colombian accounts, the assault element is led by Lieutenant Colonel Hugo Aguilar. The officers enter the house.
+Jones announces the final White Night.
 
-Escobar's bodyguard is killed — Álvaro de Jesús Agudelo, known as El Limón, the last name in the shrinking circle. And Escobar runs. Up. Onto the roof. Trying to escape across the rooftops. There, on the roof, he is shot. He dies there. One day after his forty-fourth birthday, sixteen months after he walked out of La Catedral, the manhunt is over.
+What follows is described by investigators as a mass murder-suicide. This film uses those words, and it states the scale in numbers, attributed, and nothing more.
 
-Now — who fired the fatal shot? This film ends the story the way the record demands: with the dispute left standing. The official Colombian account credits the Search Bloc. Escobar's son has claimed his father shot himself, as he had vowed to do rather than be captured. Others have credited Los Pepes, or United States personnel. No version beyond the official one is established. The evidence has never settled it. So it is not settled here. Three claims, one official account, and a rooftop that keeps its secret.
+A fruit drink laced with cyanide and sedatives is given to the community. The drink was Flavor Aid, a fruit drink, as Britannica's record clarifies. Some drank willingly. Many were coerced. Some were injected. That is the record, as Britannica and the Jonestown Institute carry it.
 
-But step back from the dispute, and look at what is not disputed. A farmer's son from Rionegro built an organisation that dominated the world cocaine trade. He sat in his country's Congress. He surrendered into a prison he built himself, and walked out of it. He was hunted by an elite police unit whose commander, on the accounts, refused six million dollars to stop. He was hunted at the same time by a death squad of his own victims and defectors. And he was found, in the end, not by an informant, not by a betrayal, not by money changing hands — but by a telephone call to his family that ran past two minutes.
+Nine hundred and nine people died at Jonestown. All but two from cyanide poisoning, according to the official record cited by Wikipedia, with the Jonestown Institute concurring on the nine hundred and nine figure. Of the nine hundred and nine who died at Jonestown, about a third were children — History's summary of the toll, carried here in attributed form. Britannica, counting the Temple dead at Jonestown and Georgetown together at nine hundred and thirteen, places three hundred and four of them at younger than eighteen.
 
-Plata o plomo. Silver or lead. He offered that choice to a whole country, and the country, in the end, refused both halves of it. It would not take his silver. And it answered his lead with a hunt that lasted sixteen months and did not stop.
+Jim Jones was one of the two at Jonestown who died by gunshot. His death is generally described as a gunshot wound, possibly self-inflicted. Possibly. Britannica keeps that word, and so does this film. The sources do not settle it further.
 
-The man on the roof had one rule left, and he broke it himself, for the people he loved. He stayed on the line too long. And the line, at last, went quiet.
+The same day, in Georgetown, at the Temple headquarters, four more people died. Temple member Sharon Amos and her three children. The Jonestown Institute carries those four deaths as part of the same day.
+
+Add the locations together, exactly as the Jonestown Institute breaks them down. Nine hundred and nine at Jonestown. Five at Port Kaituma. Four in Georgetown.
+
+Nine hundred and eighteen people died in Guyana on November the eighteenth, nineteen seventy-eight.
+
+And thirty-three people who began that day in Jonestown survived it. That figure is History's and CNN's accounting, used by the Jonestown Institute in its narrower sense. Eleven of them walked out through the jungle that morning, in a party led by Richard Clark. Others escaped during the deaths, hid, or were away on Temple errands. Under a broader definition, the Institute counts eighty-seven Temple members in or near Guyana who survived, including those in Georgetown. Both figures are in the record. They count different things.
+
+On November the nineteenth, Guyanese troops reach Jonestown. The scale of the deaths becomes clear to the world.
+
+Afterwards come the investigations. The House Select Committee. The Federal Bureau of Investigation's inquiry, known as RYMUR. They document the Temple's finances. Jones's control. The failures of oversight.
+
+The dead are flown to Dover Air Force Base, in Delaware. Most are eventually buried or commemorated at Evergreen Cemetery, in Oakland, California.
+
+That is where this film ends. Not in the clearing. In Oakland.
+
+At Evergreen Cemetery, the Jonestown Memorial lists the names of the nine hundred and eighteen. On the thirtieth anniversary, those names were read aloud. Name by name. All nine hundred and eighteen.
+
+Read aloud — not announced. Not ordered. Not rehearsed.
+
+So return, one last time, to the question the opening asked. How does a movement that preached equality end in a single evening in the jungle?
+
+It ends the way it was built. One surrendered freedom at a time. One warning unanswered at a time. One rehearsal at a time — until the rehearsal was the thing itself.
+
+The memorial answers it differently. A name is not a follower. A name is a person. And nine hundred and eighteen names take a long time to read.
+
+At Evergreen, no loudspeaker crackles — only names, read aloud, one by one.
