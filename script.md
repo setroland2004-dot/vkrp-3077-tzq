@@ -1,331 +1,293 @@
-# The Lindbergh Kidnapping: The Crime of the Century — Script v2
+# Script v2 — The Zodiac Killer: The Letters He Sent
 
 ## PART 1
 
-The wind is up in the Sourland Mountains.
+The car sits with its lights off.
 
-It moves through the trees around a new house. A house built to be left alone.
+Lake Herman Road. Night. Gravel under the tyres. Cold coming through the glass.
 
-Inside, on the second floor, a nursery door opens.
+Inside are two teenagers. David Faraday. Seventeen. Betty Lou Jensen. Sixteen. High school students. Parked at a lovers' lane. On a date.
 
-The nurse, Betty Gow, steps in to check on the child she put to bed that evening.
+It is about 11:05 p.m. Another car pulls in beside them.
 
-The crib is empty.
+Five minutes pass. No more.
 
-The child is gone.
+By about 11:10 p.m., both of them have been shot and killed. A .22-calibre pistol. No witnesses. No usable tyre prints. No usable footprints.
 
-In the nursery, an envelope. Inside it, a note. Written in broken English. Demanding fifty thousand dollars.
+Nothing to hold on to.
 
-And signed with a strange mark. Interlocking circles. Three holes.
+Here is their dilemma, plain and small. They wanted one quiet hour alone, away from everyone. That same quiet is what left them unseen. Unheard. Unhelped.
 
-Outside, in the dark, the evidence of how it was done. A homemade wooden ladder against the house, one section broken. Muddy footprints. A chisel left behind.
+So who was in the second car? And why, having left no name at the scene, would he soon insist on giving the world one?
 
-No usable fingerprints. None.
+Pull back.
 
-Hopewell, New Jersey. The first of March, 1932.
+Benicia, just outside Vallejo. San Francisco Bay Area. 20 December 1968.
 
-So how does a stranger walk up to the most watched house in America, climb to a second-floor window, and vanish into the night with the most famous child on earth?
+At the time, this reads as a local tragedy. No viable suspects. No pattern yet. No reason to think the story has even started.
 
-And here is the harder question underneath it. How did he know the family would even be there?
+But has it ended? No.
 
-Because the Lindberghs were not supposed to be at Hopewell that night. They were staying on a weekday, unusually. They stayed because the child had a cold.
+Between December 1968 and October 1969, an unidentified man will attack seven people in four incidents. In Benicia. In Vallejo. In Napa County. In San Francisco. Five will be killed. Two will survive.
 
-That is the dilemma at the heart of this story, and it arrives in the first minute. Charles Lindbergh's fame had given him everything. Wealth. Adoration. A name known on every continent.
+And then he will do the thing that makes this case unlike any other.
 
-But fame has a price, and the price is privacy. The family built this house in these hills to escape the watching world.
-
-The watching world found them anyway.
-
-And consider what the intruder left behind, because he left more than he took. A note, in a hand no one recognised. A symbol no one had seen before. A ladder, homemade, built by someone's hands, somewhere.
-
-He took a child out of that house in the dark. But he also left a trail of objects on the ground beneath the window.
-
-Objects can be traced. Objects can be matched. Objects can wait, patiently, for years, until the right pair of eyes looks at them.
-
-That is how this case would eventually be solved. Not by a confession. Not by a witness to the climb.
-
-By things.
-
-*[VISUAL: full-frame hold — the Lindbergh house at Highfields, exterior, black-and-white.]*
+He will write about it.
 
 ## PART 2
 
-To understand why one missing child stopped a nation, you have to understand the father.
+A parking lot after midnight. Fireworks finished. The Fourth of July gone quiet.
 
-Five years earlier, Charles Lindbergh did something no one had ever done.
+Blue Rock Springs Park, Vallejo. About two miles from Lake Herman Road.
 
-On May 20th and 21st, 1927, he flew alone, nonstop, across the Atlantic. New York to Paris. About three thousand six hundred miles. Thirty-three and a half hours in the air, in a small plane called the *Spirit of St. Louis*.
+A car pulls up beside another car. Inside it: Darlene Ferrin, twenty-two, a Vallejo waitress. And Michael Mageau, nineteen.
 
-He landed a hero. Perhaps the most famous man in the world.
+Shortly after midnight, a man shoots them with a 9mm pistol.
 
-He married Anne Morrow, the daughter of a wealthy and prominent family. Their first child, Charles Augustus Lindbergh Jr., was born on June 22nd, 1930.
+Ferrin dies at hospital. Mageau lives.
 
-The press gave the boy a nickname. "The Eaglet."
+And because he lives, investigators get their first description. A heavyset white man. About 5 ft 8 in. 195 to 200 lb. A large face. Curly light-brown hair.
 
-Think about that. A child, named by newspapers before he could speak. A child who belonged, in the public mind, to everyone.
+A face, at last. But a face without a name — what is it worth?
 
-So when he was taken, America did not react like a country hearing about a crime. It reacted like a family hearing about one of its own.
+At about 12:40 a.m., the phone rings at Vallejo police headquarters. A man is calling from a payphone two blocks away.
 
-The response began at the top. On March 2nd, President Herbert Hoover was notified. He pledged federal help.
+"I want to report a double murder."
 
-The New Jersey State Police led the investigation, under Colonel H. Norman Schwarzkopf. The Bureau of Investigation — the agency that would become the FBI — assisted.
+He gives the place. He gives the weapon. Then he adds the line that joins two nights into one case.
 
-Thousands of eyes had adored this family. Now thousands of eyes were hunting for its child.
+"I also killed those kids last year. Goodbye."
 
-But adoration and investigation are different things. And a famous name cannot search a wood. It cannot read a clue.
+The night of 4 to 5 July 1969 is now linked to 20 December 1968. By his own voice.
 
-What would find this child — if anything could — was evidence. And the first evidence was already talking.
+Two attacks. Seven months apart. One caller claiming both.
 
-It was written in broken English. And it was about to ask for more.
+Is he finished now that he has been heard? He is not.
 
-There is a cruel symmetry in it. In 1927, the whole world had watched Charles Lindbergh cross an ocean alone, and the watching had felt like love. Headlines. Crowds. A hero's welcome in two capitals.
-
-In 1932, the same world watched the same family again. And this time the watching felt like something else. Like exposure. Like a spotlight that showed a target as clearly as it showed a hero.
-
-Fame does not come with an off switch. The Lindberghs learned that in the worst week of their lives.
-
-*[VISUAL: full-frame hold — portrait of Charles Lindbergh beside the Spirit of St. Louis, black-and-white.]*
+Within weeks, he will stop phoning. He will start mailing. And a newspaper, not a police station, will become his stage.
 
 ## PART 3
 
-The notes kept coming.
+An envelope lands on a newsroom desk. Then another. Then a third.
 
-After the first demand, further ransom notes arrived. And the price went up. From fifty thousand dollars to seventy thousand.
+31 July 1969. Into 1 August.
 
-In total, more than a dozen ransom communications were received. Apparently, all from the same hand.
+The Vallejo Times-Herald gets one. The San Francisco Chronicle gets one. The San Francisco Examiner gets one. Near-identical handwritten letters. Full of misspellings.
 
-The same broken English. The same strange symbol. Interlocking circles. Three holes.
+Each begins the same way.
 
-The family needed a way to answer. And the answer came from an unlikely man.
+"I am the killer of the 2 teenagers last Christmass at Lake Herman & the girl last 4th of July."
 
-Dr. John F. Condon was a retired schoolteacher from the Bronx. On March 8th and 9th, he placed an advertisement in a newspaper. He offered himself as a go-between.
+Each gives details of both Vallejo-area attacks. Each encloses one third of a single cipher. 408 symbols in all.
 
-The kidnapper accepted him.
+The writer claims the cipher contains his identity. He demands it be printed on the front page. If it is not, he threatens to kill a dozen people over the weekend.
 
-Condon would communicate under a codename built from his own initials, J.F.C. He became "Jafsie."
+A dozen. That is his price for silence.
 
-Consider his position. A retired teacher. No training. No authority. Carrying messages between a desperate family and a man who had stolen a child — a man whose handwriting was now the most wanted evidence in America.
+The Chronicle prints its third inside its 2 August edition. Not on the front page.
 
-Then came the proof.
+Vallejo Police Chief Jack Stiltz goes public. He doubts the letter. He asks for more facts.
 
-On March 16th, the child's sleeping suit was mailed to Condon.
+Will the writer prove it? On 4 August 1969, he tries.
 
-It proved the writer of the notes held the child. Or, at least, held what the child had worn.
+A longer letter reaches the Examiner. It opens: "Dear Editor This is the Zodiac speaking."
 
-So the machinery of a bargain began to turn. Messages. Meetings. A price argued back down — because the fifty thousand dollars eventually paid was not the raised demand. Condon negotiated the amount back down to fifty thousand.
+The first use of the name. Zodiac.
 
-But a bargain needs two sides acting in good faith.
+He supplies more minute details. Among them: he had taped a flashlight to his gun at Lake Herman Road. He taunts police that when they crack the cipher, "they will have me." From now on, the letters are signed with a crossed-circle symbol.
 
-What if only one side was?
+The FBI tries the 408. The CIA tries it. Then, on 5 August 1969, it is solved — announced days later — by Donald and Bettye Harden of Salinas. A schoolteacher and his wife. Bettye guessed the message would contain the word "kill."
 
-Think about what those notes really were. Not just demands. A correspondence. Week after week, the kidnapper wrote, and the family answered, and each exchange carried the same unbearable weight.
+The plaintext boasts about killing. It echoes Richard Connell's 1924 story "The Most Dangerous Game." It says the writer is collecting "slaves" for an afterlife he spells "paradice."
 
-Somewhere in those letters was a child. Or the promise of one.
+But where is the promised identity?
 
-Every note that arrived kept hope alive. That was their function, whether the writer intended mercy or cruelty. As long as the letters came, the story was not finished.
+There is no name in it. None.
 
-And as long as the story was not finished, the family would pay. In money. In waiting. In hope itself.
-
-*[VISUAL: full-frame hold — portrait of Dr. John F. Condon, black-and-white.]*
+He had promised the world himself, in code. He delivered a boast instead.
 
 ## PART 4
 
-April 2nd, 1932. Night. St. Raymond's Cemetery, in the Bronx.
+Sunlight on water. A blanket on the shore. Two students with an afternoon to themselves.
 
-Condon waits among the graves with fifty thousand dollars.
+27 September 1969. Lake Berryessa, Napa County.
 
-The money is mostly gold certificates. And before it left, every serial number had been recorded. Every bill was a marked bill, whether the man collecting it knew that or not.
+Bryan Hartnell, twenty. Cecelia Shepard, twenty-two. Pacific Union College students. Picnicking.
 
-Nearby, in a car, Charles Lindbergh waits too. The most famous man in the world, sitting in the dark, powerless, while a retired schoolteacher carries his fortune into a cemetery.
+A man approaches. He is wearing a black hooded costume. On a bib across it, in white, is the crossed-circle symbol.
 
-The man who comes to collect it is known by one name only. "John."
+He claims to be an escaped prisoner. He says he needs money. He needs a car.
 
-Condon hands over the fifty thousand dollars.
+He has Shepard bind Hartnell with pre-cut plastic clothesline. Then he binds her. Then he stabs both of them.
 
-In return, he receives a note. The note claims the child is on a boat. A boat called the *Nelly*, near Martha's Vineyard.
+Hartnell wants only to live through it, and to remember. That is his dilemma. Comply, and hope. Resist, and risk worse. He complies. He survives.
 
-Searchers go. They search the water. They search for the boat.
+Shepard survives long enough to give a description. Then she lapses into a coma. She dies two days later, on 29 September.
 
-They find nothing.
+Before leaving, the attacker goes to Hartnell's car. In felt-tip pen, on the car door, he writes the dates and places of the attacks. And the words "by knife."
 
-The information was false.
+A signature? Or a scoreboard?
 
-Hold on to that moment, because the whole case turns on it. The money was real. The serial numbers were real. The man called John was real.
+Then he drives 27 miles to Napa. At 7:40 p.m., he phones the Napa County Sheriff's Office. To "report a double murder." He leaves the phone off the hook.
 
-Only the child, in that note, was not where he was said to be.
+From that phone, investigators lift a still-wet palm print.
 
-The ransom had been paid in full. The bargain had been kept — by one side.
+It has never been matched.
 
-And the Lindberghs were left with the worst arithmetic a parent can face. Fifty thousand dollars gone. A boat that did not exist. And a nursery still empty.
-
-Weeks passed. Then, in May, the search ended. Not at sea. But almost where it had begun.
-
-It is worth pausing on the deception itself, because of what it tells us. The note about the *Nelly* was not a mistake. It was not a misunderstanding between criminals and a go-between.
-
-It was a lie, delivered at the exact moment the money changed hands, designed to send every searcher in the wrong direction — out to sea, toward an island, toward open water.
-
-While the truth lay in the opposite direction entirely. On land. In the woods. Close to home.
-
-The lie bought time. What it could never buy was an ending.
-
-*[VISUAL: full-frame hold — the gates of St. Raymond's Cemetery, the Bronx, black-and-white.]*
+A costume seen in daylight. A voice on the phone. A print left wet. How can a man leave this much of himself — and still leave nothing that names him?
 
 ## PART 5
 
-May 12th, 1932.
+A cab stops under city lights. One block too far.
 
-A truck driver named William Allen is passing through woods less than five miles from the Lindbergh home.
+11 October 1969. Presidio Heights, San Francisco. Washington and Cherry Streets. About 9:55 p.m.
 
-There, in the woods, the child's body is found.
+Paul Stine, twenty-nine. Taxi driver. Student. He has been asked to drive to Washington and Maple. Then one block beyond. To Washington and Cherry.
 
-Investigators concluded that the child had died on the night he was taken.
+There, his passenger shoots him once in the head. The killer takes his wallet. Takes his keys. Tears away a piece of his shirt.
 
-That is the plain fact of it, and it reframes everything that came after March 1st. The notes. The raised demand. The sleeping suit. The cemetery. The boat that never existed.
+Across the street, three teenagers see his face clearly. They call police at once.
 
-All of it — every message, every promise — had been written over a loss that had already happened.
+This should be the end. Witnesses. A clear look. Officers minutes away.
 
-The nation that had prayed for a rescue now had to absorb a death. And a death demands a different kind of answer. Not a bargain. A reckoning.
+So how does he walk out of it?
 
-The federal response hardened. On May 13th, President Hoover authorised the Bureau of Investigation to take the primary federal role in the case.
+The radio broadcast gets it wrong. It describes the suspect as a Black man.
 
-Then Congress acted. On June 22nd, 1932, it passed the Federal Kidnapping Act. The "Lindbergh Law." It made kidnapping across state lines a federal crime.
+Two patrol officers stop a white man walking nearby, toward the Presidio. They accept his account. They let him go.
 
-The date was not chosen by the calendar of politics. June 22nd would have been the child's second birthday.
+The killer later claimed that man was him. That is his claim, in his own later letter — not a proven fact. But teenagers and officers together help produce composite sketches. A face the city can now carry in its head.
 
-A law, named for a family, dated for a child. It stands to this day as the legal monument of the case.
+SFPD detectives Bill Armstrong and Dave Toschi are assigned.
 
-But a monument is not a culprit. The law could punish a kidnapper. It could not name one.
+On 13 October 1969, the Chronicle receives a letter. "I am the murderer of the taxi driver."
 
-For that, investigators had only one thread left. And it was not a fingerprint. It was not a face.
+It mocks the police search. It threatens to shoot out a school bus tyre and kill children as they get out. And enclosed is proof no copycat could supply: a blood-stained piece of Paul Stine's shirt. Matching the piece torn away.
 
-It was the money.
+Proof, in cloth.
 
-There is something else the law could not do. It could not give the country back its innocence about fame.
-
-Before March 1932, a famous man's child was a public treasure. After it, everyone understood the other side of that bargain. To be known by everyone is to be findable by anyone. Including the one person, in all the millions watching, who means harm.
-
-The Lindbergh Law changed what kidnapping meant in American law. The case that produced it changed what celebrity meant in American life.
-
-But first, it still had to be solved.
-
-*[VISUAL: full-frame hold — the text of the Federal Kidnapping Act, document card, black-and-white.]*
+He wants credit. He wants fear. He wants both in print. What will he send when print is no longer enough?
 
 ## PART 6
 
-Marked money does not disappear. It waits.
+Now the mail becomes a flood.
 
-On May 1st, 1933, by executive order, gold certificates in America had to be surrendered. Overnight, the recorded ransom bills became conspicuous. Spend one, and you stood out.
+22 October 1969. A caller claiming to be the Zodiac demands to speak on KGO-TV's A.M. San Francisco. With attorney Melvin Belli. Or F. Lee Bailey.
 
-And the bills began to surface. Mostly around New York.
+Calling himself "Sam," he speaks repeatedly with Belli and host Jim Dunbar. He agrees to a meeting. He never shows.
 
-One by one. A bill here. A bill there. The ransom, leaking back into the world, a few dollars at a time.
+Police identify the caller as Eric Weill, a mental patient. Survivor Bryan Hartnell says it is not the voice. The dispatchers who heard the real Zodiac's voice say it is not him either.
 
-Then, on September 15th, 1934, a man paid for petrol with a ten-dollar gold certificate. A bill from the ransom.
+The real writer will later confirm it in a cipher: "that wasn't me on the TV show."
 
-The gas-station attendant took the bill — and wrote the customer's licence-plate number on it.
+8 November 1969. The Dripping Pen card reaches the Chronicle. Inside: another piece of Stine's shirt. And a new cipher. 340 symbols. With a tally: "Des July Aug Sept Oct = 7."
 
-That number led police to a house in the Bronx. And to a man.
+Seven is his count. Not the confirmed count. His.
 
-Bruno Richard Hauptmann. Thirty-four years old. A German-born carpenter. He had entered the United States illegally in 1923.
+9 November 1969. A seven-page letter to the Chronicle. He claims he was stopped and questioned by two policemen minutes after the Stine murder. He threatens a school-bus bomb. He includes a bomb diagram. The Chronicle excerpts it on 12 November.
 
-On September 19th, 1934, he was arrested.
+20 December 1969. Exactly one year after Lake Herman Road. A letter arrives at Melvin Belli's home. Another swatch of Stine's shirt is enclosed. This time the plea is different. In substance: "please help me… I cannot remain in control for much longer."
 
-Police searched his home. Hidden in his garage, they found more than fourteen thousand dollars of the ransom money.
+Is that remorse? Or another performance? No one knows. The brief carries the words. It does not settle the motive.
 
-More than fourteen thousand. Of the fifty thousand paid in a cemetery, over two years before.
+Through 1970, he keeps score. 20 April 1970: a letter opening "My name is —" followed by the 13-character cipher, Z13. Another bus-bomb diagram. And the score "Zodiac = 10, SFPD = 0."
 
-Hauptmann had an explanation. He said the money was not his. He said a friend, Isidor Fisch, had left a box with him, before returning to Germany. Fisch, he said, had died in March 1934 — beyond questioning, beyond reach.
+28 April: a greeting card. Unless the Chronicle writes about the bomb and people wear Zodiac buttons, he threatens his "BLAST."
 
-So there it stood. A carpenter with a dead friend's box. Or a kidnapper with a hidden fortune.
+26 June: a letter with a Phillips 66 Bay Area road map. A modified symbol drawn at Mount Diablo. And the 32-character cipher, Z32, said to point to a buried bomb. No bomb is ever found.
 
-Which was it?
+July letters claim, among other things, an episode matching Kathleen Johns's account. Investigators have never confirmed it. It stays an unconfirmed claim.
 
-A jury would have to decide. And the trial that followed would be watched by the entire world.
+27 October 1970. A Halloween card to Chronicle reporter Paul Avery. "Peek-a-boo, you are doomed." The Chronicle puts it on its front page. Avery begins carrying a pistol. His colleagues wear "I Am Not Avery" buttons.
 
-Notice how the case was broken. Not by the ladder. Not by the notes. Not by any witness who saw a man climb to a nursery window.
+13 March 1971. A letter to the Los Angeles Times. He credits police, not Avery, with discovering his "Riverside activity." A claimed link to the 1966 Cheri Jo Bates murder. Never confirmed. In that letter, he claims 17 victims.
 
-It was broken by ten dollars' worth of petrol, and by an attendant who thought to write a number on a banknote.
+Then silence. Nearly three years of it.
 
-Two and a half years of the largest manhunt in the country's memory, and the thread that finally held was a licence plate, scribbled on the very money the kidnapper had demanded.
+29 January 1974. The last confirmed letter. The "Exorcist letter," to the Chronicle. It praises the film The Exorcist as a satirical comedy. It quotes The Mikado. It ends with a new score: "Me = 37, SFPD = 0."
 
-The ransom had been recorded for exactly this moment. At last, the moment came.
+Thirty-seven. A claim in a letter. Not a count investigators accept.
 
-*[VISUAL: full-frame hold — a ten-dollar gold certificate of the period, document card, black-and-white.]*
+Further 1974 letters are of disputed authorship.
+
+In total, from 1969 to 1974, he sends more than twenty letters and cards. To newspapers. To police. To Paul Avery. To Melvin Belli. Postmarked in San Francisco and Pleasanton.
+
+He has given them ciphers. Shirt swatches. Threats. Scores.
+
+Has he given them one true thing that can name him? That is the question the investigation now has to answer.
 
 ## PART 7
 
-January 2nd, 1935. Flemington, New Jersey.
+So who was he?
 
-The trial of Bruno Richard Hauptmann begins. They called it the "trial of the century."
+The SFPD investigated an estimated 2,500 suspects. That figure was reported by The Guardian in 2009 and is widely cited.
 
-It ran until February 13th. One hundred and sixty-two witnesses testified. More than a million words of testimony.
+Test them against what? The physical evidence is thin.
 
-Piece by piece, the prosecution laid its evidence before the jury.
+Fingerprints at the Stine cab. Partial prints. Never matched. A palm print from the Napa payphone. Never matched. Footprints at Lake Berryessa. Ballistics. The letters themselves. The shirt swatches.
 
-The ransom money, hidden in Hauptmann's garage.
+SFPD Inspectors Dave Toschi and Bill Armstrong lead the San Francisco investigation. Toschi works the case for years. He fills eight filing cabinets with suspects. Napa County detective Ken Narlow works the Lake Berryessa case from the outset until his retirement in 1987. Vallejo and the other Bay Area agencies run parallel files.
 
-Condon — "Jafsie" — identifying Hauptmann as "John," the man who had collected the fifty thousand dollars in the cemetery.
+In 2002, the SFPD crime lab develops a partial DNA profile. From saliva on the stamps and envelopes of Zodiac letters. Notably, the stamp on the 8 November 1969 card.
 
-Lindbergh himself testifying that he recognised Hauptmann's voice.
+It does not match Arthur Leigh Allen.
 
-Eight handwriting experts, testifying that Hauptmann wrote the ransom notes.
+But the profile's reliability is disputed. The sample may have come from the front of a stamp. It may not be the writer's at all. So it neither convicts nor absolutely clears anyone.
 
-And the ladder. Arthur Koehler, a wood expert, testified that one rail of that homemade ladder — rail 16 — had come from a floorboard missing in Hauptmann's attic. And that marks on the ladder matched Hauptmann's tools.
+In 2018, the Vallejo Police Department attempts genetic genealogy via GEDmatch. No definitive results are reported.
 
-Consider what that ladder meant. It was the instrument of the crime. The thing that had reached the nursery window on the night of March 1st. And the state said its wood had come from inside the accused man's own home.
+One name still stands apart. Arthur Leigh Allen, 1933 to 1992, of Vallejo. A former elementary school teacher. A convicted child sex offender. The only suspect police ever publicly named.
 
-Against all of it stood one man's word. Hauptmann maintained his explanation. The box. The friend. Fisch.
+He denied being the Zodiac. He was interviewed from the early years. Over about twenty years, he was the subject of several search warrants, including searches in 1972 and 1991 in published accounts. He died of a heart attack on 26 August 1992, aged 58. Never charged with any Zodiac crime.
 
-The jury decided.
+What points toward him? Circumstance, and allegation — not proof. He wore a Zodiac-brand watch bearing the crossed-circle logo. Acquaintances reported he had spoken of hunting people, and of hunting couples. He lived in Vallejo, near the early scenes. In 1991, survivor Michael Mageau identified him from a photo line-up. More than twenty years after an attack in darkness, in which Mageau had no good look at the gunman.
 
-Hauptmann was convicted of first-degree murder. He was sentenced to death.
+What points away? His fingerprints did not match the Stine scene prints. His handwriting was not matched to the letters. The 2002 partial DNA profile did not match him.
 
-Appeals followed. The appeals failed.
+Inspector Dave Toschi stated in 2010 that all the evidence against Allen had ultimately "turned out to be negative."
 
-On April 3rd, 1936, at New Jersey State Prison in Trenton, Bruno Richard Hauptmann was executed in the electric chair. The time was 8:44 p.m.
+Then why does the public remember Allen as the answer?
 
-He proclaimed his innocence to the end.
+Robert Graysmith remembers him that way. Graysmith was a Chronicle cartoonist during the letters. He argued the case against Allen in Zodiac, in 1986, where Allen appeared under a pseudonym. And in Zodiac Unmasked, in 2002. David Fincher's 2007 film Zodiac, based on Graysmith's books, built its plot on Allen and fixed him in the public mind.
 
-To the end. Not a confession. Not a crack. Nothing.
+Graysmith's case is Graysmith's case. No court has adopted it. No police agency has adopted it.
 
-And that silence — a condemned man refusing, at the last, to say the words that might explain everything — is where this story refuses to close.
+Other names have been proposed by authors and amateur investigators. Gary Francis Poste, for example, was named in 2021 by a volunteer group. No law enforcement agency has endorsed that claim.
 
-Look at the shape of the evidence once more, because everything in the next part grows out of it. Money in a garage. A voice recognised. A handwriting matched by eight experts. A piece of wood, traced from a ladder to an attic floor.
-
-Each strand, on its own, could be argued with. Woven together, they were enough for a jury, enough for a verdict, enough for an execution.
-
-The question that survived the trial was never whether the strands existed. It was whether they had been woven fairly.
-
-*[VISUAL: full-frame hold — the courthouse at Flemington, New Jersey, exterior, black-and-white.]*
+A suspect is not a solution. A book is not a verdict. So where does proof actually live in this case? Perhaps in the one place he insisted it did. In the ciphers.
 
 ## PART 8
 
-Hauptmann never confessed. He held to the Fisch explanation until his death.
+One cipher waited 51 years to be read.
 
-He was not alone in his doubts about how the case had ended. Governor Harold Hoffman privately expressed doubt. The governor visited Hauptmann on death row. But he could not persuade the appeals court to re-examine the case.
+The 340. Mailed on 8 November 1969. Unread until 2020.
 
-And in the years since, the debate has never fully died. Hauptmann's guilt is still debated by some historians.
+On 5 December 2020, it is solved. By David Oranchak, a United States software developer. By Sam Blake, an Australian mathematician. By Jarl Van Eycke, a Belgian programmer.
 
-Later writers have questioned parts of the evidence. They have questioned the closet-board phone number. They have questioned the ladder wood testimony. And they have questioned how the kidnapper knew the family would be at Hopewell on that weekday night — the question this film asked in its first minute, still standing.
+They use Van Eycke's AZdecrypt software. Across some 650,000 reading patterns. The message had been split into sections. It had to be read diagonally. A transposition.
 
-But the other side has examined the evidence too. A forensic re-examination in 2005, reported by *Forensic Files*, concluded the evidence still pointed to Hauptmann. So did the books of former FBI agent Jim Fisher.
+The FBI's Cryptanalysis unit verifies the solution. The FBI San Francisco statement says the case "remains an ongoing investigation."
 
-So where does that leave the record?
+And after 51 years, what does it finally say?
 
-Here. A lawful conviction. An execution. And a debate that has never produced a court reversal, and never produced an official exoneration.
+It denies the TV caller was him. It says he is not afraid of the gas chamber, because it will send him to "paradice" sooner. It gives no name. It gives no new fact about the crimes.
 
-The verdict stands. The argument continues. Both of those things are true, and any honest telling has to carry both.
+Fifty-one years for that? A taunt, preserved in code.
 
-What is not debated is where it began.
+Z13 remains unsolved. Z32 remains unsolved. At 13 and 32 characters, they are too short. No proposed solution can be proved unique. Many have been proposed. None can be verified.
 
-A house in the Sourland Mountains, built to be left alone. A wind moving through the trees. A nursery door opening on the night of March 1st, 1932.
+The case remains open. With the California Department of Justice. With the FBI. With Vallejo. With Napa County and Solano County. San Francisco marked it inactive in 2004. San Francisco re-opened it in 2006 and 2007.
 
-And a crib, empty.
+The confirmed toll has never changed. Five killed. Two survivors. Four attacks. David Faraday and Betty Lou Jensen. Darlene Ferrin. Cecelia Shepard. Paul Stine. Michael Mageau and Bryan Hartnell lived, and described him.
 
-Everything after that night — the notes, the cemetery, the law, the money, the trial, the chair — flows out of that one room. A family that had crossed an ocean of fame and built a house in the hills to escape it, undone in a single evening by a homemade ladder and a note in broken English.
+Everything above that — 7, then 13, then 17, then 37 — was the writer's claim, in his letters. Not an established fact.
 
-The case was solved. The case was closed. The argument, somehow, was neither.
+He promised his identity in 1969. He sent more than twenty letters to get an audience for that promise. Two ciphers were solved, in 1969 and in 2020. Neither gave a name.
 
-And a crib, empty.
+So end where it began.
 
-*[VISUAL: full-frame hold — portrait of Bruno Richard Hauptmann, black-and-white.]*
+Lake Herman Road. Night. Gravel under the tyres. Cold coming through the glass.
+
+The car sits with its lights off.
+
+THE ZODIAC KILLER: THE LETTERS HE SENT
