@@ -1,9 +1,9 @@
 {
- "title": "The Kennedy Assassination",
- "duration": 1168.46,
+ "title": "THE GOLDEN STATE KILLER \u2014 CAUGHT BY HIS FAMILY TREE",
+ "duration": 974.5,
  "world": [
-  7600,
-  6000
+  10000,
+  4200
  ],
  "fonts": {
   "mono": null,
@@ -17,11 +17,28 @@
   ],
   "maps": [
    {
-    "img": "bgmap",
-    "x": 456,
-    "y": 366,
-    "w": 6688,
-    "h": 5268,
+    "img": "map_ca",
+    "x": 300,
+    "y": 300,
+    "w": 1900,
+    "h": 2150,
+    "dark": [
+     40,
+     38,
+     20
+    ],
+    "light": [
+     150,
+     150,
+     112
+    ]
+   },
+   {
+    "img": "map_ca",
+    "x": 5200,
+    "y": 300,
+    "w": 1900,
+    "h": 2150,
     "dark": [
      40,
      38,
@@ -36,4238 +53,4467 @@
   ]
  },
  "assets": {
-  "bgmap": "../assets/dealey-aerial-map.jpg",
-  "lovefield": "../assets/love-field.jpg",
-  "jfk": "../assets/jfk-portrait.jpg",
-  "jackie": "../assets/jackie-couple.jpg",
-  "connally": "../assets/connally.jpg",
-  "tsbd": "../assets/tsbd-window.jpg",
-  "motorcade": "../assets/motorcade-main.jpg",
-  "annotated": "../assets/dealey-annotated.png",
-  "zapcam": "../assets/zapruder-camera.jpg",
-  "carcano": "../assets/carcano.jpg",
-  "knoll": "../assets/grassy-knoll.jpg",
-  "oath": "../assets/oath.jpg",
-  "oswald": "../assets/oswald-mugshot.jpg",
-  "minsk": "../assets/oswald-minsk.jpg",
-  "marina": "../assets/marina.jpg",
-  "theatre": "../assets/texas-theatre.jpg",
-  "ruby": "../assets/ruby-mugshot.jpg",
-  "warren": "../assets/warren.jpg",
-  "garrison": "../assets/garrison.jpg",
-  "funeral": "../assets/funeral.jpg",
-  "lbj": "../assets/lbj-portrait.jpg"
+  "map_ca": "../assets/map-california.png",
+  "mugshot": "../assets/people-deangelo-mugshot.jpg",
+  "deangelo1973": "../assets/people-deangelo-1973.jpg",
+  "ear_sketches": "../assets/ear-sketches.jpg",
+  "ons_comp": "../assets/ons-composites.jpg",
+  "visalia_sketch": "../assets/visalia-ransacker-sketch.jpg",
+  "ons_single": "../assets/ons-composite.jpg",
+  "maggiore_sketch": "../assets/maggiore-suspects-sketch.jpg",
+  "attacks_map": "../assets/ear-attacks-map.jpg",
+  "billboard": "../assets/fbi-billboard-2016.jpg",
+  "schubert": "../assets/people-anne-marie-schubert.jpg",
+  "jones": "../assets/people-scott-jones.jpg",
+  "courthouse": "../assets/sacramento-courthouse.jpg",
+  "visalia": "../assets/visalia-fox-theatre.jpg",
+  "citrus": "../assets/citrus-heights-city-hall.jpg",
+  "tower": "../assets/sacramento-tower-bridge.jpg",
+  "santabarbara": "../assets/santa-barbara-courthouse.jpg",
+  "irvine": "../assets/irvine-aerial.jpg"
  },
  "cards": [
   {
-   "img": "motorcade",
-   "w": 748,
-   "cx": 529,
-   "cy": 463,
-   "rot": 2,
-   "t": 0.1
-  },
-  {
-   "img": "jfk",
-   "w": 458,
-   "cx": 1792,
-   "cy": 466,
-   "rot": -1.5,
-   "t": 15.0
-  },
-  {
-   "img": "jackie",
-   "w": 440,
-   "cx": 3592,
-   "cy": 463,
+   "img": "tower",
+   "w": 760,
+   "cx": 500,
+   "cy": 790,
    "rot": 1.5,
-   "t": 18.92,
-   "crop": [
-    215,
-    0,
-    469,
-    440
-   ]
+   "t": 1.0,
+   "gray": true
   },
   {
-   "img": "connally",
-   "w": 440,
-   "cx": 4142,
-   "cy": 559,
-   "rot": -2,
-   "t": 21.2
-  },
-  {
-   "img": "lovefield",
-   "w": 792,
-   "cx": 6036,
-   "cy": 477,
+   "img": "attacks_map",
+   "w": 900,
+   "cx": 1380,
+   "cy": 790,
    "rot": -1.5,
-   "t": 126.13
+   "t": 15.7,
+   "gray": true
   },
   {
-   "img": "zapcam",
-   "w": 493,
-   "cx": 5329,
-   "cy": 668,
-   "rot": -2,
-   "t": 163.49
-  },
-  {
-   "img": "motorcade",
-   "w": 748,
-   "cx": 6499,
-   "cy": 1332,
-   "rot": -1.5,
-   "t": 190.55
-  },
-  {
-   "img": "annotated",
-   "w": 880,
-   "cx": 3474,
-   "cy": 1366,
-   "rot": 1.5,
-   "t": 207.77
-  },
-  {
-   "img": "tsbd",
-   "w": 792,
-   "cx": 5667,
-   "cy": 1365,
-   "rot": -2,
-   "t": 209.95
-  },
-  {
-   "img": "oath",
-   "w": 836,
-   "cx": 571,
+   "img": "mugshot",
+   "w": 560,
+   "cx": 580,
    "cy": 1510,
-   "rot": 1.5,
-   "t": 268.27
+   "rot": 1,
+   "t": 101.4,
+   "gray": true
   },
   {
-   "img": "lbj",
-   "w": 422,
-   "cx": 1880,
-   "cy": 1677,
+   "img": "visalia",
+   "w": 620,
+   "cx": 3030,
+   "cy": 845,
    "rot": -2,
-   "t": 274.09
+   "t": 116.593,
+   "gray": true
   },
   {
-   "img": "theatre",
-   "w": 774,
-   "cx": 3060,
-   "cy": 2330,
-   "rot": -2,
-   "t": 321.87
-  },
-  {
-   "img": "oswald",
-   "w": 475,
-   "cx": 1067,
-   "cy": 2325,
+   "img": "visalia_sketch",
+   "w": 520,
+   "cx": 3830,
+   "cy": 1510,
    "rot": 2,
-   "t": 332.29
+   "t": 150.31,
+   "gray": true
   },
   {
-   "img": "marina",
-   "w": 414,
-   "cx": 4700,
-   "cy": 2377,
+   "img": "deangelo1973",
+   "w": 500,
+   "cx": 4580,
+   "cy": 790,
+   "rot": -1,
+   "t": 163.01,
+   "gray": true
+  },
+  {
+   "img": "tower",
+   "w": 760,
+   "cx": 5480,
+   "cy": 790,
    "rot": -1.5,
-   "t": 442.48
+   "t": 231.924,
+   "gray": true
   },
   {
-   "img": "minsk",
-   "w": 722,
-   "cx": 6150,
-   "cy": 2218,
-   "rot": 1.5,
-   "t": 445.92
+   "img": "attacks_map",
+   "w": 750,
+   "cx": 6225,
+   "cy": 1974,
+   "rot": -1,
+   "t": 251.74,
+   "gray": true
   },
   {
-   "img": "theatre",
-   "w": 704,
-   "cx": 1798,
-   "cy": 3028,
+   "img": "maggiore_sketch",
+   "w": 640,
+   "cx": 7030,
+   "cy": 790,
+   "rot": -2,
+   "t": 273.82,
+   "gray": true
+  },
+  {
+   "img": "santabarbara",
+   "w": 700,
+   "cx": 7930,
+   "cy": 790,
    "rot": -1.5,
-   "t": 556.19
+   "t": 335.607,
+   "gray": true
   },
   {
-   "img": "tsbd",
-   "w": 792,
-   "cx": 1957,
-   "cy": 3706,
+   "img": "ons_comp",
+   "w": 460,
+   "cx": 8675,
+   "cy": 1970,
    "rot": 2,
-   "t": 589.67
+   "t": 390.09,
+   "gray": true
   },
   {
-   "img": "carcano",
-   "w": 836,
-   "cx": 3733,
-   "cy": 4224,
+   "img": "irvine",
+   "w": 680,
+   "cx": 9480,
+   "cy": 790,
+   "rot": 1.5,
+   "t": 408.97,
+   "gray": true
+  },
+  {
+   "img": "billboard",
+   "w": 900,
+   "cx": 1325,
+   "cy": 4005,
+   "rot": 0,
+   "t": 500.31,
+   "gray": true
+  },
+  {
+   "img": "mugshot",
+   "w": 480,
+   "cx": 7030,
+   "cy": 3450,
+   "rot": -1,
+   "t": 783.0,
+   "gray": true
+  },
+  {
+   "img": "schubert",
+   "w": 400,
+   "cx": 7030,
+   "cy": 4030,
+   "rot": -1,
+   "t": 792.8,
+   "gray": true
+  },
+  {
+   "img": "courthouse",
+   "w": 700,
+   "cx": 9480,
+   "cy": 2840,
+   "rot": -1,
+   "t": 805.991,
+   "gray": true
+  },
+  {
+   "img": "ear_sketches",
+   "w": 800,
+   "cx": 440,
+   "cy": 3990,
+   "rot": 1.5,
+   "t": 432.9,
+   "gray": true
+  },
+  {
+   "img": "citrus",
+   "w": 620,
+   "cx": 5450,
+   "cy": 1975,
+   "rot": -1.5,
+   "t": 672.7,
+   "gray": true
+  },
+  {
+   "img": "attacks_map",
+   "w": 560,
+   "cx": 2700,
+   "cy": 1950,
+   "rot": 1,
+   "t": 559.8,
+   "gray": true
+  },
+  {
+   "img": "ons_single",
+   "w": 420,
+   "cx": 2130,
+   "cy": 3410,
    "rot": -2,
-   "t": 626.31
+   "t": 455.6,
+   "gray": true
   },
   {
-   "img": "ruby",
-   "w": 528,
-   "cx": 5923,
-   "cy": 2999,
-   "rot": 1.5,
-   "t": 687.98
-  },
-  {
-   "img": "warren",
-   "w": 458,
-   "cx": 328,
-   "cy": 4260,
-   "rot": 2,
-   "t": 806.71
-  },
-  {
-   "img": "garrison",
-   "w": 493,
-   "cx": 2346,
-   "cy": 4927,
-   "rot": -2,
-   "t": 936.55
-  },
-  {
-   "img": "zapcam",
-   "w": 493,
-   "cx": 7106,
-   "cy": 4417,
-   "rot": 2,
-   "t": 1029.55
-  },
-  {
-   "img": "knoll",
-   "w": 722,
-   "cx": 6205,
-   "cy": 5028,
-   "rot": 1.5,
-   "t": 1060.83
-  },
-  {
-   "img": "funeral",
-   "w": 810,
-   "cx": 3922,
-   "cy": 5644,
-   "rot": 2,
-   "t": 1101.71
-  },
-  {
-   "img": "motorcade",
-   "w": 748,
-   "cx": 4766,
-   "cy": 5583,
-   "rot": 1.5,
-   "t": 1130.31
+   "img": "ear_sketches",
+   "w": 800,
+   "cx": 3200,
+   "cy": 3990,
+   "rot": -1.5,
+   "t": 559.8,
+   "gray": true
   }
  ],
  "papers": [
   {
    "lines": [
     [
-     "\"MR. PRESIDENT, THEY CAN'T",
-     26
+     "PART ONE \u2014 THE DARK STREET",
+     30
     ],
     [
-     "MAKE YOU BELIEVE NOW THERE",
-     26
-    ],
-    [
-     "ARE NOT SOME IN DALLAS WHO",
-     26
-    ],
-    [
-     "LOVE AND APPRECIATE YOU...\"",
-     26
-    ],
-    [
-     "\u2014 NELLIE CONNALLY",
+     "SACRAMENTO \u2014 1976 OPENS THE PUBLIC STORY",
      24
+    ]
+   ],
+   "w": 1500,
+   "h": 200,
+   "cx": 1325,
+   "cy": 280,
+   "rot": 0,
+   "t": 0.0
+  },
+  {
+   "lines": [
+    [
+     "THREE NAMES \u2014 THREE FILES",
+     28
     ],
     [
-     "\"NO, THEY SURE CAN'T.\"",
+     "VISALIA RANSACKER",
      26
     ],
     [
-     "\u2014 KENNEDY, RECORDED AS",
-     24
+     "EAST AREA RAPIST",
+     26
     ],
     [
-     "HIS LAST WORDS",
+     "ORIGINAL NIGHT STALKER",
+     26
+    ]
+   ],
+   "w": 620,
+   "h": 430,
+   "cx": 1380,
+   "cy": 1510,
+   "rot": 1,
+   "t": 69.6
+  },
+  {
+   "lines": [
+    [
+     "2001 \u2014 DNA TESTING",
+     28
+    ],
+    [
+     "NORTH AND SOUTH \u2014 ONE MAN",
+     26
+    ],
+    [
+     "PROFILE MATCHED NOBODY IN CODIS",
      24
     ]
    ],
    "w": 620,
-   "h": 460,
-   "cx": 2374,
-   "cy": 475,
-   "rot": 2,
-   "t": 40.8
-  },
-  {
-   "lines": [
-    [
-     "12:30 P.M.",
-     34
-    ],
-    [
-     "FRIDAY 22 NOVEMBER 1963",
-     28
-    ],
-    [
-     "DEALEY PLAZA, DALLAS",
-     28
-    ]
-   ],
-   "w": 580,
    "h": 400,
-   "cx": 1250,
-   "cy": 455,
-   "rot": -1.5,
-   "t": 50.76
+   "cx": 2130,
+   "cy": 1510,
+   "rot": -1,
+   "t": 78.86
   },
   {
    "lines": [
     [
-     "THE ROUTE WAS PRINTED",
+     "PAUL HOLES \u2014 INVESTIGATOR",
      28
     ],
     [
-     "IN THE NEWSPAPERS",
-     28
+     "CONTRA COSTA COUNTY",
+     26
     ],
     [
-     "ANYONE COULD READ IT",
+     "RETIRED MARCH 2018",
+     26
+    ],
+    [
+     "WEEKS BEFORE THE ARREST",
      26
     ]
    ],
-   "w": 580,
-   "h": 400,
-   "cx": 1321,
-   "cy": 1532,
+   "w": 620,
+   "h": 430,
+   "cx": 2180,
+   "cy": 790,
    "rot": 1.5,
-   "t": 60.0
+   "t": 39.46
   },
   {
    "lines": [
     [
-     "THE TEXAS TRIP \u2014 ON THE RECORD",
-     24
-    ],
-    [
-     "SMOOTH DEMOCRATIC PARTY",
-     26
-    ],
-    [
-     "FRICTIONS IN TEXAS",
-     26
-    ],
-    [
-     "RE-ELECTION EFFORT: 1964",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 2477,
-   "cy": 1532,
-   "rot": -2,
-   "t": 78.18
-  },
-  {
-   "lines": [
-    [
-     "21 NOVEMBER 1963 \u2014 EVENING",
-     26
-    ],
-    [
-     "KENNEDY ARRIVES",
-     28
-    ],
-    [
-     "IN FORT WORTH",
-     28
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 4751,
-   "cy": 482,
-   "rot": 2,
-   "t": 122.83
-  },
-  {
-   "lines": [
-    [
-     "MOTORCADE ROUTE FINALISED",
-     26
-    ],
-    [
-     "18 NOVEMBER 1963",
+     "PART TWO \u2014 VISALIA",
      30
     ],
     [
-     "PUBLISHED IN NEWSPAPERS",
-     26
-    ],
-    [
-     "DAYS IN ADVANCE",
-     26
-    ],
-    [
-     "DESTINATION: TRADE MART",
+     "VISALIA, CALIFORNIA \u2014 1974",
      24
     ]
    ],
-   "w": 620,
-   "h": 430,
-   "cx": 6799,
-   "cy": 497,
-   "rot": 1.5,
-   "t": 139.69
+   "w": 1500,
+   "h": 200,
+   "cx": 3775,
+   "cy": 260,
+   "rot": 0,
+   "t": 116.093
   },
   {
    "lines": [
     [
-     "8MM FILM \u2014 26.6 SECONDS",
-     28
-    ],
-    [
-     "THE MOST EXAMINED FILM",
+     "BURGLARY AND RANSACKING SERIES",
      26
     ],
     [
-     "OF THE EVENT",
+     "ABOUT 120 BURGLARIES \u2014 ONE TOWN",
      26
     ],
     [
-     "\u2014 THE RECORD'S WORDS",
-     24
-    ],
-    [
-     "CLINT HILL, AGENT BEHIND",
-     24
-    ],
-    [
-     "THE LIMOUSINE \u2014 REMEMBER HIM",
-     24
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 4268,
-   "cy": 1331,
-   "rot": 2,
-   "t": 174.75
-  },
-  {
-   "lines": [
-    [
-     "12:30 P.M. \u2014 SHOTS FIRED",
-     28
-    ],
-    [
-     "PRESIDENT STRUCK",
+     "OVER SOME 20 MONTHS",
      26
     ],
     [
-     "GOV. CONNALLY STRUCK",
-     26
-    ],
-    [
-     "JAMES TAGUE: MINOR",
-     26
-    ],
-    [
-     "CHEEK WOUND \u2014 FRAGMENT",
-     24
-    ],
-    [
-     "OR CURB STRIKE, APPARENTLY",
-     24
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 4918,
-   "cy": 1370,
-   "rot": 2,
-   "t": 223.59
-  },
-  {
-   "lines": [
-    [
-     "PARKLAND MEMORIAL HOSPITAL",
-     26
-    ],
-    [
-     "KENNEDY PRONOUNCED DEAD",
-     28
-    ],
-    [
-     "1:00 P.M.",
-     34
-    ],
-    [
-     "CONNALLY SERIOUSLY WOUNDED",
-     24
-    ],
-    [
-     "CONNALLY RECOVERED",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 7225,
-   "cy": 1353,
-   "rot": -1.5,
-   "t": 239.37
-  },
-  {
-   "lines": [
-    [
-     "OATH ADMINISTERED BY",
-     26
-    ],
-    [
-     "JUDGE SARAH T. HUGHES",
-     28
-    ],
-    [
-     "LOVE FIELD, 22 NOV 1963",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 2339,
-   "cy": 2203,
-   "rot": 2,
-   "t": 276.29
-  },
-  {
-   "lines": [
-    [
-     "ABOUT 1:15 P.M. \u2014 OAK CLIFF",
-     26
-    ],
-    [
-     "OFFICER J. D. TIPPIT",
-     30
-    ],
-    [
-     "SHOT AND KILLED",
-     28
-    ],
-    [
-     "THE SECOND KILLING",
-     26
-    ],
-    [
-     "OF THE DAY",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 473,
-   "cy": 2304,
-   "rot": -1.5,
-   "t": 290.73
-  },
-  {
-   "lines": [
-    [
-     "FIRST: WITNESSES",
-     28
-    ],
-    [
-     "FIRST: A DESCRIPTION",
-     28
-    ],
-    [
-     "FIRST: A SEARCH",
-     28
-    ],
-    [
-     "THROUGH OAK CLIFF",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 3917,
-   "cy": 2201,
-   "rot": 1.5,
-   "t": 309.06
-  },
-  {
-   "lines": [
-    [
-     "AGE 24 \u2014 EMPLOYED AT THE",
-     26
-    ],
-    [
-     "TEXAS SCHOOL BOOK DEPOSITORY",
-     24
-    ],
-    [
-     "CHARGED 23 NOV 1963:",
-     26
-    ],
-    [
-     "MURDER OF PRESIDENT KENNEDY",
-     24
-    ],
-    [
-     "CHARGED 22 NOV 1963:",
-     26
-    ],
-    [
-     "MURDER OF OFFICER TIPPIT",
-     24
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 2510,
-   "cy": 2963,
-   "rot": -1.5,
-   "t": 360.53
-  },
-  {
-   "lines": [
-    [
-     "\"I'M JUST A PATSY\"",
-     30
-    ],
-    [
-     "\u2014 OSWALD, IN CUSTODY",
-     24
-    ],
-    [
-     "HIS WORD, RECORDED",
-     26
-    ],
-    [
-     "AS HIS WORD",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 4750,
-   "cy": 3387,
-   "rot": 1.5,
-   "t": 372.88
-  },
-  {
-   "lines": [
-    [
-     "BORN 18 OCTOBER 1939",
-     28
-    ],
-    [
-     "NEW ORLEANS, LOUISIANA",
-     28
-    ],
-    [
-     "U.S. MARINES AT 17",
-     28
-    ],
-    [
-     "RADAR OPERATOR \u2014 JAPAN",
-     26
-    ],
-    [
-     "AND THE PHILIPPINES",
-     26
-    ],
-    [
-     "DEPENDENCY DISCHARGE",
-     26
-    ],
-    [
-     "SEPTEMBER 1959",
-     28
-    ]
-   ],
-   "w": 620,
-   "h": 460,
-   "cx": 7220,
-   "cy": 2233,
-   "rot": -2,
-   "t": 396.46
-  },
-  {
-   "lines": [
-    [
-     "OCTOBER 1959",
-     30
-    ],
-    [
-     "DEFECTED TO THE",
-     28
-    ],
-    [
-     "SOVIET UNION",
-     30
-    ],
-    [
-     "A FORMER U.S. MARINE",
-     26
-    ],
-    [
-     "AT THE HEIGHT OF",
-     26
-    ],
-    [
-     "THE COLD WAR",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 5448,
-   "cy": 2171,
-   "rot": 2,
-   "t": 419.02
-  },
-  {
-   "lines": [
-    [
-     "JUNE 1962 \u2014 RETURNED TO",
-     26
-    ],
-    [
-     "THE UNITED STATES",
-     28
-    ],
-    [
-     "WITH MARINA AND CHILD",
-     26
-    ],
-    [
-     "DALLAS\u2013FORT WORTH AREA",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 3992,
-   "cy": 3006,
-   "rot": -2,
-   "t": 445.92
-  },
-  {
-   "lines": [
-    [
-     "APRIL 1963 \u2014 NEW ORLEANS",
-     26
-    ],
-    [
-     "FAIR PLAY FOR CUBA",
-     28
-    ],
-    [
-     "COMMITTEE \u2014 ONE-MAN",
-     26
-    ],
-    [
-     "CHAPTER, LEAFLETS",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 1733,
-   "cy": 2346,
-   "rot": 2,
-   "t": 472.06
-  },
-  {
-   "lines": [
-    [
-     "LATE SEPT 1963 \u2014 MEXICO CITY",
-     24
-    ],
-    [
-     "CUBAN & SOVIET EMBASSIES",
-     26
-    ],
-    [
-     "VISAS SOUGHT",
-     26
-    ],
-    [
-     "NONE GIVEN",
-     28
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 4639,
-   "cy": 2942,
-   "rot": -1.5,
-   "t": 483.28
-  },
-  {
-   "lines": [
-    [
-     "3 OCTOBER 1963",
-     30
-    ],
-    [
-     "RETURNED TO DALLAS",
-     28
-    ],
-    [
-     "WORK BEGAN AT THE",
-     26
-    ],
-    [
-     "TEXAS SCHOOL BOOK",
-     26
-    ],
-    [
-     "DEPOSITORY",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 1117,
-   "cy": 2940,
-   "rot": 1.5,
-   "t": 494.0
-  },
-  {
-   "lines": [
-    [
-     "MARCH 1963 \u2014 GEN. EDWIN WALKER",
-     24
-    ],
-    [
-     "ATTEMPTED SHOOTING, DALLAS",
-     26
-    ],
-    [
-     "BULLET NARROWLY MISSED",
-     26
-    ],
-    [
-     "\u2014 WARREN COMMISSION",
-     24
-    ],
-    [
-     "ATTRIBUTION, ON MARINA'S",
-     24
-    ],
-    [
-     "TESTIMONY, A NOTE, BALLISTICS",
-     24
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 5299,
-   "cy": 2937,
-   "rot": -2,
-   "t": 506.12
-  },
-  {
-   "lines": [
-    [
-     "22 NOVEMBER \u2014 THE PACKAGE",
-     26
-    ],
-    [
-     "\"CURTAIN RODS\"",
-     30
-    ],
-    [
-     "\u2014 OSWALD, TO A CO-WORKER",
-     24
-    ],
-    [
-     "THE COMMISSION CONCLUDED:",
-     24
-    ],
-    [
-     "HIS DISASSEMBLED RIFLE",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 491,
-   "cy": 3070,
-   "rot": 2,
-   "t": 532.57
-  },
-  {
-   "lines": [
-    [
-     "MOTIVE",
-     34
-    ],
-    [
-     "NEVER ESTABLISHED",
-     28
-    ],
-    [
-     "NOT BY THE COMMISSION",
-     26
-    ],
-    [
-     "NOT BY ANYONE SINCE",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 3143,
-   "cy": 3096,
-   "rot": 1.5,
-   "t": 568.79
-  },
-  {
-   "lines": [
-    [
-     "ABOUT 80% OF WITNESSES",
-     26
-    ],
-    [
-     "RECALLED THREE SHOTS",
-     28
-    ],
-    [
-     "THE COMMISSION CONCLUDED:",
-     24
-    ],
-    [
-     "THREE SHOTS FIRED",
-     28
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 529,
-   "cy": 3713,
-   "rot": -2,
-   "t": 583.43
-  },
-  {
-   "lines": [
-    [
-     "THE SINGLE-BULLET CONCLUSION",
-     24
-    ],
-    [
-     "\u2014 THE COMMISSION'S ACCOUNT",
-     22
-    ],
-    [
-     "KENNEDY: UPPER BACK,",
-     26
-    ],
-    [
-     "EXITED THROAT",
-     26
-    ],
-    [
-     "CONNALLY: CHEST, WRIST,",
-     26
-    ],
-    [
-     "THIGH WOUNDS",
-     26
-    ],
-    [
-     "SEPARATE BULLET: HEAD \u2014 FATAL",
+     "(CASE RECORD)",
      22
     ]
    ],
    "w": 640,
-   "h": 460,
-   "cx": 3457,
-   "cy": 3653,
-   "rot": -1.5,
-   "t": 600.13
+   "h": 430,
+   "cx": 3830,
+   "cy": 790,
+   "rot": 1,
+   "t": 130.47
   },
   {
    "lines": [
     [
-     "\"MAGIC BULLET THEORY\"",
+     "11 SEPTEMBER 1975",
      28
     ],
     [
-     "A CRITICS' NICKNAME",
-     26
+     "CLAUDE SNELLING",
+     28
     ],
     [
-     "\u2014 NOT THE COMMISSION'S",
+     "FIRST MURDER \u2014 NAME ON RECORD",
      24
     ],
     [
-     "NAME FOR ITS FINDING",
+     "NO PHOTO \u2014 NAME ONLY",
+     22
+    ]
+   ],
+   "w": 600,
+   "h": 400,
+   "cx": 3030,
+   "cy": 1510,
+   "rot": -1,
+   "t": 137.95
+  },
+  {
+   "lines": [
+    [
+     "BORN 8 NOVEMBER 1945 \u2014 BATH, NEW YORK",
+     22
+    ],
+    [
+     "U.S. NAVY \u2014 VIETNAM ERA SERVICE",
+     22
+    ],
+    [
+     "POLICE SCIENCE \u2014 SIERRA COLLEGE",
+     22
+    ],
+    [
+     "CRIMINAL JUSTICE \u2014 SACRAMENTO STATE",
+     22
+    ]
+   ],
+   "w": 1000,
+   "h": 330,
+   "cx": 4610,
+   "cy": 1940,
+   "rot": 1,
+   "t": 189.77
+  },
+  {
+   "lines": [
+    [
+     "THE VISALIA LINK STAYED HIDDEN",
+     26
+    ],
+    [
+     "ANNOUNCED AT THE ARREST \u2014 2018",
+     26
+    ],
+    [
+     "SNELLING PLEA \u2014 2020",
+     26
+    ]
+   ],
+   "w": 620,
+   "h": 400,
+   "cx": 4580,
+   "cy": 1510,
+   "rot": -1.5,
+   "t": 221.71
+  },
+  {
+   "lines": [
+    [
+     "PART THREE \u2014 THE EAST AREA RAPIST",
+     30
+    ],
+    [
+     "SACRAMENTO COUNTY \u2014 JUNE 1976",
+     24
+    ]
+   ],
+   "w": 1500,
+   "h": 200,
+   "cx": 6225,
+   "cy": 280,
+   "rot": 0,
+   "t": 231.424
+  },
+  {
+   "lines": [
+    [
+     "18 JUNE 1976 \u2014 RANCHO CORDOVA",
+     26
+    ],
+    [
+     "FIRST KNOWN ATTACK OF THE SERIES",
+     24
+    ],
+    [
+     "THE RECORD'S WORD: RAPE",
+     24
+    ],
+    [
+     "NO DETAIL FOLLOWS IT",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 430,
+   "cx": 6280,
+   "cy": 790,
+   "rot": 1,
+   "t": 236.64
+  },
+  {
+   "lines": [
+    [
+     "NORTHERN SERIES \u2014 FINAL TOTALS",
+     26
+    ],
+    [
+     "AT LEAST 51 RAPES",
+     28
+    ],
+    [
+     "ATTRIBUTED \u2014 CASE RECORD",
      24
     ]
    ],
    "w": 620,
    "h": 400,
-   "cx": 1191,
-   "cy": 3793,
-   "rot": 1.5,
-   "t": 613.59
+   "cx": 5480,
+   "cy": 1510,
+   "rot": -1,
+   "t": 264.66
   },
   {
    "lines": [
     [
-     "6.5MM ITALIAN CARCANO",
+     "2 FEBRUARY 1978 \u2014 RANCHO CORDOVA",
+     24
+    ],
+    [
+     "BRIAN MAGGIORE",
      26
     ],
     [
-     "MODEL 91/38, BOLT-ACTION",
+     "KATIE MAGGIORE",
      26
     ],
     [
-     "SERIAL C2766",
+     "NAMES ON RECORD \u2014 NO PHOTOS",
+     22
+    ]
+   ],
+   "w": 620,
+   "h": 430,
+   "cx": 6280,
+   "cy": 1490,
+   "rot": 1.5,
+   "t": 269.82
+  },
+  {
+   "lines": [
+    [
+     "AUBURN POLICE \u2014 AUGUST 1976\u20131979",
+     24
+    ],
+    [
+     "JULY 1979 \u2014 SHOPLIFTING ARREST",
+     24
+    ],
+    [
+     "A HAMMER \u2014 DOG REPELLENT",
+     24
+    ],
+    [
+     "FIRED \u2014 OCTOBER 1979",
+     24
+    ]
+   ],
+   "w": 660,
+   "h": 460,
+   "cx": 7030,
+   "cy": 1495,
+   "rot": -1,
+   "t": 294.46
+  },
+  {
+   "lines": [
+    [
+     "ROSEVILLE \u2014 SAVE MART MECHANIC",
+     24
+    ],
+    [
+     "ABOUT 27 YEARS",
+     24
+    ],
+    [
+     "RETIRED 2017 \u2014 CITRUS HEIGHTS",
+     24
+    ]
+   ],
+   "w": 620,
+   "h": 380,
+   "cx": 7030,
+   "cy": 1940,
+   "rot": 1,
+   "t": 317.38
+  },
+  {
+   "lines": [
+    [
+     "PART FOUR \u2014 THE ORIGINAL NIGHT STALKER",
      30
     ],
     [
-     "THREE SPENT CARTRIDGE",
+     "SOUTHERN CALIFORNIA \u2014 OCTOBER 1979",
+     24
+    ]
+   ],
+   "w": 1500,
+   "h": 200,
+   "cx": 8675,
+   "cy": 280,
+   "rot": 0,
+   "t": 335.107
+  },
+  {
+   "lines": [
+    [
+     "1 OCTOBER 1979 \u2014 GOLETA",
      26
     ],
     [
-     "CASES \u2014 SIXTH FLOOR",
+     "FAILED ATTACK \u2014 COUPLE ESCAPES",
+     24
+    ],
+    [
+     "THE SOUTHERN SERIES OPENS",
+     24
+    ]
+   ],
+   "w": 620,
+   "h": 400,
+   "cx": 8730,
+   "cy": 790,
+   "rot": 1,
+   "t": 338.75
+  },
+  {
+   "lines": [
+    [
+     "30 DECEMBER 1979 \u2014 GOLETA",
+     24
+    ],
+    [
+     "ROBERT OFFERMAN",
+     26
+    ],
+    [
+     "DEBRA MANNING",
+     26
+    ],
+    [
+     "MARCH 1980 \u2014 VENTURA",
+     24
+    ],
+    [
+     "LYMAN SMITH \u2014 CHARLENE SMITH",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 470,
+   "cx": 7930,
+   "cy": 1510,
+   "rot": -1,
+   "t": 357.03
+  },
+  {
+   "lines": [
+    [
+     "AUGUST 1980 \u2014 DANA POINT",
+     24
+    ],
+    [
+     "KEITH HARRINGTON \u2014 PATRICE HARRINGTON",
+     22
+    ],
+    [
+     "FEBRUARY 1981 \u2014 IRVINE",
+     24
+    ],
+    [
+     "MANUELA WITTHUHN",
+     26
+    ],
+    [
+     "27 JULY 1981 \u2014 GOLETA",
+     24
+    ],
+    [
+     "CHERI DOMINGO \u2014 GREG SANCHEZ",
+     24
+    ]
+   ],
+   "w": 680,
+   "h": 440,
+   "cx": 8730,
+   "cy": 1498,
+   "rot": 1.5,
+   "t": 364.81
+  },
+  {
+   "lines": [
+    [
+     "4 MAY 1986 \u2014 IRVINE",
+     26
+    ],
+    [
+     "JANELLE CRUZ \u2014 AGED 18",
+     26
+    ],
+    [
+     "LAST KNOWN VICTIM \u2014 NAME ON RECORD",
+     22
+    ],
+    [
+     "THEN \u2014 SILENCE",
      26
     ]
    ],
    "w": 620,
    "h": 430,
-   "cx": 2710,
-   "cy": 3663,
+   "cx": 9480,
+   "cy": 1510,
+   "rot": -1,
+   "t": 411.13
+  },
+  {
+   "lines": [
+    [
+     "PART FIVE \u2014 ONE MAN, NO NAME",
+     30
+    ],
+    [
+     "1986\u20132001 \u2014 THE FILES COME TOGETHER",
+     24
+    ]
+   ],
+   "w": 1500,
+   "h": 200,
+   "cx": 1325,
+   "cy": 2330,
+   "rot": 0,
+   "t": 432.326
+  },
+  {
+   "lines": [
+    [
+     "THREE FILES \u2014 THREE NAMES",
+     28
+    ],
+    [
+     "NORTH \u2014 SOUTH \u2014 VISALIA",
+     26
+    ],
+    [
+     "NOT YET ONE CASE",
+     26
+    ]
+   ],
+   "w": 620,
+   "h": 400,
+   "cx": 580,
+   "cy": 2840,
+   "rot": 1,
+   "t": 432.826
+  },
+  {
+   "lines": [
+    [
+     "1996\u20131998 \u2014 ORANGE COUNTY LAB",
+     24
+    ],
+    [
+     "SOUTHERN MURDERS MATCHED",
+     26
+    ],
+    [
+     "TO ONE ANOTHER \u2014 BY DNA",
+     26
+    ]
+   ],
+   "w": 620,
+   "h": 400,
+   "cx": 1380,
+   "cy": 2840,
+   "rot": -1,
+   "t": 447.41
+  },
+  {
+   "lines": [
+    [
+     "2001 \u2014 THE DECISIVE MATCH",
+     28
+    ],
+    [
+     "SOUTHERN MURDERS = NORTHERN SERIES",
+     22
+    ],
+    [
+     "EAR + ONS \u2014 ONE MAN",
+     26
+    ],
+    [
+     "SOMETIMES SHORTENED: EARONS",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 430,
+   "cx": 580,
+   "cy": 3540,
+   "rot": 1.5,
+   "t": 455.53
+  },
+  {
+   "lines": [
+    [
+     "CODIS \u2014 FBI CRIMINAL DNA DATABASE",
+     22
+    ],
+    [
+     "NO MATCH",
+     30
+    ],
+    [
+     "NEVER CONVICTED \u2014 NO PROFILE",
+     24
+    ],
+    [
+     "NO NAME",
+     26
+    ]
+   ],
+   "w": 620,
+   "h": 430,
+   "cx": 1380,
+   "cy": 3540,
+   "rot": -1,
+   "t": 475.21
+  },
+  {
+   "lines": [
+    [
+     "FBI FIGURES \u2014 JUNE 2016",
+     28
+    ],
+    [
+     "12 HOMICIDES",
+     26
+    ],
+    [
+     "45 RAPES",
+     26
+    ],
+    [
+     "MORE THAN 120 BURGLARIES",
+     26
+    ],
+    [
+     "1976\u20131986 \u2014 FBI, 15 JUNE 2016",
+     22
+    ]
+   ],
+   "w": 620,
+   "h": 500,
+   "cx": 2130,
+   "cy": 2840,
    "rot": 2,
-   "t": 635.43
+   "t": 514.89
   },
   {
    "lines": [
     [
-     "SUNDAY 24 NOVEMBER 1963",
+     "FINAL TOTALS \u2014 KEPT APART BY SOURCE",
+     20
+    ],
+    [
+     "13 MURDERS PLEADED \u2014 COURT, 2020",
+     22
+    ],
+    [
+     "AT LEAST 51 RAPES \u2014 NORTH (CASE RECORD)",
+     20
+    ],
+    [
+     "DA 2020: 87 VICTIMS \u2014 53 SCENES",
+     22
+    ],
+    [
+     "161 ADMITTED UNCHARGED CRIMES",
+     22
+    ]
+   ],
+   "w": 680,
+   "h": 500,
+   "cx": 2150,
+   "cy": 3990,
+   "rot": -1.5,
+   "t": 526.21
+  },
+  {
+   "lines": [
+    [
+     "PART SIX \u2014 THE NAME AND THE GENEALOGIST",
+     30
+    ],
+    [
+     "2013\u20132018 \u2014 A WRITER, AN INVESTIGATOR, A SCIENTIST",
+     24
+    ]
+   ],
+   "w": 1500,
+   "h": 200,
+   "cx": 3775,
+   "cy": 2330,
+   "rot": 0,
+   "t": 559.278
+  },
+  {
+   "lines": [
+    [
+     "MICHELLE McNAMARA",
+     30
+    ],
+    [
+     "CRIME WRITER \u2014 LOS ANGELES MAGAZINE",
+     22
+    ],
+    [
+     "2013 \u2014 COINS THE NAME",
      26
     ],
     [
-     "11:21 A.M. \u2014 BASEMENT,",
-     26
+     "THE GOLDEN STATE KILLER",
+     28
     ],
     [
-     "DALLAS POLICE HQ",
-     26
-    ],
+     "(NO PHOTO SOURCED \u2014 NAME ON PAPER)",
+     20
+    ]
+   ],
+   "w": 700,
+   "h": 460,
+   "cx": 3830,
+   "cy": 2840,
+   "rot": 1,
+   "t": 565.38
+  },
+  {
+   "lines": [
     [
-     "TRANSFER, LIVE ON TV",
-     26
-    ],
-    [
-     "NO PHOTO OF THE SHOT",
+     "DIED 21 APRIL 2016 \u2014 AGED 46",
      24
     ],
     [
-     "IS SHOWN IN THIS FILM",
+     "BOOK UNFINISHED",
+     26
+    ],
+    [
+     "I'LL BE GONE IN THE DARK",
+     26
+    ],
+    [
+     "PUBLISHED 27 FEBRUARY 2018",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 460,
+   "cx": 3030,
+   "cy": 2840,
+   "rot": -1,
+   "t": 578.56
+  },
+  {
+   "lines": [
+    [
+     "THE BOOK'S ROLE: AWARENESS",
+     26
+    ],
+    [
+     "THE IDENTIFICATION: GENEALOGY",
+     26
+    ],
+    [
+     "THE RECORD IS EXACT ON THIS",
      24
     ]
    ],
    "w": 620,
-   "h": 430,
-   "cx": 6546,
-   "cy": 2951,
-   "rot": -1.5,
-   "t": 668.46
+   "h": 400,
+   "cx": 4580,
+   "cy": 2840,
+   "rot": 1.5,
+   "t": 593.22
   },
   {
    "lines": [
     [
-     "BORN JACOB RUBENSTEIN",
+     "PAUL HOLES \u2014 COLD-CASE INVESTIGATOR",
+     22
+    ],
+    [
+     "CONTRA COSTA COUNTY",
      26
     ],
     [
-     "DALLAS NIGHTCLUB OPERATOR",
+     "CENTRAL TO THE FINAL PUSH",
      24
     ],
     [
-     "OSWALD DIED AT PARKLAND",
+     "RETIRED MARCH 2018",
      26
-    ],
-    [
-     "1:07 P.M., 24 NOV 1963",
-     28
     ]
    ],
-   "w": 580,
-   "h": 400,
-   "cx": 7177,
-   "cy": 3071,
-   "rot": -2,
-   "t": 687.98
+   "w": 640,
+   "h": 430,
+   "cx": 3030,
+   "cy": 3560,
+   "rot": -1,
+   "t": 602.18
   },
   {
    "lines": [
     [
-     "THE ACCUSED IS DEAD",
-     28
-    ],
-    [
-     "NO TRIAL",
+     "BARBARA RAE-VENTER",
      30
     ],
     [
-     "NO CROSS-EXAMINATION",
+     "RETIRED PATENT ATTORNEY",
+     24
+    ],
+    [
+     "GENETIC GENEALOGIST \u2014 2017",
      26
     ],
     [
-     "NO VERDICT",
+     "(NO PHOTO SOURCED \u2014 NAME ON PAPER)",
+     20
+    ]
+   ],
+   "w": 640,
+   "h": 430,
+   "cx": 3830,
+   "cy": 3560,
+   "rot": 1,
+   "t": 639.0
+  },
+  {
+   "lines": [
+    [
+     "THE REVERSAL",
+     28
+    ],
+    [
+     "CRIMINAL DATABASES: SILENCE",
+     24
+    ],
+    [
+     "A FAMILY-HISTORY DATABASE: ASKED",
+     22
+    ],
+    [
+     "COUSINS LOOKING FOR ANCESTORS",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 430,
+   "cx": 4580,
+   "cy": 3560,
+   "rot": -1.5,
+   "t": 652.02
+  },
+  {
+   "lines": [
+    [
+     "PART SEVEN \u2014 THE FAMILY TREE",
+     30
+    ],
+    [
+     "2017\u20132018 \u2014 THE IDENTIFICATION",
+     24
+    ]
+   ],
+   "w": 1500,
+   "h": 200,
+   "cx": 6225,
+   "cy": 2330,
+   "rot": 0,
+   "t": 672.156
+  },
+  {
+   "lines": [
+    [
+     "VENTURA COUNTY \u2014 PRESERVED SAMPLE",
+     22
+    ],
+    [
+     "A SNP PROFILE BUILT FROM IT",
+     26
+    ],
+    [
+     "ANCESTRY-STYLE FORMAT",
+     24
+    ],
+    [
+     "DIFFERENT FROM CODIS STR PROFILES",
+     22
+    ]
+   ],
+   "w": 660,
+   "h": 460,
+   "cx": 5480,
+   "cy": 2840,
+   "rot": 1,
+   "t": 672.656
+  },
+  {
+   "lines": [
+    [
+     "GEDmatch",
+     32
+    ],
+    [
+     "FREE PUBLIC GENEALOGY WEBSITE",
+     24
+    ],
+    [
+     "PROFILE UPLOADED",
+     26
+    ],
+    [
+     "MATCHES: DISTANT RELATIVES",
+     24
+    ],
+    [
+     "3RD COUSINS \u2014 4TH COUSINS \u2014 BEYOND",
+     22
+    ]
+   ],
+   "w": 640,
+   "h": 500,
+   "cx": 6280,
+   "cy": 2840,
+   "rot": -1,
+   "t": 697.88
+  },
+  {
+   "lines": [
+    [
+     "FAMILY TREES \u2014 BY HAND",
+     28
+    ],
+    [
+     "BACK TO THE 1800s \u2014 COMMON ANCESTORS",
+     20
+    ],
+    [
+     "THEN FORWARDS \u2014 DESCENDANTS",
+     24
+    ],
+    [
+     "NARROWED: AGE \u2014 SEX \u2014 CALIFORNIA",
+     22
+    ]
+   ],
+   "w": 660,
+   "h": 460,
+   "cx": 5480,
+   "cy": 3560,
+   "rot": 1.5,
+   "t": 716.84
+  },
+  {
+   "lines": [
+    [
+     "TWO CANDIDATE MEN",
+     28
+    ],
+    [
+     "ONE ELIMINATED \u2014 RELATIVE'S DNA TEST",
+     20
+    ],
+    [
+     "ONE REMAINS",
+     26
+    ],
+    [
+     "JOSEPH JAMES DeANGELO",
      28
     ]
    ],
-   "w": 580,
-   "h": 400,
-   "cx": 4781,
-   "cy": 3818,
+   "w": 620,
+   "h": 430,
+   "cx": 6280,
+   "cy": 3540,
+   "rot": -1,
+   "t": 741.82
+  },
+  {
+   "lines": [
+    [
+     "CITRUS HEIGHTS \u2014 THE HOUSE",
+     26
+    ],
+    [
+     "HOLES SURVEYS IT \u2014 DOES NOT KNOCK",
+     22
+    ],
+    [
+     "ONE KNOCK COULD WARN HIM",
+     24
+    ],
+    [
+     "THE LABORATORY SPEAKS INSTEAD",
+     24
+    ]
+   ],
+   "w": 640,
+   "h": 430,
+   "cx": 7030,
+   "cy": 2840,
    "rot": 2,
-   "t": 700.48
+   "t": 752.24
   },
   {
    "lines": [
     [
-     "RUBY'S STATED REASON:",
-     24
+     "18 APRIL 2018 \u2014 CAR DOOR HANDLE SWABBED",
+     20
     ],
     [
-     "ACTED ON IMPULSE, TO SPARE",
-     24
-    ],
-    [
-     "MRS. KENNEDY A TRIAL",
-     26
-    ],
-    [
-     "\u2014 HIS STATED REASON",
-     24
-    ],
-    [
-     "THE COMMISSION FOUND",
-     26
-    ],
-    [
-     "NO EVIDENCE RUBY WAS PART",
-     24
-    ],
-    [
-     "OF A CONSPIRACY; ACTED ALONE",
-     24
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 5686,
-   "cy": 3671,
-   "rot": -1.5,
-   "t": 721.46
-  },
-  {
-   "lines": [
-    [
-     "INDICTED 26 NOVEMBER 1963",
-     24
-    ],
-    [
-     "CONVICTED 14 MARCH 1964",
-     26
-    ],
-    [
-     "CONVICTION OVERTURNED",
-     26
-    ],
-    [
-     "ON APPEAL \u2014 RETRIAL ORDERED",
-     24
-    ],
-    [
-     "DIED 3 JANUARY 1967",
-     26
-    ],
-    [
-     "BEFORE THE RETRIAL",
-     26
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 7017,
-   "cy": 3780,
-   "rot": 1.5,
-   "t": 743.68
-  },
-  {
-   "lines": [
-    [
-     "29 NOVEMBER 1963",
-     28
-    ],
-    [
-     "PRESIDENT JOHNSON CREATES",
-     24
-    ],
-    [
-     "THE PRESIDENT'S COMMISSION",
-     24
-    ],
-    [
-     "SEVEN MEMBERS",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 400,
-   "cx": 2290,
-   "cy": 4224,
-   "rot": -2,
-   "t": 796.01
-  },
-  {
-   "lines": [
-    [
-     "REPORT DELIVERED",
-     26
-    ],
-    [
-     "24 SEPTEMBER 1964",
-     28
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 4483,
-   "cy": 4249,
-   "rot": -1.5,
-   "t": 813.19
-  },
-  {
-   "lines": [
-    [
-     "THE COMMISSION CONCLUDED:",
-     24
-    ],
-    [
-     "SHOTS FROM THE SIXTH-FLOOR",
-     24
-    ],
-    [
-     "SOUTHEAST-CORNER WINDOW",
-     24
-    ],
-    [
-     "THREE SHOTS \u2014 OSWALD FIRED",
-     24
-    ],
-    [
-     "OSWALD ALSO KILLED TIPPIT",
-     24
-    ],
-    [
-     "OSWALD ACTED ALONE",
-     26
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 920,
-   "cy": 4255,
-   "rot": 1.5,
-   "t": 823.57
-  },
-  {
-   "lines": [
-    [
-     "NO EVIDENCE THAT OSWALD",
-     24
-    ],
-    [
-     "OR RUBY WAS PART OF ANY",
-     24
-    ],
-    [
-     "CONSPIRACY, DOMESTIC OR",
-     24
-    ],
-    [
-     "FOREIGN \u2014 THE COMMISSION",
-     24
-    ],
-    [
-     "\"A NEGATIVE CAN NEVER BE",
-     24
-    ],
-    [
-     "PROVED WITH CERTAINTY\"",
-     24
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 2947,
-   "cy": 4254,
-   "rot": -2,
-   "t": 843.59
-  },
-  {
-   "lines": [
-    [
-     "ROCKEFELLER COMMISSION &",
-     24
-    ],
-    [
-     "CHURCH COMMITTEE",
-     26
-    ],
-    [
-     "BROADLY AGREED WITH THE",
-     24
-    ],
-    [
-     "WARREN COMMISSION",
-     26
-    ]
-   ],
-   "w": 580,
-   "h": 400,
-   "cx": 2943,
-   "cy": 4904,
-   "rot": 2,
-   "t": 873.53
-  },
-  {
-   "lines": [
-    [
-     "1979 \u2014 HOUSE SELECT",
-     26
-    ],
-    [
-     "COMMITTEE ON ASSASSINATIONS",
+     "ROSEVILLE STORE CAR PARK",
      22
     ],
     [
-     "OSWALD'S SHOTS CAUSED",
-     26
+     "23 APRIL 2018 \u2014 TISSUE FROM TRASH",
+     22
     ],
     [
-     "THE WOUNDS \u2014 AGREED",
-     26
-    ],
-    [
-     "\"PROBABLY... A CONSPIRACY\"",
-     24
-    ],
-    [
-     "HIGH PROBABILITY OF A",
-     24
-    ],
-    [
-     "SECOND GUNMAN; NO NAMES",
-     24
+     "DNA MATCHES THE CRIME-SCENE PROFILE",
+     22
     ]
    ],
-   "w": 640,
-   "h": 460,
-   "cx": 1073,
-   "cy": 4906,
-   "rot": -1.5,
-   "t": 880.49
-  },
-  {
-   "lines": [
-    [
-     "THE DICTABELT RECORDING",
-     26
-    ],
-    [
-     "POLICE ACOUSTIC EVIDENCE",
-     24
-    ],
-    [
-     "LATER DEBUNKED BY THE",
-     26
-    ],
-    [
-     "U.S. JUSTICE DEPARTMENT",
-     26
-    ]
-   ],
-   "w": 620,
+   "w": 680,
    "h": 430,
-   "cx": 3590,
-   "cy": 4923,
-   "rot": 1.5,
-   "t": 908.63
+   "cx": 6225,
+   "cy": 3990,
+   "rot": -1,
+   "t": 764.44
   },
   {
    "lines": [
     [
-     "CLAY SHAW \u2014 PROSECUTED 1967",
-     24
-    ],
-    [
-     "FOR CONSPIRACY TO MURDER",
-     24
-    ],
-    [
-     "KENNEDY (TYPED \u2014 NO PHOTO)",
-     22
-    ],
-    [
-     "ACQUITTED 1969",
+     "PART EIGHT \u2014 THE PLEA",
      30
     ],
     [
-     "A HISTORICAL EVENT,",
-     26
-    ],
-    [
-     "AND NOTHING MORE",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 4846,
-   "cy": 4919,
-   "rot": 2,
-   "t": 936.55
-  },
-  {
-   "lines": [
-    [
-     "1992 \u2014 JFK RECORDS ACT",
-     26
-    ],
-    [
-     "RECORDS TO THE ARCHIVES",
+     "SACRAMENTO \u2014 29 JUNE 2020",
      24
-    ],
-    [
-     "RELEASES OVER DECADES",
-     26
-    ],
-    [
-     "FURTHER RELEASES 2025",
-     26
-    ],
-    [
-     "FINDING NOT OVERTURNED",
-     26
     ]
    ],
-   "w": 620,
-   "h": 430,
-   "cx": 418,
-   "cy": 4953,
-   "rot": -1.5,
-   "t": 953.25
+   "w": 1500,
+   "h": 200,
+   "cx": 8675,
+   "cy": 2330,
+   "rot": 0,
+   "t": 802.991
   },
   {
    "lines": [
     [
-     "FIRST: NO TRIAL",
+     "29 JUNE 2020 \u2014 GUILTY PLEA",
      28
     ],
     [
-     "RUBY'S SHOT REMOVED ANY",
+     "13 x FIRST-DEGREE MURDER",
+     26
+    ],
+    [
+     "SPECIAL CIRCUMSTANCES",
      24
     ],
     [
-     "COURT VERDICT ON OSWALD",
-     24
+     "13 x KIDNAPPING TO COMMIT ROBBERY",
+     22
+    ],
+    [
+     "SIX COUNTIES: CONTRA COSTA \u2014 ORANGE",
+     20
+    ],
+    [
+     "SACRAMENTO \u2014 SANTA BARBARA",
+     22
+    ],
+    [
+     "TULARE \u2014 VENTURA",
+     22
     ]
    ],
-   "w": 620,
-   "h": 400,
-   "cx": 5107,
-   "cy": 4336,
-   "rot": 1.5,
-   "t": 995.17
+   "w": 680,
+   "h": 560,
+   "cx": 7930,
+   "cy": 2840,
+   "rot": 1,
+   "t": 814.41
   },
   {
    "lines": [
     [
-     "SECOND: 1964 vs 1979",
+     "161 ADMITTED UNCHARGED CRIMES",
      26
     ],
     [
-     "NO EVIDENCE OF CONSPIRACY",
+     "61 FURTHER VICTIMS IN THEM",
      24
     ],
     [
-     "\u2014 1964 COMMISSION",
-     22
-    ],
-    [
-     "PROBABLY A CONSPIRACY",
-     26
-    ],
-    [
-     "\u2014 1979 HSCA, ON EVIDENCE",
-     22
-    ],
-    [
-     "LATER DEBUNKED",
-     26
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 5830,
-   "cy": 4471,
-   "rot": -2,
-   "t": 1005.41
-  },
-  {
-   "lines": [
-    [
-     "FOURTH: THE BIOGRAPHY",
-     26
-    ],
-    [
-     "A MARINE WHO DEFECTED",
-     26
-    ],
-    [
-     "TO THE SOVIET UNION",
-     26
-    ],
-    [
-     "NO EVIDENCE ANY GOVERNMENT",
-     24
-    ],
-    [
-     "DIRECTED HIM",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 430,
-   "cx": 5494,
-   "cy": 4950,
-   "rot": -1.5,
-   "t": 1038.59
-  },
-  {
-   "lines": [
-    [
-     "THEORIES \u2014 NAMED AS THEORIES",
-     22
-    ],
-    [
-     "GRASSY KNOLL; ORGANISED",
-     24
-    ],
-    [
-     "CRIME; CUBAN; SOVIET; U.S.",
-     24
-    ],
-    [
-     "GOVERNMENT INVOLVEMENT",
-     24
-    ],
-    [
-     "NONE ESTABLISHED BY THE",
-     24
-    ],
-    [
-     "OFFICIAL INVESTIGATIONS",
-     24
-    ],
-    [
-     "\"MAGIC BULLET\" = A CRITIQUE",
+     "FIGURES: SIX-COUNTY DA, 2020",
      22
     ]
    ],
    "w": 640,
-   "h": 460,
-   "cx": 6927,
-   "cy": 5227,
-   "rot": -2,
-   "t": 1051.23
+   "h": 400,
+   "cx": 8730,
+   "cy": 2840,
+   "rot": -1,
+   "t": 829.03
   },
   {
    "lines": [
     [
-     "WHAT REMAINS",
+     "THE DA ACCOUNTING \u2014 2020",
      28
     ],
     [
-     "888-PAGE REPORT (1964)",
-     26
-    ],
-    [
-     "A SECOND INQUIRY (1979)",
-     26
-    ],
-    [
-     "A TRIAL THAT NEVER HAPPENED",
-     24
-    ],
-    [
-     "ONE ACQUITTAL (1969)",
-     26
-    ],
-    [
-     "A MOTIVE NEVER ESTABLISHED",
-     24
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 6274,
-   "cy": 5734,
-   "rot": -1.5,
-   "t": 1100.47
-  },
-  {
-   "lines": [
-    [
-     "A PRESIDENT WHO NEEDS",
-     26
-    ],
-    [
-     "A STATE CANNOT HIDE",
-     26
-    ],
-    [
-     "FROM IT \u2014 HE HAS TO",
-     26
-    ],
-    [
-     "BE SEEN, BE CLOSE",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 400,
-   "cx": 3019,
-   "cy": 503,
-   "rot": 1.5,
-   "t": 85.92
-  },
-  {
-   "lines": [
-    [
-     "THREE DAYS IN DALLAS",
+     "87 VICTIMS",
      28
     ],
     [
-     "A PRESIDENT KILLED",
-     26
-    ],
-    [
-     "A POLICE OFFICER KILLED",
-     26
-    ],
-    [
-     "THE ACCUSED KILLED ON TV",
-     24
-    ],
-    [
-     "HIS KILLER DEAD BEFORE",
-     24
-    ],
-    [
-     "ANY RETRIAL",
-     26
-    ]
-   ],
-   "w": 640,
-   "h": 460,
-   "cx": 6350,
-   "cy": 3613,
-   "rot": 1.5,
-   "t": 763.74
-  },
-  {
-   "lines": [
-    [
-     "THE COMMISSION CRITICISED",
-     24
-    ],
-    [
-     "PRESIDENTIAL PROTECTION",
-     26
-    ],
-    [
-     "AND RECOMMENDED REFORMS",
-     26
-    ],
-    [
-     "TO THE SECRET SERVICE",
-     26
-    ]
-   ],
-   "w": 620,
-   "h": 400,
-   "cx": 1645,
-   "cy": 4269,
-   "rot": 1.5,
-   "t": 859.15
-  },
-  {
-   "lines": [
-    [
-     "HIGH PROBABILITY OF A",
-     26
-    ],
-    [
-     "SECOND GUNMAN \u2014 HSCA",
-     26
-    ],
-    [
-     "IT IDENTIFIED",
-     26
-    ],
-    [
-     "NO CONSPIRATORS",
+     "53 CRIME SCENES",
      28
+    ],
+    [
+     "SIX-COUNTY DISTRICT ATTORNEYS",
+     22
     ]
    ],
    "w": 620,
-   "h": 400,
-   "cx": 4215,
-   "cy": 4899,
-   "rot": 1.5,
-   "t": 894.43
-  },
-  {
-   "lines": [
-    [
-     "RELEASED RECORDS HAVE NOT",
-     24
-    ],
-    [
-     "OVERTURNED THE FINDING",
-     26
-    ],
-    [
-     "THAT OSWALD FIRED",
-     26
-    ],
-    [
-     "NO ALTERNATIVE ACCOUNT",
-     24
-    ],
-    [
-     "ESTABLISHED FROM THEM",
-     24
-    ]
-   ],
-   "w": 640,
    "h": 430,
-   "cx": 1738,
-   "cy": 4867,
+   "cx": 7930,
+   "cy": 3560,
    "rot": 1.5,
-   "t": 967.75
+   "t": 842.17
   },
   {
    "lines": [
     [
-     "\"MAGIC BULLET\" CRITIQUE",
-     26
+     "THE THIRTEEN NAMES \u2014 READ INTO RECORD",
+     20
     ],
     [
-     "ARGUES THE SINGLE-BULLET",
-     24
+     "CLAUDE SNELLING",
+     22
     ],
     [
-     "CONCLUSION IS IMPOSSIBLE",
-     24
+     "BRIAN MAGGIORE \u2014 KATIE MAGGIORE",
+     20
     ],
     [
-     "A CRITIQUE \u2014 NOT AN",
-     26
+     "ROBERT OFFERMAN \u2014 DEBRA MANNING",
+     20
     ],
     [
-     "ESTABLISHED ALTERNATIVE",
-     24
+     "LYMAN SMITH \u2014 CHARLENE SMITH",
+     20
+    ],
+    [
+     "KEITH HARRINGTON \u2014 PATRICE HARRINGTON",
+     18
+    ],
+    [
+     "MANUELA WITTHUHN",
+     22
+    ],
+    [
+     "CHERI DOMINGO \u2014 GREG SANCHEZ",
+     20
+    ],
+    [
+     "JANELLE CRUZ",
+     22
     ]
    ],
-   "w": 640,
-   "h": 430,
-   "cx": 6499,
-   "cy": 4356,
-   "rot": 1.5,
-   "t": 1076.41
+   "w": 680,
+   "h": 560,
+   "cx": 9480,
+   "cy": 3530,
+   "rot": -1,
+   "t": 862.41
   },
   {
    "lines": [
     [
-     "552 WITNESSES",
-     30
+     "21 AUGUST 2020 \u2014 SENTENCE",
+     26
     ],
     [
-     "HEARD BY THE",
-     28
+     "11 CONSECUTIVE LIFE TERMS",
+     26
     ],
     [
-     "COMMISSION",
-     30
+     "WITHOUT PAROLE \u2014 MURDERS",
+     24
+    ],
+    [
+     "+ 1 LIFE TERM \u2014 KIDNAPPINGS",
+     24
+    ],
+    [
+     "+ 8 YEARS \u2014 WEAPON ENHANCEMENTS",
+     22
+    ],
+    [
+     "(TULARE COUNTY DA RELEASE)",
+     20
     ]
    ],
-   "w": 560,
+   "w": 660,
+   "h": 520,
+   "cx": 8730,
+   "cy": 3560,
+   "rot": 1,
+   "t": 877.21
+  },
+  {
+   "lines": [
+    [
+     "WHAT THE PLEA DID NOT TEST",
+     26
+    ],
+    [
+     "THE GENEALOGY METHOD ITSELF",
+     24
+    ],
+    [
+     "NEVER BEFORE A JURY IN HIS CASE",
+     22
+    ],
+    [
+     "FIRST MAJOR PUBLIC USE \u2014 IGG",
+     24
+    ],
+    [
+     "GENETIC PRIVACY DEBATE CONTINUES",
+     22
+    ]
+   ],
+   "w": 660,
    "h": 360,
-   "cx": 4080,
-   "cy": 3688,
-   "rot": -1.5,
-   "t": 810.51
+   "cx": 9480,
+   "cy": 4020,
+   "rot": 2,
+   "t": 894.77
   }
  ],
  "stamps": [
   {
-   "text": "NOT TRIED",
-   "cx": 2873,
-   "cy": 3136,
+   "text": "13 MURDERS \u2014 PLEADED 2020",
+   "cx": 9480,
+   "cy": 1810,
    "rot": -10,
-   "t": 365.0
+   "t": 425.09
   },
   {
-   "text": "PATSY",
-   "cx": 1498,
-   "cy": 3068,
+   "text": "ONE MAN",
+   "cx": 580,
+   "cy": 3860,
    "rot": -10,
-   "t": 375.71
+   "t": 458.53
   },
   {
-   "text": "NO TRIAL",
-   "cx": 4781,
-   "cy": 4008,
+   "text": "ARRESTED",
+   "cx": 7030,
+   "cy": 3860,
    "rot": -10,
-   "t": 704.18
+   "t": 787.0
   },
   {
-   "text": "ACTED ALONE",
-   "cx": 5980,
-   "cy": 4331,
+   "text": "GUILTY",
+   "cx": 7930,
+   "cy": 3140,
    "rot": -10,
-   "t": 737.9
-  },
-  {
-   "text": "NO EVIDENCE",
-   "cx": 1858,
-   "cy": 4687,
-   "rot": -10,
-   "t": 853.03
-  },
-  {
-   "text": "DEBUNKED",
-   "cx": 3410,
-   "cy": 5103,
-   "rot": -10,
-   "t": 913.61
-  },
-  {
-   "text": "ACQUITTED",
-   "cx": 5126,
-   "cy": 4839,
-   "rot": -10,
-   "t": 943.69
+   "t": 817.41
   }
  ],
  "camera": [
   [
    0.0,
-   529,
-   463,
+   580,
+   790,
    1.25,
    0
   ],
   [
-   6.0,
-   567,
-   487,
-   1.338,
-   0
-  ],
-  [
-   10.5,
-   1179.5,
-   476.5,
-   1.61527,
+   6.25,
+   602.5,
+   804.0,
+   1.31101,
    0.0
   ],
   [
-   15.0,
-   1792,
-   466,
-   1.95,
+   12.5,
+   625,
+   818,
+   1.375,
    0
   ],
   [
-   21.0,
-   1830,
-   490,
-   2.087,
-   0
-  ],
-  [
-   27.0,
-   3592,
-   463,
-   1.3,
-   0
-  ],
-  [
-   33.0,
-   3630,
-   487,
-   1.391,
-   0
-  ],
-  [
-   34.0,
-   4142,
-   559,
-   1.3,
-   0
-  ],
-  [
-   40.0,
-   4180,
-   583,
-   1.391,
-   0
-  ],
-  [
-   40.8,
-   2504,
-   487,
-   0.955,
-   0
-  ],
-  [
-   46.8,
-   2504,
-   487,
-   1.07915,
-   0
-  ],
-  [
-   50.76,
-   3911,
-   519,
-   1.3,
-   0
-  ],
-  [
-   56.76,
-   3911,
-   519,
-   1.391,
-   0
-  ],
-  [
-   60.0,
-   1265,
-   1080,
-   0.6402,
-   0
-  ],
-  [
-   66.0,
-   1242,
-   892,
-   0.55,
-   0
-  ],
-  [
-   72.09,
-   1669.0,
-   1073.5,
-   0.75083,
-   0.0
-  ],
-  [
-   78.18,
-   2096,
-   1255,
-   1.025,
-   0
-  ],
-  [
-   84.18,
-   2096,
-   1255,
-   1.0972,
-   0
-  ],
-  [
-   85.92,
-   2130,
-   471,
-   1.25,
-   0
-  ],
-  [
-   91.92,
-   2130,
-   471,
-   1.338,
-   0
-  ],
-  [
-   93.16,
-   2130,
-   471,
-   0.62,
-   0
-  ],
-  [
-   99.16,
-   2130,
-   471,
-   0.663,
-   0
-  ],
-  [
-   99.64,
-   2130,
-   471,
-   0.7,
-   0
-  ],
-  [
-   105.64,
-   2130,
-   471,
-   0.749,
-   0
-  ],
-  [
-   110.605,
-   3020.5,
-   495.0,
-   0.68145,
-   0.0
-  ],
-  [
-   115.57,
-   3911,
-   519,
-   0.62,
-   0
-  ],
-  [
-   121.57,
-   3911,
-   519,
-   0.663,
-   0
-  ],
-  [
-   122.83,
-   3828,
-   480,
-   0.55,
-   0
-  ],
-  [
-   126.13,
-   6036,
-   477,
-   0.55,
-   0
-  ],
-  [
-   128.83,
-   4994,
-   560,
-   1.391,
-   0
-  ],
-  [
-   132.13,
-   6074,
-   501,
-   1.338,
-   0
-  ],
-  [
-   135.91,
-   6373.5,
-   674.5,
-   0.96119,
-   0.0
-  ],
-  [
-   139.69,
-   6673,
-   848,
-   0.6905,
-   0
-  ],
-  [
-   145.69,
-   6673,
-   848,
-   0.78026,
-   0
-  ],
-  [
-   151.623,
-   6473.89,
-   821.33,
-   0.84156,
-   0.0
-  ],
-  [
-   157.557,
-   5528.11,
-   694.67,
-   1.20531,
-   0.0
-  ],
-  [
-   163.49,
-   5329,
-   668,
-   1.3,
-   0
-  ],
-  [
-   169.49,
-   5367,
-   692,
-   1.391,
-   0
-  ],
-  [
-   174.75,
-   3984,
-   966,
-   0.7434,
-   0
-  ],
-  [
-   180.75,
-   3984,
-   966,
-   0.84004,
-   0
-  ],
-  [
-   185.65,
-   5241.5,
-   1149.0,
-   1.27987,
-   0.0
-  ],
-  [
-   190.55,
-   6499,
-   1332,
-   1.95,
-   0
-  ],
-  [
-   196.55,
-   6537,
-   1356,
-   2.087,
-   0
-  ],
-  [
-   200.73,
-   6103.0,
-   1142.0,
-   1.54921,
-   0.0
-  ],
-  [
-   204.91,
-   5669,
-   928,
+   15.7,
+   1380,
+   790,
    1.15,
    0
   ],
   [
-   210.91,
-   3512,
-   1390,
-   1.23,
-   0
-  ],
-  [
-   212.15,
-   5667,
-   1365,
-   1.25,
-   0
-  ],
-  [
-   218.15,
-   5705,
-   1389,
-   1.338,
-   0
-  ],
-  [
-   223.59,
-   4312,
-   1368,
-   0.8013,
-   0
-  ],
-  [
-   229.59,
-   4312,
-   1368,
-   0.90547,
-   0
-  ],
-  [
-   234.783,
-   4698.37,
-   1364.44,
-   0.94184,
+   22.553,
+   1386.67,
+   794.15,
+   1.16635,
    0.0
   ],
   [
-   239.977,
-   6533.63,
-   1347.56,
-   1.13559,
+   29.407,
+   1418.33,
+   813.85,
+   1.24726,
    0.0
   ],
   [
-   245.17,
-   6920,
-   1344,
-   1.1812,
+   36.26,
+   1425,
+   818,
+   1.265,
    0
   ],
   [
-   251.17,
-   6570,
-   1334,
-   0.55,
+   39.46,
+   1770,
+   790,
+   1.05,
    0
   ],
   [
-   256.87,
-   5681.26,
-   1360.07,
-   0.57274,
+   44.13,
+   1780.0,
+   795.0,
+   1.07471,
    0.0
   ],
   [
-   262.57,
-   1459.74,
-   1483.93,
-   0.69429,
+   48.8,
+   1790,
+   800,
+   1.1,
+   0
+  ],
+  [
+   52.0,
+   1380,
+   790,
+   1.15,
+   0
+  ],
+  [
+   56.8,
+   1386.67,
+   794.15,
+   1.16635,
    0.0
   ],
   [
-   268.27,
-   571,
-   1510,
-   0.723,
-   0
-  ],
-  [
-   274.27,
-   609,
-   1534,
-   2.087,
-   0
-  ],
-  [
-   279.1,
-   1244.5,
-   1605.5,
-   1.64715,
+   61.6,
+   1418.33,
+   813.85,
+   1.24726,
    0.0
   ],
   [
-   283.93,
-   1880,
-   1677,
-   1.3,
+   66.4,
+   1425,
+   818,
+   1.265,
    0
   ],
   [
-   288.17,
-   2642,
-   2256,
-   1.2054,
-   0
-  ],
-  [
-   289.93,
-   1918,
-   1701,
-   1.391,
-   0
-  ],
-  [
-   290.73,
-   677,
-   2072,
-   1.066,
-   0
-  ],
-  [
-   294.17,
-   2413,
-   2082,
-   0.9884,
-   0
-  ],
-  [
-   296.73,
-   677,
-   2072,
-   1.1374,
-   0
-  ],
-  [
-   302.895,
-   1248.5,
-   2010.5,
-   0.88557,
-   0.0
-  ],
-  [
-   309.06,
-   1820,
-   1949,
-   0.6895,
-   0
-  ],
-  [
-   315.06,
-   1838,
-   1867,
-   0.5654,
-   0
-  ],
-  [
-   321.87,
-   3060,
-   2330,
-   0.8405,
-   0
-  ],
-  [
-   327.87,
-   3098,
-   2354,
-   1.338,
-   0
-  ],
-  [
-   332.29,
-   1067,
-   2325,
-   1.4,
-   0
-  ],
-  [
-   338.29,
-   1105,
-   2349,
-   1.498,
-   0
-  ],
-  [
-   343.85,
-   1207.25,
-   2370.75,
-   1.44288,
-   0.0
-  ],
-  [
-   349.41,
-   1923.0,
-   2523.0,
-   1.10987,
-   0.0
-  ],
-  [
-   354.97,
-   2638.75,
-   2675.25,
-   0.85371,
-   0.0
-  ],
-  [
-   360.53,
-   2741,
-   2697,
-   0.8223,
-   0
-  ],
-  [
-   366.53,
-   2741,
-   2697,
-   0.9292,
-   0
-  ],
-  [
-   372.88,
-   1403,
-   2977,
-   1.2592,
-   0
-  ],
-  [
-   378.88,
-   1403,
-   2977,
-   1.4229,
-   0
-  ],
-  [
-   381.64,
-   4312,
-   1368,
-   0.62,
-   0
-  ],
-  [
-   387.64,
-   4312,
-   1368,
-   0.663,
-   0
-  ],
-  [
-   392.05,
-   4021.5,
-   1609.0,
-   0.66734,
-   0.0
-  ],
-  [
-   396.46,
-   3731,
-   1850,
-   0.6717,
-   0
-  ],
-  [
-   402.46,
-   3731,
-   1850,
-   0.75902,
-   0
-  ],
-  [
-   407.98,
-   3999.0,
-   1847.33,
-   0.76015,
-   0.0
-  ],
-  [
-   413.5,
-   5272.0,
-   1834.67,
-   0.76556,
-   0.0
-  ],
-  [
-   419.02,
-   5540,
-   1832,
-   0.7667,
-   0
-  ],
-  [
-   425.02,
-   5540,
-   1832,
-   0.86637,
-   0
-  ],
-  [
-   429.913,
-   5744.44,
-   1759.7,
-   0.90708,
-   0.0
-  ],
-  [
-   434.807,
-   6715.56,
-   1416.3,
-   1.12818,
-   0.0
-  ],
-  [
-   439.7,
-   6920,
-   1344,
-   1.1812,
-   0
-  ],
-  [
-   445.7,
-   4738,
-   2401,
-   1.391,
-   0
-  ],
-  [
-   445.92,
-   6150,
-   2218,
-   1.95,
-   0
-  ],
-  [
-   451.92,
-   6188,
-   2242,
-   2.087,
-   0
-  ],
-  [
-   458.0,
-   5999,
-   2546,
-   0.8129,
-   0
-  ],
-  [
-   464.0,
-   5999,
-   2546,
-   0.91858,
-   0
-  ],
-  [
-   468.03,
-   6496.5,
-   2373.5,
-   1.09277,
-   0.0
-  ],
-  [
-   472.06,
-   6994,
-   2201,
-   1.3,
-   0
-  ],
-  [
-   478.06,
-   6994,
-   2201,
-   1.391,
-   0
-  ],
-  [
-   483.28,
-   4636,
-   2705,
-   0.8951,
-   0
-  ],
-  [
-   489.28,
-   4636,
-   2705,
-   1.01146,
-   0
-  ],
-  [
-   494.0,
-   5999,
-   2546,
-   0.8129,
-   0
-  ],
-  [
-   500.0,
-   5999,
-   2546,
-   0.91858,
-   0
-  ],
-  [
-   506.12,
-   5561,
-   2963,
-   1.3,
-   0
-  ],
-  [
-   512.12,
-   5561,
-   2963,
-   1.3201,
-   0
-  ],
-  [
-   518.937,
-   4845.74,
-   2932.48,
-   1.21159,
-   0.0
-  ],
-  [
-   525.753,
-   1448.26,
-   2787.52,
-   0.80616,
-   0.0
-  ],
-  [
-   532.57,
-   733,
-   2757,
-   0.7399,
-   0
-  ],
-  [
-   538.57,
-   733,
-   2757,
-   0.83609,
-   0
-  ],
-  [
-   544.443,
-   890.78,
-   2838.63,
-   0.79986,
-   0.0
-  ],
-  [
-   550.317,
-   1640.22,
-   3226.37,
-   0.64808,
-   0.0
-  ],
-  [
-   556.19,
-   1798,
-   3308,
-   0.62,
-   0
-  ],
-  [
-   562.19,
-   1836,
-   3332,
-   0.663,
-   0
-  ],
-  [
-   564.79,
-   1798,
-   3028,
-   1.25,
-   0
-  ],
-  [
-   568.79,
-   3108,
-   2774,
-   0.7773,
-   0
-  ],
-  [
-   570.79,
-   1836,
-   3052,
-   1.338,
-   0
-  ],
-  [
-   574.79,
-   3108,
-   2774,
-   0.7773,
-   0
-  ],
-  [
-   579.11,
-   1979.5,
-   3221.0,
-   0.75893,
-   0.0
-  ],
-  [
-   583.43,
-   851,
-   3668,
-   0.741,
-   0
-  ],
-  [
-   586.85,
-   1798,
-   3224,
-   0.697,
-   0
-  ],
-  [
-   589.0,
-   1798,
-   3308,
+   69.6,
+   1380,
+   1150,
    0.9,
    0
   ],
   [
-   589.43,
-   445,
-   3943,
-   0.9037,
+   76.0,
+   1400,
+   1160,
+   0.95,
    0
   ],
   [
-   589.67,
-   1957,
-   3706,
-   1.3,
-   0
-  ],
-  [
-   595.67,
-   1984,
-   3723,
-   1.1406,
-   0
-  ],
-  [
-   600.13,
-   3088,
-   3837,
-   0.7084,
-   0
-  ],
-  [
-   606.13,
-   3088,
-   3837,
-   0.80049,
-   0
-  ],
-  [
-   609.86,
-   2367.0,
-   3789.0,
-   0.86537,
-   0.0
-  ],
-  [
-   613.59,
-   1646,
-   3741,
-   0.9355,
-   0
-  ],
-  [
-   619.59,
-   1804,
-   3723,
-   0.629,
-   0
-  ],
-  [
-   624.83,
-   2768.5,
-   3973.5,
-   0.82238,
-   0.0
-  ],
-  [
-   630.07,
-   3733,
-   4224,
-   1.0752,
-   0
-  ],
-  [
-   636.07,
-   3771,
-   4248,
-   2.087,
-   0
-  ],
-  [
-   642.11,
-   2394,
-   3681,
-   1.1497,
-   0
-  ],
-  [
-   648.11,
-   2394,
-   3681,
-   1.29916,
-   0
-  ],
-  [
-   654.893,
-   2670.59,
-   3541.89,
-   1.22002,
-   0.0
-  ],
-  [
-   661.677,
-   3984.41,
-   2881.11,
-   0.90514,
-   0.0
-  ],
-  [
-   668.46,
-   4261,
-   2742,
-   0.85,
-   0
-  ],
-  [
-   674.46,
-   4543,
-   2464,
-   0.55,
-   0
-  ],
-  [
-   681.22,
-   5233.0,
-   2731.5,
-   0.69637,
-   0.0
-  ],
-  [
-   687.98,
-   5923,
-   2999,
-   0.8817,
-   0
-  ],
-  [
-   693.98,
-   5961,
-   3023,
-   2.087,
-   0
-  ],
-  [
-   695.56,
-   6618,
-   3041,
-   0.9734,
-   0
-  ],
-  [
-   700.48,
-   5261,
-   3474,
-   0.7903,
-   0
-  ],
-  [
-   701.56,
-   6618,
-   3041,
-   0.9734,
-   0
-  ],
-  [
-   706.48,
-   5261,
-   3474,
-   0.7903,
-   0
-  ],
-  [
-   711.473,
-   5338.78,
-   3461.41,
-   0.79831,
-   0.0
-  ],
-  [
-   716.467,
-   5708.22,
-   3401.59,
-   0.83751,
-   0.0
-  ],
-  [
-   721.46,
-   5786,
-   3389,
-   0.846,
-   0
-  ],
-  [
-   727.46,
-   5827,
-   3272,
-   0.6937,
-   0
-  ],
-  [
-   732.867,
-   5958.56,
-   3340.3,
-   0.69476,
-   0.0
-  ],
-  [
-   738.273,
-   6583.44,
-   3664.7,
-   0.69983,
-   0.0
-  ],
-  [
-   743.68,
-   6715,
-   3733,
-   0.7009,
-   0
-  ],
-  [
-   749.68,
-   6715,
-   3733,
-   0.79202,
-   0
-  ],
-  [
-   756.0,
-   6271.0,
-   3502.5,
-   0.66001,
-   0.0
-  ],
-  [
-   762.32,
-   5827,
-   3272,
-   0.55,
-   0
-  ],
-  [
-   763.74,
-   6171,
-   3355,
-   0.8862,
-   0
-  ],
-  [
-   768.32,
-   6171,
-   3355,
-   0.663,
-   0
-  ],
-  [
-   769.74,
-   6171,
-   3355,
-   0.8862,
-   0
-  ],
-  [
-   775.413,
-   5934.94,
-   3375.38,
-   0.86486,
-   0.0
-  ],
-  [
-   781.085,
-   4282.5,
-   3518.0,
-   0.72919,
-   0.0
-  ],
-  [
-   786.757,
-   2630.06,
-   3660.62,
-   0.61481,
-   0.0
-  ],
-  [
-   792.43,
-   2394,
-   3681,
+   79.6,
+   1000,
+   1150,
    0.6,
    0
   ],
   [
-   796.01,
-   1513,
-   3756,
-   1.1408,
+   86.0,
+   1001.44,
+   1150.9,
+   0.60183,
+   0.0
+  ],
+  [
+   92.4,
+   1011.52,
+   1157.17,
+   0.61482,
+   0.0
+  ],
+  [
+   98.8,
+   1033.48,
+   1170.83,
+   0.64409,
+   0.0
+  ],
+  [
+   105.2,
+   1043.56,
+   1177.1,
+   0.65799,
+   0.0
+  ],
+  [
+   111.6,
+   1045,
+   1178,
+   0.66,
    0
   ],
   [
-   798.43,
-   2896,
-   4224,
-   0.642,
+   114.5,
+   580,
+   1510,
+   2.3,
    0
   ],
   [
-   802.01,
-   1882,
-   3714,
-   0.55,
+   119.0,
+   625,
+   1538,
+   2.438,
    0
   ],
   [
-   806.71,
-   328,
-   4260,
-   0.723,
-   0
-  ],
-  [
-   812.71,
-   328,
-   4260,
-   2.087,
-   0
-  ],
-  [
-   818.69,
-   4168,
-   4238,
-   1.166,
-   0
-  ],
-  [
-   823.57,
-   671,
-   4257,
+   122.0,
+   3030,
+   845,
    1.3,
    0
   ],
   [
-   824.69,
-   4168,
-   4238,
-   1.166,
+   128.5,
+   3075,
+   873,
+   1.43,
    0
   ],
   [
-   829.57,
-   671,
-   4257,
-   1.3769,
+   130.47,
+   3430,
+   818,
+   1.0,
    0
   ],
   [
-   834.243,
-   970.85,
-   4298.48,
-   1.27976,
-   0.0
-  ],
-  [
-   838.917,
-   2395.15,
-   4495.52,
-   0.90408,
-   0.0
-  ],
-  [
-   843.59,
-   2695,
-   4537,
-   0.8403,
+   135.5,
+   3450,
+   828,
+   1.06,
    0
   ],
   [
-   849.59,
-   2695,
-   4537,
-   0.94954,
-   0
-  ],
-  [
-   854.37,
-   2317.0,
-   4541.0,
-   0.91939,
-   0.0
-  ],
-  [
-   859.15,
-   1939,
-   4545,
-   0.8902,
-   0
-  ],
-  [
-   865.15,
-   1939,
-   4545,
-   1.00593,
-   0
-  ],
-  [
-   869.34,
-   2976.0,
-   4580.5,
-   0.91517,
-   0.0
-  ],
-  [
-   873.53,
-   4013,
-   4616,
-   0.8326,
-   0
-  ],
-  [
-   879.53,
-   4013,
-   4616,
-   0.94084,
-   0
-  ],
-  [
-   880.49,
-   1608,
-   4915,
-   0.9189,
-   0
-  ],
-  [
-   886.49,
-   1713,
-   4552,
-   0.7535,
-   0
-  ],
-  [
-   890.46,
-   2359.5,
-   4497.5,
-   0.66698,
-   0.0
-  ],
-  [
-   894.43,
-   3006,
-   4443,
-   0.5904,
-   0
-  ],
-  [
-   900.43,
-   2695,
-   4537,
-   0.72,
-   0
-  ],
-  [
-   904.53,
-   2695.0,
-   4537.0,
-   0.7313,
-   0.0
-  ],
-  [
-   908.63,
-   2695,
-   4537,
-   0.74278,
-   0
-  ],
-  [
-   914.63,
-   2695,
-   4537,
-   0.75944,
-   0
-  ],
-  [
-   921.13,
-   2695.0,
-   4537.0,
-   0.76723,
-   0.0
-  ],
-  [
-   927.63,
-   2695.0,
-   4537.0,
-   0.80534,
-   0.0
-  ],
-  [
-   934.13,
-   2695,
-   4537,
-   0.8136,
-   0
-  ],
-  [
-   940.13,
-   2384,
-   4951,
-   1.391,
-   0
-  ],
-  [
-   943.69,
-   4379,
-   4627,
-   0.8026,
-   0
-  ],
-  [
-   949.69,
-   4379,
-   4627,
-   0.90694,
-   0
-  ],
-  [
-   953.25,
-   380,
-   4662,
-   0.8053,
-   0
-  ],
-  [
-   959.25,
-   380,
-   4662,
-   0.90999,
-   0
-  ],
-  [
-   963.5,
-   1186.5,
-   4777.0,
-   1.06653,
-   0.0
-  ],
-  [
-   967.75,
-   1993,
-   4892,
+   139.0,
+   3030,
+   1510,
    1.25,
    0
   ],
   [
-   973.75,
-   1993,
-   4892,
-   1.338,
+   142.0,
+   3030,
+   1510,
+   1.32,
    0
   ],
   [
-   979.32,
-   3080.5,
-   4565.0,
-   0.85785,
+   144.5,
+   3030,
+   845,
+   1.3,
+   0
+  ],
+  [
+   150.31,
+   3900,
+   1150,
+   0.62,
+   0
+  ],
+  [
+   156.648,
+   3901.44,
+   1150.9,
+   0.62184,
    0.0
   ],
   [
-   984.89,
-   4168,
-   4238,
-   0.55,
-   0
-  ],
-  [
-   990.89,
-   4168,
-   4238,
-   0.6215,
-   0
-  ],
-  [
-   995.17,
-   4530,
-   4289,
-   0.55,
-   0
-  ],
-  [
-   1001.17,
-   4530,
-   4289,
-   0.56278,
-   0
-  ],
-  [
-   1005.41,
-   4530,
-   4289,
-   0.5718,
-   0
-  ],
-  [
-   1011.41,
-   4530,
-   4289,
-   0.58458,
-   0
-  ],
-  [
-   1017.08,
-   4530.0,
-   4289.0,
-   0.59653,
+   162.986,
+   3911.52,
+   1157.17,
+   0.63484,
    0.0
   ],
   [
-   1022.75,
-   4530,
-   4289,
-   0.60872,
-   0
-  ],
-  [
-   1028.75,
-   4530,
-   4289,
-   0.6215,
-   0
-  ],
-  [
-   1033.67,
-   5259.0,
-   4497.0,
-   0.70512,
+   169.324,
+   3933.48,
+   1170.83,
+   0.66411,
    0.0
   ],
   [
-   1038.59,
-   5988,
-   4705,
+   175.662,
+   3943.56,
+   1177.1,
+   0.67799,
+   0.0
+  ],
+  [
+   182.0,
+   3945,
+   1178,
+   0.68,
+   0
+  ],
+  [
+   185.0,
+   4580,
+   790,
+   1.35,
+   0
+  ],
+  [
+   189.0,
+   4625,
+   818,
+   1.485,
+   0
+  ],
+  [
+   192.5,
+   4220,
+   1725,
+   0.95,
+   0
+  ],
+  [
+   196.5,
+   4240,
+   1735,
+   1.0,
+   0
+  ],
+  [
+   199.5,
+   4580,
+   790,
+   1.35,
+   0
+  ],
+  [
+   205.837,
+   4586.67,
+   794.15,
+   1.3692,
+   0.0
+  ],
+  [
+   212.173,
+   4618.33,
+   813.85,
+   1.46418,
+   0.0
+  ],
+  [
+   218.51,
+   4625,
+   818,
+   1.485,
+   0
+  ],
+  [
+   221.71,
+   4580,
+   1150,
+   0.85,
+   0
+  ],
+  [
+   226.0,
+   4600,
+   1160,
+   0.9,
+   0
+  ],
+  [
+   228.5,
+   4580,
+   790,
+   1.35,
+   0
+  ],
+  [
+   234.42,
+   5480,
+   790,
+   1.3,
+   0
+  ],
+  [
+   236.64,
+   5880,
+   790,
+   1.0,
+   0
+  ],
+  [
+   241.0,
+   5900,
+   800,
+   1.06,
+   0
+  ],
+  [
+   244.0,
+   5480,
+   790,
+   1.3,
+   0
+  ],
+  [
+   250.0,
+   5525,
+   818,
+   1.43,
+   0
+  ],
+  [
+   251.74,
+   6225,
+   1974,
+   2.0,
+   0
+  ],
+  [
+   256.37,
+   6247.5,
+   1988.0,
+   2.05913,
+   0.0
+  ],
+  [
+   261.0,
+   6270,
+   2002,
+   2.12,
+   0
+  ],
+  [
+   264.66,
+   5480,
+   1150,
+   0.85,
+   0
+  ],
+  [
+   268.5,
+   5500,
+   1160,
+   0.9,
+   0
+  ],
+  [
+   272.5,
+   6280,
+   1510,
+   1.25,
+   0
+  ],
+  [
+   275.5,
+   6280,
+   1510,
+   1.32,
+   0
+  ],
+  [
+   277.0,
+   7030,
+   790,
+   1.25,
+   0
+  ],
+  [
+   282.267,
+   7036.67,
+   794.15,
+   1.26778,
+   0.0
+  ],
+  [
+   287.533,
+   7068.33,
+   813.85,
+   1.35572,
+   0.0
+  ],
+  [
+   292.8,
+   7075,
+   818,
+   1.375,
+   0
+  ],
+  [
+   296.0,
+   7030,
+   1510,
+   1.2,
+   0
+  ],
+  [
+   299.5,
+   7030,
+   1510,
+   1.27,
+   0
+  ],
+  [
+   302.0,
+   7030,
+   790,
+   1.25,
+   0
+  ],
+  [
+   308.9,
+   7052.5,
+   804.0,
+   1.31101,
+   0.0
+  ],
+  [
+   315.8,
+   7075,
+   818,
+   1.375,
+   0
+  ],
+  [
+   319.0,
+   7030,
+   1940,
+   1.25,
+   0
+  ],
+  [
+   322.0,
+   7030,
+   1940,
+   1.32,
+   0
+  ],
+  [
+   324.5,
+   7030,
+   790,
+   1.25,
+   0
+  ],
+  [
+   329.705,
+   7052.5,
+   804.0,
+   1.31101,
+   0.0
+  ],
+  [
+   334.91,
+   7075,
+   818,
+   1.375,
+   0
+  ],
+  [
+   338.11,
+   7930,
+   790,
+   1.3,
+   0
+  ],
+  [
+   340.5,
+   8330,
+   790,
+   1.0,
+   0
+  ],
+  [
+   345.0,
+   8350,
+   800,
+   1.06,
+   0
+  ],
+  [
+   348.0,
+   7930,
+   790,
+   1.3,
+   0
+  ],
+  [
+   352.0,
+   7952.5,
+   804.0,
+   1.36345,
+   0.0
+  ],
+  [
+   356.0,
+   7975,
+   818,
+   1.43,
+   0
+  ],
+  [
+   359.0,
+   8330,
+   1150,
+   0.82,
+   0
+  ],
+  [
+   363.0,
+   8340.0,
+   1155.0,
+   0.84463,
+   0.0
+  ],
+  [
+   367.0,
+   8350,
+   1160,
+   0.87,
+   0
+  ],
+  [
+   370.0,
+   7930,
+   790,
+   1.3,
+   0
+  ],
+  [
+   376.0,
+   7936.67,
+   794.15,
+   1.31849,
+   0.0
+  ],
+  [
+   382.0,
+   7968.33,
+   813.85,
+   1.40995,
+   0.0
+  ],
+  [
+   388.0,
+   7975,
+   818,
+   1.43,
+   0
+  ],
+  [
+   390.09,
+   8675,
+   1970,
+   2.3,
+   0
+  ],
+  [
+   395.317,
+   8681.67,
+   1974.15,
+   2.31994,
+   0.0
+  ],
+  [
+   400.543,
+   8713.33,
+   1993.85,
+   2.41704,
+   0.0
+  ],
+  [
+   405.77,
+   8720,
+   1998,
+   2.438,
+   0
+  ],
+  [
+   408.97,
+   9480,
+   790,
+   1.3,
+   0
+  ],
+  [
+   412.5,
+   9480,
+   1510,
+   1.25,
+   0
+  ],
+  [
+   415.5,
+   9480,
+   1510,
+   1.32,
+   0
+  ],
+  [
+   418.5,
+   9480,
+   790,
+   1.3,
+   0
+  ],
+  [
+   425.4,
+   9502.5,
+   804.0,
+   1.36345,
+   0.0
+  ],
+  [
+   432.3,
+   9525,
+   818,
+   1.43,
+   0
+  ],
+  [
+   435.5,
+   440,
+   3990,
+   1.6,
+   0
+  ],
+  [
+   439.0,
+   510,
+   3415,
+   0.95,
+   0
+  ],
+  [
+   441.5,
+   530,
+   3425,
+   1.0,
+   0
+  ],
+  [
+   443.5,
+   440,
+   3990,
+   1.6,
+   0
+  ],
+  [
+   447.41,
+   1100,
+   3400,
    0.8,
    0
   ],
   [
-   1044.59,
-   5988,
-   4705,
-   0.84937,
+   451.0,
+   1120,
+   3410,
+   0.85,
    0
   ],
   [
-   1051.23,
-   5988,
-   4705,
-   0.904,
+   452.4,
+   1870,
+   3410,
+   1.1,
    0
   ],
   [
-   1055.31,
-   5988,
-   4705,
-   0.9017,
+   455.6,
+   2130,
+   3410,
+   1.9,
    0
   ],
   [
-   1057.23,
-   7002,
-   4887,
-   0.7518,
+   461.0,
+   510,
+   3800,
+   1.3,
    0
   ],
   [
-   1061.31,
-   6243,
-   5052,
-   1.338,
+   464.5,
+   530,
+   3810,
+   1.36,
    0
   ],
   [
-   1066.343,
-   6262.7,
-   4990.67,
-   1.24905,
+   467.5,
+   2130,
+   3410,
+   1.9,
+   0
+  ],
+  [
+   473.0,
+   2175,
+   3438,
+   2.0,
+   0
+  ],
+  [
+   477.0,
+   900,
+   3900,
+   0.66,
+   0
+  ],
+  [
+   483.2,
+   901.44,
+   3900.9,
+   0.66124,
    0.0
   ],
   [
-   1071.377,
-   6356.3,
-   4699.33,
-   0.90089,
+   489.4,
+   911.52,
+   3907.17,
+   0.67002,
    0.0
   ],
   [
-   1076.41,
-   6376,
-   4638,
-   0.841,
-   0
-  ],
-  [
-   1082.41,
-   6234,
-   4962,
-   0.55,
-   0
-  ],
-  [
-   1088.843,
-   5891.48,
-   5063.04,
-   0.57274,
+   495.6,
+   933.48,
+   3920.83,
+   0.68953,
    0.0
   ],
   [
-   1095.277,
-   4264.52,
-   5542.96,
-   0.69429,
+   501.8,
+   943.56,
+   3927.1,
+   0.69868,
    0.0
   ],
   [
-   1101.71,
-   3922,
-   5644,
-   0.723,
+   508.0,
+   945,
+   3928,
+   0.7,
    0
   ],
   [
-   1107.71,
-   3960,
-   5668,
-   2.087,
+   511.0,
+   1325,
+   4005,
+   1.9,
    0
   ],
   [
-   1114.49,
-   5641,
-   5671,
-   0.7913,
+   514.0,
+   1370,
+   4033,
+   2.0,
    0
   ],
   [
-   1120.49,
-   5641,
-   5671,
-   0.89417,
+   517.5,
+   2130,
+   2840,
+   1.25,
    0
   ],
   [
-   1125.4,
-   5203.5,
-   5627.0,
-   1.11886,
+   520.0,
+   2130,
+   2840,
+   1.32,
+   0
+  ],
+  [
+   522.0,
+   1325,
+   4005,
+   1.9,
+   0
+  ],
+  [
+   528.5,
+   1725,
+   3997,
+   1.05,
+   0
+  ],
+  [
+   532.5,
+   1745,
+   4007,
+   1.1,
+   0
+  ],
+  [
+   535.5,
+   440,
+   3990,
+   1.6,
+   0
+  ],
+  [
+   541.267,
+   446.67,
+   3994.15,
+   1.61444,
    0.0
   ],
   [
-   1130.31,
-   4766,
-   5583,
+   547.033,
+   478.33,
+   4013.85,
+   1.6848,
+   0.0
+  ],
+  [
+   552.8,
+   485,
+   4018,
+   1.7,
+   0
+  ],
+  [
+   559.3,
+   485,
+   4018,
+   1.921,
+   0
+  ],
+  [
+   562.5,
+   3200,
+   3990,
+   1.7,
+   0
+  ],
+  [
+   565.0,
+   3220,
+   4000,
+   1.76,
+   0
+  ],
+  [
+   568.0,
+   3500,
+   3400,
+   0.8,
+   0
+  ],
+  [
+   571.0,
+   3520,
+   3410,
+   0.85,
+   0
+  ],
+  [
+   574.0,
+   3200,
+   3990,
+   1.7,
+   0
+  ],
+  [
+   581.0,
+   2580,
+   3125,
+   0.9,
+   0
+  ],
+  [
+   585.0,
+   2600,
+   3135,
+   0.95,
+   0
+  ],
+  [
+   588.0,
+   3200,
+   3990,
+   1.7,
+   0
+  ],
+  [
+   592.0,
+   3220,
+   4000,
+   1.76,
+   0
+  ],
+  [
+   596.0,
+   3900,
+   3400,
+   0.8,
+   0
+  ],
+  [
+   599.0,
+   3920,
+   3410,
+   0.85,
+   0
+  ],
+  [
+   603.0,
+   2130,
+   3410,
+   1.9,
+   0
+  ],
+  [
+   607.0,
+   2400,
+   3530,
+   1.1,
+   0
+  ],
+  [
+   610.5,
+   2420,
+   3540,
+   1.16,
+   0
+  ],
+  [
+   613.0,
+   2130,
+   3410,
+   1.9,
+   0
+  ],
+  [
+   619.6,
+   2136.67,
+   3414.15,
+   1.91449,
+   0.0
+  ],
+  [
+   626.2,
+   2168.33,
+   3433.85,
+   1.98486,
+   0.0
+  ],
+  [
+   632.8,
+   2175,
+   3438,
+   2.0,
+   0
+  ],
+  [
+   638.8,
+   2175,
+   3438,
+   2.26,
+   0
+  ],
+  [
+   642.0,
+   3600,
+   3500,
+   0.8,
+   0
+  ],
+  [
+   645.0,
+   3620,
+   3510,
+   0.85,
+   0
+  ],
+  [
+   648.0,
+   3200,
+   3990,
+   1.7,
+   0
+  ],
+  [
+   655.0,
+   3900,
+   3500,
+   0.8,
+   0
+  ],
+  [
+   658.0,
+   3920,
+   3510,
+   0.85,
+   0
+  ],
+  [
+   661.0,
+   3200,
+   3990,
+   1.7,
+   0
+  ],
+  [
+   666.65,
+   3210.0,
+   3995.0,
+   1.72974,
+   0.0
+  ],
+  [
+   672.3,
+   3220,
+   4000,
+   1.76,
+   0
+  ],
+  [
+   675.5,
+   5450,
+   1975,
    1.4,
    0
   ],
   [
-   1136.31,
-   4804,
-   5607,
-   1.498,
+   678.0,
+   5465,
+   2350,
+   0.85,
    0
   ],
   [
-   1140.655,
-   4302.0,
-   4303.5,
-   0.666,
-   0.0
-  ],
-  [
-   1145.0,
-   3800.0,
-   3000.0,
-   0.2961,
+   682.0,
+   5485,
+   2360,
+   0.9,
    0
   ],
   [
-   1150.865,
-   3800.0,
-   3000.0,
-   0.29837,
+   685.0,
+   5450,
+   1975,
+   1.4,
+   0
+  ],
+  [
+   691.15,
+   5472.5,
+   1989.0,
+   1.44914,
    0.0
   ],
   [
-   1156.73,
-   3800.0,
-   3000.0,
-   0.31476,
+   697.3,
+   5495,
+   2003,
+   1.5,
+   0
+  ],
+  [
+   700.5,
+   5900,
+   2700,
+   0.8,
+   0
+  ],
+  [
+   704.5,
+   5920,
+   2710,
+   0.85,
+   0
+  ],
+  [
+   707.5,
+   5450,
+   1975,
+   1.4,
+   0
+  ],
+  [
+   711.9,
+   5472.5,
+   1989.0,
+   1.44914,
    0.0
   ],
   [
-   1162.595,
-   3800.0,
-   3000.0,
-   0.33204,
+   716.3,
+   5495,
+   2003,
+   1.5,
+   0
+  ],
+  [
+   719.5,
+   5480,
+   2770,
+   0.8,
+   0
+  ],
+  [
+   723.5,
+   5500,
+   2780,
+   0.85,
+   0
+  ],
+  [
+   726.5,
+   5450,
+   1975,
+   1.4,
+   0
+  ],
+  [
+   731.433,
+   5456.67,
+   1979.15,
+   1.41438,
    0.0
   ],
   [
-   1168.46,
-   3800.0,
-   3000.0,
-   0.33459,
+   736.367,
+   5488.33,
+   1998.85,
+   1.48475,
+   0.0
+  ],
+  [
+   741.3,
+   5495,
+   2003,
+   1.5,
+   0
+  ],
+  [
+   744.5,
+   5900,
+   2770,
+   0.8,
+   0
+  ],
+  [
+   748.5,
+   5920,
+   2780,
+   0.85,
+   0
+  ],
+  [
+   751.5,
+   5450,
+   1975,
+   1.4,
+   0
+  ],
+  [
+   755.0,
+   6400,
+   2770,
+   0.8,
+   0
+  ],
+  [
+   759.0,
+   6420,
+   2780,
+   0.85,
+   0
+  ],
+  [
+   762.0,
+   5450,
+   1975,
+   1.4,
+   0
+  ],
+  [
+   768.0,
+   5456.67,
+   1979.15,
+   1.41438,
+   0.0
+  ],
+  [
+   774.0,
+   5488.33,
+   1998.85,
+   1.48475,
+   0.0
+  ],
+  [
+   780.0,
+   5495,
+   2003,
+   1.5,
+   0
+  ],
+  [
+   783.0,
+   7030,
+   3450,
+   2.3,
+   0
+  ],
+  [
+   790.0,
+   7075,
+   3478,
+   2.438,
+   0
+  ],
+  [
+   793.0,
+   6625,
+   3720,
+   1.0,
+   0
+  ],
+  [
+   796.5,
+   6645,
+   3730,
+   1.06,
+   0
+  ],
+  [
+   799.0,
+   7030,
+   4030,
+   1.4,
+   0
+  ],
+  [
+   802.5,
+   7075,
+   4058,
+   1.5,
+   0
+  ],
+  [
+   806.0,
+   9480,
+   2840,
+   2.1,
+   0
+  ],
+  [
+   809.0,
+   580,
+   1510,
+   2.0,
+   0
+  ],
+  [
+   813.0,
+   625,
+   1538,
+   2.1,
+   0
+  ],
+  [
+   816.5,
+   8705,
+   2840,
+   0.85,
+   0
+  ],
+  [
+   820.0,
+   8725,
+   2850,
+   0.9,
+   0
+  ],
+  [
+   823.0,
+   9480,
+   2840,
+   2.1,
+   0
+  ],
+  [
+   828.0,
+   7030,
+   3450,
+   2.3,
+   0
+  ],
+  [
+   832.0,
+   7052.5,
+   3464.0,
+   2.36799,
+   0.0
+  ],
+  [
+   836.0,
+   7075,
+   3478,
+   2.438,
+   0
+  ],
+  [
+   837.0,
+   9105,
+   2840,
+   1.0,
+   0
+  ],
+  [
+   841.0,
+   9125,
+   2850,
+   1.06,
+   0
+  ],
+  [
+   844.0,
+   7480,
+   3795,
+   1.0,
+   0
+  ],
+  [
+   848.0,
+   7500,
+   3805,
+   1.06,
+   0
+  ],
+  [
+   851.0,
+   7030,
+   4030,
+   1.4,
+   0
+  ],
+  [
+   855.15,
+   7052.5,
+   4044.0,
+   1.44914,
+   0.0
+  ],
+  [
+   859.3,
+   7075,
+   4058,
+   1.5,
+   0
+  ],
+  [
+   862.5,
+   9480,
+   3520,
+   1.25,
+   0
+  ],
+  [
+   865.5,
+   9480,
+   3520,
+   1.32,
+   0
+  ],
+  [
+   868.0,
+   9480,
+   2840,
+   2.1,
+   0
+  ],
+  [
+   872.0,
+   9502.5,
+   2854.0,
+   2.14942,
+   0.0
+  ],
+  [
+   876.0,
+   9525,
+   2868,
+   2.2,
+   0
+  ],
+  [
+   880.0,
+   8800,
+   3500,
+   1.25,
+   0
+  ],
+  [
+   883.5,
+   8800,
+   3500,
+   1.32,
+   0
+  ],
+  [
+   887.21,
+   9480,
+   2840,
+   2.1,
+   0
+  ],
+  [
+   894.0,
+   9525,
+   2868,
+   2.2,
+   0
+  ],
+  [
+   897.5,
+   9480,
+   4020,
+   1.15,
+   0
+  ],
+  [
+   901.0,
+   9480,
+   4020,
+   1.22,
+   0
+  ],
+  [
+   904.0,
+   9480,
+   2840,
+   2.1,
+   0
+  ],
+  [
+   910.118,
+   9480.83,
+   2840.52,
+   2.27917,
+   0.0
+  ],
+  [
+   911.25,
+   9480.97790088047,
+   2840.6119315404294,
+   2.31234,
+   0.0
+  ],
+  [
+   916.237,
+   9486.67,
+   2844.15,
+   2.11452,
+   0.0
+  ],
+  [
+   922.355,
+   9502.5,
+   2854.0,
+   2.14942,
+   0.0
+  ],
+  [
+   928.473,
+   9518.33,
+   2863.85,
+   2.18489,
+   0.0
+  ],
+  [
+   933.5,
+   9524.037230171598,
+   2867.397473548441,
+   2.197808562356609,
+   0.0
+  ],
+  [
+   934.592,
+   9524.17,
+   2867.48,
+   2.23122,
+   0.0
+  ],
+  [
+   940.71,
+   9525,
+   2868,
+   2.41879,
+   0
+  ],
+  [
+   943.91,
+   580,
+   790,
+   1.3,
+   0
+  ],
+  [
+   948.91,
+   602.5,
+   804.0,
+   1.36345,
+   0.0
+  ],
+  [
+   953.91,
+   625,
+   818,
+   1.43,
+   0
+  ],
+  [
+   958.0,
+   5000,
+   2100,
+   0.19,
+   0
+  ],
+  [
+   963.5,
+   5000.0,
+   2100.0,
+   0.19347,
+   0.0
+  ],
+  [
+   969.0,
+   5000.0,
+   2100.0,
+   0.21085,
+   0.0
+  ],
+  [
+   974.5,
+   5000,
+   2100,
+   0.2147,
    0
   ]
  ],
  "tags": [
   {
    "anchor": [
-    529,
-    163
+    560,
+    486.4583333333333
    ],
-   "text": "DEALEY PLAZA \u2014 DALLAS",
-   "t": 0.3,
+   "text": "SACRAMENTO \u2014 NIGHT",
+   "t": 2.0,
    "off": [
-    -200,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    1792,
-    206
-   ],
-   "text": "JOHN F. KENNEDY",
-   "t": 15.2,
-   "off": [
-    -160,
+    -170,
     -70
    ]
   },
   {
    "anchor": [
-    3592,
-    213
+    1380,
+    514.75
    ],
-   "text": "JACQUELINE KENNEDY",
-   "t": 19.1,
+   "text": "FBI ACTIVITY MAP 1976\u20131986",
+   "t": 16.7,
    "off": [
-    -160,
+    -170,
     -70
    ]
   },
   {
    "anchor": [
-    529,
-    663
+    580,
+    1166.0
    ],
-   "text": "GOV. JOHN CONNALLY",
-   "t": 21.4,
+   "text": "JOSEPH JAMES DeANGELO JR.",
+   "t": 102.4,
    "off": [
-    -160,
+    -170,
     -70
    ]
   },
   {
    "anchor": [
-    6036,
-    177
+    3030,
+    352.3125
    ],
-   "text": "LOVE FIELD \u2014 DALLAS",
-   "t": 126.4,
+   "text": "VISALIA \u2014 CENTRAL VALLEY",
+   "t": 117.093,
    "off": [
-    -200,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    4751,
-    652
-   ],
-   "text": "ABRAHAM ZAPRUDER \u2014 HIS CAMERA",
-   "t": 168.11,
-   "off": [
-    -330,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    6799,
-    647
-   ],
-   "text": "THE MOTORCADE \u2014 MAIN STREET",
-   "t": 190.8,
-   "off": [
-    -320,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    3474,
-    1036
-   ],
-   "text": "DEALEY PLAZA \u2014 THE ROUTE",
-   "t": 209.0,
-   "off": [
-    -260,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    5667,
-    1065
-   ],
-   "text": "TEXAS SCHOOL BOOK DEPOSITORY",
-   "t": 210.2,
-   "off": [
-    -350,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    1188,
-    705
-   ],
-   "text": "AIR FORCE ONE \u2014 2:38 P.M.",
-   "t": 268.5,
-   "off": [
-    -280,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    1880,
-    1437
-   ],
-   "text": "LYNDON B. JOHNSON",
-   "t": 274.3,
-   "off": [
-    -160,
+    -170,
     -70
    ]
   },
   {
    "anchor": [
-    473,
-    2104
+    3830,
+    1169.46875
    ],
-   "text": "OFFICER J. D. TIPPIT",
-   "t": 298.33,
+   "text": "THE VISALIA RANSACKER \u2014 COMPOSITE SKETCH",
+   "t": 151.31,
    "off": [
-    -220,
-    -80
-   ]
-  },
-  {
-   "anchor": [
-    2339,
-    2353
-   ],
-   "text": "THE TEXAS THEATRE \u2014 OAK CLIFF",
-   "t": 322.1,
-   "off": [
-    -330,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    1067,
-    2425
-   ],
-   "text": "LEE HARVEY OSWALD",
-   "t": 332.5,
-   "off": [
-    -200,
+    -170,
     -70
    ]
   },
   {
    "anchor": [
-    7225,
-    1403
+    4580,
+    489.87755102040813
    ],
-   "text": "MARINA PRUSAKOVA \u2014 MINSK, 1961",
-   "t": 442.7,
+   "text": "OFFICER DeANGELO \u2014 EXETER, 1973\u201376",
+   "t": 164.01,
    "off": [
-    -330,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    3917,
-    2351
-   ],
-   "text": "MINSK \u2014 THE OSWALDS, 1962",
-   "t": 446.2,
-   "off": [
-    -290,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    1117,
-    2940
-   ],
-   "text": "ARREST \u2014 TEXAS THEATRE",
-   "t": 564.79,
-   "off": [
-    -260,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    1798,
-    3178
-   ],
-   "text": "SIXTH FLOOR \u2014 SOUTHEAST CORNER",
-   "t": 589.9,
-   "off": [
-    -340,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    3733,
-    3924
-   ],
-   "text": "CARCANO \u2014 SERIAL C2766",
-   "t": 630.07,
-   "off": [
-    -280,
-    -60
-   ]
-  },
-  {
-   "anchor": [
-    5299,
-    2967
-   ],
-   "text": "JACK RUBY",
-   "t": 688.2,
-   "off": [
-    -160,
+    -170,
     -70
    ]
   },
   {
    "anchor": [
-    429,
-    3923
+    5480,
+    486.4583333333333
    ],
-   "text": "CHIEF JUSTICE EARL WARREN",
-   "t": 806.9,
+   "text": "SACRAMENTO \u2014 1976",
+   "t": 232.424,
    "off": [
-    -300,
-    -60
+    -170,
+    -70
    ]
   },
   {
    "anchor": [
-    2947,
-    4214
+    6225,
+    1664.75
    ],
-   "text": "JIM GARRISON \u2014 NEW ORLEANS DA",
-   "t": 936.8,
+   "text": "FBI ACTIVITY MAP 1976\u20131986",
+   "t": 252.74,
    "off": [
-    -330,
-    -60
+    -170,
+    -70
    ]
   },
   {
    "anchor": [
-    7017,
-    3970
+    7030,
+    562.1044176706828
    ],
-   "text": "THE CAMERA \u2014 26.6 SECONDS",
-   "t": 1029.8,
+   "text": "1978 SUSPECT SKETCHES \u2014 MAGGIORE CASE",
+   "t": 274.82,
    "off": [
-    -300,
-    -60
+    -170,
+    -70
    ]
   },
   {
    "anchor": [
-    5830,
-    4601
+    7930,
+    533.5
    ],
-   "text": "THE GRASSY KNOLL \u2014 A THEORY",
-   "t": 1060.9,
+   "text": "SANTA BARBARA COUNTY",
+   "t": 336.107,
    "off": [
-    -320,
-    -60
+    -170,
+    -70
    ]
   },
   {
    "anchor": [
-    3922,
-    5334
+    8675,
+    1696.0
    ],
-   "text": "THE FUNERAL \u2014 25 NOVEMBER 1963",
-   "t": 1101.9,
+   "text": "THE ORIGINAL NIGHT STALKER \u2014 COMPOSITES",
+   "t": 391.09,
    "off": [
-    -340,
-    -60
+    -170,
+    -70
    ]
   },
   {
    "anchor": [
-    6205,
-    4958
+    9480,
+    569.3333333333334
    ],
-   "text": "DEALEY PLAZA \u2014 THE TURN",
-   "t": 1130.5,
+   "text": "IRVINE \u2014 ORANGE COUNTY",
+   "t": 409.97,
    "off": [
-    -280,
-    -60
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    1325,
+    3781.714285714286
+   ],
+   "text": "FBI BILLBOARD \u2014 2016 CAMPAIGN",
+   "t": 501.31,
+   "off": [
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    3830,
+    2616.0
+   ],
+   "text": "MICHELLE McNAMARA \u2014 WRITER",
+   "t": 566.38,
+   "off": [
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    3830,
+    3351.0
+   ],
+   "text": "BARBARA RAE-VENTER",
+   "t": 640.0,
+   "off": [
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    7030,
+    2631.0
+   ],
+   "text": "CITRUS HEIGHTS \u2014 THE HOUSE",
+   "t": 762.86,
+   "off": [
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    7030,
+    3216.0
+   ],
+   "text": "ARRESTED \u2014 24 APRIL 2018, AGED 72",
+   "t": 784.0,
+   "off": [
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    7030,
+    3765.6644295302012
+   ],
+   "text": "DA ANNE MARIE SCHUBERT",
+   "t": 793.8,
+   "off": [
+    -170,
+    -70
+   ]
+  },
+  {
+   "anchor": [
+    9480,
+    2583.5
+   ],
+   "text": "SACRAMENTO COUNTY COURTHOUSE",
+   "t": 806.991,
+   "off": [
+    -170,
+    -70
    ]
   }
  ],
- "finale_t": 1145.0,
+ "finale_t": 958.0,
  "lines": [
   {
    "a": [
-    3280,
-    490
+    560,
+    1095.5416666666667
    ],
    "b": [
-    3380,
-    466
+    580,
+    1164.0
    ],
-   "t": 18.92,
+   "t": 101.4,
    "dur": 0.9
   },
   {
    "a": [
-    3810,
-    480
+    1380,
+    1067.25
    ],
    "b": [
-    3930,
-    545
+    1380,
+    1299.0
    ],
-   "t": 21.2,
+   "t": 69.6,
    "dur": 0.9
   },
   {
    "a": [
-    5100,
-    880
+    2150,
+    1001.0
    ],
    "b": [
-    3850,
-    1010
+    2130,
+    1314.0
    ],
-   "t": 174.75,
+   "t": 78.86,
    "dur": 0.9
   },
   {
    "a": [
-    3900,
-    1700
+    1325,
+    384
    ],
    "b": [
-    5330,
-    1620
+    560,
+    484.4583333333333
    ],
-   "t": 209.95,
+   "t": 1.0,
    "dur": 0.9
   },
   {
    "a": [
-    571,
-    1680
+    1325,
+    384
    ],
    "b": [
-    1880,
-    1847
+    1380,
+    512.75
    ],
-   "t": 274.09,
+   "t": 15.7,
    "dur": 0.9
   },
   {
    "a": [
-    1880,
-    1847
+    1325,
+    384
    ],
    "b": [
-    2339,
-    2373
+    2150,
+    579.0
    ],
-   "t": 276.29,
+   "t": 39.46,
    "dur": 0.9
   },
   {
    "a": [
-    1473,
-    2346
+    3030,
+    1229.6875
    ],
    "b": [
-    1289,
-    2325
+    3030,
+    1314.0
    ],
-   "t": 332.29,
+   "t": 137.95,
    "dur": 0.9
   },
   {
    "a": [
-    5227,
-    2340
+    3830,
+    1001.0
    ],
    "b": [
-    4921,
-    2330
+    3830,
+    1167.46875
    ],
-   "t": 442.48,
+   "t": 150.31,
    "dur": 0.9
   },
   {
    "a": [
-    4900,
-    2640
+    4580,
+    1092.1224489795918
    ],
    "b": [
-    5950,
-    2470
+    4580,
+    1314.0
    ],
-   "t": 445.92,
+   "t": 221.71,
    "dur": 0.9
   },
   {
    "a": [
-    1544,
-    2529
+    4580,
+    1706.0
    ],
    "b": [
-    1306,
-    2757
+    4580,
+    1779.0
    ],
-   "t": 494.0,
+   "t": 189.77,
    "dur": 0.9
   },
   {
    "a": [
-    6350,
-    3503
+    3775,
+    364
    ],
    "b": [
-    7177,
-    3241
+    3030,
+    350.3125
    ],
-   "t": 691.42,
+   "t": 116.593,
    "dur": 0.9
   },
   {
    "a": [
-    2946,
-    4484
+    3775,
+    364
    ],
    "b": [
-    2944,
-    4704
+    3830,
+    579.0
    ],
-   "t": 936.55,
+   "t": 130.47,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3775,
+    364
+   ],
+   "b": [
+    4580,
+    487.87755102040813
+   ],
+   "t": 163.01,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5480,
+    1095.5416666666667
+   ],
+   "b": [
+    5480,
+    1314.0
+   ],
+   "t": 264.66,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6280,
+    1001.0
+   ],
+   "b": [
+    6280,
+    1279.0
+   ],
+   "t": 269.82,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7030,
+    1019.8955823293172
+   ],
+   "b": [
+    7030,
+    1269.0
+   ],
+   "t": 294.46,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6280,
+    1701.0
+   ],
+   "b": [
+    6225,
+    1662.75
+   ],
+   "t": 251.74,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7030,
+    1721.0
+   ],
+   "b": [
+    7030,
+    1754.0
+   ],
+   "t": 317.38,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6225,
+    384
+   ],
+   "b": [
+    5480,
+    484.4583333333333
+   ],
+   "t": 231.924,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6225,
+    384
+   ],
+   "b": [
+    6280,
+    579.0
+   ],
+   "t": 236.64,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6225,
+    384
+   ],
+   "b": [
+    7030,
+    560.1044176706828
+   ],
+   "t": 273.82,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7930,
+    1048.5
+   ],
+   "b": [
+    7930,
+    1279.0
+   ],
+   "t": 357.03,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8730,
+    986.0
+   ],
+   "b": [
+    8730,
+    1294.0
+   ],
+   "t": 364.81,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9480,
+    1012.6666666666666
+   ],
+   "b": [
+    9480,
+    1299.0
+   ],
+   "t": 411.13,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8730,
+    1726.0
+   ],
+   "b": [
+    8675,
+    1694.0
+   ],
+   "t": 390.09,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8675,
+    384
+   ],
+   "b": [
+    7930,
+    531.5
+   ],
+   "t": 335.607,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8675,
+    384
+   ],
+   "b": [
+    8730,
+    594.0
+   ],
+   "t": 338.75,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8675,
+    384
+   ],
+   "b": [
+    9480,
+    567.3333333333334
+   ],
+   "t": 408.97,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    580,
+    3036.0
+   ],
+   "b": [
+    580,
+    3329.0
+   ],
+   "t": 455.53,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1380,
+    3036.0
+   ],
+   "b": [
+    1380,
+    3329.0
+   ],
+   "t": 475.21,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1380,
+    3751.0
+   ],
+   "b": [
+    1325,
+    3779.714285714286
+   ],
+   "t": 500.31,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1325,
+    2434
+   ],
+   "b": [
+    580,
+    2644.0
+   ],
+   "t": 432.826,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1325,
+    2434
+   ],
+   "b": [
+    1380,
+    2644.0
+   ],
+   "t": 447.41,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1325,
+    2434
+   ],
+   "b": [
+    2130,
+    2594.0
+   ],
+   "t": 514.89,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3030,
+    3066.0
+   ],
+   "b": [
+    3030,
+    3349.0
+   ],
+   "t": 602.18,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3830,
+    3066.0
+   ],
+   "b": [
+    3830,
+    3349.0
+   ],
+   "t": 639.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    4580,
+    3036.0
+   ],
+   "b": [
+    4580,
+    3349.0
+   ],
+   "t": 652.02,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3775,
+    2434
+   ],
+   "b": [
+    3030,
+    2614.0
+   ],
+   "t": 578.56,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3775,
+    2434
+   ],
+   "b": [
+    3830,
+    2614.0
+   ],
+   "t": 565.38,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3775,
+    2434
+   ],
+   "b": [
+    4580,
+    2644.0
+   ],
+   "t": 593.22,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5480,
+    3066.0
+   ],
+   "b": [
+    5480,
+    3334.0
+   ],
+   "t": 716.84,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6280,
+    3086.0
+   ],
+   "b": [
+    6280,
+    3329.0
+   ],
+   "t": 741.82,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7030,
+    3051.0
+   ],
+   "b": [
+    7030,
+    3214.0
+   ],
+   "t": 783.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6280,
+    3751.0
+   ],
+   "b": [
+    6225,
+    3779.0
+   ],
+   "t": 764.44,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7030,
+    3906.0
+   ],
+   "b": [
+    7030,
+    3718.6308724832215
+   ],
+   "t": 792.8,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6225,
+    2434
+   ],
+   "b": [
+    5480,
+    2614.0
+   ],
+   "t": 672.656,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6225,
+    2434
+   ],
+   "b": [
+    6280,
+    2594.0
+   ],
+   "t": 697.88,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6225,
+    2434
+   ],
+   "b": [
+    7030,
+    2629.0
+   ],
+   "t": 752.24,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7930,
+    3116.0
+   ],
+   "b": [
+    7930,
+    3349.0
+   ],
+   "t": 842.17,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8730,
+    3036.0
+   ],
+   "b": [
+    8730,
+    3304.0
+   ],
+   "t": 877.21,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9480,
+    3098.5
+   ],
+   "b": [
+    9480,
+    3254.0
+   ],
+   "t": 862.41,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9480,
+    3836.0
+   ],
+   "b": [
+    9480,
+    3814.0
+   ],
+   "t": 894.77,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8675,
+    2434
+   ],
+   "b": [
+    7930,
+    2564.0
+   ],
+   "t": 814.41,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8675,
+    2434
+   ],
+   "b": [
+    8730,
+    2644.0
+   ],
+   "t": 829.03,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8675,
+    2434
+   ],
+   "b": [
+    9480,
+    2581.5
+   ],
+   "t": 805.991,
    "dur": 0.9
   }
  ],
  "ells": [
   {
    "c": [
-    1792,
-    326
+    580,
+    1355
    ],
-   "rx": 130,
-   "ry": 160,
-   "t": 16.3,
+   "rx": 150,
+   "ry": 175,
+   "t": 103.4,
    "dur": 0.5
   },
   {
    "c": [
-    1067,
-    2155
+    4580,
+    680
    ],
-   "rx": 110,
-   "ry": 140,
-   "t": 333.0,
+   "rx": 100,
+   "ry": 95,
+   "t": 165.01,
    "dur": 0.5
   },
   {
    "c": [
-    1957,
-    3706
+    7030,
+    3405
    ],
-   "rx": 330,
-   "ry": 200,
-   "t": 590.5,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    5823,
-    2959
-   ],
-   "rx": 120,
-   "ry": 170,
-   "t": 688.6,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    390,
-    4130
-   ],
-   "rx": 120,
-   "ry": 150,
-   "t": 807.5,
+   "rx": 150,
+   "ry": 175,
+   "t": 785.0,
    "dur": 0.5
   }
  ],
- "route": {
-  "points": [
-   [
-    5369,
-    768
-   ],
-   [
-    3374,
-    1386
-   ],
-   [
-    3554,
-    1546
-   ],
-   [
-    5328,
-    2201
-   ]
-  ],
-  "t": 218.81,
-  "dur": 1.2
- },
- "highlights": [],
  "counters": [
   {
    "c": [
-    1957,
-    3536
+    3830,
+    1135
    ],
-   "t": 586.85,
+   "t": 131.47,
    "dur": 2.5,
    "from": 0,
-   "to": 3,
-   "label": "SHOTS \u2014 COMMISSION CONCLUSION",
-   "size": 130
+   "to": 120,
+   "label": "BURGLARIES \u2014 VISALIA (CASE RECORD)",
+   "size": 120
+  },
+  {
+   "c": [
+    5480,
+    1855
+   ],
+   "t": 265.66,
+   "dur": 2.5,
+   "from": 0,
+   "to": 51,
+   "label": "RAPES \u2014 NORTH, AT LEAST (CASE RECORD)",
+   "size": 120
+  },
+  {
+   "c": [
+    2130,
+    3185
+   ],
+   "t": 515.89,
+   "dur": 2.5,
+   "from": 0,
+   "to": 50000,
+   "label": "REWARD \u2014 FBI, JUNE 2016 ($)",
+   "size": 120
+  },
+  {
+   "c": [
+    5480,
+    3905
+   ],
+   "t": 733.48,
+   "dur": 2.5,
+   "from": 0,
+   "to": 1000,
+   "label": "PEOPLE IN FINAL TREE \u2014 ROUGHLY (CASE REPORTING)",
+   "size": 120
+  },
+  {
+   "c": [
+    8730,
+    3185
+   ],
+   "t": 830.03,
+   "dur": 2.5,
+   "from": 0,
+   "to": 161,
+   "label": "UNCHARGED CRIMES \u2014 DA, 2020",
+   "size": 120
+  },
+  {
+   "c": [
+    7930,
+    3905
+   ],
+   "t": 843.17,
+   "dur": 2.5,
+   "from": 0,
+   "to": 87,
+   "label": "VICTIMS \u2014 DA, 2020",
+   "size": 120
   }
  ],
  "overlays": {
   "year_cards": [
    {
-    "t0": 52.72,
-    "t1": 55.52,
-    "top": "DALLAS, TEXAS",
-    "year": "1963"
+    "t0": 30.04,
+    "t1": 32.84,
+    "top": "SACRAMENTO",
+    "year": "1976"
    },
    {
-    "t0": 84.02,
-    "t1": 86.82,
-    "top": "THE TEXAS TRIP",
-    "year": "1964"
+    "t0": 48.22,
+    "t1": 51.02,
+    "top": "SACRAMENTO",
+    "year": "2018"
    },
    {
-    "t0": 116.83,
-    "t1": 119.63,
-    "top": "FORT WORTH",
-    "year": "1963"
+    "t0": 56.86,
+    "t1": 59.66,
+    "top": "SACRAMENTO",
+    "year": "1974"
    },
    {
-    "t0": 153.75,
-    "t1": 156.55,
-    "top": "DALLAS, TEXAS",
-    "year": "1963"
+    "t0": 58.08,
+    "t1": 60.88,
+    "top": "SACRAMENTO",
+    "year": "1986"
    },
    {
-    "t0": 397.46,
-    "t1": 400.26,
-    "top": "NEW ORLEANS",
-    "year": "1939"
+    "t0": 78.86,
+    "t1": 81.66,
+    "top": "SACRAMENTO",
+    "year": "2001"
    },
    {
-    "t0": 411.08,
-    "t1": 413.88,
-    "top": "THE MARINES",
-    "year": "1959"
+    "t0": 90.1,
+    "t1": 92.9,
+    "top": "SACRAMENTO",
+    "year": "2018"
    },
    {
-    "t0": 418.92,
-    "t1": 421.72,
-    "top": "MOSCOW BOUND",
-    "year": "1959"
+    "t0": 109.4,
+    "t1": 112.2,
+    "top": "SACRAMENTO",
+    "year": "1976"
    },
    {
-    "t0": 442.32,
-    "t1": 445.12,
-    "top": "MINSK",
-    "year": "1961"
+    "t0": 111.66,
+    "t1": 114.46,
+    "top": "SACRAMENTO",
+    "year": "2018"
    },
    {
-    "t0": 448.78,
-    "t1": 451.58,
-    "top": "BACK IN AMERICA",
-    "year": "1962"
+    "t0": 116.7,
+    "t1": 119.5,
+    "top": "VISALIA",
+    "year": "1974"
    },
    {
-    "t0": 469.14,
-    "t1": 471.94,
-    "top": "NEW ORLEANS",
-    "year": "1963"
+    "t0": 138.61,
+    "t1": 141.41,
+    "top": "VISALIA",
+    "year": "1975"
    },
    {
-    "t0": 494.26,
-    "t1": 497.06,
-    "top": "DALLAS, TEXAS",
-    "year": "1963"
+    "t0": 150.01,
+    "t1": 152.81,
+    "top": "VISALIA",
+    "year": "1975"
    },
    {
-    "t0": 511.12,
-    "t1": 513.92,
-    "top": "DALLAS, TEXAS",
-    "year": "1963"
+    "t0": 165.69,
+    "t1": 168.49,
+    "top": "VISALIA",
+    "year": "1973"
    },
    {
-    "t0": 746.54,
-    "t1": 749.34,
-    "top": "DALLAS, TEXAS",
-    "year": "1963"
+    "t0": 167.15,
+    "t1": 169.95,
+    "top": "VISALIA",
+    "year": "1976"
    },
    {
-    "t0": 749.96,
-    "t1": 752.76,
-    "top": "DALLAS, TEXAS",
-    "year": "1964"
+    "t0": 178.41,
+    "t1": 181.21,
+    "top": "VISALIA",
+    "year": "2020"
    },
    {
-    "t0": 759.02,
-    "t1": 761.82,
-    "top": "DALLAS, TEXAS",
-    "year": "1967"
+    "t0": 181.31,
+    "t1": 184.11,
+    "top": "VISALIA",
+    "year": "1975"
    },
    {
-    "t0": 796.67,
-    "t1": 799.47,
-    "top": "WASHINGTON",
-    "year": "1963"
+    "t0": 190.31,
+    "t1": 193.11,
+    "top": "VISALIA",
+    "year": "1945"
    },
    {
-    "t0": 813.35,
-    "t1": 816.15,
-    "top": "WASHINGTON",
-    "year": "1964"
+    "t0": 225.93,
+    "t1": 228.73,
+    "top": "VISALIA",
+    "year": "2018"
    },
    {
-    "t0": 880.49,
-    "t1": 883.29,
-    "top": "WASHINGTON",
+    "t0": 229.61,
+    "t1": 232.41,
+    "top": "VISALIA",
+    "year": "2020"
+   },
+   {
+    "t0": 231.42,
+    "t1": 234.22,
+    "top": "SACRAMENTO",
+    "year": "1976"
+   },
+   {
+    "t0": 237.48,
+    "t1": 240.28,
+    "top": "SACRAMENTO",
+    "year": "1976"
+   },
+   {
+    "t0": 256.96,
+    "t1": 259.76,
+    "top": "SACRAMENTO",
+    "year": "1976"
+   },
+   {
+    "t0": 258.68,
+    "t1": 261.48,
+    "top": "SACRAMENTO",
     "year": "1979"
    },
    {
-    "t0": 921.17,
-    "t1": 923.97,
-    "top": "WASHINGTON",
-    "year": "1964"
+    "t0": 270.58,
+    "t1": 273.38,
+    "top": "SACRAMENTO",
+    "year": "1978"
    },
    {
-    "t0": 924.25,
-    "t1": 927.05,
-    "top": "WASHINGTON",
+    "t0": 284.74,
+    "t1": 287.54,
+    "top": "SACRAMENTO",
+    "year": "1976"
+   },
+   {
+    "t0": 289.08,
+    "t1": 291.88,
+    "top": "SACRAMENTO",
     "year": "1979"
    },
    {
-    "t0": 936.55,
-    "t1": 939.35,
-    "top": "NEW ORLEANS",
-    "year": "1967"
-   },
-   {
-    "t0": 943.31,
-    "t1": 946.11,
-    "top": "NEW ORLEANS",
-    "year": "1969"
-   },
-   {
-    "t0": 953.03,
-    "t1": 955.83,
-    "top": "WASHINGTON",
-    "year": "1992"
-   },
-   {
-    "t0": 964.91,
-    "t1": 967.71,
-    "top": "WASHINGTON",
-    "year": "2025"
-   },
-   {
-    "t0": 1005.27,
-    "t1": 1008.07,
-    "top": "WASHINGTON",
+    "t0": 294.14,
+    "t1": 296.94,
+    "top": "SACRAMENTO",
     "year": "1979"
    },
    {
-    "t0": 1007.57,
-    "t1": 1010.37,
-    "top": "WASHINGTON",
-    "year": "1964"
+    "t0": 309.48,
+    "t1": 312.28,
+    "top": "SACRAMENTO",
+    "year": "1979"
+   },
+   {
+    "t0": 323.16,
+    "t1": 325.96,
+    "top": "SACRAMENTO",
+    "year": "2017"
+   },
+   {
+    "t0": 335.11,
+    "t1": 337.91,
+    "top": "SANTA BARBARA",
+    "year": "1979"
+   },
+   {
+    "t0": 339.05,
+    "t1": 341.85,
+    "top": "SANTA BARBARA",
+    "year": "1979"
+   },
+   {
+    "t0": 358.17,
+    "t1": 360.97,
+    "top": "SANTA BARBARA",
+    "year": "1979"
+   },
+   {
+    "t0": 361.13,
+    "t1": 363.93,
+    "top": "SANTA BARBARA",
+    "year": "1980"
+   },
+   {
+    "t0": 364.69,
+    "t1": 367.49,
+    "top": "SANTA BARBARA",
+    "year": "1980"
+   },
+   {
+    "t0": 368.65,
+    "t1": 371.45,
+    "top": "SANTA BARBARA",
+    "year": "1981"
+   },
+   {
+    "t0": 373.39,
+    "t1": 376.19,
+    "top": "SANTA BARBARA",
+    "year": "1981"
+   },
+   {
+    "t0": 384.91,
+    "t1": 387.71,
+    "top": "SANTA BARBARA",
+    "year": "2020"
+   },
+   {
+    "t0": 409.37,
+    "t1": 412.17,
+    "top": "SANTA BARBARA",
+    "year": "1986"
+   },
+   {
+    "t0": 431.83,
+    "t1": 434.63,
+    "top": "THE COLD YEARS",
+    "year": "1986"
+   },
+   {
+    "t0": 432.75,
+    "t1": 435.55,
+    "top": "THE COLD YEARS",
+    "year": "2001"
+   },
+   {
+    "t0": 446.91,
+    "t1": 449.71,
+    "top": "THE COLD YEARS",
+    "year": "1996"
+   },
+   {
+    "t0": 447.85,
+    "t1": 450.65,
+    "top": "THE COLD YEARS",
+    "year": "1998"
+   },
+   {
+    "t0": 455.03,
+    "t1": 457.83,
+    "top": "THE COLD YEARS",
+    "year": "2001"
+   },
+   {
+    "t0": 500.61,
+    "t1": 503.41,
+    "top": "THE COLD YEARS",
+    "year": "2016"
+   },
+   {
+    "t0": 515.63,
+    "t1": 518.43,
+    "top": "THE COLD YEARS",
+    "year": "2016"
+   },
+   {
+    "t0": 521.35,
+    "t1": 524.15,
+    "top": "THE COLD YEARS",
+    "year": "1976"
+   },
+   {
+    "t0": 522.51,
+    "t1": 525.31,
+    "top": "THE COLD YEARS",
+    "year": "1986"
+   },
+   {
+    "t0": 533.91,
+    "t1": 536.71,
+    "top": "THE COLD YEARS",
+    "year": "2020"
+   },
+   {
+    "t0": 545.23,
+    "t1": 548.03,
+    "top": "THE COLD YEARS",
+    "year": "2016"
+   },
+   {
+    "t0": 562.32,
+    "t1": 565.12,
+    "top": "THE NAME",
+    "year": "2013"
+   },
+   {
+    "t0": 579.08,
+    "t1": 581.88,
+    "top": "THE NAME",
+    "year": "2016"
+   },
+   {
+    "t0": 588.1,
+    "t1": 590.9,
+    "top": "THE NAME",
+    "year": "2018"
+   },
+   {
+    "t0": 616.48,
+    "t1": 619.28,
+    "top": "THE NAME",
+    "year": "2018"
+   },
+   {
+    "t0": 627.08,
+    "t1": 629.88,
+    "top": "THE NAME",
+    "year": "2018"
+   },
+   {
+    "t0": 631.42,
+    "t1": 634.22,
+    "top": "THE NAME",
+    "year": "2017"
+   },
+   {
+    "t0": 671.66,
+    "t1": 674.46,
+    "top": "CITRUS HEIGHTS",
+    "year": "2017"
+   },
+   {
+    "t0": 672.6,
+    "t1": 675.4,
+    "top": "CITRUS HEIGHTS",
+    "year": "2018"
+   },
+   {
+    "t0": 764.82,
+    "t1": 767.62,
+    "top": "CITRUS HEIGHTS",
+    "year": "2018"
+   },
+   {
+    "t0": 783.44,
+    "t1": 786.24,
+    "top": "CITRUS HEIGHTS",
+    "year": "2018"
+   },
+   {
+    "t0": 802.99,
+    "t1": 805.79,
+    "top": "SACRAMENTO",
+    "year": "2020"
+   },
+   {
+    "t0": 836.8,
+    "t1": 839.6,
+    "top": "STATUTE OF LIMITATIONS",
+    "year": "2017"
+   },
+   {
+    "t0": 850.85,
+    "t1": 853.65,
+    "top": "SACRAMENTO",
+    "year": "2020"
+   },
+   {
+    "t0": 877.79,
+    "t1": 880.59,
+    "top": "SACRAMENTO",
+    "year": "2020"
+   },
+   {
+    "t0": 948.47,
+    "t1": 951.27,
+    "top": "SACRAMENTO",
+    "year": "1976"
    }
   ],
   "thesis": {
-   "t0": 1092.59,
-   "t1": 1100.4,
-   "line1": "BELIEF IS A FACT.",
-   "strike_t": 1094.49,
-   "line2": "NOT EVIDENCE",
-   "line2_t": 1094.6
+   "t0": 946.0,
+   "t1": 956.0,
+   "line1": "HE HID FOR 42 YEARS.",
+   "strike_t": 949.0,
+   "line2": "HIS FAMILY TREE NAMED HIM",
+   "line2_t": 950.5
   },
   "end_title": {
-   "t0": 1161.0,
-   "title": "DEALEY PLAZA",
-   "sub": "THE ASSASSINATION OF JOHN F. KENNEDY"
+   "t0": 966.0,
+   "title": "GOLDEN STATE KILLER",
+   "sub": "CAUGHT BY HIS FAMILY TREE \u2014 1974\u20132020"
   }
  },
- "shakes": [
-  223.59
- ],
- "flashes": [
-  223.59
- ],
  "captions": {
   "words": [
    {
@@ -4276,31 +4522,31 @@
    },
    {
     "file": "../voice/part2_v2_words.json",
-    "offset": 115.572
+    "offset": 116.093
    },
    {
     "file": "../voice/part3_v2_words.json",
-    "offset": 260.545
+    "offset": 231.424
    },
    {
     "file": "../voice/part4_v2_words.json",
-    "offset": 381.642
+    "offset": 335.107
    },
    {
     "file": "../voice/part5_v2_words.json",
-    "offset": 532.567
+    "offset": 432.326
    },
    {
     "file": "../voice/part6_v2_words.json",
-    "offset": 668.458
+    "offset": 559.278
    },
    {
     "file": "../voice/part7_v2_words.json",
-    "offset": 792.429
+    "offset": 672.156
    },
    {
     "file": "../voice/part8_v2_words.json",
-    "offset": 984.89
+    "offset": 802.991
    }
   ],
   "style": "sans",
@@ -4310,74 +4556,57 @@
   "y": 0.93
  },
  "sound_cues": {
-  "duration": 1168.46,
   "whoosh": [
-   93.16,
-   115.57,
-   260.55,
-   381.64,
-   532.57,
-   668.46,
-   762.32,
-   792.43,
-   984.89,
-   1145.0
+   116.09,
+   231.42,
+   335.11,
+   432.33,
+   559.28,
+   672.16,
+   802.99
   ],
   "type": [
-   0.3,
-   15.2,
-   19.1,
-   21.4,
-   126.4,
-   168.11,
-   190.8,
-   209.0,
-   210.2,
-   268.5,
-   274.3,
-   298.33,
-   322.1,
-   332.5,
-   442.7,
-   446.2,
-   564.79,
-   589.9,
-   630.07,
-   688.2,
-   806.9,
-   936.8,
-   1029.8,
-   1060.9,
-   1101.9,
-   1130.5
+   2.0,
+   16.7,
+   102.4,
+   117.09,
+   151.31,
+   164.01,
+   232.42,
+   252.74,
+   274.82,
+   336.11,
+   391.09,
+   409.97,
+   501.31,
+   566.38,
+   640.0,
+   762.86,
+   784.0,
+   793.8,
+   806.99
   ],
   "thud": [
-   365.0,
-   375.71,
-   704.18,
-   737.9,
-   853.03,
-   913.61,
-   943.69
+   425.09,
+   458.53,
+   787.0,
+   817.41
   ],
-  "shot": [
-   223.59
-  ],
+  "shot": [],
   "scratch": [
-   16.3,
-   333.0,
-   590.5,
-   688.6,
-   807.5
+   103.4,
+   165.01,
+   785.0
   ],
   "tension": [
-   115.57,
-   260.55,
-   381.64,
-   532.57,
-   668.46,
-   792.43,
-   984.89
-  ]
+   116.09,
+   231.42,
+   335.11,
+   432.33,
+   559.28,
+   672.16,
+   802.99
+  ],
+  "duration": 974.5
  }
 }

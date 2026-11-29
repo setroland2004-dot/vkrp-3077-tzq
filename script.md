@@ -1,275 +1,233 @@
-# Script v2 — The Kennedy Assassination
+# Script v2 — The Golden State Killer: Caught by His Family Tree
 
-**Format:** Narration only. All facts trace to research/brief.md, and to nothing else. The Warren Commission's conclusions are stated as the Commission's conclusions. The House Select Committee on Assassinations' conclusions are stated as its conclusions. Theories are named as theories. Oswald was charged, never tried, and denied the killings. His motive is stated as unknown, because it has never been established.
+**Format:** Narration for Kokoro male voice (Liam). Short sentences. One idea per breath. All years and numbers spelled as spoken.
+**Facts:** Every claim traces to research/brief.md only. Crime counts are attributed where sources differ. The crimes are named only in the brief's plain clinical words — rape, murder — with no descriptive detail, per the Screen Standard.
+**Structure:** Cold open in the scene → question-hook → time/place pull-back → eight parts → closing echo of the opening image.
 
 ---
 
 ## PART 1
 
-The limousine turns.
+A quiet street. Sacramento. Night.
 
-Houston Street gives way to Elm. The car slows for the corner. Slows almost to walking pace. The Texas sun is high. The crowd is thick on the grass. People are cheering. People are waving. Some are holding cameras. Some are simply standing in the warmth, watching a president pass within reach of their hands.
+The houses are dark. The porches are dark. One light burns. Then it does not.
 
-In the rear seat sits John F. Kennedy. Thirty-fifth President of the United States. Beside him, his wife, Jacqueline Kennedy. In the jump seats in front of them, the Governor of Texas, John Connally, and his wife, Nellie. At the wheel, Secret Service agent William Greer. Beside Greer, agent Roy Kellerman.
+Inside, a couple sleeps. The house is still. The street is still.
 
-The car is open. No roof between the President and the sky. No barrier between the President and the crowd.
+Then a beam. A torch beam. Low. Slow. Moving across a dark room.
 
-Nellie Connally turns to him. She speaks the sentence Dallas will remember. "Mr. President, they can't make you believe now there are not some in Dallas who love and appreciate you, can they?"
+No voice. No name. Only the light. And the silence after it.
 
-Kennedy answers. "No, they sure can't."
+That light moved through California for twelve years. Then it went out. For more than thirty years, nobody knew whose hand had held it.
 
-They are recorded as his last words.
+So how do you catch a man who stopped? A man who left no name. No match. No face. A man who went home, and waited, and grew old in the suburbs?
 
-It is twelve thirty. Friday. The twenty-second of November, nineteen sixty-three. Dealey Plaza, Dallas, Texas.
+Sacramento, California. Nineteen seventy-six.
 
-So here is the question this film will not put down. How does a president ride in daylight, through a cheering crowd, on a route printed in the newspapers — and not come home? And why, more than sixty years later, does America still argue about who is responsible?
+That is where the public story begins. But the man himself began earlier. And the hunt would outlast careers. It would outlast the writer who named him.
 
-Part of the answer is a dilemma. And the dilemma is there before anything happens.
+Consider Paul Holes. A cold-case investigator in Contra Costa County. He works this case for years. He carries it to the edge of retirement. He retires in March, two thousand and eighteen. Weeks before the arrest. That is the dilemma at the heart of this story. Give years to one name you do not have. And still retire without it.
 
-Kennedy has come to Texas because he needs Texas. The trip is political. Its purpose, on the record, is to smooth over frictions inside the state's Democratic Party. And informally, to begin his effort for re-election in nineteen sixty-four. A president who needs a state cannot hide from it. He has to be seen. He has to be close. He has to ride through its cities in the open, waving, within reach.
+Between nineteen seventy-four and nineteen eighty-six, one offender terrorised California. Investigators would later attribute to him at least thirteen murders. And a series of rapes and burglaries across the state. Then he stopped.
 
-But closeness has a price. Visibility is exposure. The same openness that wins a crowd leaves a man unprotected in it.
+He did not have one name in his own time. He had three. The Visalia Ransacker. The East Area Rapist. The Original Night Stalker. Three names. Three files. Three separate hunts.
 
-That is the bargain at the centre of this story. A president who must be near the people. A route anyone could read. An open car under a high sun.
+In two thousand and one, DNA testing proved the northern and southern series were one man. But the profile matched nobody in the criminal DNA database. They had the man in code. They did not have his name.
 
-Hold that image. The turning car. The cheering grass. The waving hand.
+In April, two thousand and eighteen, investigators found the name another way. Through a public genealogy website. Through distant cousins. Through a family tree built backwards, then forwards, across two centuries.
 
-Because everything that follows — every inquiry, every argument, every doubt — begins in the next few seconds in this plaza.
+The name was Joseph James DeAngelo Junior. A former police officer. Aged seventy-two. Living in Citrus Heights.
+
+This is how a dark street in nineteen seventy-six leads to a family tree in two thousand and eighteen. And what that tree did, and did not, resolve.
 
 ## PART 2
 
-Now pull back.
+Visalia, California. Nineteen seventy-four.
 
-Texas, November nineteen sixty-three. A president on the road in his own country, looking toward another election.
+A farming town in the Central Valley. Quiet streets. Sleeping houses. And a burglar who does not stop.
 
-Kennedy arrives in Fort Worth on the evening of the twenty-first. The next morning, at about twenty minutes to twelve, the presidential plane lands at Love Field, in Dallas. The motorcade sets out. Its destination is the Trade Mart. Kennedy is to speak there at a luncheon.
+The series is a burglary and ransacking series. That is what the record shows. Over some twenty months, the offender is linked to a minimum of about one hundred and twenty burglaries. About one hundred and twenty. In one town. In twenty months.
 
-Nothing about the route is secret. That matters. The motorcade route through Dallas had been finalised on the eighteenth of November. It had been published in newspapers days in advance. Anyone who wanted to know where the President would be, and when, could simply read it.
+Then the burglaries turn to murder.
 
-Is that carelessness? Or is that simply what a public presidency looked like in nineteen sixty-three?
+September the eleventh, nineteen seventy-five. Claude Snelling is at home. He is a journalism professor. An intruder is trying to take his daughter from the house. Snelling confronts him. The intruder shoots him dead. And flees. It is the first murder.
 
-The record gives the fact. It does not give the judgement. The route was public. The car was open. The crowds were expected, and the crowds came.
+December, nineteen seventy-five. A detective is on stakeout. The intruder shoots at him. And escapes. After that night, the Visalia series ends. Without a name.
 
-On a concrete pergola beside Elm Street, a clothing-store manager stands with a camera. His name is Abraham Zapruder. He is an amateur filmmaker. He has come to film the motorcade on eight-millimetre film. What his camera records will run to twenty-six point six seconds. It will become, in the words the record keeps returning to, the most examined film of the event.
+But where was the man the police needed? That is the reversal inside this part. He was next door.
 
-Behind the limousine rides another Secret Service agent. His name is Clint Hill. Remember him. When the moment comes, he will run.
+Exeter, California. The town next to Visalia. From May, nineteen seventy-three, to August, nineteen seventy-six, Joseph James DeAngelo Junior serves there as a police officer. A burglary-unit officer. While the Visalia Ransacker crimes are under way.
 
-The motorcade moves through Dallas. Street by street. Crowd by crowd. Toward the plaza where this film began.
+Prosecutors would state it at sentencing, in two thousand and twenty. The crime spree began in nineteen seventy-five. While DeAngelo was an Exeter officer. On the record. At sentencing.
 
-And here the story does something strange. It narrows. A national event, witnessed by a crowd, filmed by cameras, heard by thousands — narrows down to one building. One window. One man the country had never heard of.
+Hold his early life plainly, as the record gives it. Born November the eighth, nineteen forty-five, in Bath, New York. Raised partly in Rancho Cordova, California. Educated at Folsom High School. Service in the United States Navy during the Vietnam War. A damage controlman aboard the cruiser Canberra and the tender Piedmont. Then an associate degree in police science at Sierra College. Then a bachelor's degree in criminal justice at Sacramento State.
 
-A warehouse stands over Dealey Plaza. The Texas School Book Depository. A place where school books are stored and shipped. An ordinary workplace, on an ordinary street, above an extraordinary route.
+A man trained in the work that would one day hunt him. So who was hunting whom in Visalia? For twenty months, the answer sat in the next town. In uniform. And no one knew.
 
-The limousine turns from Houston Street onto Elm Street. It passes the Depository.
-
-Then, at twelve thirty, shots are fired.
-
-This narration will carry what happened next in plain words, and in plain words only. The President is struck. Governor Connally is struck. A bystander, James Tague, receives a minor cheek wound — apparently, the record says, from a fragment or a curb strike. Agent Clint Hill runs to the limousine and climbs onto it as it speeds away, toward Parkland Memorial Hospital.
-
-At one o'clock, Kennedy is pronounced dead at Parkland. Connally is seriously wounded. Connally will recover.
-
-Thirty minutes. That is all it takes. A luncheon speech that will never be given. A president gone. And a question opened that two official investigations will answer differently.
+The Visalia link would stay hidden for decades. It was only announced publicly at his arrest, in two thousand and eighteen. And he pleaded guilty to the Snelling murder in two thousand and twenty.
 
 ## PART 3
 
-A president is dead. So what does a country do first?
+June, nineteen seventy-six. The terror moves north.
 
-It continues. That is the brutal, necessary answer. It continues within the hour.
+Sacramento County. Rancho Cordova. June the eighteenth, nineteen seventy-six. The first known attack in a new series. A series of rapes. That is the brief, clinical word the record uses. And it is the only word this film will use. No detail follows it.
 
-At thirty-eight minutes past two that afternoon, aboard the presidential plane at Love Field, Vice President Lyndon B. Johnson is sworn in as President. The oath is administered by Judge Sarah T. Hughes. The government does not pause. It cannot pause. One presidency ends in a hospital. Another begins on an aircraft, on the ground, in the same city.
+Police give the unknown man a second name. The East Area Rapist.
 
-But Dallas is not finished. Not with the dying. Not with the questions.
+The series spreads. Across Sacramento. Then to Stockton. To Modesto. And to Contra Costa County, in the East Bay. Nineteen seventy-six to nineteen seventy-nine.
 
-At about a quarter past one — roughly forty-five minutes after the shots in Dealey Plaza — a Dallas police officer is shot and killed in the Oak Cliff district of Dallas. His name is J. D. Tippit. He is not a president. He is a patrolman, doing an ordinary job, on an ordinary street. His death is the second killing of the day. And it is the killing that leads the police to a name.
+How large was the northern series? The final attributed totals, from the case record, are at least fifty-one rapes. At least fifty-one. Attributed. Not rounded down. Not smoothed over.
 
-Witnesses identify a gunman. The Warren Commission will later conclude that the gunman was the same man accused of killing the President. But hold the order of events clearly. First, there are witnesses. First, there is a description. First, there is a search moving through Oak Cliff.
+February the second, nineteen seventy-eight. Rancho Cordova. Brian Maggiore and Katie Maggiore are walking their dog. A young couple. They are shot dead. Their names are in the district attorneys' plea release.
 
-At some time between a quarter to two and two o'clock, police arrest a man at the Texas Theatre, in Oak Cliff. A cinema. A man taken out of the dark of a picture house, into the daylight of the worst day in Dallas history.
+And through these same years, where is Joseph DeAngelo? Again, inside the geography of the hunt.
 
-His name is Lee Harvey Oswald.
+August, nineteen seventy-six. He becomes a police officer in Auburn. He serves there until nineteen seventy-nine.
 
-He is twenty-four years old. He works at the Texas School Book Depository — the building the motorcade had just passed. The building above the plaza.
+Then the career ends. Not with the case solved. With a shoplifting arrest.
 
-Here is the reversal at the heart of this part. An hour earlier, nobody in that cheering crowd knew Oswald's name. Nobody in America knew it. By nightfall, it is the only name anyone is saying.
+July, nineteen seventy-nine. DeAngelo is arrested for shoplifting. A hammer. And a can of dog repellent. He is fired that October. The record is plain. A hammer. Dog repellent. Dismissal.
 
-Can a man that obscure really be the whole story? That is not this film's question to settle. It is the question the investigations were created to answer. And their answers, as we will see, do not entirely agree with each other.
+So a police career ends in a shop doorway. Does the offending end with it? No. The northern series ends in nineteen seventy-nine. But the offending moves south. And changes its name for a third time.
 
-On the twenty-third of November, Oswald is charged with the murder of President Kennedy. He had already been charged, on the twenty-second, with the murder of Officer Tippit.
-
-Charged. Not tried. Not convicted. The distinction matters, and this film will keep it.
-
-In custody, Oswald denies shooting anyone. He tells reporters that he is a "patsy."
-
-His word. Recorded as his word. Nothing more, and nothing less.
+After Auburn, the later record is quieter. For about twenty-seven years, DeAngelo works as a mechanic at a Save Mart distribution centre in Roseville. He retires in two thousand and seventeen. At his arrest, he is living in Citrus Heights, with a daughter and a granddaughter. A mechanic. A suburb. An ordinary address. The extraordinary file sat elsewhere, still without his name.
 
 ## PART 4
 
-So who is Lee Harvey Oswald?
+October, nineteen seventy-nine. Southern California.
 
-Not a powerful man. Not a connected man, on any evidence the official record establishes. A young man with a strange, restless biography — a biography that will invite suspicion for decades, precisely because of where it went.
+Goleta. October the first, nineteen seventy-nine. The southern series opens with a failed attack. The targeted couple escapes. They alert neighbours. The intruder is gone.
 
-He is born on the eighteenth of October, nineteen thirty-nine, in New Orleans, Louisiana.
+What follows is a series of murders. In Santa Barbara County. In Ventura County. In Orange County. Victims killed in their homes. That is as far as this film goes. Place. Date. Name. The record carries the rest.
 
-At seventeen, he joins the United States Marines. He serves in Japan and the Philippines, as a radar operator. He is court-martialled twice. He receives a dependency discharge in September nineteen fifty-nine.
+December the thirtieth, nineteen seventy-nine. Goleta. Robert Offerman. And Debra Manning. Murdered.
 
-But the Marines are only half of it. Oswald had read Marx from his teens. He had taught himself Russian. And in October nineteen fifty-nine, at the height of the Cold War, this former American Marine does something extraordinary.
+March, nineteen eighty. Ventura. Lyman Smith. And Charlene Smith. Murdered.
 
-He defects to the Soviet Union.
+August, nineteen eighty. Dana Point. Keith Harrington. And Patrice Harrington. Murdered.
 
-Consider that. A radar operator. American-trained. Walking away from his own country, into the country his country regarded as its enemy. If you were looking for a life that would raise questions later, you could hardly invent a louder one.
+February, nineteen eighty-one. Irvine. Manuela Witthuhn. Murdered.
 
-The Soviets send him to work in a factory in Minsk. There, in nineteen sixty-one, he marries Marina Prusakova. And then the defection sours, as the record shows it did, and in June nineteen sixty-two Oswald returns to the United States — with Marina, and with their child — and settles in the Dallas–Fort Worth area.
+July the twenty-seventh, nineteen eighty-one. Goleta again. Cheri Domingo. And Greg Sanchez. Murdered.
 
-A defector who came back. A Marine who left. A young father filling book orders in a warehouse.
+These are the names in the plea. Named victims in the district attorneys' plea release and its factual basis. Each name was read into a court record in two thousand and twenty. On the record. Not as imagery. Never as imagery.
 
-Which of those men is he? The investigations would ask that question in their own way. What they found, and what they did not find, comes later in this film.
+Investigators in the south give their man a name. The Original Night Stalker.
 
-Nineteen sixty-three moves him in circles. In April, he moves to New Orleans. There he runs a one-man chapter of the pro-Castro Fair Play for Cuba Committee, handing out leaflets. One man. One chapter. His own protest, staffed by himself.
+But is he a new man? The south cannot answer that. The north cannot answer it either. The two series are investigated as separate cases, under separate names. Some investigators suspect a link. Suspicion is not proof. And for more than twenty years, proof does not come.
 
-In late September, he travels to Mexico City. He visits the Cuban and Soviet embassies, seeking visas. He gets none. Without success, the record says. The doors he knocks on do not open.
+Then the murders stop. Almost.
 
-On the third of October, nineteen sixty-three, he returns to Dallas. Soon afterwards, he begins work at the Texas School Book Depository.
+May the fourth, nineteen eighty-six. Irvine. Janelle Cruz. Aged eighteen. Murdered in her home. She is the last known victim, named in the factual basis.
 
-The building above Dealey Plaza.
-
-And one more attribution must be kept exact. The Warren Commission concluded — on Marina's testimony, on a note Oswald left, and on ballistic evidence — that in March nineteen sixty-three, Oswald attempted to shoot General Edwin Walker, at Walker's Dallas home. The bullet narrowly missed. That is the Commission's attribution, stated here as the Commission's attribution.
-
-So the circles close. New Orleans. Minsk. Mexico City. And then a job, filling orders for school books, in a warehouse on a motorcade route that the newspapers had printed for anyone to read.
+After that, nothing. No further crimes are attributed to him. He lives quietly in the Sacramento suburbs for more than three decades. Quietly. Thirteen murders will eventually be pleaded to in court. And between the last one and the arrest, there is a quiet suburban life. And silence.
 
 ## PART 5
 
-The morning of the twenty-second of November.
+Nineteen eighty-six to two thousand and one. Fifteen years. And the case is still not one case.
 
-Oswald carries a long package into the Depository. A co-worker sees it. Oswald tells the co-worker that the package contains curtain rods.
+It is files. In the north. In the south. In Visalia, a third file still unlinked in public. So when does one man become one case? The answer comes from a laboratory. Not a witness. Not a confession.
 
-The Warren Commission concluded that the package contained his disassembled rifle.
+Nineteen ninety-six to nineteen ninety-eight. Orange County's crime laboratory matches several Southern California murder cases to one another, by DNA.
 
-Two accounts of one package. Curtain rods, says the man carrying it. A rifle, concludes the Commission. The film reports both, each under its own name.
+Two thousand and one. The decisive match. DNA matches the Southern California murders to rapes in Contra Costa County. The East Area Rapist and the Original Night Stalker are the same man. The combined case is sometimes shortened to EARONS. One offender. At last, one file.
 
-After the shooting, Oswald leaves the Depository. He goes to his rooming house. He retrieves a pistol. Officer Tippit is shot shortly afterwards, in Oak Cliff. Oswald is arrested at the Texas Theatre.
+But proof of sameness is not a name. That is the turn. And it is a cruel one.
 
-That is the sequence the record establishes. What it does not establish is a reason.
+Investigators search the profile against CODIS, the FBI's criminal DNA database. There is no match. He has never been convicted of an offence that put his DNA in the system. No conviction. No profile. No name.
 
-Why would he do it? Ask the record, and the record is silent. Oswald's motive has never been established. Not by the Commission. Not by anyone since. This film will not invent one.
+During the long investigation, several named suspects are cleared, by DNA, by alibis, or by other methods. And the case is also a factor in the establishment of California's DNA database for accused and convicted felons.
 
-What, then, did the Commission conclude about the shooting itself? Its account is specific, and it is stated here as its account.
+June the fifteenth, two thousand and sixteen. The FBI and Sacramento-area agencies launch a national campaign. A fifty thousand dollar reward for information leading to arrest and conviction.
 
-About eighty percent of witnesses recalled hearing three shots. The Commission concluded that three shots were fired. It concluded they were fired from the sixth-floor window, at the southeast corner of the Texas School Book Depository. It concluded that one shot probably missed — though it could not determine which one.
+And here the numbers need care. They change with the source, and with the date.
 
-The Commission's single-bullet conclusion runs as follows. One bullet struck Kennedy in the upper back, exited his throat, then struck Connally — causing Connally's chest, wrist and thigh wounds. A separate bullet struck Kennedy in the head. That wound was fatal.
+The FBI's figures in June, two thousand and sixteen: twelve homicides, forty-five rapes, more than one hundred and twenty burglaries, framed from nineteen seventy-six to nineteen eighty-six, before the Visalia link was public.
 
-Critics later gave that conclusion a nickname. They called it the "magic bullet theory." The nickname is a critics' label. It is recorded here as a critics' label — not as the Commission's name for its own finding, and not as a finding of this film.
+The final totals would be higher. Thirteen murders pleaded to in court. At least fifty-one rapes in the northern series alone, per the case record. The district attorneys' two thousand and twenty accounting: eighty-seven victims, fifty-three crime scenes, one hundred and sixty-one admitted uncharged crimes. This film keeps those counts apart, by source and by date.
 
-On the sixth floor of the Depository, investigators found a rifle. A six point five millimetre Italian Carcano, Model ninety-one thirty-eight, bolt-action. Serial number C2766. Three spent cartridge cases were found near the southeast corner window. Purchase records and ballistics linked the rifle to Oswald.
-
-That is the physical record, at the level the Commission published it. A window. A rifle. Three cartridge cases. Three shots, on the Commission's conclusion.
-
-And yet. A record can be complete on paper and still fail to persuade a country. Why?
-
-Because the man at the centre of it will never answer questions in a courtroom. Because within two days, he will be dead himself — killed, in public, by a man nobody had connected to him at all.
+So by two thousand and sixteen: a proved single offender, a DNA profile, a national campaign, a reward. And still no name. What do you do when the database that should name a man cannot? You wait for a different database. Built for a different purpose entirely.
 
 ## PART 6
 
-Sunday. The twenty-fourth of November. Two days later.
+The case gets its best-known name from a writer. Not from a police file.
 
-Oswald is to be transferred. From the city jail to the county jail. The transfer takes place in the basement of Dallas police headquarters. And it takes place in front of live television cameras.
+Two thousand and thirteen. Los Angeles magazine. Crime writer Michelle McNamara coins a name. The Golden State Killer. Her argument is in the name itself. The crimes spanned the whole state. North and south. One state. One killer. One name at last.
 
-At twenty-one minutes past eleven that morning, a Dallas nightclub operator steps forward and fires a single shot.
+McNamara does not live to hear that name answered.
 
-His name is Jack Ruby. Born Jacob Rubenstein.
+April the twenty-first, two thousand and sixteen. Michelle McNamara dies, aged forty-six, with her book unfinished. Colleagues complete it. It is published on February the twenty-seventh, two thousand and eighteen, as I'll Be Gone in the Dark. Two months before the arrest. She never sees it.
 
-Oswald is pronounced dead at Parkland Hospital at seven minutes past one that afternoon. The same hospital where the President had been pronounced dead, two days before, at one o'clock.
+Let the record be exact about her role. Investigators credited the genealogy work for the identification. The book's role was awareness. This film claims no more than that.
 
-Consider what has just happened to the case. The accused man is dead. There will be no trial. No cross-examination. No verdict. The central legal event of the decade — the trial of the man accused of killing a president — has been removed from history before it could begin.
+Now return to Paul Holes. The dilemma from the first minute, still unresolved.
 
-So who is Jack Ruby, and why did he do it?
+Holes is a Contra Costa County cold-case investigator. He has worked the case for years. He is central to the final push, as the case literature and arrest reporting describe him. And in March, two thousand and eighteen, he retires. Weeks before the arrest.
 
-Ruby operated nightclubs in Dallas. That is his occupation, on the record. His own stated reason for the killing is also on the record, and it is stated here as his stated reason: that he acted on impulse, and to spare Mrs. Kennedy a trial.
+So the man who helps push the case to its answer leaves before the answer arrives. Does the case end when its investigator retires? In two thousand and eighteen, the answer is no. The final push is already moving.
 
-The Warren Commission examined the question of whether Ruby was part of something larger. Its finding is plain. The Commission found no evidence that Ruby was part of a conspiracy. It concluded that he acted alone in killing Oswald.
+In two thousand and seventeen, investigators turn to a different kind of expert. Not a detective. A genealogist.
 
-Ruby's legal story runs on, briefly, and then stops. He is indicted for Oswald's murder on the twenty-sixth of November, nineteen sixty-three. He is convicted on the fourteenth of March, nineteen sixty-four. The conviction is overturned on appeal. A new trial is ordered.
+Barbara Rae-Venter. A retired patent attorney and genetic genealogist. She has previously helped law enforcement identify an abducted child and an unidentified serial killer. That prior work is in the peer-reviewed case literature. It is why she is brought in.
 
-The new trial never happens. Jack Ruby dies on the third of January, nineteen sixty-seven, before the retrial begins.
-
-Another door closes. Another witness — if witness is even the word — is gone.
-
-So Dallas, in three days, gives the country this sequence. A president killed. A police officer killed. The accused man killed, on live television, inside police headquarters. And the man who killed him dead before he can be tried again.
-
-Is it any wonder the questions outlived the answers?
-
-That is not rhetoric for its own sake. It is, as the next part will show, close to the official explanation for why this case still divides opinion. A trial that never happened leaves a space. And into that space, doubt moves in.
+Here is the reversal the whole case turns on. For decades, investigators asked criminal databases who this man was. The criminal databases said nothing. So investigators ask a family-history database instead. What if the killer's family has already given the answer away? Without knowing his name. Without knowing his crimes. Simply by looking for their ancestors.
 
 ## PART 7
 
-A country that cannot hold a trial holds inquiries instead.
+Two thousand and seventeen into two thousand and eighteen. The identification, as the plea record and the peer-reviewed case literature establish it.
 
-On the twenty-ninth of November, nineteen sixty-three — one week after the assassination — President Johnson creates the President's Commission on the Assassination of President Kennedy. The Warren Commission. It is chaired by Chief Justice Earl Warren. It has seven members. It hears five hundred and fifty-two witnesses.
+First, a preserved sample. A crime-scene sample from Ventura County. A rape kit from the Smith case. From it, investigators build a new profile. A SNP profile. The ancestry-style format used by consumer genealogy services. Different from the STR profiles held in CODIS. That difference is the whole method.
 
-On the twenty-fourth of September, nineteen sixty-four, it delivers its report. Eight hundred and eighty-eight pages.
+The profile is uploaded to GEDmatch, a free public website where people upload their own DNA results to find relatives.
 
-Its conclusions, as the National Archives' copy of the report states them, are these.
+GEDmatch answers. But not with the killer. No match is the killer himself. The matches are distant relatives. Third cousins. Fourth cousins. And beyond.
 
-The shots that killed Kennedy and wounded Connally were fired from the sixth-floor, southeast-corner window of the Texas School Book Depository. The weight of the evidence indicates that three shots were fired. The shots were fired by Lee Harvey Oswald — who also, the Commission concluded, killed Officer Tippit. Oswald acted alone.
+So how do third cousins name a murderer? Slowly. And by hand.
 
-And on conspiracy, the Commission's words carry their own careful limit. It found no evidence that either Oswald or Ruby was part of any conspiracy, domestic or foreign — while acknowledging that a negative can never be proved with complete certainty.
+Rae-Venter and the team build family trees. Backwards, from those cousins to common ancestors in the eighteen hundreds. Then forwards, down through the descendants. Narrowing by age, by sex, and by California geography.
 
-No evidence found. Not the same sentence as certainty. The Commission itself knew the difference, and said so.
+Contemporary accounts describe thousands of hours of genealogical work. And a final tree of roughly a thousand people. Roughly a thousand, attributed to case reporting. The accounts vary on the exact size, so this film says roughly, and no more.
 
-It also criticised the presidential-protection arrangements of the day, and recommended reforms to the Secret Service.
+The tree narrows to two candidate men. One is eliminated after a relative's DNA test. One remains. Joseph James DeAngelo. But a family tree is a lead. It is not yet proof.
 
-That should have been the end of it. An official report. Eight hundred and eighty-eight pages. Case closed.
+Paul Holes surveys the Citrus Heights home shortly before retiring. He decides not to knock on the door. One knock could warn the man inside. He walks away. And lets the laboratory speak instead.
 
-It was not the end of it.
+Proof comes from what DeAngelo throws away.
 
-Later official reviews followed. The Rockefeller Commission and the Church Committee broadly agreed with the Warren Commission's general findings. Broadly agreed. Then, in nineteen seventy-nine, came a different note.
+April the eighteenth, two thousand and eighteen. Investigators swab the handle of DeAngelo's car, in a store car park in Roseville. April the twenty-third. They collect a tissue from the trash can outside his home.
 
-The House Select Committee on Assassinations — the HSCA — agreed that Oswald's shots caused the wounds. But it concluded that Kennedy was probably assassinated as a result of a conspiracy. It found a high probability of a second gunman. It identified no conspirators.
+The DNA from the discarded items matches the crime-scene profile. A genealogy lead, confirmed by discarded DNA.
 
-Probably. A high probability. No names.
+April the twenty-fourth, two thousand and eighteen. DeAngelo is arrested at his home in Citrus Heights, aged seventy-two. Charged initially with eight counts of first-degree murder.
 
-And here the attribution must be complete, because the HSCA's conclusion rests on a foundation that later collapsed. Its second-gunman finding rested largely on a police Dictabelt acoustic recording. The United States Justice Department later debunked that acoustic evidence.
-
-So the official record now contains two conclusions that do not sit together. Nineteen sixty-four: no evidence of conspiracy. Nineteen seventy-nine: probably a conspiracy — on evidence later debunked.
-
-Which one is a citizen supposed to keep? The record does not answer that. The record simply holds both.
-
-One trial did happen. Not Oswald's. In nineteen sixty-seven, New Orleans District Attorney Jim Garrison prosecuted a businessman, Clay Shaw, for conspiracy to murder Kennedy. In nineteen sixty-nine, Shaw was acquitted. The prosecution is a historical event. It is reported here as a historical event, and as nothing more.
-
-And the paper kept coming. In nineteen ninety-two, the JFK Assassination Records Collection Act sent the assassination records to the National Archives, and created a review board. Large releases followed, over decades. Further releases came in twenty twenty-five, under executive order.
-
-And the result of all that paper? As of the sources behind this film, the released records have not overturned the finding that Oswald fired the shots. No alternative account has been established from them.
-
-Thousands of pages. Decades of releases. And the central finding stands where the Commission left it — disputed, but not displaced.
+The next day, Sacramento County District Attorney Anne Marie Schubert announces the arrest. That announcement is also the first public announcement linking the Visalia Ransacker crimes to him.
 
 ## PART 8
 
-So why does this case still divide opinion?
+June the twenty-ninth, two thousand and twenty. Sacramento.
 
-Not because the record is empty. The record is enormous. It divides opinion, on the analysis the record itself supports, for reasons that can be named — one by one.
+The hearing is moved to the Sacramento State University ballroom. A courtroom cannot hold the victims and families.
 
-First. The accused never faced a trial. Jack Ruby's shot removed the possibility of a court verdict on Oswald. A courtroom tests evidence in public, under rules, with an ending. This case never got one.
+Joseph James DeAngelo pleads guilty. To thirteen counts of first-degree murder, with special circumstances. And to thirteen counts of kidnapping to commit robbery. A joint prosecution by the district attorneys of six counties. Contra Costa. Orange. Sacramento. Santa Barbara. Tulare. And Ventura.
 
-Second. The nineteen seventy-nine conclusion differed from the nineteen sixty-four conclusion on the single biggest question — conspiracy. That difference gave later debate an official hook. Even though the acoustic basis for it was later debunked, the conclusion itself remains in the record, in an official report, in official words.
+He also admits one hundred and sixty-one further uncharged crimes, involving sixty-one further victims. Including rapes that could no longer be charged, because California's statute of limitations for pre-two thousand and seventeen rape cases had expired.
 
-Third. The film of the event, and the single-bullet conclusion, remain the most contested pieces of the visual and physical record. A camera was running in that plaza. Its twenty-six point six seconds have been argued over ever since. And the Commission's account of one bullet's path has been argued over with them.
+In total, he admits crimes against eighty-seven victims, at fifty-three separate crime scenes. Those are the six-county district attorneys' figures, from the plea and sentencing releases of two thousand and twenty.
 
-Fourth. Oswald's biography. A Marine who defected to the Soviet Union at the height of the Cold War. That fact, on its own, invites a suspicion that the record cannot fully extinguish — even though the investigations found no evidence that any government directed him.
+The plea is made in consultation with victims and families. And it removes the death penalty. Victims and families are given unlimited time for impact statements at sentencing.
 
-And around all of it, the theories. They must be named as what they are. Theories. Polls over decades have repeatedly found that a majority of Americans believe there was a conspiracy. The grassy-knoll theory holds that shots also came from the grassy knoll in Dealey Plaza. Other theories propose organised-crime, Cuban, Soviet, or United States government involvement. None of them has been established by evidence accepted by the official investigations. The "magic bullet" critique argues that the single-bullet conclusion is physically impossible — it is a critique of the Commission, not an alternative established account. And theories built on Oswald's own word, "patsy," rest on a remark that is a fact, while the theories built on it are not established.
+The names are read. Claude Snelling. Brian Maggiore. Katie Maggiore. Robert Offerman. Debra Manning. Lyman Smith. Charlene Smith. Keith Harrington. Patrice Harrington. Manuela Witthuhn. Cheri Domingo. Greg Sanchez. Janelle Cruz. Thirteen names. The thirteen murder victims named in the plea.
 
-Belief is a fact about the public. It is not evidence about the plaza. This film keeps those two things apart, because the record keeps them apart.
+August the twenty-first, two thousand and twenty. Sentence. Eleven consecutive life terms without the possibility of parole, for the murders. A further consecutive life term, for the kidnappings. And eight additional years, for weapon enhancements. That breakdown is the Tulare County District Attorney's sentencing release, in its own terms.
 
-What remains, then?
+What did the plea resolve? A name. A guilty plea. Thirteen murders admitted in court. And what did it not resolve? Because DeAngelo pleaded guilty, the genealogy method itself was never tested before a jury in his case. Never tested, per post-plea legal commentary. The method that found him was not itself put on trial.
 
-An eight hundred and eighty-eight page report. A second inquiry that partly disagreed with it, on evidence later debunked. A trial that never happened, and one that ended in acquittal. A defector's biography that explains nothing and suggests everything. A motive that has never been established. And a majority of a country that has never quite believed the official answer.
+The case is widely credited as the first major public use of investigative genetic genealogy to identify a violent offender. The technique has since been used in many other cold cases.
 
-Is that a failure of the evidence? Or a failure of the ending? A case with a verdict can close. A case closed by two more killings cannot. It can only be argued.
+And it opened a continuing debate about genetic privacy. The DNA that identified DeAngelo belonged, in part, to distant relatives who had uploaded their profiles for family-history purposes. Not for a murder investigation. Afterwards, genealogy databases tightened their law-enforcement access and their consent rules. The catch. And the question the catch left behind.
 
-Which brings the story back to where it started. It always comes back to the plaza.
+So end where this film began.
 
-The limousine turns. Houston Street gives way to Elm. The car slows for the corner, under a high Texas sun. The crowd is cheering on the grass. A governor's wife is telling a president that Dallas loves him. And he is smiling, and answering her — no, they sure can't.
+A quiet street. Sacramento. Night. The houses dark. One porch light burning.
 
-Everything after that moment has been investigated, reported, disputed, released and argued for more than sixty years.
-
-But the moment itself never changes. The car keeps turning into Dealey Plaza. And America keeps standing on that grass, in that sun, asking who else — if anyone — was there.
+In nineteen seventy-six, a torch beam moved through a dark room on a street like this one. And no one could name the hand that held it. Now the street is just a street again. The light is just a light. The name is on the court record. Joseph James DeAngelo Junior. Guilty. And the porch light burns. Steady. Undisturbed. At last.
