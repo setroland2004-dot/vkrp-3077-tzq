@@ -1,293 +1,602 @@
-# Script v2 — The Zodiac Killer: The Letters He Sent
+# Script v2 — The Somerton Man: The Body on the Beach
+
+**Format:** Narration for Kokoro male voice (Liam). Plain sentences. All years and numbers spelled as spoken.
+**Length target:** ~2,600+ words.
+**Structure:** Stage 0 — cold open in scene, pull-back, short sentences, rhetorical turn per part, attributed uncertainty in the line, closing echo.
+**Facts:** Every claim traces to research/brief.md only. The 2022 identification is a researchers' claim announced by University of Adelaide researchers — South Australia Police have not verified it. Spy and poison explanations are labelled theories. Cause of death has never been established.
+
+---
 
 ## PART 1
 
-The car sits with its lights off.
+Evening is coming down on the beach.
 
-Lake Herman Road. Night. Gravel under the tyres. Cold coming through the glass.
+A man lies against the seawall.
 
-Inside are two teenagers. David Faraday. Seventeen. Betty Lou Jensen. Sixteen. High school students. Parked at a lovers' lane. On a date.
+He is well dressed. A double-breasted jacket. A tie. Polished shoes.
 
-It is about 11:05 p.m. Another car pulls in beside them.
+His legs stretch out in front of him. His head rests back against the concrete.
 
-Five minutes pass. No more.
+A couple walks past. About seven o'clock.
 
-By about 11:10 p.m., both of them have been shot and killed. A .22-calibre pistol. No witnesses. No usable tyre prints. No usable footprints.
+The man lifts his right arm. Slowly. To its full length.
 
-Nothing to hold on to.
+Then the arm falls. Limp. Back into the sand.
 
-Here is their dilemma, plain and small. They wanted one quiet hour alone, away from everyone. That same quiet is what left them unseen. Unheard. Unhelped.
+The couple walks on.
 
-So who was in the second car? And why, having left no name at the scene, would he soon insist on giving the world one?
+Another couple watches later. Between half past seven and eight.
+
+No movement. None at all.
+
+They think he is drunk. They think he is asleep.
+
+Why would they think anything else?
+
+A man asleep on a summer beach. That is the most ordinary sight in the world.
+
+Except he is not asleep.
+
+Who was the well-dressed man found on an Australian beach — with no name, no wallet, and every label removed from his clothes?
 
 Pull back.
 
-Benicia, just outside Vallejo. San Francisco Bay Area. 20 December 1968.
+Somerton Park. A beach suburb of Adelaide, South Australia. Near Glenelg.
 
-At the time, this reads as a local tragedy. No viable suspects. No pattern yet. No reason to think the story has even started.
+The evening is the thirtieth of November, nineteen forty-eight.
 
-But has it ended? No.
+The spot is across from the Crippled Children's Home. At the corner of the Esplanade and Bickford Terrace. About eleven kilometres south-west of the city.
 
-Between December 1968 and October 1969, an unidentified man will attack seven people in four incidents. In Benicia. In Vallejo. In Napa County. In San Francisco. Five will be killed. Two will survive.
+Next morning, the first of December, the man is still there.
 
-And then he will do the thing that makes this case unlike any other.
+Police are contacted at half past six. The body has been discovered in the same spot.
 
-He will write about it.
+The pathologist's estimated time of death is about two o'clock that morning.
+
+And now the dilemma lands. In the first minutes.
+
+Investigators have a man. They have a beach. They have witnesses.
+
+What they do not have is a name.
+
+No identification on the body. No wallet. Nothing to say who he was.
+
+A man cannot simply vanish from his own life. Can he?
+
+This one appears to have done exactly that.
+
+For seventy-four years, the question will not move.
+
+Who was he? And how did he die?
 
 ## PART 2
 
-A parking lot after midnight. Fireworks finished. The Fourth of July gone quiet.
+Start with what the record says about the man himself.
 
-Blue Rock Springs Park, Vallejo. About two miles from Lake Herman Road.
+He is about forty to forty-five years old. About one hundred and eighty centimetres tall. Five feet eleven inches.
 
-A car pulls up beside another car. Inside it: Darlene Ferrin, twenty-two, a Vallejo waitress. And Michael Mageau, nineteen.
+Grey eyes. Fair to ginger hair. Greying at the temples.
 
-Shortly after midnight, a man shoots them with a 9mm pistol.
+Broad shoulders. A narrow waist. In top physical condition.
 
-Ferrin dies at hospital. Mageau lives.
+That phrase comes from the pathologist, John Burton Cleland.
 
-And because he lives, investigators get their first description. A heavyset white man. About 5 ft 8 in. 195 to 200 lb. A large face. Curly light-brown hair.
+His calf muscles are pronounced. His toes are wedge-shaped.
 
-A face, at last. But a face without a name — what is it worth?
+Those features are noted at the time. They are much speculated about later.
 
-At about 12:40 a.m., the phone rings at Vallejo police headquarters. A man is calling from a payphone two blocks away.
+The record simply records them.
 
-"I want to report a double murder."
+He also has a congenital condition. Hypodontia. He is missing his upper lateral incisors.
 
-He gives the place. He gives the weapon. Then he adds the line that joins two nights into one case.
+A rare feature. It will matter later. In the DNA debate.
 
-"I also killed those kids last year. Goodbye."
+Now the clothes.
 
-The night of 4 to 5 July 1969 is now linked to 20 December 1968. By his own voice.
+A white shirt. A red, white and blue tie. Brown trousers.
 
-Two attacks. Seven months apart. One caller claiming both.
+A brown knitted pullover. A grey-and-brown double-breasted jacket.
 
-Is he finished now that he has been heard? He is not.
+The jacket is described as of American tailoring.
 
-Within weeks, he will stop phoning. He will start mailing. And a newspaper, not a police station, will become his stage.
+He is clean-shaven. He has no hat. No wallet. No identification.
+
+And every label on his clothes has been removed.
+
+Every single one.
+
+So what is left in his pockets?
+
+An unused second-class rail ticket. From Adelaide to Henley Beach.
+
+A bus ticket. A narrow aluminium comb, made in the United States.
+
+A half-empty packet of Juicy Fruit chewing gum.
+
+An Army Club cigarette packet. Inside it, seven cigarettes of a different brand. Kensitas.
+
+A quarter-full box of Bryant and May matches.
+
+And a half-smoked cigarette. Rested on his coat collar.
+
+Small things. Ordinary things.
+
+But ordinary things should lead somewhere. Shouldn't they?
+
+A ticket leads to a journey. A comb leads to a shop. A name leads to a man.
+
+Here, they lead nowhere.
+
+On the tenth of December, police still have no positive identification.
+
+The body is embalmed.
+
+The man stays unknown. The file stays open.
+
+Consider what the removal of the labels really means.
+
+Clothing labels are trivial things. Nobody notices them. Nobody reads them twice.
+
+Until they are gone.
+
+Then their absence becomes the loudest fact in the room.
+
+Someone took the time. Someone went through a wardrobe, item by item.
+
+Or the man did it himself. The record does not say who.
+
+It only says the labels were removed. All of them.
+
+An investigation can work with a stranger. It does it every day.
+
+But a stranger who has been prepared to stay a stranger?
+
+That is a different kind of problem entirely.
 
 ## PART 3
 
-An envelope lands on a newsroom desk. Then another. Then a third.
+Then the autopsy speaks. And it does not settle the case.
 
-31 July 1969. Into 1 August.
+It deepens it.
 
-The Vallejo Times-Herald gets one. The San Francisco Chronicle gets one. The San Francisco Examiner gets one. Near-identical handwritten letters. Full of misspellings.
+Pathologist John Dwyer examines the body.
 
-Each begins the same way.
+The heart is normal.
 
-"I am the killer of the 2 teenagers last Christmass at Lake Herman & the girl last 4th of July."
+But there is congestion. Of the brain. The stomach. The duodenum. The kidneys. The liver.
 
-Each gives details of both Vallejo-area attacks. Each encloses one third of a single cipher. 408 symbols in all.
+The spleen is about three times its normal size.
 
-The writer claims the cipher contains his identity. He demands it be printed on the front page. If it is not, he threatens to kill a dozen people over the weekend.
+His last meal was a pasty. Eaten about three to four hours before death.
 
-A dozen. That is his price for silence.
+Tests are done.
 
-The Chronicle prints its third inside its 2 August edition. Not on the front page.
+The tests find no foreign substance. No poison.
 
-Vallejo Police Chief Jack Stiltz goes public. He doubts the letter. He asks for more facts.
+Read that again. No poison found.
 
-Will the writer prove it? On 4 August 1969, he tries.
+And yet Dwyer concludes the death could not have been natural.
 
-A longer letter reaches the Examiner. It opens: "Dear Editor This is the Zodiac speaking."
+He suspects a barbiturate. Or a soluble hypnotic.
 
-The first use of the name. Zodiac.
+That is a pathologist's suspicion. It is not a finding.
 
-He supplies more minute details. Among them: he had taped a flashlight to his gun at Lake Herman Road. He taunts police that when they crack the cipher, "they will have me." From now on, the letters are signed with a crossed-circle symbol.
+There is a difference. This case will live in that difference.
 
-The FBI tries the 408. The CIA tries it. Then, on 5 August 1969, it is solved — announced days later — by Donald and Bettye Harden of Salinas. A schoolteacher and his wife. Bettye guessed the message would contain the word "kill."
+A healthy man dies. In top physical condition. For no cause anyone can prove.
 
-The plaintext boasts about killing. It echoes Richard Connell's 1924 story "The Most Dangerous Game." It says the writer is collecting "slaves" for an afterlife he spells "paradice."
+If the body will not explain itself, perhaps his belongings will.
 
-But where is the promised identity?
+Six weeks later, a suitcase appears.
 
-There is no name in it. None.
+On the fourteenth of January, nineteen forty-nine, staff at Adelaide railway station find it.
 
-He had promised the world himself, in code. He delivered a boast instead.
+A brown suitcase. Unclaimed. Its label removed.
+
+It was checked into the cloakroom on the thirtieth of November. After eleven o'clock in the morning.
+
+The day before the body was found.
+
+Police later conclude it belonged to the dead man.
+
+Inside is a red checked dressing gown. Red felt slippers. Underpants. Pyjamas.
+
+Shaving items. A light-brown pair of trousers. With sand in the cuffs.
+
+Then stranger items.
+
+An electrician's screwdriver. A table knife cut down into a short sharp instrument.
+
+Scissors with sharpened points. A small square of zinc, used as a sheath.
+
+And a stencilling brush. The kind used by merchant-ship third officers. For stencilling cargo.
+
+Tools tell a story. But which story is this?
+
+One small object settles whose case it is.
+
+A card of Barbour orange waxed thread. Of a type not available in Australia.
+
+It matches the thread used to repair the lining of a pocket. In the trousers the dead man was wearing.
+
+So police treat the suitcase as his.
 
 ## PART 4
 
-Sunlight on water. A blanket on the shore. Two students with an afternoon to themselves.
+The suitcase should name him.
 
-27 September 1969. Lake Berryessa, Napa County.
+It refuses.
 
-Bryan Hartnell, twenty. Cecelia Shepard, twenty-two. Pacific Union College students. Picnicking.
+Almost every mark has been removed there too.
 
-A man approaches. He is wearing a black hooded costume. On a bib across it, in white, is the crossed-circle symbol.
+Three name traces survive.
 
-He claims to be an escaped prisoner. He says he needs money. He needs a car.
+T. Keane, on a tie. Keane, on a laundry bag. Kean, on a singlet.
 
-He has Shepard bind Hartnell with pre-cut plastic clothesline. Then he binds her. Then he stabs both of them.
+Plus three dry-cleaning marks.
 
-Hartnell wants only to live through it, and to remember. That is his dilemma. Comply, and hope. Resist, and risk worse. He complies. He survives.
+So police search for T. Keane.
 
-Shepard survives long enough to give a description. Then she lapses into a coma. She dies two days later, on 29 September.
+They find no missing T. Keane. In any English-speaking country.
 
-Before leaving, the attacker goes to Hartnell's car. In felt-tip pen, on the car door, he writes the dates and places of the attacks. And the words "by knife."
+None.
 
-A signature? Or a scoreboard?
+Police believe the Keane names were either overlooked. Or deliberately left.
 
-Then he drives 27 miles to Napa. At 7:40 p.m., he phones the Napa County Sheriff's Office. To "report a double murder." He leaves the phone off the hook.
+Deliberately left because Keane was not the dead man's name.
 
-From that phone, investigators lift a still-wet palm print.
+Think about that logic.
 
-It has never been matched.
+A trace that survives may not be a mistake. It may be a decoy.
 
-A costume seen in daylight. A voice on the phone. A print left wet. How can a man leave this much of himself — and still leave nothing that names him?
+Or it may be nothing at all.
+
+That is the cruelty of this evidence. It points. And it points away.
+
+What about the journey itself?
+
+A man believed to be him buys a train ticket to Henley Beach.
+
+The ticket is found unused in his pocket.
+
+Police believe he apparently travelled by bus instead. Toward Glenelg. Toward Somerton Park.
+
+Believed. Apparently. Those words matter.
+
+That reconstruction is police inference about the dead man. Made before any identification.
+
+It is not a proven biography. Not then. Not now.
+
+So by early nineteen forty-nine, investigators hold a suitcase full of objects.
+
+Objects without an owner. Names without a man.
+
+How do you identify someone whose belongings have been cleaned of identity?
+
+You wait for the one thing the cleaning missed.
+
+It is already on the body.
+
+Hidden. In a pocket inside a pocket.
+
+And notice the pattern now. It will not break.
+
+The clothes are cleaned of labels. The suitcase is cleaned of labels.
+
+The ticket is unused. The names that survive may not be his names.
+
+Every ordinary route back to an identity has been cut. One by one.
+
+What remains is not ordinary at all.
+
+A scrap of printed paper. Rolled tight. Sewn away where a casual search would miss it.
+
+If everything else was stripped away, why was that left?
+
+Was it missed? Was it meant to be found? Was it personal, and nothing more?
+
+The brief gives the facts. It does not give the intention.
+
+This film will not invent one.
 
 ## PART 5
 
-A cab stops under city lights. One block too far.
+Months pass.
 
-11 October 1969. Presidio Heights, San Francisco. Washington and Cherry Streets. About 9:55 p.m.
+Around the inquest period, in nineteen forty-nine, examiners find it.
 
-Paul Stine, twenty-nine. Taxi driver. Student. He has been asked to drive to Washington and Maple. Then one block beyond. To Washington and Cherry.
+A tiny fob pocket. Sewn inside the man's trousers.
 
-There, his passenger shoots him once in the head. The killer takes his wallet. Takes his keys. Tears away a piece of his shirt.
+Inside it, a tiny rolled scrap of paper.
 
-Across the street, three teenagers see his face clearly. They call police at once.
+Printed on the scrap are two words.
 
-This should be the end. Witnesses. A clear look. Officers minutes away.
+Tamám Shud.
 
-So how does he walk out of it?
+Library officials identify the words as Persian. For ended. Or finished.
 
-The radio broadcast gets it wrong. It describes the suspect as a Black man.
+It is ended. It is finished.
 
-Two patrol officers stop a white man walking nearby, toward the Presidio. They accept his account. They let him go.
+The words come from the last page of a book. The Rubáiyát of Omar Khayyám.
 
-The killer later claimed that man was him. That is his claim, in his own later letter — not a proven fact. But teenagers and officers together help produce composite sketches. A face the city can now carry in its head.
+A scrap that small should mean nothing. Should it?
 
-SFPD detectives Bill Armstrong and Dave Toschi are assigned.
+Instead, it becomes the name of the whole case.
 
-On 13 October 1969, the Chronicle receives a letter. "I am the murderer of the taxi driver."
+Police make a public appeal. Find the book the scrap was torn from.
 
-It mocks the police search. It threatens to shoot out a school bus tyre and kill children as they get out. And enclosed is proof no copycat could supply: a blood-stained piece of Paul Stine's shirt. Matching the piece torn away.
+A man produces a copy.
 
-Proof, in cloth.
+He says he found it in the back seat of his unlocked car. Near Glenelg. Around the night of the death.
 
-He wants credit. He wants fear. He wants both in print. What will he send when print is no longer enough?
+The torn page matches the scrap.
+
+This is that book.
+
+Now look at the inside back cover.
+
+Detectives read indentations there. Marks left by earlier handwriting.
+
+A local telephone number. Another number, unidentified.
+
+And several lines of capital letters. Resembling a coded message.
+
+Resembling. That word matters too.
+
+The text has not been deciphered. Not in a way that satisfies authorities.
+
+Readings of individual letters differ between sources.
+
+So is it a code?
+
+It is not established that it is a code at all.
+
+Seventy years of looking have not settled that simple question.
+
+A book of poems. A torn final page. Letters that may mean everything.
+
+Or may mean nothing investigators can prove.
+
+Which is worse for an investigation?
+
+A clue that is missing. Or a clue that will not speak?
 
 ## PART 6
 
-Now the mail becomes a flood.
+The telephone number speaks first.
 
-22 October 1969. A caller claiming to be the Zodiac demands to speak on KGO-TV's A.M. San Francisco. With attorney Melvin Belli. Or F. Lee Bailey.
+It leads to a young nurse. Living near Glenelg.
 
-Calling himself "Sam," he speaks repeatedly with Belli and host Jim Dunbar. He agrees to a meeting. He never shows.
+In later reporting she is identified as Jessica Thomson.
 
-Police identify the caller as Eric Weill, a mental patient. Survivor Bryan Hartnell says it is not the voice. The dispatchers who heard the real Zodiac's voice say it is not him either.
+In most contemporary accounts she is called by a pseudonym. Jestyn.
 
-The real writer will later confirm it in a cipher: "that wasn't me on the TV show."
+She tells police a story about another copy of the book.
 
-8 November 1969. The Dripping Pen card reaches the Chronicle. Inside: another piece of Stine's shirt. And a new cipher. 340 symbols. With a tally: "Des July Aug Sept Oct = 7."
+During the war, she says, she gave a copy of the Rubáiyát to a man she knew.
 
-Seven is his count. Not the confirmed count. His.
+Lieutenant Alfred Boxall.
 
-9 November 1969. A seven-page letter to the Chronicle. He claims he was stopped and questioned by two policemen minutes after the Stine murder. He threatens a school-bus bomb. He includes a bomb diagram. The Chronicle excerpts it on 12 November.
+So police follow that lead. It looks promising. For a moment.
 
-20 December 1969. Exactly one year after Lake Herman Road. A letter arrives at Melvin Belli's home. Another swatch of Stine's shirt is enclosed. This time the plea is different. In substance: "please help me… I cannot remain in control for much longer."
+Then police find Boxall. Alive. In Sydney.
 
-Is that remorse? Or another performance? No one knows. The brief carries the words. It does not settle the motive.
+His copy is intact. Its final page is still present.
 
-Through 1970, he keeps score. 20 April 1970: a letter opening "My name is —" followed by the 13-character cipher, Z13. Another bus-bomb diagram. And the score "Zodiac = 10, SFPD = 0."
+That lead is eliminated.
 
-28 April: a greeting card. Unless the Chronicle writes about the bomb and people wear Zodiac buttons, he threatens his "BLAST."
+One book is accounted for. The dead man's book is not Boxall's.
 
-26 June: a letter with a Phillips 66 Bay Area road map. A modified symbol drawn at Mount Diablo. And the 32-character cipher, Z32, said to point to a buried bomb. No bomb is ever found.
+And Thomson herself?
 
-July letters claim, among other things, an episode matching Kathleen Johns's account. Investigators have never confirmed it. It stays an unconfirmed claim.
+She denies knowing the dead man.
 
-27 October 1970. A Halloween card to Chronicle reporter Paul Avery. "Peek-a-boo, you are doomed." The Chronicle puts it on its front page. Avery begins carrying a pistol. His colleagues wear "I Am Not Avery" buttons.
+Her reported reaction, on being shown the plaster cast, was noted by police.
 
-13 March 1971. A letter to the Los Angeles Times. He credits police, not Avery, with discovering his "Riverside activity." A claimed link to the 1966 Cheri Jo Bates murder. Never confirmed. In that letter, he claims 17 victims.
+But that is a reported detail. It is not a fact about identity.
 
-Then silence. Nearly three years of it.
+She dies in two thousand and seven. Without changing that account.
 
-29 January 1974. The last confirmed letter. The "Exorcist letter," to the Chronicle. It praises the film The Exorcist as a satirical comedy. It quotes The Mikado. It ends with a new score: "Me = 37, SFPD = 0."
+She denied knowing him. That is the record.
 
-Thirty-seven. A claim in a letter. Not a count investigators accept.
+No evidence in the consulted sources proves a connection.
 
-Further 1974 letters are of disputed authorship.
+So the nearest door closes. Quietly. For good.
 
-In total, from 1969 to 1974, he sends more than twenty letters and cards. To newspapers. To police. To Paul Avery. To Melvin Belli. Postmarked in San Francisco and Pleasanton.
+If the woman near the beach did not know him, who did?
 
-He has given them ciphers. Shirt swatches. Threats. Scores.
+In June nineteen forty-nine, the law tries to answer the larger questions.
 
-Has he given them one true thing that can name him? That is the question the investigation now has to answer.
+A coronial inquest. Under Coroner Thomas Erskine Cleland.
+
+It concludes on the seventeenth of June.
+
+It determines neither identity nor cause of death.
+
+Neither. After months of work.
+
+Cleland notes one detail. The man's shoes were remarkably clean and polished.
+
+He raises a possibility. As speculation.
+
+That the body had been carried to the beach. After death elsewhere.
+
+Speculation. He labels it that way. So does this film.
+
+Before burial, a plaster cast is made. Of the man's head and shoulders.
+
+He is buried at West Terrace Cemetery, Adelaide.
+
+Still unknown.
 
 ## PART 7
 
-So who was he?
+The inquest also hears about poison.
 
-The SFPD investigated an estimated 2,500 suspects. That figure was reported by The Guardian in 2009 and is widely cited.
+Professor Cedric Stanton Hicks. Of the University of Adelaide.
 
-Test them against what? The physical evidence is thin.
+He testifies about certain drugs. Extremely toxic in small doses.
 
-Fingerprints at the Stine cab. Partial prints. Never matched. A palm print from the Napa payphone. Never matched. Footprints at Lake Berryessa. Ballistics. The letters themselves. The shirt swatches.
+And extremely difficult to detect.
 
-SFPD Inspectors Dave Toschi and Bill Armstrong lead the San Francisco investigation. Toschi works the case for years. He fills eight filing cabinets with suspects. Napa County detective Ken Narlow works the Lake Berryessa case from the outset until his retirement in 1987. Vallejo and the other Bay Area agencies run parallel files.
+He cannot make a frank conclusion.
 
-In 2002, the SFPD crime lab develops a partial DNA profile. From saliva on the stamps and envelopes of Zodiac letters. Notably, the stamp on the 8 November 1969 card.
+The drug names are withheld from the public until the nineteen eighties.
 
-It does not match Arthur Leigh Allen.
+Later they are publicly identified as digitalis and ouabain. Cardiac glycosides.
 
-But the profile's reliability is disputed. The sample may have come from the front of a stamp. It may not be the writer's at all. So it neither convicts nor absolutely clears anyone.
+Those are Hicks's examples of hard-to-detect drugs.
 
-In 2018, the Vallejo Police Department attempts genetic genealogy via GEDmatch. No definitive results are reported.
+They are not findings in this body.
 
-One name still stands apart. Arthur Leigh Allen, 1933 to 1992, of Vallejo. A former elementary school teacher. A convicted child sex offender. The only suspect police ever publicly named.
+No poison was ever found. That fact does not move.
 
-He denied being the Zodiac. He was interviewed from the early years. Over about twenty years, he was the subject of several search warrants, including searches in 1972 and 1991 in published accounts. He died of a heart attack on 26 August 1992, aged 58. Never charged with any Zodiac crime.
+And yet a theory grows. Of course it grows.
 
-What points toward him? Circumstance, and allegation — not proof. He wore a Zodiac-brand watch bearing the crossed-circle logo. Acquaintances reported he had spoken of hunting people, and of hunting couples. He lived in Vallejo, near the early scenes. In 1991, survivor Michael Mageau identified him from a photo line-up. More than twenty years after an attack in darkness, in which Mageau had no good look at the gunman.
+The theory says he was poisoned. With an undetectable poison.
 
-What points away? His fingerprints did not match the Stine scene prints. His handwriting was not matched to the letters. The 2002 partial DNA profile did not match him.
+It is a suspicion. Recorded by the pathologist. Raised by the coroner.
 
-Inspector Dave Toschi stated in 2010 that all the evidence against Allen had ultimately "turned out to be negative."
+It is not an established cause of death.
 
-Then why does the public remember Allen as the answer?
+Then a bigger theory grows on top of it.
 
-Robert Graysmith remembers him that way. Graysmith was a Chronicle cartoonist during the letters. He argued the case against Allen in Zodiac, in 1986, where Allen appeared under a pseudonym. And in Zodiac Unmasked, in 2002. David Fincher's 2007 film Zodiac, based on Graysmith's books, built its plot on Allen and fixed him in the public mind.
+The theory says he was a spy.
 
-Graysmith's case is Graysmith's case. No court has adopted it. No police agency has adopted it.
+Look at its ingredients. Nineteen forty-eight. The Cold War timing.
 
-Other names have been proposed by authors and amateur investigators. Gary Francis Poste, for example, was named in 2021 by a volunteer group. No law enforcement agency has endorsed that claim.
+Labels removed. An apparent code. A death no one can explain.
 
-A suspect is not a solution. A book is not a verdict. So where does proof actually live in this case? Perhaps in the one place he insisted it did. In the ciphers.
+Ingredients are not evidence. Are they?
+
+No documentary evidence of espionage by this man has been produced. In the sources consulted.
+
+None.
+
+Professor Derek Abbott himself once favoured a spy explanation. At one time.
+
+He later moved away from it.
+
+Other speculation follows the objects.
+
+The calf muscles suggest a ballet dancer to some. The stencilling brush suggests a merchant seaman to others.
+
+The Thomson connection suggests a jilted lover to others still.
+
+None of it is established.
+
+The script of this case is full of theories wearing the clothes of facts.
+
+Strip them back. What remains?
+
+A man. A beach. No cause of death. No name.
+
+For more than seventy years, that is all anyone truly has.
+
+Until the hairs in the plaster cast are tested.
 
 ## PART 8
 
-One cipher waited 51 years to be read.
+The plaster cast is kept by the South Australia Police Museum.
 
-The 340. Mailed on 8 November 1969. Unread until 2020.
+Trapped in it are hairs. From the dead man himself.
 
-On 5 December 2020, it is solved. By David Oranchak, a United States software developer. By Sam Blake, an Australian mathematician. By Jarl Van Eycke, a Belgian programmer.
+In two thousand and eleven, Professor Derek Abbott is permitted access to it.
 
-They use Van Eycke's AZdecrypt software. Across some 650,000 reading patterns. The message had been split into sections. It had to be read diagonally. A transposition.
+Abbott is at the University of Adelaide. He has worked this case for years.
 
-The FBI's Cryptanalysis unit verifies the solution. The FBI San Francisco statement says the case "remains an ongoing investigation."
+In two thousand and eighteen, the Australian Centre for Ancient DNA, at the University of Adelaide, recovers the man's mitochondrial genome. From the hair.
 
-And after 51 years, what does it finally say?
+Then, in twenty twenty-two, an autosomal DNA profile is built.
 
-It denies the TV caller was him. It says he is not afraid of the gas chamber, because it will send him to "paradice" sooner. It gives no name. It gives no new fact about the crimes.
+That profile enables investigative genetic genealogy.
 
-Fifty-one years for that? A taunt, preserved in code.
+Meanwhile, a separate official path runs in parallel.
 
-Z13 remains unsolved. Z32 remains unsolved. At 13 and 32 characters, they are too short. No proposed solution can be proved unique. Many have been proposed. None can be verified.
+On the nineteenth of May, twenty twenty-one, the man's remains are exhumed in Adelaide. For official DNA testing.
 
-The case remains open. With the California Department of Justice. With the FBI. With Vallejo. With Napa County and Solano County. San Francisco marked it inactive in 2004. San Francisco re-opened it in 2006 and 2007.
+Separate from the death-mask work. Keep those two paths apart.
 
-The confirmed toll has never changed. Five killed. Two survivors. Four attacks. David Faraday and Betty Lou Jensen. Darlene Ferrin. Cecelia Shepard. Paul Stine. Michael Mageau and Bryan Hartnell lived, and described him.
+Abbott works with forensic genealogist Colleen Fitzpatrick.
 
-Everything above that — 7, then 13, then 17, then 37 — was the writer's claim, in his letters. Not an established fact.
+Matches appear through investigative genetic genealogy, on GEDmatch. On both sides. Paternal and maternal.
 
-He promised his identity in 1969. He sent more than twenty letters to get an audience for that promise. Two ciphers were solved, in 1969 and in 2020. Neither gave a name.
+They narrow a family tree of roughly four thousand people.
 
-So end where it began.
+Down to one candidate. With no recorded death.
 
-Lake Herman Road. Night. Gravel under the tyres. Cold coming through the glass.
+On the twenty-sixth of July, twenty twenty-two, Abbott and Fitzpatrick announce their claim.
 
-The car sits with its lights off.
+The researchers claim the Somerton Man was Carl Webb. Known as Charles Webb.
 
-THE ZODIAC KILLER: THE LETTERS HE SENT
+That is the researchers' claim. Announced by University of Adelaide researchers in twenty twenty-two.
+
+It is not a police verification.
+
+South Australia Police and Forensic Science South Australia have not verified the identification.
+
+A police spokesperson says the department is cautiously optimistic. That this may provide a breakthrough.
+
+Cautiously optimistic. Not confirmed.
+
+Every statement of that name in this film carries that attribution. Because it must.
+
+Who is the man in the researchers' claim?
+
+Carl Charles Webb. Born the sixteenth of November, nineteen oh five. In Footscray, a suburb of Melbourne, Victoria.
+
+His parents were Richard August Webb and Eliza Amelia Morris Grace.
+
+By profession, an electrical engineer and instrument maker.
+
+That fits the electrician's screwdriver in the suitcase. It fits. Fitting is not proving.
+
+He married Dorothy Jean Robertson in nineteen forty-one.
+
+The couple separated.
+
+Webb disappears from the documentary record in April nineteen forty-seven.
+
+The identification team offers one more supporting detail.
+
+Webb's sister Freda was married to a man named Thomas Keane.
+
+A possible explanation for the Keane names in the suitcase. If the clothes had a family connection.
+
+That is the team's supporting argument. Not an independent finding.
+
+The same DNA work also excludes a long-running theory.
+
+Robin Thomson was Jessica Thomson's son. He shared rare ear and dental features with the Somerton Man.
+
+The DNA shows no link to Webb.
+
+So, under the researchers' claim, he was not Webb's son.
+
+A name that fits the DNA. A biography that fits the timeline. Tools that fit a trade.
+
+And still the state has not put its stamp on it.
+
+Even if the researchers' claim is correct, what does it solve?
+
+Not the cause of death. Never established. No poison ever identified.
+
+Not why he was in Adelaide. His movements after April nineteen forty-seven are undocumented.
+
+Not the letters in the Rubáiyát. Never deciphered to authorities' satisfaction.
+
+Not any connection to Jessica Thomson. She denied knowing him. None is proved.
+
+And not official confirmation. Still outstanding.
+
+So return to the beach.
+
+Evening is coming down on Somerton Park.
+
+A well-dressed man lies against the seawall. His arm lifts once. And falls.
+
+The passers-by think he is asleep.
+
+Seventy-four years later, researchers say they have found his name.
+
+The seawall is still there. The question lying against it is still not finished.
