@@ -1,162 +1,122 @@
-{
- "manson_1971": {
-  "file": "manson_1971.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Charles Manson 1971.jpg",
-  "license": "Public domain",
-  "artist": "Uncredited prison photographer",
-  "aspect": 0.657
+[
+ {
+  "filename": "berkeley_sather_gate.jpg",
+  "shows": "Sather Gate, University of California, Berkeley — the university Hearst attended when she was kidnapped from Berkeley (Mizzlbrd, own work)",
+  "source_page": "Wikimedia Commons: File:Sather gate berkeley.jpg",
+  "author": "Mizzlbrd",
+  "licence": "CC BY-SA 4.0",
+  "dimensions": "1920x1440"
  },
- "manson_1968": {
-  "file": "manson_1968.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Manson1968.jpg",
-  "license": "Public domain",
-  "artist": "California Department of Corrections and Rehabilitation",
-  "aspect": 0.8
+ {
+  "filename": "bill_clinton_portrait.jpg",
+  "shows": "President Bill Clinton — official portrait (USAID Historical Archive / DVIDS)",
+  "source_page": "Wikimedia Commons: File:Bill Clinton official.jpg",
+  "author": "USAID, Historical Archive",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1920x2423"
  },
- "manson_2017": {
-  "file": "manson_2017.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:MansonB33920 8-14-17.jpg",
-  "license": "Public domain",
-  "artist": "California Department of Corrections and Rehabilitation",
-  "aspect": 0.8
+ {
+  "filename": "defreeze_mugshot.jpg",
+  "shows": "Donald David DeFreeze, SLA leader 'Cinque' — FBI photograph",
+  "source_page": "Wikimedia Commons: File:Donald David DeFreeze mugshot 1973.jpg",
+  "author": "FBI",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "866x878"
  },
- "tate": {
-  "file": "tate.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Sharon Tate, December 1968.png",
-  "license": "CC0",
-  "artist": "Unknown authorUnknown author",
-  "aspect": 0.558
+ {
+  "filename": "defreeze_wanted_flyer.jpg",
+  "shows": "FBI Wanted Flyer 473 for Donald David DeFreeze, 17 April 1974",
+  "source_page": "Wikimedia Commons: File:FBI Wanted Flyer 473 - Donald David DeFreeze.jpg",
+  "author": "FBI",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1920x2872"
  },
- "atkins": {
-  "file": "atkins.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Susan Atkins Los Angeles Times January 26 1971A.png",
-  "license": "Public domain",
-  "artist": "Bruce Cox",
-  "aspect": 0.625
+ {
+  "filename": "f_lee_bailey.jpg",
+  "shows": "F. Lee Bailey, Hearst's trial lawyer — later portrait photograph, 1993 (John Mathew Smith)",
+  "source_page": "Wikimedia Commons: File:F. Lee Bailey (headshot).jpg",
+  "author": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA",
+  "licence": "CC BY-SA 2.0",
+  "dimensions": "1105x1154"
  },
- "krenwinkel": {
-  "file": "krenwinkel.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Patricia Krenwinkel, 1973.jpg",
-  "license": "CC BY 4.0",
-  "artist": "Fitzgerald Whitney, Los Angeles Times",
-  "aspect": 0.758
+ {
+  "filename": "hearst_fbi_poster.jpg",
+  "shows": "FBI wanted poster for Patricia Campbell Hearst, alias 'Tania', Identification Order 4633, 24 September 1974",
+  "source_page": "Wikimedia Commons: File:Patty Hearst FBI poster.jpg",
+  "author": "Federal Bureau of Investigation",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "800x823"
  },
- "vanhouten": {
-  "file": "vanhouten.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Leslie Van Houten arrives at courthouse.jpg",
-  "license": "CC BY 4.0",
-  "artist": "John Malmin, Los Angeles Times",
-  "aspect": 1.508
+ {
+  "filename": "hearst_marshals.jpg",
+  "shows": "Patty Hearst, handcuffed, escorted by marshals into a Los Angeles courthouse for a pretrial hearing on the Mel's Sporting Goods case (John Malmin, Los Angeles Times, via UCLA Library)",
+  "source_page": "Wikimedia Commons: File:Patty Hearst escorted by marshals.jpg",
+  "author": "John Malmin, Los Angeles Times",
+  "licence": "CC BY 4.0",
+  "dimensions": "1920x1411"
  },
- "watson": {
-  "file": "watson.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:TexWatsonMugshot1971.jpg",
-  "license": "Public domain",
-  "artist": "UniversalNation",
-  "aspect": 1.367
+ {
+  "filename": "hearst_mugshot_1975.jpg",
+  "shows": "Patty Hearst booking photograph, San Mateo County Sheriff, 19 September 1975, after her arrest in San Francisco",
+  "source_page": "Wikimedia Commons: File:PattyHearstmug.jpg",
+  "author": "Unknown authorUnknown author",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1920x1280"
  },
- "beausoleil": {
-  "file": "beausoleil.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Bobby Beausoleil.png",
-  "license": "Public domain",
-  "artist": "California Department of Corrections and Rehabilitation",
-  "aspect": 0.865
+ {
+  "filename": "hibernia_bank_building.jpg",
+  "shows": "The Hibernia Bank headquarters building, 1 Jones Street, San Francisco — NOT the robbed Sunset branch at 1450 Noriega Street; label on the board as the Hibernia Bank building only (Dllu, own work)",
+  "source_page": "Wikimedia Commons: File:Hibernia Bank, San Francisco.jpg",
+  "author": "Dllu",
+  "licence": "CC BY-SA 4.0",
+  "dimensions": "1920x1080"
  },
- "kasabian": {
-  "file": "kasabian.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Linda Kasabian.png",
-  "license": "Public domain",
-  "artist": "Associated Press (AP)",
-  "aspect": 0.69
+ {
+  "filename": "hibernia_hearst_portrait.jpg",
+  "shows": "Hibernia Bank security-camera close still — Patty Hearst holding a carbine during the 15 April 1974 robbery",
+  "source_page": "Wikimedia Commons: File:Patty Hearst- Hibernia bank robbery.jpg",
+  "author": "Closed circuit security camera",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1920x2849"
  },
- "fromme": {
-  "file": "fromme.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Mugshot of Lynette \"Squeaky\" Fromme.png",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
-  "aspect": 0.944
+ {
+  "filename": "hibernia_yell.jpg",
+  "shows": "Hibernia Bank security-camera still, 15 April 1974 — Donald DeFreeze (left, in hat, with rifle) and Patty Hearst as 'Tania' (right, with carbine) inside the Sunset branch, San Francisco",
+  "source_page": "Wikimedia Commons: File:Hearst-hibernia-yell.jpg",
+  "author": "Hibernia Bank's security camera",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1400x932"
  },
- "bugliosi": {
-  "file": "bugliosi.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Vincent Bugliosi in 2009.jpg",
-  "license": "CC BY-SA 2.0",
-  "artist": "Damon D'Amato",
-  "aspect": 1.25
+ {
+  "filename": "jimmy_carter_portrait.jpg",
+  "shows": "President Jimmy Carter — official portrait, 31 January 1977 (The White House)",
+  "source_page": "Wikimedia Commons: File:Official Portrait of Jimmy Carter (1977).jpg",
+  "author": "The White House",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1920x2671"
  },
- "cielo_house": {
-  "file": "cielo_house.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:10050 Cielo Drive, main house.jpg",
-  "license": "Public domain",
-  "artist": "Los Angeles Police Department (LAPD)",
-  "aspect": 1.472
+ {
+  "filename": "sla_wanted_poster.jpg",
+  "shows": "FBI wanted poster for SLA members William Taylor Harris, Emily Montague Harris and Patricia Campbell Hearst (warrants May–June 1974)",
+  "source_page": "Wikimedia Commons: File:Patti Hearst et. al. wanted poster 01.jpg",
+  "author": "United States Government Federal Bureau of Investigation",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1920x2530"
  },
- "barker_ranch": {
-  "file": "barker_ranch.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Barker ranch (16100173519).jpg",
-  "license": "CC BY 2.0",
-  "artist": "el-toro",
-  "aspect": 1.457
+ {
+  "filename": "william_randolph_hearst.jpg",
+  "shows": "William Randolph Hearst, newspaper publisher and Patty Hearst's grandfather — portrait by B. M. Clinedinst, 1904 (Library of Congress)",
+  "source_page": "Wikimedia Commons: File:William Randolph Hearst by Clinedinst cph.3b16391.jpg",
+  "author": "B. M. Clinedinst",
+  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
+  "dimensions": "1053x1485"
  },
- "death_valley": {
-  "file": "death_valley.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Deathvalleysky nps big.jpg",
-  "license": "Public domain",
-  "artist": "Dan Duriscoe, for the en:U.S. National Park Service.",
-  "aspect": 3.107
- },
- "haight_sign": {
-  "file": "haight_sign.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Haight-Ashbury sign.JPG",
-  "license": "CC BY-SA 3.0",
-  "artist": "Another Believer",
-  "aspect": 0.75
- },
- "hall_justice": {
-  "file": "hall_justice.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Hall of Justice in Downtown Los Angeles DSF5470.jpg",
-  "license": "CC0",
-  "artist": "Levi Meir Clancy",
-  "aspect": 0.667
- },
- "santa_susana": {
-  "file": "santa_susana.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Old Stagecoach Trail Santa Susana3.png",
-  "license": "CC BY-SA 3.0",
-  "artist": "PKM",
-  "aspect": 1.176
- },
- "killers_mugshots": {
-  "file": "killers_mugshots.jpg",
-  "source": "Wikimedia Commons",
-  "commons_title": "File:Tate murders killers mughshot.png",
-  "license": "Public domain",
-  "artist": "Rosa Mauro",
-  "aspect": 2.744
- },
- "map_california": {
-  "file": "map_california.jpg",
-  "source": "GENERATED \u2014 drawn from Natural Earth 10m (public domain) with the series map builder",
-  "commons_title": "",
-  "license": "Public domain base / generated",
-  "artist": "",
-  "aspect": 0.871
+ {
+  "filename": "map_california.png",
+  "shows": "GENERATED map of California with story places — Berkeley, San Francisco, Oakland, Sacramento, Carmichael, Los Angeles, Inglewood (built from Natural Earth public-domain data, doc-series mapbuild; build/mapbuild_ca.py, markers in build/markers.json)",
+  "source_page": "Generated in production",
+  "author": "Muse (production)",
+  "licence": "GENERATED — base data public domain (Natural Earth)",
+  "dimensions": "1568x1800"
  }
-}
+]
