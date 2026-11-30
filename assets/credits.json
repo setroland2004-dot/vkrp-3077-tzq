@@ -1,100 +1,55 @@
 {
- "sketch_1987.jpg": {
+ "district_shops.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Unabomber - FBI Sketch 1987.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "kaczynski_mugshot.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Ted Kaczynski full mugshot.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "kaczynski_young.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Young theodore kaczynski.jpeg",
-  "license": "GFDL 1.2",
-  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:George_Bergman\" class=\"extiw\" title=\"w:en:George Bergman\"><span title=\"Am"
- },
- "brothers_father.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Kaczynski brothers and father.jpg",
-  "license": "Public domain",
-  "artist": "U.S. Marshals (while listed on Flickr as CC-BY-SA-ND it's a work of the U.S. Federal Gov. so it's public domain)"
- },
- "cabin.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Kaczynski cabin.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "cabin_outside.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Cabin outside 1 0.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "cabin_books.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Tk inside cabin science books.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "hoodie.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Ted Kaczynski's hoodie.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation agents"
- },
- "kaczynski_prison.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Kaczynski in prison.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "kaczynski_2.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Ted Kaczynski 2.jpg",
-  "license": "Public domain",
-  "artist": "Federal Bureau of Investigation"
- },
- "david_kaczynski.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:David Kaczynski in 2008.jpg",
+  "file": "File:Antwerp diamond district - shops.jpg",
   "license": "CC BY-SA 2.0"
  },
- "reno.jpg": {
+ "district_street.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Janet Reno-us-Portrait.jpg",
+  "file": "File:Antwerp diamond district - street view.jpg",
+  "license": "CC BY 2.0"
+ },
+ "hoveniersstraat.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Antwerpen Hoveniersstraat.JPG",
   "license": "Public domain"
  },
- "freeh.jpg": {
+ "rough_diamonds.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Louisfreeh.jpeg",
-  "license": "Public domain"
+  "file": "File:Diamonds - cubic & octahedral - Africa (8457822945).jpg",
+  "license": "CC BY 2.0"
  },
- "adx_florence.jpg": {
+ "rough_diamond_single.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Florence ADMAX.jpg",
-  "license": "Public domain"
+  "file": "File:Rough Diamond.jpg",
+  "license": "CC0"
  },
- "harvard.jpg": {
+ "turin.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Widener Library, Harvard University.jpg",
-  "license": "CC BY 4.0"
- },
- "lincoln_montana.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Lincoln, Montana 01.JPG",
+  "file": "File:Mole Antonelliana in Turin.jpg",
   "license": "CC BY-SA 4.0"
  },
- "montana_wilderness.jpg": {
+ "vault_door.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Cabinet Mountain Wilderness, Kootenai National Forest (54000083968).jpg",
+  "file": "File:25 ton door, safe deposit vault, Main Office, Old Colony Trust Company (NBY 22150).jpg",
   "license": "Public domain"
  },
- "map_usa.jpg": {
+ "deposit_vault_1908.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Safe deposit vault 1908.jpg",
+  "license": "Public domain"
+ },
+ "station.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Antwerpen, centraal station oeg7051 IMG 1179 2017-08-27 14.34.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "diamond_workshop.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:007 Diamond workshop in Amsterdam.jpg",
+  "license": "CC BY 3.0"
+ },
+ "map_benelux.jpg": {
   "source": "GENERATED \u2014 series map builder on Natural Earth 10m (public domain)",
   "license": "PD base"
  }
