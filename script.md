@@ -1,145 +1,43 @@
-# Script — 12. The Great Train Robbery
+# Script — 14. Manson
 
-Format note: 8-part narration for an evidence-board documentary film. Liam voice. Short fragment sentences, present-tense cold open, attributed uncertainty in-line. Years are written as digits in the display copy; every digit-year below is deliberate and will need a year card. Facts are taken only from research/brief.md. No invented dialogue or scenes.
+Format: narration for Kokoro am_liam. First spoken line is the locked
+curiosity question (user rule 2026-11-30). Years are written as digits;
+each digit-year occurrence gets a year card at the board stage.
+Facts trace to research/brief.md only. The Helter Skelter motive is
+presented throughout as the prosecution's theory, with the copycat
+claim carried as the attributed alternative — never as settled fact.
+Total narration: ~2,700 words.
 
-## Part 1 — The Night Train
+## Part 1 — The man who was not there
 
-How do you stop a mail train in the middle of nowhere, in the middle of the night — and disappear with two point six million pounds before the country wakes up?
-A red light. In empty Buckinghamshire countryside. Just after three in the morning.
-The driver brakes. The train sighs to a stop where no train should stop.
-His second man climbs down to the lineside telephone. The wires are cut.
-Figures are already moving in the dark. Along the embankment. Towards the cab.
-Pull back. This is the night of 8 August 1963, on the West Coast Main Line, near Ledburn in Buckinghamshire, England.
-The train is the Up Special. A Travelling Post Office. Glasgow Central to London Euston.
-Twelve carriages. Seventy-two Post Office staff, sorting mail as they travel.
-Behind the engine sits the High Value Packages coach. Registered mail. Bank notes. Money being moved between banks.
-Usually, police and the Post Office say, that coach carried about three hundred thousand pounds.
-This night is different. A bank holiday weekend in Scotland has just ended. More cash is on the move.
-The figure most often given for what should be on board is between two and a half and three million pounds.
-And here is the human problem at the centre of it. The men in that coach have no guard. No police officer. No security escort.
-If the light is false, who protects them?
-The driver is Jack Mills, fifty-eight, from Crewe. In a moment, the whole plan will rest on him — a man who has done nothing except stop, correctly, at a red signal.
-Security had been considered. Some High Value Packages coaches had alarms, bars and bolts. But those secure carriages were out of service that night, and a reserve carriage without those features was used instead. Radios had been considered too, and set aside as too expensive. The system was strong in one place, thin in another.
+How does a man who never killed anyone with his own hands become the most feared murderer in America?
 
-## Part 2 — The Plan and the Ulsterman
+August 1969. The top of a canyon road above Los Angeles. A rented house behind a gate, at the end of a long drive. Inside it, in the small hours of the morning, five people are dead. A film actress, twenty six years old, eight and a half months pregnant. Her unborn son dead with her. Three of her friends. And outside, in a car by the gate, an eighteen year old boy who had simply been visiting, and stayed too long. The killers wash, change, and drive away into the dark. The next night they do it again, across the city, in another quiet house. Two more dead. Seven people in two nights. And the man the whole world would blame for all of it was not in either house. He was not on either road. On the second night he had walked into the house himself, tied the owners up, and left before the knives came out. His name was Charles Manson. He was thirty four years old, five feet two inches tall, and he had not personally killed a single one of the seven. Nothing had been stolen from either house. There was no robbery to explain it, no affair, no feud, none of the ordinary reasons people kill. That was the problem the police, the prosecutors and eventually a jury had to solve. How do you prove that the most important murderer in the case is a man whose hands are clean? And before that summer was out, there would be two more names added to the list, a music teacher and a ranch hand, and the full count of the dead would stand at nine.
 
-The plan was months in the making. Not one gang. Several, stitched together.
-At its centre, police believed, was Bruce Reynolds. Thirty-one. A London burglar and robber, later described as the leader, the man who pulled the job together.
-With him in the core group were Gordon Goody, Buster Edwards and Charlie Wilson.
-They had something most robbers do not. Inside information.
-A figure known only as the Ulsterman passed on knowledge of the money carried on the mail trains. His real identity has never been established.
-In 2014, Goody claimed the Ulsterman was Patrick McKenna, a postal worker. That identification is disputed, and it remains a claim, not a settled fact.
-Why trust a tip like that? Because the rest of the plan could be checked. Times. Carriages. Signals.
-For the signals, the gang brought in Roger Cordrey, a specialist in rigging trackside lights.
-For muscle and experience, another London group joined — the South Coast Raiders, including Tommy Wisbey, Bob Welch and Jim Hussey.
-Ronnie Biggs was added late, and his role was small. He was to bring a retired train driver who could move the train once it stopped.
-Others in the gang that night included Roy James, John Daly and Jimmy White, and men who were never publicly identified.
-Fifteen men attacked the train, by the usual count. Sixteen were present, including that retired driver.
-Their hideout was bought two months earlier. Leatherslade Farm. Twenty-seven miles away.
-A perfect plan? Only if every stranger in it does exactly what he promised, in the dark, first time.
-The core men knew burglary and robbery. What they did not know was trains. That gap mattered, so knowledge had to be recruited — a signal specialist here, a driver there, an informant at the start of the chain. Each new man solved a problem. Each new man also became a name that someone else knew. Seventeen full members were to share equally, counting the men at the robbery and two key informants. Seventeen shares. Seventeen chances to be seen.
+## Part 2 — Made in prison
 
-## Part 3 — Fifteen Minutes at the Bridge
+He was born Charles Milles Maddox in Cincinnati in 1934, to a mother of sixteen. She named him, for a time, no name Maddox, because there was no father to give him one. The state raised him after that. At thirteen he was sent to a school for boys in Indiana. He ran away from it, and from every institution after it. Reform schools. Boys' homes. Escapes, thefts, and back inside. By the time he was a grown man the pattern was fixed: whatever Charles Manson was going to become, he became it behind walls. On 21 March 1967, the federal prison at Terminal Island released him. He was thirty two years old, and he had spent more than half of his life in institutions. He is reported to have asked the authorities to let him stay. Prison was the only home he understood. They let him out anyway. He went to San Francisco, to the Haight-Ashbury, in the summer the newspapers were calling the Summer of Love. The streets were full of runaways, children who had left good homes and bad ones, looking for someone to tell them who they were. Manson had a guitar. He had a soft, certain voice. He had learned, in twenty years of institutions, exactly how lonely people work, and what they will trade to belong. One by one, mostly girls, mostly very young, they stopped being runaways. They became his. They called themselves the Family. And they called him father. He decided what they ate, what they wore, who they slept with, what they believed. He rehearsed them the way a director rehearses actors, in long talks around fires, until his version of the world was the only one left in the room. None of them had ever met anyone who seemed so certain about everything. Certainty, to a lost seventeen year old, feels exactly like love.
 
-Just after three, Mills sees the red light at Sears Crossing, between Leighton Buzzard and Cheddington.
-The green light has been covered with a glove. The red is powered by a battery. A simple, false signal.
-David Whitby, twenty-six, the second man, climbs down to telephone the signalman. The cables are cut. On his way back, he is overpowered.
-Gang members enter the cab from both sides. Mills grapples with one of them. He is struck from behind with a cosh and left semi-conscious.
-Jack Mills was coshed during the robbery and never fully recovered.
-Now the plan breaks. The retired driver brought by Biggs cannot drive this locomotive. He knows small shunting engines, not this newer English Electric Type 4.
-So who moves the train? The injured driver.
-Mills is made to take the engine and the first two carriages forward, about half a mile, to Bridego Bridge. A white sheet marks the stopping point.
-At the bridge, the gang attacks the High Value Packages coach. The postal staff inside can offer no effective resistance. They are made to lie face down on the floor.
-Mills and Whitby are brought in, handcuffed together, and put down beside them.
-Then a human chain. Sack after sack, down to a waiting Austin Loadstar truck.
-All but eight of one hundred and twenty-eight sacks are taken. In about fifteen to twenty minutes, the money is gone.
-Thirty minutes, Reynolds is said to have allowed. What happens when the clock, not the police, is the enemy? You leave money behind — and go.
-Inside the coach, Frank Dewhurst was in charge of three other postal workers, and Thomas Kett, the assistant inspector in charge of the train, was also there.  The gang had cut the telephone lines nearby, but not every way out. A railwayman left on the rear of the train caught a passing goods train to Cheddington and raised the alarm at about twenty past four. Within minutes, the country was already awake.
+## Part 3 — The ranch and the prophecy
 
-## Part 4 — Leatherslade Farm
+By 1968 the Family had settled at the Spahn Movie Ranch, a decaying film set outside Los Angeles where westerns used to be shot. The owner, George Spahn, was elderly and nearly blind. The girls looked after him, and the Family lived in the shacks rent free, on stolen credit cards, other people's rubbish, and whatever the girls could bring in. It should have been the end of the story. A small, strange commune, fading in the desert heat. But Manson wanted more than followers. He wanted fame. He was a musician, of a kind, and for a while the dream ran close enough to touch. Dennis Wilson of the Beach Boys picked up two of the girls hitchhiking, and the Family moved into his house for a summer. Manson played his songs for Wilson's friend Terry Melcher, a record producer with real power. Melcher listened. Melcher did not sign him. And here the detail that would turn fatal. Melcher had once lived in a house at 10050 Cielo Drive, in Benedict Canyon. By 1969 the house was rented to the film director Roman Polanski and his wife, the actress Sharon Tate. Manson knew the house. He had stood at its gate and been turned away. And over that same winter he had begun preaching a prophecy. He had heard it, he said, in the Beatles' White Album, in 1968. A war was coming, black against white, and the Family would hide in the desert, in a bottomless pit, and come out to rule what was left. He called it Helter Skelter. He preached it for months, in the shacks and around the fires, until the girls could recite it back to him. The Beatles had hidden the prophecy in their songs, he said. The blacks would rise and slaughter the whites, all except the Family, waiting underground. And when it was over, the victors would not know how to rule, and they would hand the world to Charles Manson. It was madness. It was also, to the people sleeping in those shacks, a plan, and a promise that they mattered. Nobody at the ranch laughed at it. That was the hold he had.
 
-Minor roads. A radio tuned to police broadcasts. Leatherslade Farm at about half past four.
-The farm sits between Oakley and Brill, twenty-seven miles from Bridego Bridge.
-Inside, the gang counts. Sacks are opened. Banknote wrappers. One-pound notes. Five-pound notes. Ten-shilling notes. Scottish and Irish notes too.
-The haul is divided into sixteen full shares, plus smaller sums — drinks — for associates.
-The full shares came to approximately one hundred and fifty thousand pounds each, though the precise split differs according to the source.
-Then the radio tells them something they do not want to hear.
-A gang member had told the postal staff not to move for half an hour. Police have turned that half hour into a circle on a map. A thirty-mile radius.
-The farm is inside it.
-So the timetable collapses. Leave on Friday, not Sunday. Find new vehicles. The vehicles used at the bridge have been seen.
-Brian Field, the solicitor's clerk who helped arrange the farm, was supposed to have the place cleaned and burned after they left.
-It was not burned.
-Is there a more dangerous loose end than the one you paid someone else to tie up?
-On 13 August, following a tip-off from a herdsman who worked a neighbouring field, police call at the farm. It is deserted.
-The truck is there, hastily painted yellow. The Land Rovers. Food. Bedding. Post Office sacks.
-And a Monopoly board. Played, after the robbery, with real money. Fingerprints were left on the board — and on a ketchup bottle.
-They had wiped the farm. They had missed the game.
-The split was not only money. It was trust, measured out in notes. Who could be trusted not to spend it loudly? When Charlie Wilson telephoned Brian Field on the Monday to check the farm had been burned, he did not believe the assurances he was given. At a meeting the next day, Field admitted it had not been done. By then, going back was its own risk — and the police were already there.
+## Part 4 — The summer closes in
 
-## Part 5 — The Hunt
+Prophecies are cheap. Money is not. By the summer of 1969 the Family was broke, watched by police who suspected them of stealing cars, and rotting in the heat at the ranch. And Manson's hands, whatever would later be said about them, were not entirely clean. On 1 July 1969 he took a gun to a Hollywood drug dealer named Bernard Crowe, and shot him, and left him for dead. Crowe lived. Manson believed he had killed a Black Panther, and that revenge was coming. Three weeks later the Family went collecting. Gary Hinman was a music teacher in Topanga Canyon who was said to owe money. Bobby Beausoleil, Susan Atkins and Mary Brunner held him in his own house for two days. Manson himself came to the house, and by the testimony given later, cut Hinman's face with a sword and told the others to finish it. On 27 July, Beausoleil killed him. On the wall, in Hinman's blood, they wrote the words political piggy, a paw print beside it, meant to point the police at the Panthers. On 6 August, police found Beausoleil asleep on a highway in Hinman's stolen car, and charged him with murder. The Family's collector was in a cell, facing a possible death sentence, and he was not talking. Whatever loyalty Manson commanded was about to be measured against a man's life. Now there are two stories about what happened next, and the film will keep them apart, because a courtroom had to. The prosecution would say Manson decided to start his race war himself, with murders so shocking they would be blamed on black militants. Others have argued ever since that the next killings were copies of the Hinman murder, staged to convince police they had the wrong man in jail, and to set Bobby Beausoleil free.
 
-A ten-thousand-pound reward is offered by the Postmaster General. Ports are watched. The search fans out.
-In London, Detective Chief Superintendent Tommy Butler takes charge of the Flying Squad side of the hunt and forms a six-man Train Robbery Squad.
-Fingerprints from Leatherslade give police names to look for. Informants give them more.
-Roger Cordrey is the first caught, in Bournemouth. He is found with William Boal, who is helping him lie low.
-Money turns up too. On 16 August, walkers in woods near Dorking find bags containing one hundred thousand nine hundred pounds — and a hotel receipt that points back to Brian Field.
-One by one, addresses are raided. Prints are matched. Men who were untouchable a week earlier are in cells.
-But not all of them. Some are already abroad. Some will stay out for years.
-Butler's decision to publish photographs of the wanted men is disputed inside the investigation itself — it sent most of the robbers to ground, police accounts say.
-Which is faster, then? A photograph in every newspaper, or a quiet watch on a door?
-For the men still free, every friend is now a risk. Every phone call, a thread.
-For the men in custody, another question waits. What will a court do with a robbery this big, in which no gun was fired — but a train driver was beaten and never recovered?
-The answer would shock even some of the men who handed it down in commentary afterwards. First, though, the court has to be big enough to hold the case.
-The first senior officer at the scene is Chief Superintendent Malcolm Fewtrell, head of Buckinghamshire CID at Aylesbury. He arrives at five in the morning. Statements are taken at Cheddington station, from the driver and the postal workers. By lunchtime the next day, the scale is obvious, and Buckinghamshire refers the case to Scotland Yard. Two investigations, then. One around a bridge and a farm. One in London, around names and old convictions. The fingerprints join them together.
+## Part 5 — Two nights in August
 
-## Part 6 — Thirty Years at Aylesbury
+On the night of 8 August 1969, Manson sent four of them out. Charles Watson, who everyone called Tex. Susan Atkins. Patricia Krenwinkel. And Linda Kasabian, who would drive, and watch, and kill no one. The car climbed to the gate of 10050 Cielo Drive. The first to die was Steven Parent, eighteen years old, leaving after a visit to the caretaker at the guest house, shot in his car by the gate. Inside the house were Sharon Tate and three friends: Jay Sebring, Abigail Folger and Wojciech Frykowski. None of them knew the people who had come through the window. None of them had anything the killers wanted, except their deaths. All four were killed, Tate last, begging, by her own account relayed to the court, for the life of her unborn child. On the front door, in her blood, Atkins wrote one word. Pig. The four drove back to the ranch. Manson, Kasabian would testify, asked them if they had any remorse. There was none to report. The sun came up on a city that did not yet know what had happened in the canyon, and by the time the bodies were found in the morning, the killers were asleep at the ranch, and their leader was planning a second night. The next night he went with them himself. Seven of them in the car this time, driving the city while he chose a house. In Los Feliz, at 3301 Waverly Drive, he went in alone with a gun and tied up a supermarket executive named Leno LaBianca and his wife Rosemary. He told them it was a robbery. He told them to stay calm, that no one would be hurt. Then he walked out, and sent in Watson, Krenwinkel and Leslie Van Houten, who was nineteen. The LaBiancas were killed in their home, and words were written in blood on the walls, and on the refrigerator door, two words from the prophecy. Helter Skelter. Manson's hands that night had held the rope, and the gun. Not the knives.
 
-The trial opens on 20 January 1964, at Aylesbury in Buckinghamshire.
-The ordinary court is too small. Council offices are converted for the case. Fifty-one days. Six hundred and thirteen exhibits. Two hundred and forty witnesses.
-Mr Justice Edmund Davies presides.
-On 11 February, John Daly is found to have no case to answer. The evidence against him rests on fingerprints on the Monopoly set — and on his having gone underground. The judge directs the jury to acquit him.
-The rest ends on 15 April. The judge calls the robbery a crime of sordid violence inspired by vast greed.
-Eleven men are sentenced.
-Seven receive thirty years each — among them Ronnie Biggs, Gordon Goody, Charlie Wilson, Tommy Wisbey, Bob Welch, Jim Hussey and Roy James.
-Roger Cordrey receives twenty years. Brian Field and Lennie Field receive twenty-five years. John Wheater, the solicitor, receives three years. William Boal receives twenty-four years.
-Thirty years. For robbery. Longer, contemporaries noted, than many sentences then given for murder.
-Were those sentences justice, or a message? The men themselves believed they were excessive, and appeals followed within months.
-In July, the conspiracy convictions of Cordrey and Boal are quashed, leaving only receiving charges. The Fields' conspiracy appeals are also allowed, reducing their effective terms.
-Boal, whom police later acknowledged was the victim of a miscarriage of justice, died in prison in 1970.
-The sentences stood for the seven. Or were meant to. Prison walls, it turned out, were not the end of this story.
-Each day, the defendants are brought from Aylesbury Prison in a compartmentalised van, out of view of the crowds. The jury retires to the Grange Youth Centre in Aylesbury, given the size of the case. Those gaps in role mattered on appeal. A man can be close to a crime, the court accepts, without being proved part of the conspiracy at its heart. But for the seven at the centre, there is no gap at all. Thirty years is what the appeal court leaves standing.
+## Part 6 — The boast that broke it
 
-## Part 7 — Over the Wall
+The police had two murder scenes that did not look connected, and a city beginning to lock its doors. A week after the murders, on 16 August 1969, officers raided the Spahn Ranch, hunting stolen cars, and arrested the whole Family, Manson among them. A wrong date on the warrant set every one of them free. Ten days later the ranch hand Donald Shea, who knew too much about everything at the ranch, was murdered and buried behind it. The Family fled east, to Barker Ranch, on the edge of Death Valley, to wait for the end of the world. It was the end of something. On 10 and 12 October, rangers and deputies raided Barker Ranch over arson and stolen cars, and arrested twenty four people. They found Charles Manson hiding in a small cabinet beneath a bathroom sink. Held over the Hinman killing, Susan Atkins was placed in the Sybil Brand Institute in Los Angeles, and there, in a dormitory, she made the mistake that ended everything. On 6 November 1969 she told her cellmate, Virginia Graham, what she had done. She described the murders on Cielo Drive in detail, without remorse, the way another prisoner might describe a holiday. Graham, a career criminal with every reason to say nothing, went to the authorities. So did another inmate, Ronnie Howard. Roman Polanski had offered twenty five thousand dollars for information about his wife's killers. Most of that reward would eventually go to the two women from the dormitory, for a story one of them had simply been told. Linda Kasabian, sick with guilt, surrendered in New Hampshire and agreed to testify. On 18 November, a young deputy district attorney named Vincent Bugliosi was given the case. In December, a grand jury indicted them all.
 
-Twelve August 1964. Charlie Wilson escapes from Winson Green Prison in Birmingham, in under three minutes. A team breaks in to get him out. That team is never caught.
-Wilson reaches Paris, then Mexico, then Canada. He lives outside Montreal under another name, joins a golf club, settles his family around him.
-In January 1968, Scotland Yard arrests him in Canada and brings him back.
-Eleven months after Wilson's escape, Ronnie Biggs goes over the wall at Wandsworth Prison. A furniture van waits beside it. A ladder comes over the thirty-foot wall during exercise time.
-Biggs has served fifteen months of thirty years.
-He reaches Paris, and plastic surgery. Then Australia — and, when police close in there, Rio de Janeiro, in Brazil.
-Brazil has no extradition treaty with Britain at that time. Biggs also becomes the father of a Brazilian son. He lives openly in Rio for many years.
-Buster Edwards had fled to Mexico. In 1966 he returns to England voluntarily, and is sentenced to fifteen years.
-Jimmy White holds out in England for three years, moving, hiding money, losing money, before his arrest in 1966. He receives eighteen years.
-And Bruce Reynolds? Still free. Mexico. Canada. France. Spending his share as he goes.
-How long can a man stay free when his face is the most famous face in the hunt?
-For Reynolds, the answer runs out in Torquay, in November 1968, where Tommy Butler arrests him. He receives twenty-five years, and is released ten years later.
-Exile, it turns out, is also a kind of sentence. It just has better weather — and no release date you can count on.
-Biggs's escape was planned by Paul Seaborne, a recently released prisoner. Two prisoners blocked the warders while Biggs and Eric Flower went over the wall. In Paris, Biggs paid for plastic surgery and new papers. Reynolds's exile spent the same way. He reached Mexico with his wife Angela, their son joining them later, and lived well on his share. When the money ran down, the family moved on — Canada, then France, under false identities.
+## Part 7 — The trial of the man who wasn't there
 
-## Part 8 — The Long Return
+The trial opened in Los Angeles in June 1970, and it lasted nine and a half months, then the longest murder trial in American history. The prosecution's problem sat in the courtroom every day, smirking. Manson had killed none of the seven victims. He had been nowhere near Cielo Drive. So Bugliosi tried the orders instead of the acts: the ranch, the prophecy, the girls who called him father and god, and above all Kasabian, who had watched both nights and lived inside the Family, describing how completely its members obeyed. Manson turned the courtroom into his stage. He carved an X into his forehead. The next morning, Atkins, Krenwinkel and Van Houten appeared with the same mark carved into theirs. In October he lunged across the defence table at Judge Charles Older with a sharpened pencil. Given an hour to speak, with the jury out of the room, he said this: these children that come at you with knives, they are your children. You taught them. I didn't teach them. I just tried to help them stand up. On 25 January 1971 the jury convicted all four defendants on every count, twenty seven counts in all. Manson: seven counts of first degree murder, and one of conspiracy, for killings committed by other people's hands. The trial had cost the state roughly a million dollars, and it was not over. On 29 March, the same jury said death. Watson, tried separately, was convicted that October. And Manson was convicted again, in a second trial, of ordering the murders of Gary Hinman and Donald Shea. Then the law itself intervened. On 18 February 1972 the California Supreme Court struck down the death penalty in the state. Every death sentence in the case became a life sentence, with the possibility of parole.
 
-Time does the rest, slowly.
-Jack Mills never returns to main-line driving. He retires, and dies in 1970. His death was from an unrelated illness, the record says — but he never overcame the trauma of that night.
-Buster Edwards, after prison, sells flowers outside Waterloo station in London. He dies in November 1994.
-Bruce Reynolds dies on 28 February 2013, aged eighty-one. Ronnie Biggs dies the same year, on 18 December, aged eighty-four.
-Between those endings sits the strangest homecoming of all.
-In May 2001, Biggs — seventy-one, his health failing after strokes — returns to England voluntarily. He says he wants to walk into a Margate pub as an Englishman and buy a pint of bitter.
-He is arrested on landing and sent back to prison to serve the rest of his sentence.
-Parole is refused in July 2009, the Justice Secretary calling him wholly unrepentant. Weeks later, on 6 August that year, he is released on compassionate grounds, two days before turning eighty.
-Most of the money was never recovered. That is the plain, stubborn fact under all the legend.
-The bulk of two point six million pounds, in used notes, simply thins out into the world — spent, hidden, lost, taken by other hands.
-What remains? A bridge in Buckinghamshire that people still call the Train Robbers' Bridge. A farmhouse lane. A board game with fingerprints.
-And a question that has outlived every man who could answer it.
-How do you stop a mail train in the middle of nowhere, in the middle of the night — and disappear with two point six million pounds before the country wakes up?
-They did it in about thirty minutes. The country has been waking up to it ever since.
-Secure carriages were brought back into service at once, and radios were recommended as a priority. In later years, the surviving robbers mostly met again at funerals. Charlie Wilson, the last of the robbers released, was shot dead at his villa in Marbella, Spain, in April 1990. 
+## Part 8 — The long echo
+
+Possibility is not the same as mercy. Charles Manson spent the remaining forty six years of his life in cells at San Quentin, Vacaville and Corcoran, and the parole board heard him twelve times, and refused him twelve times. He never admitted ordering anything. He died on 19 November 2017, aged eighty three, in a hospital in Kern County, a week after his birthday, still the most famous prisoner in America. The followers scattered into their own long sentences. Susan Atkins died in prison in 2009, California's longest serving woman prisoner, her last parole plea refused as she lay dying. Patricia Krenwinkel and Tex Watson remain inside. Bobby Beausoleil remains inside. Steve Grogan, who killed Donald Shea, led police to Shea's buried body in 1977, and was paroled in 1985, the first of the killers to go home. In 1975 a Family member who had not been charged with the murders, Lynette Fromme, pointed a pistol at President Gerald Ford in Sacramento, and missed her moment only because the gun did not fire. And on 11 July 2023, after fifty three years, Leslie Van Houten, who was nineteen on Waverly Drive, walked out of a California prison on parole, the only one of the Tate-LaBianca killers ever to be set free. Sharon Tate's unborn son would be in his fifties now. There is no photograph of the man who caused all of it holding a weapon at either house, because there cannot be. That was the design, and it was the defence, and in the end it was the conviction too. A jury decided that a man who never killed anyone with his own hands could still be the murderer. His weapon had never been a knife. His weapon was people who loved him.

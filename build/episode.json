@@ -1,6 +1,6 @@
 {
- "title": "THE GREAT TRAIN ROBBERY",
- "duration": 863.79,
+ "title": "MANSON",
+ "duration": 780.63,
  "world": [
   10000,
   4100
@@ -18,1063 +18,785 @@
   "serif": null
  },
  "assets": {
-  "sears": "../assets/sears_crossing.jpg",
-  "map": "../assets/map_gb.png",
-  "tpo": "../assets/travelling_post_office.jpg",
-  "reynolds": "../assets/bruce_reynolds.jpg",
-  "group": "../assets/train_robbers_group.jpg",
-  "biggs": "../assets/ronnie_biggs_mugshot.jpg",
-  "farm": "../assets/leatherslade_farm.jpg",
-  "bridge": "../assets/bridego_bridge.jpg",
-  "royalmail": "../assets/royal_mail_tpo.jpg",
-  "monopoly": "../assets/monopoly_board.jpg",
-  "oldbailey": "../assets/old_bailey.jpg",
-  "aylesbury": "../assets/aylesbury_court.jpg",
-  "wandsworth": "../assets/wandsworth_prison.jpg",
-  "rio": "../assets/rio_copacabana.jpg",
-  "plaque": "../assets/train_robbers_bridge_plaque.jpg"
+  "manson1971": "../assets/manson_1971.jpg",
+  "manson1968": "../assets/manson_1968.jpg",
+  "manson2017": "../assets/manson_2017.jpg",
+  "tate": "../assets/tate.jpg",
+  "atkins": "../assets/atkins.jpg",
+  "krenwinkel": "../assets/krenwinkel.jpg",
+  "vanhouten": "../assets/vanhouten.jpg",
+  "watson": "../assets/watson.jpg",
+  "beausoleil": "../assets/beausoleil.jpg",
+  "kasabian": "../assets/kasabian.jpg",
+  "fromme": "../assets/fromme.jpg",
+  "bugliosi": "../assets/bugliosi.jpg",
+  "cielo": "../assets/cielo_house.jpg",
+  "barker": "../assets/barker_ranch.jpg",
+  "deathvalley": "../assets/death_valley.jpg",
+  "haight": "../assets/haight_sign.jpg",
+  "halljustice": "../assets/hall_justice.jpg",
+  "susana": "../assets/santa_susana.jpg",
+  "killers": "../assets/killers_mugshots.jpg",
+  "map": "../assets/map_california.jpg"
  },
  "cards": [
   {
-   "img": "sears",
-   "cx": 620,
-   "cy": 640,
-   "w": 900,
-   "rot": -1.5,
+   "img": "manson1971",
+   "cx": 560,
+   "cy": 520,
+   "w": 620,
+   "rot": -1.0,
    "t": 0.0
   },
   {
-   "img": "map",
-   "cx": 1930,
-   "cy": 470,
-   "w": 620,
+   "img": "cielo",
+   "cx": 1900,
+   "cy": 450,
+   "w": 900,
    "rot": 1.0,
-   "t": 25.8
+   "t": 5.6
   },
   {
-   "img": "tpo",
-   "cx": 1230,
-   "cy": 1560,
-   "w": 1050,
-   "rot": -1.0,
-   "t": 32.8
-  },
-  {
-   "img": "reynolds",
-   "cx": 2900,
-   "cy": 500,
-   "w": 400,
-   "rot": 1.5,
-   "t": 98.9
-  },
-  {
-   "img": "group",
-   "cx": 3750,
-   "cy": 420,
-   "w": 920,
-   "rot": -1.0,
-   "t": 110.0
-  },
-  {
-   "img": "biggs",
-   "cx": 2900,
-   "cy": 1500,
-   "w": 320,
+   "img": "tate",
+   "cx": 620,
+   "cy": 1620,
+   "w": 480,
    "rot": -1.5,
-   "t": 142.3
+   "t": 14.92
   },
   {
-   "img": "farm",
-   "cx": 3750,
-   "cy": 1735,
-   "w": 840,
-   "rot": 0.8,
-   "t": 174.1
+   "img": "manson1968",
+   "cx": 3050,
+   "cy": 520,
+   "w": 600,
+   "rot": 1.5,
+   "t": 81.16
   },
   {
-   "img": "sears",
-   "cx": 5600,
-   "cy": 470,
-   "w": 800,
+   "img": "map",
+   "cx": 3050,
+   "cy": 1300,
+   "w": 600,
    "rot": 1.0,
-   "t": 205.7
+   "t": 109.78
   },
   {
-   "img": "bridge",
+   "img": "haight",
+   "cx": 4450,
+   "cy": 1300,
+   "w": 560,
+   "rot": -1.2,
+   "t": 127.82
+  },
+  {
+   "img": "susana",
    "cx": 5650,
-   "cy": 1690,
-   "w": 640,
-   "rot": -0.8,
-   "t": 250.7
+   "cy": 540,
+   "w": 980,
+   "rot": -1.5,
+   "t": 177.4
   },
   {
-   "img": "royalmail",
-   "cx": 6700,
-   "cy": 1750,
+   "img": "cielo",
+   "cx": 6950,
+   "cy": 1620,
+   "w": 700,
+   "rot": 1.2,
+   "t": 224.5
+  },
+  {
+   "img": "deathvalley",
+   "cx": 6050,
+   "cy": 1900,
+   "w": 900,
+   "rot": -1.0,
+   "t": 243.08
+  },
+  {
+   "img": "beausoleil",
+   "cx": 9350,
+   "cy": 520,
+   "w": 560,
+   "rot": 1.5,
+   "t": 309.63
+  },
+  {
+   "img": "map",
+   "cx": 9350,
+   "cy": 1300,
+   "w": 560,
+   "rot": -1.2,
+   "t": 311.67
+  },
+  {
+   "img": "cielo",
+   "cx": 620,
+   "cy": 2620,
+   "w": 900,
+   "rot": -1.0,
+   "t": 374.33
+  },
+  {
+   "img": "killers",
+   "cx": 1900,
+   "cy": 2560,
+   "w": 820,
+   "rot": 1.0,
+   "t": 377.73
+  },
+  {
+   "img": "tate",
+   "cx": 620,
+   "cy": 3650,
+   "w": 460,
+   "rot": 1.2,
+   "t": 398.73
+  },
+  {
+   "img": "vanhouten",
+   "cx": 1900,
+   "cy": 3950,
+   "w": 640,
+   "rot": -1.2,
+   "t": 459.81
+  },
+  {
+   "img": "barker",
+   "cx": 4450,
+   "cy": 2560,
+   "w": 760,
+   "rot": 1.2,
+   "t": 500.2
+  },
+  {
+   "img": "atkins",
+   "cx": 4450,
+   "cy": 3350,
+   "w": 480,
+   "rot": -1.0,
+   "t": 519.88
+  },
+  {
+   "img": "kasabian",
+   "cx": 3150,
+   "cy": 3825,
+   "w": 360,
+   "rot": 1.2,
+   "t": 552.0
+  },
+  {
+   "img": "susana",
+   "cx": 3720,
+   "cy": 2540,
+   "w": 560,
+   "rot": 1.0,
+   "t": 481.22
+  },
+  {
+   "img": "bugliosi",
+   "cx": 3800,
+   "cy": 3100,
+   "w": 520,
+   "rot": -1.2,
+   "t": 564.84
+  },
+  {
+   "img": "halljustice",
+   "cx": 5650,
+   "cy": 2620,
+   "w": 560,
+   "rot": -1.0,
+   "t": 572.31
+  },
+  {
+   "img": "manson1971",
+   "cx": 6950,
+   "cy": 2620,
+   "w": 500,
+   "rot": 1.2,
+   "t": 574.53
+  },
+  {
+   "img": "kasabian",
+   "cx": 5650,
+   "cy": 3500,
+   "w": 460,
+   "rot": -1.2,
+   "t": 594.31
+  },
+  {
+   "img": "manson2017",
+   "cx": 8150,
+   "cy": 2620,
+   "w": 520,
+   "rot": -1.0,
+   "t": 668.16
+  },
+  {
+   "img": "atkins",
+   "cx": 8150,
+   "cy": 3380,
+   "w": 420,
+   "rot": 1.2,
+   "t": 695.42
+  },
+  {
+   "img": "krenwinkel",
+   "cx": 9350,
+   "cy": 3380,
+   "w": 420,
+   "rot": -1.2,
+   "t": 702.0
+  },
+  {
+   "img": "watson",
+   "cx": 8750,
+   "cy": 3900,
+   "w": 460,
+   "rot": 1.0,
+   "t": 705.0
+  },
+  {
+   "img": "fromme",
+   "cx": 9350,
+   "cy": 3880,
+   "w": 340,
+   "rot": -1.0,
+   "t": 723.22
+  },
+  {
+   "img": "vanhouten",
+   "cx": 8750,
+   "cy": 3075,
    "w": 560,
    "rot": 1.2,
-   "t": 255.0
-  },
-  {
-   "img": "farm",
-   "cx": 8500,
-   "cy": 500,
-   "w": 1120,
-   "rot": -1.0,
-   "t": 305.6
-  },
-  {
-   "img": "monopoly",
-   "cx": 9550,
-   "cy": 1840,
-   "w": 860,
-   "rot": -1.2,
-   "t": 377.8
-  },
-  {
-   "img": "map",
-   "cx": 620,
-   "cy": 2500,
-   "w": 640,
-   "rot": -1.0,
-   "t": 406.0
-  },
-  {
-   "img": "oldbailey",
-   "cx": 1650,
-   "cy": 2500,
-   "w": 760,
-   "rot": 1.2,
-   "t": 412.7
-  },
-  {
-   "img": "group",
-   "cx": 620,
-   "cy": 3450,
-   "w": 960,
-   "rot": 0.8,
-   "t": 425.7
-  },
-  {
-   "img": "aylesbury",
-   "cx": 3150,
-   "cy": 2585,
-   "w": 660,
-   "rot": -1.2,
-   "t": 511.3
-  },
-  {
-   "img": "group",
-   "cx": 3600,
-   "cy": 3900,
-   "w": 760,
-   "rot": -0.8,
-   "t": 546.6
-  },
-  {
-   "img": "biggs",
-   "cx": 2700,
-   "cy": 3820,
-   "w": 360,
-   "rot": 1.2,
-   "t": 548.3
-  },
-  {
-   "img": "wandsworth",
-   "cx": 5700,
-   "cy": 3320,
-   "w": 1100,
-   "rot": 1.0,
-   "t": 624.8
-  },
-  {
-   "img": "biggs",
-   "cx": 6800,
-   "cy": 2480,
-   "w": 360,
-   "rot": -1.2,
-   "t": 650.6
-  },
-  {
-   "img": "rio",
-   "cx": 6850,
-   "cy": 3380,
-   "w": 940,
-   "rot": 0.8,
-   "t": 665.8
-  },
-  {
-   "img": "plaque",
-   "cx": 8100,
-   "cy": 2480,
-   "w": 840,
-   "rot": -1.0,
-   "t": 740.5
-  },
-  {
-   "img": "biggs",
-   "cx": 9250,
-   "cy": 3320,
-   "w": 360,
-   "rot": 1.2,
-   "t": 772.4
-  },
-  {
-   "img": "monopoly",
-   "cx": 8760,
-   "cy": 3320,
-   "w": 520,
-   "rot": 0.8,
-   "t": 817.1
+   "t": 730.78
   }
  ],
  "papers": [
   {
    "lines": [
     [
-     "THE HIGH VALUE PACKAGES COACH",
+     "TWO NIGHTS IN AUGUST",
      30
     ],
     [
-     "REGISTERED MAIL. BANK NOTES.",
+     "FIVE DEAD AT CIELO DRIVE \u2014 TWO MORE ACROSS THE CITY",
      22
     ],
     [
-     "MONEY BEING MOVED BETWEEN BANKS",
+     "NOTHING STOLEN. NO ROBBERY. NO ORDINARY REASON.",
      22
     ]
    ],
-   "cx": 2060,
+   "cx": 1870,
    "cy": 1180,
-   "w": 540,
-   "h": 360,
-   "rot": 1.0,
-   "t": 41.9
-  },
-  {
-   "lines": [
-    [
-     "THAT NIGHT \u2014 AND THE GAPS",
-     30
-    ],
-    [
-     "A BANK HOLIDAY WEEKEND: \u00a32.5\u2013\u00a33 MILLION EXPECTED",
-     22
-    ],
-    [
-     "NO GUARD. NO POLICE. NO ESCORT.",
-     22
-    ],
-    [
-     "SECURE COACHES OUT OF SERVICE \u2014 A RESERVE USED",
-     22
-    ],
-    [
-     "RADIOS CONSIDERED \u2014 SET ASIDE AS TOO EXPENSIVE",
-     22
-    ]
-   ],
-   "cx": 2060,
-   "cy": 1700,
-   "w": 540,
-   "h": 380,
-   "rot": -1.0,
-   "t": 60.3
-  },
-  {
-   "lines": [
-    [
-     "THE CORE GROUP",
-     30
-    ],
-    [
-     "GORDON GOODY \u2014 BUSTER EDWARDS",
-     22
-    ],
-    [
-     "CHARLIE WILSON",
-     22
-    ],
-    [
-     "SEVERAL GANGS, STITCHED TOGETHER",
-     22
-    ]
-   ],
-   "cx": 4620,
-   "cy": 420,
    "w": 560,
-   "h": 380,
-   "rot": 1.0,
-   "t": 110.0
-  },
-  {
-   "lines": [
-    [
-     "INSIDE INFORMATION",
-     30
-    ],
-    [
-     "'THE ULSTERMAN' \u2014 NEVER IDENTIFIED",
-     22
-    ],
-    [
-     "HE KNEW THE MONEY ON THE MAIL TRAINS",
-     22
-    ],
-    [
-     "2014: GOODY NAMED PATRICK McKENNA \u2014",
-     22
-    ],
-    [
-     "A CLAIM, DISPUTED. NOT SETTLED FACT.",
-     22
-    ]
-   ],
-   "cx": 3600,
-   "cy": 1180,
-   "w": 600,
-   "h": 420,
-   "rot": -1.0,
-   "t": 117.4
-  },
-  {
-   "lines": [
-    [
-     "RECRUITED FOR WHAT THEY KNEW",
-     30
-    ],
-    [
-     "ROGER CORDREY \u2014 THE SIGNALS",
-     22
-    ],
-    [
-     "THE SOUTH COAST RAIDERS \u2014 MUSCLE",
-     22
-    ],
-    [
-     "RONNIE BIGGS \u2014 ADDED LATE, A SMALL ROLE",
-     22
-    ],
-    [
-     "HE BROUGHT A RETIRED TRAIN DRIVER",
-     22
-    ]
-   ],
-   "cx": 4620,
-   "cy": 1180,
-   "w": 540,
-   "h": 420,
-   "rot": 1.0,
-   "t": 142.3
-  },
-  {
-   "lines": [
-    [
-     "THE FALSE SIGNAL",
-     30
-    ],
-    [
-     "THE GREEN LIGHT COVERED WITH A GLOVE",
-     22
-    ],
-    [
-     "THE RED POWERED BY A BATTERY",
-     22
-    ],
-    [
-     "THE LINESIDE TELEPHONE WIRES \u2014 CUT",
-     22
-    ]
-   ],
-   "cx": 6500,
-   "cy": 460,
-   "w": 540,
-   "h": 380,
-   "rot": -1.0,
-   "t": 211.9
-  },
-  {
-   "lines": [
-    [
-     "IN THE CAB",
-     30
-    ],
-    [
-     "DAVID WHITBY \u2014 OVERPOWERED",
-     22
-    ],
-    [
-     "JACK MILLS \u2014 STRUCK FROM BEHIND WITH A COSH",
-     22
-    ],
-    [
-     "LEFT SEMI-CONSCIOUS. HE NEVER FULLY RECOVERED.",
-     22
-    ]
-   ],
-   "cx": 5600,
-   "cy": 1140,
-   "w": 600,
-   "h": 360,
-   "rot": 1.0,
-   "t": 228.1
-  },
-  {
-   "lines": [
-    [
-     "THE PLAN BREAKS",
-     30
-    ],
-    [
-     "THE RETIRED DRIVER CANNOT DRIVE THIS ENGINE",
-     22
-    ],
-    [
-     "SHUNTING ENGINES \u2014 NOT AN ENGLISH ELECTRIC TYPE 4",
-     22
-    ],
-    [
-     "SO THE INJURED DRIVER MUST MOVE THE TRAIN",
-     22
-    ],
-    [
-     "HALF A MILE \u2014 TO A WHITE SHEET ON THE LINE",
-     22
-    ]
-   ],
-   "cx": 6650,
-   "cy": 1140,
-   "w": 600,
-   "h": 420,
-   "rot": -1.0,
-   "t": 238.0
-  },
-  {
-   "lines": [
-    [
-     "INSIDE THE COACH",
-     30
-    ],
-    [
-     "FRANK DEWHURST \u2014 IN CHARGE",
-     22
-    ],
-    [
-     "THOMAS KETT \u2014 ASSISTANT INSPECTOR",
-     22
-    ],
-    [
-     "STAFF FACE DOWN ON THE FLOOR",
-     22
-    ],
-    [
-     "ALARM RAISED 04:20 \u2014 A PASSING GOODS TRAIN",
-     22
-    ]
-   ],
-   "cx": 7150,
-   "cy": 460,
-   "w": 540,
-   "h": 380,
-   "rot": 1.0,
-   "t": 284.0
-  },
-  {
-   "lines": [
-    [
-     "THE COUNT",
-     30
-    ],
-    [
-     "SACKS OPENED \u2014 BANKNOTE WRAPPERS",
-     22
-    ],
-    [
-     "\u00a31 AND \u00a35 NOTES \u2014 TEN-SHILLING NOTES",
-     22
-    ],
-    [
-     "SCOTTISH AND IRISH NOTES TOO",
-     22
-    ]
-   ],
-   "cx": 9550,
-   "cy": 500,
-   "w": 520,
-   "h": 380,
-   "rot": 1.0,
-   "t": 316.5
-  },
-  {
-   "lines": [
-    [
-     "THE SPLIT",
-     30
-    ],
-    [
-     "SIXTEEN FULL SHARES \u2014 ABOUT \u00a3150,000 EACH",
-     22
-    ],
-    [
-     "SMALLER SUMS \u2014 'DRINKS' \u2014 FOR ASSOCIATES",
-     22
-    ],
-    [
-     "THE PRECISE SPLIT DIFFERS BY SOURCE",
-     22
-    ]
-   ],
-   "cx": 8500,
-   "cy": 1300,
-   "w": 540,
-   "h": 400,
-   "rot": -0.8,
-   "t": 324.7
-  },
-  {
-   "lines": [
-    [
-     "THE HALF-HOUR WARNING",
-     30
-    ],
-    [
-     "POLICE DRAW A CIRCLE \u2014 30-MILE RADIUS",
-     22
-    ],
-    [
-     "THE FARM IS INSIDE IT",
-     22
-    ],
-    [
-     "LEAVE FRIDAY \u2014 NOT SUNDAY",
-     22
-    ]
-   ],
-   "cx": 9550,
-   "cy": 1300,
-   "w": 520,
-   "h": 380,
-   "rot": 1.0,
-   "t": 344.7
-  },
-  {
-   "lines": [
-    [
-     "THE LOOSE END",
-     30
-    ],
-    [
-     "BRIAN FIELD WAS TO HAVE IT CLEANED AND BURNED",
-     22
-    ],
-    [
-     "IT WAS NOT BURNED",
-     22
-    ],
-    [
-     "13 AUGUST \u2014 POLICE CALL AT THE FARM",
-     22
-    ]
-   ],
-   "cx": 8500,
-   "cy": 1850,
-   "w": 540,
-   "h": 400,
-   "rot": 0.8,
-   "t": 354.7
-  },
-  {
-   "lines": [
-    [
-     "THEY HAD WIPED THE FARM",
-     30
-    ],
-    [
-     "THEY HAD MISSED THE GAME",
-     22
-    ],
-    [
-     "FINGERPRINTS \u2014 ON THE BOARD",
-     22
-    ],
-    [
-     "AND ON A KETCHUP BOTTLE",
-     22
-    ]
-   ],
-   "cx": 7750,
-   "cy": 1300,
-   "w": 500,
-   "h": 380,
-   "rot": 1.0,
-   "t": 382.3
-  },
-  {
-   "lines": [
-    [
-     "DCS TOMMY BUTLER",
-     30
-    ],
-    [
-     "TAKES THE FLYING SQUAD SIDE OF THE HUNT",
-     22
-    ],
-    [
-     "A SIX-MAN TRAIN ROBBERY SQUAD",
-     22
-    ],
-    [
-     "FINGERPRINTS FROM LEATHERSLADE GIVE NAMES",
-     22
-    ]
-   ],
-   "cx": 1650,
-   "cy": 3300,
-   "w": 600,
-   "h": 400,
-   "rot": -1.0,
-   "t": 414.2
-  },
-  {
-   "lines": [
-    [
-     "FIRST CAUGHT \u2014 ROGER CORDREY",
-     30
-    ],
-    [
-     "TAKEN IN BOURNEMOUTH",
-     22
-    ],
-    [
-     "LYING LOW WITH WILLIAM BOAL",
-     22
-    ],
-    [
-     "16 AUGUST \u2014 \u00a3100,900 FOUND IN DORKING WOODS",
-     22
-    ],
-    [
-     "A HOTEL RECEIPT POINTS BACK TO BRIAN FIELD",
-     22
-    ]
-   ],
-   "cx": 620,
-   "cy": 3930,
-   "w": 600,
    "h": 320,
    "rot": 1.0,
-   "t": 425.7
+   "t": 31.24
   },
   {
    "lines": [
     [
-     "BUTLER PUBLISHES THE PHOTOGRAPHS",
+     "THE PROBLEM FOR THE PROSECUTION",
      30
     ],
     [
-     "DISPUTED INSIDE THE INVESTIGATION ITSELF",
+     "THE MAN WHO SENT THEM WAS NOT THERE",
      22
     ],
     [
-     "IT SENT MOST OF THE ROBBERS TO GROUND",
-     22
-    ],
-    [
-     "SOME ALREADY ABROAD \u2014 SOME OUT FOR YEARS",
+     "ON THE SECOND NIGHT HE TIED THE OWNERS UP \u2014 AND LEFT",
      22
     ]
    ],
-   "cx": 1650,
-   "cy": 3930,
-   "w": 580,
-   "h": 340,
-   "rot": -1.0,
-   "t": 451.4
-  },
-  {
-   "lines": [
-    [
-     "FIRST AT THE SCENE \u2014 05:00",
-     30
-    ],
-    [
-     "CHIEF SUPERINTENDENT MALCOLM FEWTRELL",
-     22
-    ],
-    [
-     "BUCKINGHAMSHIRE CID",
-     22
-    ],
-    [
-     "BY LUNCHTIME \u2014 REFERRED TO SCOTLAND YARD",
-     22
-    ],
-    [
-     "TWO INVESTIGATIONS, JOINED BY FINGERPRINTS",
-     22
-    ]
-   ],
-   "cx": 2270,
-   "cy": 3200,
-   "w": 540,
-   "h": 420,
-   "rot": 0.8,
-   "t": 487.5
-  },
-  {
-   "lines": [
-    [
-     "THE COURT WAS TOO SMALL",
-     30
-    ],
-    [
-     "COUNCIL OFFICES CONVERTED FOR THE CASE",
-     22
-    ],
-    [
-     "51 DAYS \u2014 613 EXHIBITS \u2014 240 WITNESSES",
-     22
-    ],
-    [
-     "MR JUSTICE EDMUND DAVIES PRESIDES",
-     22
-    ]
-   ],
-   "cx": 4350,
-   "cy": 2500,
-   "w": 540,
-   "h": 360,
-   "rot": 1.0,
-   "t": 518.0
-  },
-  {
-   "lines": [
-    [
-     "11 FEBRUARY \u2014 JOHN DALY",
-     30
-    ],
-    [
-     "NO CASE TO ANSWER",
-     22
-    ],
-    [
-     "FINGERPRINTS ON THE MONOPOLY SET \u2014",
-     22
-    ],
-    [
-     "AND GOING UNDERGROUND. NOT ENOUGH.",
-     22
-    ],
-    [
-     "THE JUDGE DIRECTS THE JURY TO ACQUIT",
-     22
-    ]
-   ],
-   "cx": 3180,
-   "cy": 3450,
-   "w": 500,
-   "h": 420,
-   "rot": -1.0,
-   "t": 528.4
-  },
-  {
-   "lines": [
-    [
-     "15 APRIL \u2014 ELEVEN MEN SENTENCED",
-     30
-    ],
-    [
-     "SEVEN RECEIVE THIRTY YEARS EACH",
-     22
-    ],
-    [
-     "BIGGS \u2014 GOODY \u2014 WILSON \u2014 WISBEY",
-     22
-    ],
-    [
-     "WELCH \u2014 HUSSEY \u2014 ROY JAMES",
-     22
-    ],
-    [
-     "CORDREY 20 \u2014 THE FIELDS 25 EACH \u2014 BOAL 24",
-     22
-    ],
-    [
-     "WHEATER, THE SOLICITOR \u2014 3 YEARS",
-     22
-    ]
-   ],
-   "cx": 4350,
-   "cy": 3350,
-   "w": 540,
-   "h": 400,
-   "rot": 0.8,
-   "t": 546.6
-  },
-  {
-   "lines": [
-    [
-     "THE APPEALS \u2014 JULY 1964",
-     30
-    ],
-    [
-     "CORDREY AND BOAL: CONSPIRACY QUASHED",
-     22
-    ],
-    [
-     "THE FIELDS' CONSPIRACY APPEALS ALLOWED",
-     22
-    ],
-    [
-     "BOAL \u2014 A MISCARRIAGE OF JUSTICE,",
-     22
-    ],
-    [
-     "POLICE LATER ADMITTED. HE DIED IN PRISON IN 1970.",
-     22
-    ]
-   ],
-   "cx": 4350,
-   "cy": 3900,
-   "w": 520,
-   "h": 340,
-   "rot": -1.0,
-   "t": 578.6
-  },
-  {
-   "lines": [
-    [
-     "12 AUGUST 1964 \u2014 CHARLIE WILSON ESCAPES",
-     30
-    ],
-    [
-     "WINSON GREEN PRISON, BIRMINGHAM",
-     22
-    ],
-    [
-     "OUT IN UNDER THREE MINUTES",
-     22
-    ],
-    [
-     "THE TEAM THAT BROKE IN WAS NEVER CAUGHT",
-     22
-    ],
-    [
-     "PARIS \u2014 MEXICO \u2014 CANADA",
-     22
-    ],
-    [
-     "ARRESTED IN CANADA, JANUARY 1968",
-     22
-    ]
-   ],
-   "cx": 5700,
-   "cy": 2500,
+   "cx": 1300,
+   "cy": 1000,
    "w": 560,
-   "h": 420,
-   "rot": -1.0,
-   "t": 624.8
+   "h": 320,
+   "rot": -0.8,
+   "t": 55.66
   },
   {
    "lines": [
     [
-     "THE OTHERS COME IN",
+     "MADE IN PRISON",
      30
     ],
     [
-     "BUSTER EDWARDS \u2014 BACK VOLUNTARILY, 1966",
+     "REFORM SCHOOLS FROM BOYHOOD \u2014 SENT AWAY AT THIRTEEN",
      22
     ],
     [
-     "SENTENCED TO FIFTEEN YEARS",
+     "RELEASED 21 MARCH 1967 \u2014 MORE THAN HALF HIS LIFE INSIDE",
      22
     ],
     [
-     "JIMMY WHITE \u2014 THREE YEARS HIDING IN ENGLAND",
-     22
-    ],
-    [
-     "ARRESTED 1966 \u2014 EIGHTEEN YEARS",
+     "HE ASKED TO STAY. THEY LET HIM OUT.",
      22
     ]
    ],
-   "cx": 5700,
-   "cy": 3900,
-   "w": 600,
-   "h": 340,
-   "rot": 1.0,
-   "t": 680.5
-  },
-  {
-   "lines": [
-    [
-     "AND BRUCE REYNOLDS? STILL FREE",
-     30
-    ],
-    [
-     "MEXICO \u2014 CANADA \u2014 FRANCE",
-     22
-    ],
-    [
-     "SPENDING HIS SHARE AS HE GOES",
-     22
-    ],
-    [
-     "ARRESTED BY BUTLER AT TORQUAY, NOVEMBER 1968",
-     22
-    ],
-    [
-     "TWENTY-FIVE YEARS \u2014 RELEASED TEN YEARS LATER",
-     22
-    ]
-   ],
-   "cx": 6850,
-   "cy": 3920,
-   "w": 580,
-   "h": 340,
-   "rot": -1.0,
-   "t": 695.0
-  },
-  {
-   "lines": [
-    [
-     "JACK MILLS",
-     30
-    ],
-    [
-     "NEVER RETURNED TO MAIN-LINE DRIVING",
-     22
-    ],
-    [
-     "RETIRED \u2014 AND DIED IN 1970",
-     22
-    ],
-    [
-     "HE NEVER OVERCAME THE TRAUMA OF THAT NIGHT",
-     22
-    ]
-   ],
-   "cx": 9250,
-   "cy": 2480,
-   "w": 580,
-   "h": 400,
-   "rot": 1.0,
-   "t": 742.4
-  },
-  {
-   "lines": [
-    [
-     "THE ENDINGS",
-     30
-    ],
-    [
-     "BUSTER EDWARDS \u2014 FLOWERS AT WATERLOO",
-     22
-    ],
-    [
-     "DIED NOVEMBER 1994",
-     22
-    ],
-    [
-     "BRUCE REYNOLDS \u2014 DIED 28 FEBRUARY 2013, AGED 81",
-     22
-    ],
-    [
-     "RONNIE BIGGS \u2014 DIED 18 DECEMBER 2013, AGED 84",
-     22
-    ]
-   ],
-   "cx": 8100,
-   "cy": 3320,
+   "cx": 4450,
+   "cy": 540,
    "w": 560,
    "h": 400,
    "rot": -0.8,
-   "t": 758.4
+   "t": 92.72
   },
   {
    "lines": [
     [
-     "THE HOMECOMING",
+     "THE FAMILY",
      30
     ],
     [
-     "MAY 2001 \u2014 HE RETURNS, HEALTH FAILING, AGED 71",
+     "RUNAWAYS \u2014 MOSTLY GIRLS, MOSTLY VERY YOUNG",
      22
     ],
     [
-     "ARRESTED ON LANDING \u2014 BACK TO PRISON",
+     "HE DECIDED WHAT THEY ATE, WORE AND BELIEVED",
      22
     ],
     [
-     "PAROLE REFUSED JULY 2009 \u2014 'WHOLLY UNREPENTANT'",
-     22
-    ],
-    [
-     "RELEASED 6 AUGUST 2009 \u2014 COMPASSIONATE GROUNDS",
+     "THEY CALLED HIM FATHER",
      22
     ]
    ],
-   "cx": 8100,
+   "cx": 3750,
+   "cy": 1780,
+   "w": 560,
+   "h": 400,
+   "rot": 0.8,
+   "t": 152.08
+  },
+  {
+   "lines": [
+    [
+     "GEORGE SPAHN \u2014 ELDERLY, NEARLY BLIND",
+     30
+    ],
+    [
+     "THE GIRLS LOOKED AFTER HIM. THE FAMILY LIVED RENT FREE.",
+     22
+    ],
+    [
+     "STOLEN CREDIT CARDS. OTHER PEOPLE'S RUBBISH.",
+     22
+    ]
+   ],
+   "cx": 6950,
+   "cy": 540,
+   "w": 560,
+   "h": 360,
+   "rot": 1.0,
+   "t": 183.4
+  },
+  {
+   "lines": [
+    [
+     "THE MUSIC DREAM",
+     30
+    ],
+    [
+     "DENNIS WILSON OF THE BEACH BOYS TOOK THEM IN FOR A SUMMER",
+     22
+    ],
+    [
+     "PRODUCER TERRY MELCHER LISTENED \u2014 AND DID NOT SIGN HIM",
+     22
+    ]
+   ],
+   "cx": 5650,
+   "cy": 1500,
+   "w": 560,
+   "h": 360,
+   "rot": -0.8,
+   "t": 206.44
+  },
+  {
+   "lines": [
+    [
+     "HELTER SKELTER \u2014 THE PROPHECY",
+     30
+    ],
+    [
+     "HEARD IN THE BEATLES' WHITE ALBUM, 1968",
+     22
+    ],
+    [
+     "A RACE WAR. THE FAMILY HIDDEN UNDERGROUND.",
+     22
+    ],
+    [
+     "THEN THE FAMILY WOULD RULE WHAT WAS LEFT",
+     22
+    ]
+   ],
+   "cx": 6950,
+   "cy": 1150,
+   "w": 560,
+   "h": 400,
+   "rot": 0.8,
+   "t": 252.72
+  },
+  {
+   "lines": [
+    [
+     "1 JULY 1969 \u2014 HIS OWN HAND",
+     30
+    ],
+    [
+     "MANSON SHOT BERNARD CROWE AND LEFT HIM FOR DEAD",
+     22
+    ],
+    [
+     "CROWE LIVED. MANSON BELIEVED HE HAD KILLED A BLACK PANTHER.",
+     22
+    ]
+   ],
+   "cx": 8150,
+   "cy": 495,
+   "w": 560,
+   "h": 360,
+   "rot": -0.8,
+   "t": 295.13
+  },
+  {
+   "lines": [
+    [
+     "GARY HINMAN \u2014 HELD TWO DAYS IN HIS OWN HOUSE",
+     30
+    ],
+    [
+     "MANSON CAME, AND CUT HIM, BY THE TESTIMONY",
+     22
+    ],
+    [
+     "BEAUSOLEIL KILLED HIM \u2014 27 JULY 1969",
+     22
+    ]
+   ],
+   "cx": 8150,
+   "cy": 1300,
+   "w": 560,
+   "h": 400,
+   "rot": 1.0,
+   "t": 314.09
+  },
+  {
+   "lines": [
+    [
+     "TWO STORIES FOR WHAT CAME NEXT",
+     30
+    ],
+    [
+     "THE PROSECUTION: HE STARTED HIS RACE WAR HIMSELF",
+     22
+    ],
+    [
+     "THE OTHER CLAIM: COPYCAT KILLINGS, TO FREE BEAUSOLEIL",
+     22
+    ]
+   ],
+   "cx": 8750,
+   "cy": 1780,
+   "w": 580,
+   "h": 360,
+   "rot": -1.0,
+   "t": 351.81
+  },
+  {
+   "lines": [
+    [
+     "THE FIRST NIGHT \u2014 FIVE DEAD",
+     30
+    ],
+    [
+     "STEVEN PARENT, 18 \u2014 JAY SEBRING \u2014 ABIGAIL FOLGER",
+     22
+    ],
+    [
+     "WOJCIECH FRYKOWSKI \u2014 SHARON TATE AND HER UNBORN SON",
+     22
+    ],
+    [
+     "ONE WORD ON THE DOOR, IN BLOOD: PIG",
+     22
+    ]
+   ],
+   "cx": 1900,
+   "cy": 3400,
+   "w": 560,
+   "h": 400,
+   "rot": -0.8,
+   "t": 391.31
+  },
+  {
+   "lines": [
+    [
+     "THE SECOND NIGHT \u2014 WAVERLY DRIVE",
+     30
+    ],
+    [
+     "MANSON WENT IN FIRST, AND TIED THEM UP",
+     22
+    ],
+    [
+     "LENO AND ROSEMARY LABIANCA",
+     22
+    ],
+    [
+     "HIS HANDS HELD THE ROPE. NOT THE KNIVES.",
+     22
+    ]
+   ],
+   "cx": 1250,
+   "cy": 3950,
+   "w": 560,
+   "h": 400,
+   "rot": 0.8,
+   "t": 444.75
+  },
+  {
+   "lines": [
+    [
+     "16 AUGUST 1969 \u2014 THE SPAHN RAID",
+     30
+    ],
+    [
+     "ARRESTED OVER STOLEN CARS \u2014 ALL RELEASED",
+     22
+    ],
+    [
+     "A WRONG DATE ON THE WARRANT SET THEM FREE",
+     22
+    ]
+   ],
+   "cx": 3150,
+   "cy": 2560,
+   "w": 560,
+   "h": 360,
+   "rot": -0.8,
+   "t": 481.22
+  },
+  {
+   "lines": [
+    [
+     "DONALD 'SHORTY' SHEA \u2014 THE RANCH HAND",
+     30
+    ],
+    [
+     "MURDERED AND BURIED BEHIND THE RANCH",
+     22
+    ],
+    [
+     "HE KNEW TOO MUCH ABOUT EVERYTHING",
+     22
+    ]
+   ],
+   "cx": 3150,
+   "cy": 3380,
+   "w": 540,
+   "h": 320,
+   "rot": 1.0,
+   "t": 493.66
+  },
+  {
+   "lines": [
+    [
+     "6 NOVEMBER 1969 \u2014 THE BOAST",
+     30
+    ],
+    [
+     "ATKINS TELLS HER CELLMATE EVERYTHING",
+     22
+    ],
+    [
+     "VIRGINIA GRAHAM GOES TO THE AUTHORITIES",
+     22
+    ],
+    [
+     "RONNIE HOWARD TOO \u2014 AND THE $25,000 REWARD",
+     22
+    ]
+   ],
+   "cx": 3750,
+   "cy": 3880,
+   "w": 560,
+   "h": 400,
+   "rot": 0.8,
+   "t": 526.28
+  },
+  {
+   "lines": [
+    [
+     "THE X ON HIS FOREHEAD",
+     30
+    ],
+    [
+     "THE NEXT MORNING, HIS FOLLOWERS WORE THE SAME MARK",
+     22
+    ],
+    [
+     "OCTOBER 1970 \u2014 HE LUNGES AT THE JUDGE WITH A PENCIL",
+     22
+    ]
+   ],
+   "cx": 6950,
+   "cy": 3450,
+   "w": 560,
+   "h": 360,
+   "rot": 0.8,
+   "t": 603.53
+  },
+  {
+   "lines": [
+    [
+     "MANSON, GIVEN AN HOUR TO SPEAK:",
+     30
+    ],
+    [
+     "'THESE CHILDREN THAT COME AT YOU WITH KNIVES \u2014",
+     22
+    ],
+    [
+     "THEY ARE YOUR CHILDREN. YOU TAUGHT THEM.'",
+     22
+    ]
+   ],
+   "cx": 6250,
    "cy": 3900,
+   "w": 560,
+   "h": 320,
+   "rot": -0.8,
+   "t": 619.87
+  },
+  {
+   "lines": [
+    [
+     "25 JANUARY 1971 \u2014 GUILTY ON EVERY COUNT",
+     30
+    ],
+    [
+     "SEVEN MURDERS AND A CONSPIRACY \u2014 BY OTHER HANDS",
+     22
+    ],
+    [
+     "29 MARCH 1971 \u2014 THE JURY SAYS DEATH",
+     22
+    ]
+   ],
+   "cx": 6250,
+   "cy": 3075,
+   "w": 560,
+   "h": 360,
+   "rot": 1.0,
+   "t": 626.11
+  },
+  {
+   "lines": [
+    [
+     "SAVED BY THE LAW ITSELF",
+     30
+    ],
+    [
+     "18 FEBRUARY 1972 \u2014 CALIFORNIA STRIKES DOWN THE DEATH PENALTY",
+     22
+    ],
+    [
+     "EVERY DEATH SENTENCE BECOMES LIFE",
+     22
+    ]
+   ],
+   "cx": 6950,
+   "cy": 3920,
+   "w": 560,
+   "h": 320,
+   "rot": -1.0,
+   "t": 657.01
+  },
+  {
+   "lines": [
+    [
+     "TWELVE PAROLE HEARINGS. TWELVE REFUSALS.",
+     30
+    ],
+    [
+     "HE NEVER ADMITTED ORDERING ANYTHING",
+     22
+    ],
+    [
+     "NINE LIFE SENTENCES \u2014 SERVED TO THE END",
+     22
+    ]
+   ],
+   "cx": 9350,
+   "cy": 2560,
+   "w": 560,
+   "h": 360,
+   "rot": 1.0,
+   "t": 676.9
+  },
+  {
+   "lines": [
+    [
+     "STEVE GROGAN \u2014 LED POLICE TO SHEA'S BODY, 1977",
+     30
+    ],
+    [
+     "PAROLED 1985 \u2014 THE FIRST OF THE KILLERS TO GO HOME",
+     22
+    ],
+    [
+     "LYNETTE FROMME POINTED A PISTOL AT PRESIDENT FORD, 1975",
+     22
+    ]
+   ],
+   "cx": 7850,
+   "cy": 3920,
    "w": 540,
    "h": 340,
-   "rot": 1.0,
-   "t": 772.4
-  },
-  {
-   "lines": [
-    [
-     "MOST OF THE MONEY WAS NEVER RECOVERED",
-     30
-    ],
-    [
-     "\u00a32.6 MILLION IN USED NOTES \u2014",
-     22
-    ],
-    [
-     "SPENT, HIDDEN, LOST, TAKEN BY OTHER HANDS",
-     22
-    ]
-   ],
-   "cx": 9250,
-   "cy": 3920,
-   "w": 460,
-   "h": 300,
-   "rot": -1.0,
-   "t": 800.0
+   "rot": 0.8,
+   "t": 708.8
   }
  ],
  "stamps": [
   {
-   "text": "FOUND",
-   "cx": 8500,
-   "cy": 620,
+   "text": "POLITICAL PIGGY",
+   "cx": 8150,
+   "cy": 1420,
    "rot": -8,
-   "t": 366.2
+   "t": 330.93
   },
   {
-   "text": "SENTENCED",
-   "cx": 3150,
-   "cy": 2680,
+   "text": "GUILTY",
+   "cx": 6250,
+   "cy": 3150,
    "rot": -8,
-   "t": 546.6
-  },
-  {
-   "text": "ESCAPED",
-   "cx": 5700,
-   "cy": 2620,
-   "rot": -8,
-   "t": 628.5
+   "t": 627.0
   }
  ],
  "tags": [
   {
    "anchor": [
+    1900,
+    100.28125
+   ],
+   "text": "10050 CIELO DRIVE \u2014 BENEDICT CANYON",
+   "t": 7.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
     620,
-    254.0
+    1146.126582278481
    ],
-   "text": "SEARS CROSSING \u2014 THE FALSE SIGNAL",
-   "t": 7.36,
+   "text": "SHARON TATE \u2014 26",
+   "t": 16.0,
    "off": [
     -320,
     -40
@@ -1082,11 +804,11 @@
   },
   {
    "anchor": [
-    1930,
-    25.765258215962433
+    3050,
+    101.0
    ],
-   "text": "LEDBURN, BUCKINGHAMSHIRE",
-   "t": 28.7,
+   "text": "CHARLES MILLES MANSON \u2014 BORN 1934",
+   "t": 83.0,
    "off": [
     -320,
     -40
@@ -1094,11 +816,11 @@
   },
   {
    "anchor": [
-    1230,
-    1122.25
+    3050,
+    911.6122448979592
    ],
-   "text": "THE UP SPECIAL \u2014 GLASGOW TO LONDON",
-   "t": 33.5,
+   "text": "TERMINAL ISLAND TO SAN FRANCISCO \u2014 1967",
+   "t": 112.0,
    "off": [
     -320,
     -40
@@ -1106,71 +828,11 @@
   },
   {
    "anchor": [
-    2900,
-    22.666666666666686
+    4450,
+    882.725
    ],
-   "text": "BRUCE REYNOLDS \u2014 THE LEADER",
-   "t": 104.5,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    3600,
-    920
-   ],
-   "text": "THE ULSTERMAN",
-   "t": 119.8,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    4620,
-    920
-   ],
-   "text": "ROGER CORDREY \u2014 THE SIGNALS",
-   "t": 142.3,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    3750,
-    1376.0
-   ],
-   "text": "LEATHERSLADE FARM \u2014 THE HIDEOUT",
-   "t": 174.1,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    5600,
-    122.0
-   ],
-   "text": "SEARS CROSSING \u2014 JUST AFTER 03:00",
-   "t": 207.9,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    5600,
-    880
-   ],
-   "text": "JACK MILLS \u2014 THE DRIVER",
-   "t": 228.1,
+   "text": "THE HAIGHT-ASHBURY \u2014 SUMMER OF LOVE",
+   "t": 130.0,
    "off": [
     -320,
     -40
@@ -1179,10 +841,10 @@
   {
    "anchor": [
     5650,
-    1301.3846153846155
+    79.19375000000002
    ],
-   "text": "BRIDEGO BRIDGE",
-   "t": 250.7,
+   "text": "SPAHN MOVIE RANCH \u2014 THE OLD WESTERN SETS",
+   "t": 180.0,
    "off": [
     -320,
     -40
@@ -1190,11 +852,11 @@
   },
   {
    "anchor": [
-    8500,
-    36.0
+    6950,
+    1338.21875
    ],
-   "text": "LEATHERSLADE FARM \u2014 27 MILES AWAY",
-   "t": 310.0,
+   "text": "10050 CIELO DRIVE \u2014 MELCHER'S OLD HOUSE",
+   "t": 227.0,
    "off": [
     -320,
     -40
@@ -1202,11 +864,11 @@
   },
   {
    "anchor": [
-    8500,
-    1570
+    6050,
+    1711.15625
    ],
-   "text": "IT WAS NOT BURNED",
-   "t": 360.9,
+   "text": "DEATH VALLEY \u2014 THE DESERT OF THE PROPHECY",
+   "t": 246.0,
    "off": [
     -320,
     -40
@@ -1214,11 +876,11 @@
   },
   {
    "anchor": [
-    9550,
-    1473.5
+    9350,
+    152.13333333333333
    ],
-   "text": "THE MONOPOLY BOARD",
-   "t": 377.8,
+   "text": "BOBBY BEAUSOLEIL",
+   "t": 311.0,
    "off": [
     -320,
     -40
@@ -1226,11 +888,11 @@
   },
   {
    "anchor": [
-    1650,
-    2179.90625
+    9350,
+    934.5714285714286
    ],
-   "text": "LONDON \u2014 THE FLYING SQUAD",
-   "t": 414.2,
+   "text": "TOPANGA CANYON",
+   "t": 313.0,
    "off": [
     -320,
     -40
@@ -1239,10 +901,70 @@
   {
    "anchor": [
     620,
-    3203.472463768116
+    2270.28125
    ],
-   "text": "THE WANTED MEN",
-   "t": 425.7,
+   "text": "10050 CIELO DRIVE \u2014 8 AUGUST 1969",
+   "t": 376.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    1900,
+    2366.5968586387435
+   ],
+   "text": "WATSON \u2014 ATKINS \u2014 KRENWINKEL \u2014 KASABIAN",
+   "t": 379.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    620,
+    3194.0379746835442
+   ],
+   "text": "SHARON TATE \u2014 EIGHT AND A HALF MONTHS PREGNANT",
+   "t": 400.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    1900,
+    3693.8
+   ],
+   "text": "LESLIE VAN HOUTEN \u2014 19",
+   "t": 461.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    4450,
+    2255.225
+   ],
+   "text": "BARKER RANCH \u2014 DEATH VALLEY",
+   "t": 502.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    4450,
+    2922.0
+   ],
+   "text": "SUSAN ATKINS \u2014 SYBIL BRAND INSTITUTE",
+   "t": 522.0,
    "off": [
     -320,
     -40
@@ -1251,10 +973,10 @@
   {
    "anchor": [
     3150,
-    2046.0
+    3519.9876880984953
    ],
-   "text": "AYLESBURY \u2014 THE TRIAL OPENS",
-   "t": 512.2,
+   "text": "LINDA KASABIAN \u2014 SURRENDERS",
+   "t": 554.0,
    "off": [
     -320,
     -40
@@ -1262,11 +984,11 @@
   },
   {
    "anchor": [
-    3600,
-    3690
+    3720,
+    2257.825
    ],
-   "text": "THIRTY YEARS \u2014 FOR ROBBERY",
-   "t": 549.8,
+   "text": "SPAHN RANCH \u2014 RAIDED 16 AUGUST",
+   "t": 483.0,
    "off": [
     -320,
     -40
@@ -1274,11 +996,11 @@
   },
   {
    "anchor": [
-    5700,
-    2210
+    3800,
+    2848.05078125
    ],
-   "text": "WINSON GREEN PRISON",
-   "t": 628.5,
+   "text": "VINCENT BUGLIOSI \u2014 THE PROSECUTOR",
+   "t": 566.0,
    "off": [
     -320,
     -40
@@ -1286,11 +1008,11 @@
   },
   {
    "anchor": [
-    5700,
-    3147.3878326996196
+    5650,
+    2156.0
    ],
-   "text": "WANDSWORTH PRISON",
-   "t": 651.6,
+   "text": "THE HALL OF JUSTICE \u2014 LOS ANGELES",
+   "t": 574.0,
    "off": [
     -320,
     -40
@@ -1298,11 +1020,11 @@
   },
   {
    "anchor": [
-    6800,
-    2179.211009174312
+    6950,
+    2195.244935543278
    ],
-   "text": "BIGGS \u2014 15 MONTHS OF 30 YEARS",
-   "t": 658.8,
+   "text": "THE ACCUSED",
+   "t": 576.0,
    "off": [
     -320,
     -40
@@ -1310,11 +1032,11 @@
   },
   {
    "anchor": [
-    6850,
-    3022.6666666666665
+    5650,
+    3122.484268125855
    ],
-   "text": "RIO DE JANEIRO \u2014 NO EXTRADITION TREATY",
-   "t": 665.8,
+   "text": "LINDA KASABIAN \u2014 THE STAR WITNESS",
+   "t": 596.0,
    "off": [
     -320,
     -40
@@ -1322,11 +1044,11 @@
   },
   {
    "anchor": [
-    8100,
-    2098.6595744680853
+    8150,
+    2251.0
    ],
-   "text": "THE TRAIN ROBBERS' BRIDGE",
-   "t": 742.4,
+   "text": "CHARLES MANSON \u2014 THE LAST YEARS",
+   "t": 670.0,
    "off": [
     -320,
     -40
@@ -1334,383 +1056,675 @@
   },
   {
    "anchor": [
-    9250,
-    3019.211009174312
+    8150,
+    3000.0
    ],
-   "text": "BIGGS COMES HOME \u2014 MAY 2001",
-   "t": 772.4,
+   "text": "SUSAN ATKINS \u2014 DIED IN PRISON, 2009",
+   "t": 697.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    9350,
+    3058.9961089494163
+   ],
+   "text": "PATRICIA KRENWINKEL \u2014 STILL INSIDE",
+   "t": 704.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    8750,
+    3687.7418032786886
+   ],
+   "text": "TEX WATSON \u2014 STILL INSIDE",
+   "t": 706.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    9350,
+    3656.0
+   ],
+   "text": "LYNETTE 'SQUEAKY' FROMME",
+   "t": 725.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    8750,
+    2845.325
+   ],
+   "text": "LESLIE VAN HOUTEN \u2014 PAROLED 11 JULY 2023",
+   "t": 733.0,
    "off": [
     -320,
     -40
    ]
   }
  ],
- "finale_t": 850.5,
+ "finale_t": 767.4,
  "lines": [
   {
    "a": [
+    560,
+    520
+   ],
+   "b": [
+    1900,
+    450
+   ],
+   "t": 5.6,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1900,
+    450
+   ],
+   "b": [
     620,
-    640
+    1620
    ],
-   "b": [
-    1930,
-    470
-   ],
-   "t": 25.8,
+   "t": 14.92,
    "dur": 0.9
   },
   {
    "a": [
-    620,
-    640
+    1900,
+    450
    ],
    "b": [
-    1230,
-    1560
-   ],
-   "t": 32.8,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1230,
-    1560
-   ],
-   "b": [
-    2060,
+    1870,
     1180
    ],
-   "t": 41.9,
+   "t": 31.24,
    "dur": 0.9
   },
   {
    "a": [
-    2900,
-    500
-   ],
-   "b": [
-    3750,
-    420
-   ],
-   "t": 110.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3750,
-    420
-   ],
-   "b": [
-    3600,
+    1870,
     1180
    ],
-   "t": 117.4,
+   "b": [
+    560,
+    520
+   ],
+   "t": 48.36,
    "dur": 0.9
   },
   {
    "a": [
-    2900,
-    500
+    560,
+    520
    ],
    "b": [
-    4620,
-    1180
+    1300,
+    1000
    ],
-   "t": 142.3,
+   "t": 55.66,
    "dur": 0.9
   },
   {
    "a": [
-    2900,
-    500
+    1300,
+    1000
    ],
    "b": [
-    2900,
-    1500
+    560,
+    520
    ],
-   "t": 153.7,
+   "t": 79.02,
    "dur": 0.9
   },
   {
    "a": [
-    3750,
-    420
+    3050,
+    520
    ],
    "b": [
-    3750,
-    1735
+    4450,
+    540
    ],
-   "t": 174.1,
+   "t": 92.72,
    "dur": 0.9
   },
   {
    "a": [
-    5600,
-    470
+    4450,
+    540
    ],
    "b": [
-    6500,
-    460
-   ],
-   "t": 211.9,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5600,
-    470
-   ],
-   "b": [
-    5650,
-    1690
-   ],
-   "t": 250.7,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5650,
-    1690
-   ],
-   "b": [
-    6700,
-    1750
-   ],
-   "t": 255.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8500,
-    500
-   ],
-   "b": [
-    9550,
-    500
-   ],
-   "t": 316.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8500,
-    500
-   ],
-   "b": [
-    8500,
+    3050,
     1300
    ],
-   "t": 324.7,
+   "t": 109.78,
    "dur": 0.9
   },
   {
    "a": [
-    8500,
-    500
+    3050,
+    1300
    ],
    "b": [
-    8500,
-    1850
+    4450,
+    1300
    ],
-   "t": 354.7,
+   "t": 127.82,
    "dur": 0.9
   },
   {
    "a": [
-    8500,
-    500
+    4450,
+    1300
    ],
    "b": [
-    9550,
-    1840
+    3750,
+    1780
    ],
-   "t": 377.8,
+   "t": 152.08,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3050,
+    520
+   ],
+   "b": [
+    3750,
+    1780
+   ],
+   "t": 153.84,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    540
+   ],
+   "b": [
+    6950,
+    540
+   ],
+   "t": 183.4,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    540
+   ],
+   "b": [
+    5650,
+    1500
+   ],
+   "t": 206.44,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    1500
+   ],
+   "b": [
+    6950,
+    1620
+   ],
+   "t": 224.5,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6950,
+    1620
+   ],
+   "b": [
+    6050,
+    1900
+   ],
+   "t": 243.08,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6050,
+    1900
+   ],
+   "b": [
+    6950,
+    1150
+   ],
+   "t": 252.72,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    495
+   ],
+   "b": [
+    9350,
+    520
+   ],
+   "t": 309.63,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9350,
+    520
+   ],
+   "b": [
+    9350,
+    1300
+   ],
+   "t": 311.67,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9350,
+    520
+   ],
+   "b": [
+    8150,
+    1300
+   ],
+   "t": 314.09,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    1300
+   ],
+   "b": [
+    8750,
+    1780
+   ],
+   "t": 351.81,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9350,
+    520
+   ],
+   "b": [
+    8750,
+    1780
+   ],
+   "t": 351.81,
    "dur": 0.9
   },
   {
    "a": [
     620,
-    2500
+    2620
    ],
    "b": [
-    1650,
-    2500
+    1900,
+    2560
    ],
-   "t": 412.7,
+   "t": 377.73,
    "dur": 0.9
   },
   {
    "a": [
-    1650,
-    2500
+    1900,
+    2560
+   ],
+   "b": [
+    1900,
+    3400
+   ],
+   "t": 391.31,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    620,
+    2620
    ],
    "b": [
     620,
-    3450
+    3650
    ],
-   "t": 425.7,
+   "t": 398.73,
    "dur": 0.9
   },
   {
    "a": [
     620,
-    3450
+    2620
    ],
    "b": [
-    2270,
-    3200
+    1250,
+    3950
    ],
-   "t": 487.5,
+   "t": 444.75,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1250,
+    3950
+   ],
+   "b": [
+    1900,
+    3950
+   ],
+   "t": 459.81,
    "dur": 0.9
   },
   {
    "a": [
     3150,
-    2585
+    2560
    ],
    "b": [
-    4350,
-    2500
-   ],
-   "t": 518.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
     3150,
-    2585
-   ],
-   "b": [
-    4350,
-    3350
-   ],
-   "t": 546.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3150,
-    2585
-   ],
-   "b": [
-    3600,
-    3900
-   ],
-   "t": 546.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5700,
-    2500
-   ],
-   "b": [
-    5700,
-    3320
-   ],
-   "t": 650.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5700,
-    3320
-   ],
-   "b": [
-    6800,
-    2480
-   ],
-   "t": 650.6,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6800,
-    2480
-   ],
-   "b": [
-    6850,
     3380
    ],
-   "t": 665.8,
+   "t": 493.66,
    "dur": 0.9
   },
   {
    "a": [
-    8100,
-    2480
+    3150,
+    2560
    ],
    "b": [
-    9250,
-    2480
+    4450,
+    2560
    ],
-   "t": 742.4,
+   "t": 500.2,
    "dur": 0.9
   },
   {
    "a": [
-    8100,
-    2480
+    4450,
+    2560
    ],
    "b": [
-    9250,
-    3320
+    4450,
+    3350
    ],
-   "t": 772.4,
+   "t": 519.88,
    "dur": 0.9
   },
   {
    "a": [
-    8100,
-    2480
+    4450,
+    3350
    ],
    "b": [
-    8760,
-    3320
+    3750,
+    3880
    ],
-   "t": 817.1,
+   "t": 526.28,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3750,
+    3880
+   ],
+   "b": [
+    3150,
+    3825
+   ],
+   "t": 552.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3720,
+    2540
+   ],
+   "b": [
+    3150,
+    2560
+   ],
+   "t": 481.22,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3150,
+    3825
+   ],
+   "b": [
+    3800,
+    3100
+   ],
+   "t": 564.84,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    2620
+   ],
+   "b": [
+    6950,
+    2620
+   ],
+   "t": 574.53,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    2620
+   ],
+   "b": [
+    5650,
+    3500
+   ],
+   "t": 594.31,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    3500
+   ],
+   "b": [
+    6950,
+    2620
+   ],
+   "t": 594.31,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6950,
+    2620
+   ],
+   "b": [
+    6950,
+    3450
+   ],
+   "t": 603.53,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6950,
+    3450
+   ],
+   "b": [
+    6250,
+    3900
+   ],
+   "t": 619.87,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
+    3500
+   ],
+   "b": [
+    6250,
+    3075
+   ],
+   "t": 626.11,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6950,
+    2620
+   ],
+   "b": [
+    6250,
+    3075
+   ],
+   "t": 626.11,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6250,
+    3075
+   ],
+   "b": [
+    6950,
+    3920
+   ],
+   "t": 657.01,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    2620
+   ],
+   "b": [
+    9350,
+    2560
+   ],
+   "t": 676.9,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    2620
+   ],
+   "b": [
+    8150,
+    3380
+   ],
+   "t": 695.42,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    3380
+   ],
+   "b": [
+    9350,
+    3380
+   ],
+   "t": 702.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9350,
+    3380
+   ],
+   "b": [
+    8750,
+    3900
+   ],
+   "t": 705.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    3380
+   ],
+   "b": [
+    7850,
+    3920
+   ],
+   "t": 708.8,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    7850,
+    3920
+   ],
+   "b": [
+    9350,
+    3880
+   ],
+   "t": 723.22,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9350,
+    3880
+   ],
+   "b": [
+    8750,
+    3075
+   ],
+   "t": 730.78,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    2620
+   ],
+   "b": [
+    8750,
+    3075
+   ],
+   "t": 734.5,
    "dur": 0.9
   }
  ],
  "ells": [
   {
    "c": [
-    620,
-    640
-   ],
-   "rx": 480,
-   "ry": 380,
-   "t": 7.36,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    5600,
-    470
-   ],
-   "rx": 430,
-   "ry": 340,
-   "t": 211.9,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    9550,
-    1840
-   ],
-   "rx": 400,
-   "ry": 320,
-   "t": 382.3,
-   "dur": 0.5
-  },
-  {
-   "c": [
-    3150,
-    2585
+    560,
+    520
    ],
    "rx": 340,
    "ry": 500,
-   "t": 512.2,
+   "t": 3.2,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    620,
+    2620
+   ],
+   "rx": 470,
+   "ry": 320,
+   "t": 376.5,
    "dur": 0.5
   }
  ],
@@ -1719,174 +1733,217 @@
  "counters": [
   {
    "c": [
-    1230,
-    1560
+    560,
+    520
    ],
-   "t": 49.9,
+   "t": 79.02,
    "dur": 2.5,
    "from": 0,
-   "to": 300000,
-   "label": "USUAL LOAD \u2014 \u00a3",
-   "size": 118
-  },
-  {
-   "c": [
-    4350,
-    800
-   ],
-   "t": 202.8,
-   "dur": 2.5,
-   "from": 0,
-   "to": 17,
-   "label": "FULL SHARES",
-   "size": 118
-  },
-  {
-   "c": [
-    5650,
-    1690
-   ],
-   "t": 272.0,
-   "dur": 2.5,
-   "from": 0,
-   "to": 128,
-   "label": "SACKS \u2014 ALL BUT EIGHT TAKEN",
-   "size": 118
-  },
-  {
-   "c": [
-    8500,
-    500
-   ],
-   "t": 324.7,
-   "dur": 2.5,
-   "from": 0,
-   "to": 16,
-   "label": "FULL SHARES",
-   "size": 118
+   "to": 9,
+   "label": "DEAD BY THE SUMMER'S END",
+   "size": 100
   },
   {
    "c": [
     620,
-    2500
+    2620
    ],
-   "t": 406.1,
+   "t": 465.0,
    "dur": 2.5,
    "from": 0,
-   "to": 10000,
-   "label": "REWARD \u2014 \u00a3",
+   "to": 7,
+   "label": "DEAD IN TWO NIGHTS",
+   "size": 118
+  },
+  {
+   "c": [
+    4450,
+    2560
+   ],
+   "t": 511.28,
+   "dur": 2.5,
+   "from": 0,
+   "to": 24,
+   "label": "ARRESTED AT BARKER RANCH",
+   "size": 118
+  },
+  {
+   "c": [
+    6250,
+    3075
+   ],
+   "t": 631.93,
+   "dur": 2.5,
+   "from": 0,
+   "to": 27,
+   "label": "COUNTS \u2014 ALL GUILTY",
+   "size": 118
+  },
+  {
+   "c": [
+    8150,
+    2620
+   ],
+   "t": 679.04,
+   "dur": 2.5,
+   "from": 0,
+   "to": 12,
+   "label": "PAROLE REFUSALS",
+   "size": 118
+  },
+  {
+   "c": [
+    8750,
+    3075
+   ],
+   "t": 733.28,
+   "dur": 2.5,
+   "from": 0,
+   "to": 53,
+   "label": "YEARS INSIDE",
    "size": 118
   }
  ],
  "overlays": {
   "year_cards": [
    {
-    "t0": 25.3,
-    "t1": 29.3,
-    "top": "THE NIGHT TRAIN \u2014 8 AUGUST",
-    "year": "1963"
+    "t0": 4.6,
+    "t1": 8.6,
+    "top": "AUGUST \u2014 CIELO DRIVE",
+    "year": "1969"
    },
    {
-    "t0": 125.3,
-    "t1": 129.3,
-    "top": "GOODY NAMES THE ULSTERMAN",
-    "year": "2014"
+    "t0": 82.2,
+    "t1": 86.2,
+    "top": "BORN IN CINCINNATI",
+    "year": "1934"
    },
    {
-    "t0": 512.0,
-    "t1": 516.0,
-    "top": "THE TRIAL OPENS \u2014 20 JANUARY",
-    "year": "1964"
+    "t0": 108.8,
+    "t1": 112.8,
+    "top": "RELEASED FROM TERMINAL ISLAND \u2014 21 MARCH",
+    "year": "1967"
    },
    {
-    "t0": 592.2,
-    "t1": 596.2,
-    "top": "BOAL DIES IN PRISON",
-    "year": "1970"
-   },
-   {
-    "t0": 624.3,
-    "t1": 628.3,
-    "top": "WILSON ESCAPES \u2014 12 AUGUST",
-    "year": "1964"
-   },
-   {
-    "t0": 642.2,
-    "t1": 646.2,
-    "top": "WILSON RECAPTURED \u2014 JANUARY",
+    "t0": 173.7,
+    "t1": 177.7,
+    "top": "THE FAMILY AT SPAHN RANCH",
     "year": "1968"
    },
    {
-    "t0": 678.1,
-    "t1": 682.1,
-    "top": "EDWARDS COMES HOME",
-    "year": "1966"
+    "t0": 228.0,
+    "t1": 232.0,
+    "top": "THE HOUSE AT CIELO DRIVE",
+    "year": "1969"
    },
    {
-    "t0": 688.0,
-    "t1": 692.0,
-    "top": "WHITE ARRESTED",
-    "year": "1966"
-   },
-   {
-    "t0": 703.2,
-    "t1": 707.2,
-    "top": "REYNOLDS ARRESTED \u2014 NOVEMBER",
+    "t0": 242.8,
+    "t1": 246.8,
+    "top": "THE WHITE ALBUM",
     "year": "1968"
    },
    {
-    "t0": 745.6,
-    "t1": 749.6,
-    "top": "JACK MILLS DIES",
+    "t0": 282.0,
+    "t1": 286.0,
+    "top": "THE SUMMER CLOSES IN",
+    "year": "1969"
+   },
+   {
+    "t0": 294.1,
+    "t1": 298.1,
+    "top": "MANSON SHOOTS CROWE \u2014 1 JULY",
+    "year": "1969"
+   },
+   {
+    "t0": 373.3,
+    "t1": 377.3,
+    "top": "THE FIRST NIGHT \u2014 8 AUGUST",
+    "year": "1969"
+   },
+   {
+    "t0": 480.2,
+    "t1": 484.2,
+    "top": "THE SPAHN RAID \u2014 16 AUGUST",
+    "year": "1969"
+   },
+   {
+    "t0": 525.3,
+    "t1": 529.3,
+    "top": "ATKINS TALKS \u2014 6 NOVEMBER",
+    "year": "1969"
+   },
+   {
+    "t0": 571.3,
+    "t1": 575.3,
+    "top": "THE TRIAL OPENS \u2014 JUNE",
     "year": "1970"
    },
    {
-    "t0": 757.4,
-    "t1": 760.9,
-    "top": "EDWARDS DIES \u2014 NOVEMBER",
-    "year": "1994"
+    "t0": 625.1,
+    "t1": 629.1,
+    "top": "GUILTY \u2014 25 JANUARY",
+    "year": "1971"
    },
    {
-    "t0": 761.1,
-    "t1": 765.1,
-    "top": "REYNOLDS DIES \u2014 28 FEBRUARY",
-    "year": "2013"
+    "t0": 656.0,
+    "t1": 660.0,
+    "top": "THE DEATH PENALTY FALLS \u2014 18 FEBRUARY",
+    "year": "1972"
    },
    {
-    "t0": 771.4,
-    "t1": 775.4,
-    "top": "BIGGS COMES HOME \u2014 MAY",
-    "year": "2001"
+    "t0": 682.1,
+    "t1": 686.1,
+    "top": "MANSON DIES \u2014 19 NOVEMBER",
+    "year": "2017"
    },
    {
-    "t0": 787.6,
-    "t1": 791.6,
-    "top": "PAROLE REFUSED \u2014 JULY",
+    "t0": 694.4,
+    "t1": 698.4,
+    "top": "ATKINS DIES IN PRISON",
     "year": "2009"
    },
    {
-    "t0": 847.4,
-    "t1": 850.4,
-    "top": "WILSON KILLED \u2014 APRIL",
-    "year": "1990"
+    "t0": 711.9,
+    "t1": 714.9,
+    "top": "GROGAN LEADS POLICE TO THE BODY",
+    "year": "1977"
+   },
+   {
+    "t0": 714.9,
+    "t1": 718.3,
+    "top": "GROGAN PAROLED",
+    "year": "1985"
+   },
+   {
+    "t0": 719.0,
+    "t1": 723.0,
+    "top": "FROMME AND THE PRESIDENT",
+    "year": "1975"
+   },
+   {
+    "t0": 729.8,
+    "t1": 733.8,
+    "top": "VAN HOUTEN PAROLED \u2014 11 JULY",
+    "year": "2023"
    }
   ],
   "thesis": {
-   "t0": 850.5,
-   "t1": 857.5,
-   "line1": "THEY VANISHED WITH \u00a32.6 MILLION.",
-   "strike_t": 854.5,
-   "line2": "IN ABOUT THIRTY MINUTES.",
-   "line2_t": 855.7
+   "t0": 767.4,
+   "t1": 774.4,
+   "line1": "HE NEVER HELD THE KNIVES.",
+   "strike_t": 770.9,
+   "line2": "HIS WEAPON WAS PEOPLE.",
+   "line2_t": 772.6
   },
   "end_title": {
-   "t0": 858.5,
-   "title": "GONE IN 30 MINUTES.",
-   "sub": "THE GREAT TRAIN ROBBERY"
+   "t0": 775.4,
+   "title": "HE WASN'T THERE.",
+   "sub": "MANSON"
   }
  },
  "shakes": [
-  546.6
+  330.93,
+  627.0
  ],
  "flashes": [],
  "captions": {
@@ -1897,31 +1954,31 @@
    },
    {
     "file": "../voice/part2_v2_words.json",
-    "offset": 98.88
+    "offset": 81.0
    },
    {
     "file": "../voice/part3_v2_words.json",
-    "offset": 205.74
+    "offset": 174.72
    },
    {
     "file": "../voice/part4_v2_words.json",
-    "offset": 305.6
+    "offset": 280.19
    },
    {
     "file": "../voice/part5_v2_words.json",
-    "offset": 406.04
+    "offset": 373.84
    },
    {
     "file": "../voice/part6_v2_words.json",
-    "offset": 511.25
+    "offset": 474.6
    },
    {
     "file": "../voice/part7_v2_words.json",
-    "offset": 624.83
+    "offset": 570.39
    },
    {
     "file": "../voice/part8_v2_words.json",
-    "offset": 740.48
+    "offset": 668.16
    }
   ],
   "style": "sans",
@@ -1933,1252 +1990,1609 @@
  "camera": [
   [
    0.0,
-   620,
-   640,
-   1.32,
-   0
-  ],
-  [
-   5.18,
-   662,
-   666,
-   1.412,
-   0
-  ],
-  [
-   7.4,
-   620,
-   640,
-   1.5,
-   0
-  ],
-  [
-   13.4,
-   662,
-   666,
-   1.605,
-   0
-  ],
-  [
-   25.8,
-   1930,
-   470,
-   1.2,
-   0
-  ],
-  [
-   30.7,
-   1972,
-   496,
-   1.284,
-   0
-  ],
-  [
-   32.8,
-   1230,
-   1560,
-   1.15,
-   0
-  ],
-  [
-   38.8,
-   1272,
-   1586,
-   1.23,
-   0
-  ],
-  [
-   41.9,
-   2060,
-   1180,
-   1.05,
-   0
-  ],
-  [
-   47.5,
-   2102,
-   1206,
-   1.124,
-   0
-  ],
-  [
-   49.9,
-   1230,
-   1560,
-   1.2,
-   0
-  ],
-  [
-   55.9,
-   1272,
-   1586,
-   1.284,
-   0
-  ],
-  [
-   63.0,
-   2060,
-   1700,
-   1.0,
-   0
-  ],
-  [
-   69.0,
-   2102,
-   1726,
-   1.07,
-   0
-  ],
-  [
-   72.7,
-   620,
-   640,
+   560,
+   520,
    1.35,
    0
   ],
   [
-   77.81,
-   662,
-   666,
+   2.24,
+   602,
+   546,
    1.445,
    0
   ],
   [
-   80.0,
-   2060,
-   1700,
-   1.05,
-   0
-  ],
-  [
-   86.0,
-   2102,
-   1726,
-   1.124,
-   0
-  ],
-  [
-   92.0,
-   1230,
-   1560,
+   3.2,
+   560,
+   520,
    1.5,
    0
   ],
   [
-   94.45,
-   1272,
-   1586,
-   1.605,
-   0
-  ],
-  [
-   95.5,
-   1230,
-   1560,
-   2.0,
-   0
-  ],
-  [
-   97.88,
-   1272,
-   1586,
-   2.14,
-   0
-  ],
-  [
-   98.9,
-   2900,
-   500,
-   1.3,
-   0
-  ],
-  [
-   102.82,
-   2942,
-   526,
-   1.391,
-   0
-  ],
-  [
-   104.5,
-   2900,
-   500,
-   1.45,
-   0
-  ],
-  [
-   108.35,
-   2942,
-   526,
-   1.552,
-   0
-  ],
-  [
-   110.0,
-   3600,
-   650,
-   0.92,
-   0
-  ],
-  [
-   115.18,
-   3642,
-   676,
-   0.984,
-   0
-  ],
-  [
-   117.4,
-   3350,
-   1050,
-   0.85,
-   0
-  ],
-  [
-   123.4,
-   3392,
-   1076,
-   0.909,
-   0
-  ],
-  [
-   129.1,
-   3350,
-   1050,
-   0.9,
-   0
-  ],
-  [
-   135.1,
-   3392,
-   1076,
-   0.963,
-   0
-  ],
-  [
-   142.3,
-   3900,
-   1050,
-   0.85,
-   0
-  ],
-  [
-   148.3,
-   3942,
-   1076,
-   0.909,
-   0
-  ],
-  [
-   153.7,
-   2900,
-   1500,
-   1.3,
-   0
-  ],
-  [
-   159.7,
-   2942,
-   1526,
-   1.391,
-   0
-  ],
-  [
-   174.1,
-   3750,
-   1735,
-   1.15,
-   0
-  ],
-  [
-   179.63,
-   3792,
-   1761,
-   1.23,
-   0
-  ],
-  [
-   182.0,
-   3700,
-   1000,
-   0.66,
-   0
-  ],
-  [
-   188.0,
-   3742,
-   1026,
-   0.706,
-   0
-  ],
-  [
-   197.0,
-   3950,
-   1100,
-   0.68,
-   0
-  ],
-  [
-   201.55,
-   3992,
-   1126,
-   0.728,
-   0
-  ],
-  [
-   203.5,
-   3750,
-   1735,
-   1.5,
-   0
-  ],
-  [
-   205.2,
-   3750,
-   1735,
-   1.95,
-   0
-  ],
-  [
-   205.7,
-   5600,
-   470,
-   1.25,
-   0
-  ],
-  [
-   210.04,
-   5642,
-   496,
-   1.338,
-   0
-  ],
-  [
-   211.9,
-   6150,
-   600,
-   0.9,
-   0
-  ],
-  [
-   215.12,
-   6192,
-   626,
-   0.963,
-   0
-  ],
-  [
-   216.5,
-   5600,
-   470,
-   1.35,
-   0
-  ],
-  [
-   222.5,
-   5642,
-   496,
-   1.445,
-   0
-  ],
-  [
-   228.1,
-   5900,
-   950,
-   0.85,
-   0
-  ],
-  [
-   234.1,
-   5942,
-   976,
-   0.909,
-   0
-  ],
-  [
-   238.0,
-   6200,
-   1250,
-   0.85,
-   0
-  ],
-  [
-   244.0,
-   6242,
-   1276,
-   0.909,
-   0
-  ],
-  [
-   252.0,
-   5750,
-   1500,
-   1.05,
-   0
-  ],
-  [
-   254.1,
-   5792,
-   1526,
-   1.124,
-   0
-  ],
-  [
-   255.0,
-   6700,
-   1750,
-   1.1,
-   0
-  ],
-  [
-   261.0,
-   6742,
-   1776,
-   1.177,
-   0
-  ],
-  [
-   267.0,
-   6150,
-   1700,
-   0.85,
-   0
-  ],
-  [
-   273.0,
-   6192,
-   1726,
-   0.909,
-   0
-  ],
-  [
-   284.0,
-   6400,
-   900,
-   0.8,
-   0
-  ],
-  [
-   290.0,
-   6442,
-   926,
-   0.856,
-   0
-  ],
-  [
-   300.0,
-   5650,
-   1690,
-   1.5,
-   0
-  ],
-  [
-   302.1,
-   5692,
-   1716,
-   1.605,
-   0
-  ],
-  [
-   303.0,
-   5650,
-   1690,
-   1.95,
-   0
-  ],
-  [
-   305.6,
-   8500,
-   500,
-   1.2,
-   0
-  ],
-  [
-   311.6,
-   8542,
-   526,
-   1.284,
-   0
-  ],
-  [
-   316.5,
-   9200,
-   700,
-   0.92,
-   0
-  ],
-  [
-   322.24,
-   9242,
-   726,
-   0.984,
-   0
-  ],
-  [
-   324.7,
-   8700,
-   1150,
-   0.85,
-   0
-  ],
-  [
-   330.7,
-   8742,
-   1176,
-   0.909,
-   0
-  ],
-  [
-   344.7,
-   9100,
-   1250,
-   0.85,
-   0
-  ],
-  [
-   350.7,
-   9142,
-   1276,
-   0.909,
-   0
-  ],
-  [
-   354.7,
-   8500,
-   900,
-   1.0,
-   0
-  ],
-  [
-   360.7,
-   8542,
-   926,
-   1.07,
-   0
-  ],
-  [
-   366.2,
-   8500,
-   500,
-   1.25,
-   0
-  ],
-  [
-   372.2,
-   8542,
-   526,
-   1.338,
-   0
-  ],
-  [
-   377.8,
-   9550,
-   1840,
-   1.2,
-   0
-  ],
-  [
-   382.07,
-   9592,
-   1866,
-   1.284,
-   0
-  ],
-  [
-   383.9,
-   8100,
-   1300,
-   0.62,
-   0
-  ],
-  [
-   386.0,
-   8150,
-   1320,
-   0.58,
-   0
-  ],
-  [
-   392.0,
-   8192,
-   1346,
-   0.621,
-   0
-  ],
-  [
-   400.0,
-   8300,
-   1350,
-   0.6,
-   0
-  ],
-  [
-   403.64,
-   8342,
-   1376,
-   0.642,
-   0
-  ],
-  [
-   405.2,
-   9550,
-   1840,
-   1.5,
-   0
-  ],
-  [
-   405.8,
-   9550,
-   1840,
-   1.9,
-   0
-  ],
-  [
-   406.0,
-   620,
-   2500,
-   1.25,
-   0
-  ],
-  [
-   410.69,
-   662,
-   2526,
-   1.338,
-   0
-  ],
-  [
-   412.7,
-   1300,
-   2500,
-   0.92,
-   0
-  ],
-  [
-   417.81,
-   1342,
-   2526,
-   0.984,
-   0
-  ],
-  [
-   420.0,
-   1400,
-   2900,
-   0.88,
-   0
-  ],
-  [
-   423.99,
-   1442,
-   2926,
-   0.942,
-   0
-  ],
-  [
-   425.7,
-   620,
-   3450,
-   1.1,
-   0
-  ],
-  [
-   431.51,
-   662,
-   3476,
-   1.177,
-   0
-  ],
-  [
-   434.0,
-   900,
-   3700,
-   0.9,
-   0
-  ],
-  [
-   440.0,
-   942,
-   3726,
-   0.963,
-   0
-  ],
-  [
-   451.4,
-   1400,
-   3700,
-   0.9,
-   0
-  ],
-  [
-   457.4,
-   1442,
-   3726,
-   0.963,
-   0
-  ],
-  [
-   470.0,
-   1300,
-   3200,
-   0.8,
-   0
-  ],
-  [
-   476.0,
-   1342,
-   3226,
-   0.856,
-   0
-  ],
-  [
-   487.5,
+   5.6,
    1900,
-   3200,
-   0.88,
-   0
-  ],
-  [
-   493.5,
-   1942,
-   3226,
-   0.942,
-   0
-  ],
-  [
-   505.0,
-   620,
-   3450,
-   1.5,
-   0
-  ],
-  [
-   507.1,
-   662,
-   3476,
-   1.605,
-   0
-  ],
-  [
-   508.0,
-   620,
-   3450,
-   1.95,
-   0
-  ],
-  [
-   510.31,
-   662,
-   3476,
-   2.087,
-   0
-  ],
-  [
-   511.3,
-   3150,
-   2550,
-   1.25,
-   0
-  ],
-  [
-   515.99,
-   3192,
-   2576,
-   1.338,
-   0
-  ],
-  [
-   518.0,
-   3800,
-   2500,
-   0.9,
-   0
-  ],
-  [
-   523.81,
-   3842,
-   2526,
-   0.963,
-   0
-  ],
-  [
-   526.3,
-   3750,
-   2500,
-   0.88,
-   0
-  ],
-  [
-   528.4,
-   3400,
-   3200,
-   0.88,
-   0
-  ],
-  [
-   534.4,
-   3442,
-   3226,
-   0.942,
-   0
-  ],
-  [
-   546.6,
-   3700,
-   3250,
-   0.82,
-   0
-  ],
-  [
-   548.84,
-   3742,
-   3276,
-   0.877,
-   0
-  ],
-  [
-   549.8,
-   3600,
-   3900,
+   450,
    1.15,
    0
   ],
   [
-   555.8,
-   3642,
-   3926,
+   11.6,
+   1942,
+   476,
    1.23,
    0
   ],
   [
-   566.8,
-   3700,
-   3250,
-   0.86,
+   14.92,
+   620,
+   1620,
+   1.15,
    0
   ],
   [
-   572.8,
-   3742,
-   3276,
-   0.92,
+   18.57,
+   662,
+   1646,
+   1.23,
    0
   ],
   [
-   578.6,
-   3700,
-   3100,
+   20.14,
+   620,
+   1620,
+   1.3,
+   0
+  ],
+  [
+   26.14,
+   662,
+   1646,
+   1.391,
+   0
+  ],
+  [
+   31.24,
+   1600,
+   900,
+   0.85,
+   0
+  ],
+  [
+   34.49,
+   1642,
+   926,
+   0.909,
+   0
+  ],
+  [
+   35.88,
+   1600,
+   900,
+   0.88,
+   0
+  ],
+  [
+   41.88,
+   1642,
+   926,
+   0.942,
+   0
+  ],
+  [
+   48.36,
+   560,
+   520,
+   1.3,
+   0
+  ],
+  [
+   53.47,
+   602,
+   546,
+   1.391,
+   0
+  ],
+  [
+   55.66,
+   1275,
+   1010,
+   0.78,
+   0
+  ],
+  [
+   58.0,
+   1250,
+   1025,
+   0.72,
+   0
+  ],
+  [
+   59.5,
+   1251,
+   1026,
+   0.715,
+   0
+  ],
+  [
+   61.0,
+   1250,
+   1025,
+   0.72,
+   0
+  ],
+  [
+   63.5,
+   1252,
+   1027,
    0.7,
    0
   ],
   [
-   584.6,
-   3742,
-   3126,
-   0.749,
+   66.0,
+   1255,
+   1030,
+   0.68,
    0
   ],
   [
-   590.0,
+   68.5,
+   1255,
+   1030,
+   0.67,
+   0
+  ],
+  [
+   71.0,
+   1252,
+   1027,
+   0.665,
+   0
+  ],
+  [
+   73.5,
+   1250,
+   1025,
+   0.67,
+   0
+  ],
+  [
+   76.0,
+   1250,
+   1025,
+   0.69,
+   0
+  ],
+  [
+   78.5,
+   1250,
+   1025,
+   0.71,
+   0
+  ],
+  [
+   80.5,
+   3050,
+   520,
+   1.2,
+   0
+  ],
+  [
+   81.16,
+   3050,
+   520,
+   1.3,
+   0
+  ],
+  [
+   87.16,
+   3092,
+   546,
+   1.391,
+   0
+  ],
+  [
+   92.72,
    3750,
-   3120,
-   0.68,
+   800,
+   0.85,
    0
   ],
   [
-   595.6,
+   98.72,
    3792,
-   3146,
-   0.728,
+   826,
+   0.909,
    0
   ],
   [
-   598.0,
-   3700,
-   3100,
-   0.66,
+   109.78,
+   3050,
+   1300,
+   1.15,
    0
   ],
   [
-   604.0,
-   3742,
-   3126,
-   0.706,
+   115.78,
+   3092,
+   1326,
+   1.23,
    0
   ],
   [
-   612.0,
-   3950,
-   3200,
-   0.68,
+   121.4,
+   3400,
+   1100,
+   0.85,
    0
   ],
   [
-   616.2,
-   3992,
-   3226,
-   0.728,
+   125.89,
+   3442,
+   1126,
+   0.909,
    0
   ],
   [
-   618.0,
-   3150,
-   2550,
-   1.5,
+   127.82,
+   4450,
+   1300,
+   1.15,
    0
   ],
   [
-   620.1,
-   3192,
-   2576,
-   1.605,
+   130.62,
+   4450,
+   1300,
+   1.25,
    0
   ],
   [
-   621.0,
-   3150,
-   2550,
-   1.95,
+   136.62,
+   4492,
+   1326,
+   1.338,
    0
   ],
   [
-   623.66,
-   3192,
-   2576,
-   2.087,
-   0
-  ],
-  [
-   624.8,
-   5900,
-   2950,
+   140.0,
+   3750,
+   1050,
    0.8,
    0
   ],
   [
-   630.54,
-   5942,
-   2976,
+   146.0,
+   3792,
+   1076,
    0.856,
    0
   ],
   [
-   633.0,
+   152.08,
+   3750,
+   1780,
+   1.05,
+   0
+  ],
+  [
+   157.62,
+   3792,
+   1806,
+   1.124,
+   0
+  ],
+  [
+   160.0,
+   3750,
+   1025,
+   0.85,
+   0
+  ],
+  [
+   165.6,
+   3792,
+   1051,
+   0.909,
+   0
+  ],
+  [
+   168.0,
+   3750,
+   1025,
+   0.8,
+   0
+  ],
+  [
+   171.85,
+   3792,
+   1051,
+   0.856,
+   0
+  ],
+  [
+   173.5,
+   5650,
+   560,
+   1.2,
+   0
+  ],
+  [
+   176.23,
+   5692,
+   586,
+   1.284,
+   0
+  ],
+  [
+   177.4,
+   5650,
+   540,
+   1.2,
+   0
+  ],
+  [
+   181.6,
+   5692,
+   566,
+   1.284,
+   0
+  ],
+  [
+   183.4,
+   6400,
+   700,
+   0.85,
+   0
+  ],
+  [
+   189.4,
+   6442,
+   726,
+   0.909,
+   0
+  ],
+  [
+   197.0,
+   6250,
+   1025,
+   0.72,
+   0
+  ],
+  [
+   203.0,
+   6292,
+   1051,
+   0.77,
+   0
+  ],
+  [
+   206.44,
    5900,
-   2950,
-   0.86,
-   0
-  ],
-  [
-   639.0,
-   5942,
-   2976,
-   0.92,
-   0
-  ],
-  [
-   643.1,
-   5800,
-   2800,
+   1350,
    0.88,
    0
   ],
   [
-   648.35,
-   5842,
-   2826,
+   211.86,
+   5942,
+   1376,
    0.942,
    0
   ],
   [
-   650.6,
-   5700,
-   3320,
+   214.18,
+   5950,
+   1400,
+   0.92,
+   0
+  ],
+  [
+   220.18,
+   5992,
+   1426,
+   0.984,
+   0
+  ],
+  [
+   224.5,
+   6950,
+   1620,
+   1.15,
+   0
+  ],
+  [
+   230.45,
+   6992,
+   1646,
+   1.23,
+   0
+  ],
+  [
+   233.0,
+   6950,
+   1620,
+   1.22,
+   0
+  ],
+  [
+   239.0,
+   6992,
+   1646,
+   1.305,
+   0
+  ],
+  [
+   243.08,
+   6050,
+   1900,
+   1.1,
+   0
+  ],
+  [
+   249.08,
+   6092,
+   1926,
+   1.177,
+   0
+  ],
+  [
+   252.72,
+   6950,
+   1150,
+   1.0,
+   0
+  ],
+  [
+   255.02,
+   6992,
+   1176,
+   1.07,
+   0
+  ],
+  [
+   256.0,
+   6250,
+   1025,
+   0.74,
+   0
+  ],
+  [
+   258.5,
+   6252,
+   1027,
+   0.71,
+   0
+  ],
+  [
+   261.0,
+   6255,
+   1030,
+   0.69,
+   0
+  ],
+  [
+   263.5,
+   6255,
+   1030,
+   0.675,
+   0
+  ],
+  [
+   266.0,
+   6252,
+   1027,
+   0.66,
+   0
+  ],
+  [
+   268.5,
+   6250,
+   1025,
+   0.66,
+   0
+  ],
+  [
+   271.0,
+   6250,
+   1025,
+   0.67,
+   0
+  ],
+  [
+   273.5,
+   6252,
+   1027,
+   0.68,
+   0
+  ],
+  [
+   276.0,
+   6255,
+   1030,
+   0.7,
+   0
+  ],
+  [
+   278.5,
+   6255,
+   1030,
+   0.72,
+   0
+  ],
+  [
+   279.8,
+   8150,
+   495,
+   1.05,
+   0
+  ],
+  [
+   282.03,
+   8192,
+   521,
+   1.124,
+   0
+  ],
+  [
+   282.99,
+   8750,
+   1025,
+   0.85,
+   0
+  ],
+  [
+   288.99,
+   8792,
+   1051,
+   0.909,
+   0
+  ],
+  [
+   295.13,
+   8150,
+   495,
+   1.05,
+   0
+  ],
+  [
+   300.27,
+   8192,
+   521,
+   1.124,
+   0
+  ],
+  [
+   302.47,
+   8150,
+   495,
+   1.12,
+   0
+  ],
+  [
+   307.48,
+   8192,
+   521,
+   1.198,
+   0
+  ],
+  [
+   309.63,
+   9350,
+   520,
+   1.15,
+   0
+  ],
+  [
+   311.67,
+   9350,
+   1300,
+   1.1,
+   0
+  ],
+  [
+   317.5,
+   9392,
+   1326,
+   1.177,
+   0
+  ],
+  [
+   320.0,
+   8750,
+   900,
+   0.8,
+   0
+  ],
+  [
+   324.31,
+   8792,
+   926,
+   0.856,
+   0
+  ],
+  [
+   326.15,
+   8500,
+   1150,
+   0.82,
+   0
+  ],
+  [
+   329.5,
+   8542,
+   1176,
+   0.877,
+   0
+  ],
+  [
+   330.93,
+   8500,
+   1200,
+   0.85,
+   0
+  ],
+  [
+   334.11,
+   8542,
+   1226,
+   0.909,
+   0
+  ],
+  [
+   335.47,
+   9350,
+   520,
+   1.1,
+   0
+  ],
+  [
+   341.47,
+   9392,
+   546,
+   1.177,
+   0
+  ],
+  [
+   345.0,
+   8750,
+   1025,
+   0.78,
+   0
+  ],
+  [
+   349.77,
+   8792,
+   1051,
+   0.835,
+   0
+  ],
+  [
+   351.81,
+   8750,
+   1780,
+   1.0,
+   0
+  ],
+  [
+   357.54,
+   8792,
+   1806,
+   1.07,
+   0
+  ],
+  [
+   360.0,
+   8750,
+   1780,
+   1.05,
+   0
+  ],
+  [
+   365.6,
+   8792,
+   1806,
+   1.124,
+   0
+  ],
+  [
+   368.0,
+   8750,
+   1400,
+   0.85,
+   0
+  ],
+  [
+   371.85,
+   8792,
+   1426,
+   0.909,
+   0
+  ],
+  [
+   373.5,
+   620,
+   2620,
+   1.25,
+   0
+  ],
+  [
+   374.33,
+   620,
+   2620,
    1.2,
    0
   ],
   [
-   656.34,
-   5742,
-   3346,
+   376.71,
+   662,
+   2646,
    1.284,
    0
   ],
   [
-   658.8,
-   6800,
-   2480,
-   1.28,
+   377.73,
+   1900,
+   2560,
+   1.1,
    0
   ],
   [
-   663.7,
-   6842,
-   2506,
-   1.37,
+   383.73,
+   1942,
+   2586,
+   1.177,
    0
   ],
   [
-   665.8,
-   6850,
-   3380,
-   1.2,
+   391.31,
+   1900,
+   3400,
+   1.0,
    0
   ],
   [
-   671.8,
-   6892,
-   3406,
-   1.284,
+   396.5,
+   1942,
+   3426,
+   1.07,
    0
   ],
   [
-   680.5,
-   6100,
+   398.73,
+   620,
+   3650,
+   1.15,
+   0
+  ],
+  [
+   401.32,
+   662,
+   3676,
+   1.23,
+   0
+  ],
+  [
+   402.43,
+   1000,
+   3400,
+   0.85,
+   0
+  ],
+  [
+   408.43,
+   1042,
+   3426,
+   0.909,
+   0
+  ],
+  [
+   417.25,
+   1900,
+   3400,
+   1.05,
+   0
+  ],
+  [
+   421.87,
+   1942,
+   3426,
+   1.124,
+   0
+  ],
+  [
+   423.85,
+   1300,
+   3075,
+   0.8,
+   0
+  ],
+  [
+   429.85,
+   1342,
+   3101,
+   0.856,
+   0
+  ],
+  [
+   435.0,
+   1250,
+   3075,
+   0.75,
+   0
+  ],
+  [
+   438.5,
+   1292,
+   3101,
+   0.802,
+   0
+  ],
+  [
+   440.0,
+   1250,
+   3075,
+   0.7,
+   0
+  ],
+  [
+   442.5,
+   1252,
+   3077,
+   0.68,
+   0
+  ],
+  [
+   445.0,
+   1255,
+   3080,
+   0.665,
+   0
+  ],
+  [
+   447.5,
+   1255,
+   3080,
+   0.66,
+   0
+  ],
+  [
+   450.0,
+   1252,
+   3077,
+   0.66,
+   0
+  ],
+  [
+   452.5,
+   1250,
+   3075,
+   0.665,
+   0
+  ],
+  [
+   455.0,
+   1250,
+   3075,
+   0.67,
+   0
+  ],
+  [
+   457.5,
+   1252,
+   3077,
+   0.68,
+   0
+  ],
+  [
+   460.0,
+   1255,
+   3080,
+   0.7,
+   0
+  ],
+  [
+   462.5,
+   1255,
+   3080,
+   0.72,
+   0
+  ],
+  [
+   465.0,
+   1252,
+   3077,
+   0.73,
+   0
+  ],
+  [
+   467.5,
+   1250,
+   3075,
+   0.74,
+   0
+  ],
+  [
+   469.49,
+   1600,
    3600,
    0.9,
    0
   ],
   [
-   686.5,
-   6142,
+   472.65,
+   1642,
    3626,
    0.963,
    0
   ],
   [
-   695.0,
-   6500,
-   3700,
-   0.9,
-   0
-  ],
-  [
-   701.0,
-   6542,
-   3726,
-   0.963,
-   0
-  ],
-  [
-   706.3,
-   6500,
-   3700,
-   0.95,
-   0
-  ],
-  [
-   712.3,
-   6542,
-   3726,
-   1.016,
-   0
-  ],
-  [
-   730.0,
-   6850,
-   3380,
-   1.5,
-   0
-  ],
-  [
-   732.8,
-   6892,
-   3406,
-   1.605,
-   0
-  ],
-  [
-   734.0,
-   6850,
-   3380,
-   1.95,
-   0
-  ],
-  [
-   738.55,
-   6892,
-   3406,
-   2.087,
-   0
-  ],
-  [
-   740.5,
-   8100,
-   2480,
-   1.25,
-   0
-  ],
-  [
-   744.77,
-   8142,
-   2506,
-   1.338,
-   0
-  ],
-  [
-   746.6,
-   8800,
-   2600,
-   0.9,
-   0
-  ],
-  [
-   752.6,
-   8842,
-   2626,
-   0.963,
-   0
-  ],
-  [
-   758.4,
-   8500,
-   3200,
-   0.88,
-   0
-  ],
-  [
-   764.14,
-   8542,
-   3226,
-   0.942,
-   0
-  ],
-  [
-   766.6,
-   8760,
-   3320,
+   474.0,
+   1250,
+   3075,
    0.85,
    0
   ],
   [
-   770.66,
-   8802,
-   3346,
+   479.05,
+   1292,
+   3101,
    0.909,
    0
   ],
   [
-   772.4,
-   9250,
-   3320,
-   1.25,
+   481.22,
+   3450,
+   2560,
+   0.9,
    0
   ],
   [
-   778.4,
-   9292,
-   3346,
-   1.338,
+   487.22,
+   3492,
+   2586,
+   0.963,
    0
   ],
   [
-   788.7,
-   8600,
-   3200,
-   0.78,
+   493.66,
+   3150,
+   3380,
+   1.0,
    0
   ],
   [
-   794.7,
-   8642,
-   3226,
-   0.835,
+   498.24,
+   3192,
+   3406,
+   1.07,
    0
   ],
   [
-   800.0,
-   8600,
-   3300,
-   0.78,
+   500.2,
+   4450,
+   2560,
+   1.1,
    0
   ],
   [
-   806.0,
-   8642,
-   3326,
-   0.835,
+   504.08,
+   4492,
+   2586,
+   1.177,
    0
   ],
   [
-   812.0,
-   8100,
-   2480,
-   1.3,
+   505.74,
+   4450,
+   2560,
+   1.18,
    0
   ],
   [
-   815.57,
-   8142,
-   2506,
-   1.391,
+   509.62,
+   4492,
+   2586,
+   1.263,
    0
   ],
   [
-   817.1,
-   8760,
-   3320,
-   1.25,
+   511.28,
+   4450,
+   2560,
+   1.22,
    0
   ],
   [
-   820.46,
-   8802,
-   3346,
-   1.338,
+   514.5,
+   4492,
+   2586,
+   1.305,
    0
   ],
   [
-   821.9,
-   8100,
-   2480,
-   1.45,
+   515.88,
+   4450,
+   2560,
+   1.28,
    0
   ],
   [
-   827.9,
-   8142,
-   2506,
-   1.552,
+   518.68,
+   4492,
+   2586,
+   1.37,
    0
   ],
   [
-   834.0,
-   8650,
+   519.88,
+   4450,
+   3350,
+   1.15,
+   0
+  ],
+  [
+   524.36,
+   4492,
+   3376,
+   1.23,
+   0
+  ],
+  [
+   526.28,
+   3750,
+   3880,
+   0.95,
+   0
+  ],
+  [
+   532.28,
+   3792,
+   3906,
+   1.016,
+   0
+  ],
+  [
+   540.0,
+   3750,
+   3400,
+   0.82,
+   0
+  ],
+  [
+   544.52,
+   3792,
+   3426,
+   0.877,
+   0
+  ],
+  [
+   546.46,
+   3750,
+   3880,
+   1.0,
+   0
+  ],
+  [
+   550.34,
+   3792,
+   3906,
+   1.07,
+   0
+  ],
+  [
+   552.0,
+   3150,
+   3825,
+   1.05,
+   0
+  ],
+  [
+   558.0,
+   3192,
+   3851,
+   1.124,
+   0
+  ],
+  [
+   561.9,
+   3800,
    3100,
-   0.72,
+   1.05,
    0
   ],
   [
-   839.6,
-   8692,
+   564.84,
+   3800,
+   3100,
+   1.15,
+   0
+  ],
+  [
+   567.44,
+   3842,
    3126,
-   0.77,
+   1.23,
    0
   ],
   [
-   842.0,
-   8680,
-   3120,
+   568.56,
+   3750,
+   3075,
+   0.8,
+   0
+  ],
+  [
+   569.8,
+   5650,
+   2620,
+   1.15,
+   0
+  ],
+  [
+   572.31,
+   5650,
+   2620,
+   1.15,
+   0
+  ],
+  [
+   574.53,
+   6950,
+   2620,
+   1.15,
+   0
+  ],
+  [
+   580.53,
+   6992,
+   2646,
+   1.23,
+   0
+  ],
+  [
+   585.0,
+   6250,
+   2700,
+   0.85,
+   0
+  ],
+  [
+   591.0,
+   6292,
+   2726,
+   0.909,
+   0
+  ],
+  [
+   594.31,
+   5650,
+   3500,
+   1.1,
+   0
+  ],
+  [
+   600.31,
+   5692,
+   3526,
+   1.177,
+   0
+  ],
+  [
+   603.53,
+   6600,
+   3200,
+   0.82,
+   0
+  ],
+  [
+   609.16,
+   6642,
+   3226,
+   0.877,
+   0
+  ],
+  [
+   611.57,
+   6650,
+   3250,
+   0.85,
+   0
+  ],
+  [
+   617.38,
+   6692,
+   3276,
+   0.909,
+   0
+  ],
+  [
+   619.87,
+   6250,
+   3900,
+   1.0,
+   0
+  ],
+  [
+   624.24,
+   6292,
+   3926,
+   1.07,
+   0
+  ],
+  [
+   626.11,
+   6250,
+   3075,
+   1.05,
+   0
+  ],
+  [
+   630.18,
+   6292,
+   3101,
+   1.124,
+   0
+  ],
+  [
+   631.93,
+   6250,
+   3075,
+   1.12,
+   0
+  ],
+  [
+   636.18,
+   6292,
+   3101,
+   1.198,
+   0
+  ],
+  [
+   638.0,
+   6250,
+   3075,
+   0.74,
+   0
+  ],
+  [
+   640.5,
+   6252,
+   3077,
+   0.71,
+   0
+  ],
+  [
+   643.0,
+   6255,
+   3080,
+   0.685,
+   0
+  ],
+  [
+   645.5,
+   6255,
+   3080,
+   0.67,
+   0
+  ],
+  [
+   648.0,
+   6252,
+   3077,
+   0.66,
+   0
+  ],
+  [
+   650.5,
+   6250,
+   3075,
+   0.66,
+   0
+  ],
+  [
+   653.0,
+   6250,
+   3075,
+   0.67,
+   0
+  ],
+  [
+   655.5,
+   6252,
+   3077,
+   0.685,
+   0
+  ],
+  [
+   658.0,
+   6252,
+   3077,
+   0.69,
+   0
+  ],
+  [
+   660.5,
+   6250,
+   3075,
    0.7,
    0
   ],
   [
-   848.0,
-   8722,
-   3146,
-   0.749,
+   661.0,
+   6950,
+   3920,
+   1.0,
    0
   ],
   [
-   850.5,
+   663.45,
+   6992,
+   3946,
+   1.07,
+   0
+  ],
+  [
+   664.5,
+   6950,
+   3920,
+   1.06,
+   0
+  ],
+  [
+   666.5,
+   6250,
+   3075,
+   0.82,
+   0
+  ],
+  [
+   667.5,
+   8150,
+   2620,
+   1.15,
+   0
+  ],
+  [
+   668.16,
+   8150,
+   2620,
+   1.15,
+   0
+  ],
+  [
+   674.16,
+   8192,
+   2646,
+   1.23,
+   0
+  ],
+  [
+   676.9,
+   8750,
+   2700,
+   0.85,
+   0
+  ],
+  [
+   681.25,
+   8792,
+   2726,
+   0.909,
+   0
+  ],
+  [
+   683.12,
+   8150,
+   2620,
+   1.25,
+   0
+  ],
+  [
+   689.12,
+   8192,
+   2646,
+   1.338,
+   0
+  ],
+  [
+   695.42,
+   8150,
+   3380,
+   1.1,
+   0
+  ],
+  [
+   700.03,
+   8192,
+   3406,
+   1.177,
+   0
+  ],
+  [
+   702.0,
+   9350,
+   3380,
+   1.05,
+   0
+  ],
+  [
+   704.1,
+   9392,
+   3406,
+   1.124,
+   0
+  ],
+  [
+   705.0,
+   8750,
+   3900,
+   1.05,
+   0
+  ],
+  [
+   707.66,
+   8792,
+   3926,
+   1.124,
+   0
+  ],
+  [
+   708.8,
+   7850,
+   3920,
+   1.0,
+   0
+  ],
+  [
+   712.89,
+   7892,
+   3946,
+   1.07,
+   0
+  ],
+  [
+   714.64,
+   7850,
+   3920,
+   1.06,
+   0
+  ],
+  [
+   720.64,
+   7892,
+   3946,
+   1.134,
+   0
+  ],
+  [
+   723.22,
+   9350,
+   3880,
+   1.1,
+   0
+  ],
+  [
+   728.51,
+   9392,
+   3906,
+   1.177,
+   0
+  ],
+  [
+   730.78,
+   8750,
+   3075,
+   1.1,
+   0
+  ],
+  [
+   733.28,
+   8750,
+   3075,
+   1.16,
+   0
+  ],
+  [
+   737.98,
+   8792,
+   3101,
+   1.241,
+   0
+  ],
+  [
+   740.0,
+   8750,
+   3075,
+   0.74,
+   0
+  ],
+  [
+   742.5,
+   8752,
+   3077,
+   0.72,
+   0
+  ],
+  [
+   745.0,
+   8755,
+   3080,
+   0.705,
+   0
+  ],
+  [
+   747.5,
+   8755,
+   3080,
+   0.695,
+   0
+  ],
+  [
+   750.0,
+   8752,
+   3077,
+   0.69,
+   0
+  ],
+  [
+   752.5,
+   8750,
+   3075,
+   0.685,
+   0
+  ],
+  [
+   755.0,
+   8750,
+   3075,
+   0.68,
+   0
+  ],
+  [
+   757.5,
+   8752,
+   3077,
+   0.675,
+   0
+  ],
+  [
+   760.0,
+   8755,
+   3080,
+   0.67,
+   0
+  ],
+  [
+   762.5,
+   8755,
+   3080,
+   0.665,
+   0
+  ],
+  [
+   765.0,
+   8752,
+   3077,
+   0.66,
+   0
+  ],
+  [
+   767.4,
    5000,
    2050,
    0.19,
    0
   ],
   [
-   863.79,
+   771.0,
+   8794,
+   3103,
+   0.706,
+   0
+  ],
+  [
+   780.63,
    4950,
    2030,
    0.165,
@@ -3186,152 +3600,163 @@
   ]
  ],
  "sound_cues": {
-  "duration": 863.79,
+  "duration": 780.63,
   "whoosh": [
-   92.0,
-   98.88,
-   203.5,
-   205.74,
-   300.0,
-   305.6,
-   405.2,
-   406.04,
-   505.0,
-   511.25,
-   618.0,
-   624.83,
-   730.0,
-   740.48,
-   834.0,
-   850.5
+   80.5,
+   81.0,
+   173.5,
+   174.72,
+   279.8,
+   280.19,
+   373.5,
+   373.84,
+   474.6,
+   569.8,
+   570.39,
+   667.5,
+   668.16,
+   767.4
   ],
   "type": [
    [
-    7.36,
+    7.0,
+    35
+   ],
+   [
+    16.0,
+    16
+   ],
+   [
+    83.0,
     33
    ],
    [
-    28.7,
-    24
+    112.0,
+    39
    ],
    [
-    33.5,
-    34
+    130.0,
+    35
    ],
    [
-    104.5,
+    180.0,
+    40
+   ],
+   [
+    227.0,
+    39
+   ],
+   [
+    246.0,
+    41
+   ],
+   [
+    311.0,
+    16
+   ],
+   [
+    313.0,
+    14
+   ],
+   [
+    376.0,
+    33
+   ],
+   [
+    379.0,
+    39
+   ],
+   [
+    400.0,
+    46
+   ],
+   [
+    461.0,
+    22
+   ],
+   [
+    502.0,
     27
    ],
    [
-    119.8,
-    13
+    522.0,
+    36
    ],
    [
-    142.3,
+    554.0,
     27
    ],
    [
-    174.1,
+    483.0,
+    30
+   ],
+   [
+    566.0,
+    33
+   ],
+   [
+    574.0,
+    33
+   ],
+   [
+    576.0,
+    11
+   ],
+   [
+    596.0,
+    33
+   ],
+   [
+    670.0,
     31
    ],
    [
-    207.9,
-    33
+    697.0,
+    35
    ],
    [
-    228.1,
-    23
+    704.0,
+    34
    ],
    [
-    250.7,
-    14
-   ],
-   [
-    310.0,
-    33
-   ],
-   [
-    360.9,
-    17
-   ],
-   [
-    377.8,
-    18
-   ],
-   [
-    414.2,
+    706.0,
     25
    ],
    [
-    425.7,
-    14
+    725.0,
+    24
    ],
    [
-    512.2,
-    27
-   ],
-   [
-    549.8,
-    26
-   ],
-   [
-    628.5,
-    19
-   ],
-   [
-    651.6,
-    17
-   ],
-   [
-    658.8,
-    29
-   ],
-   [
-    665.8,
-    38
-   ],
-   [
-    742.4,
-    25
-   ],
-   [
-    772.4,
-    27
+    733.0,
+    40
    ]
   ],
   "thud": [
-   366.2,
-   546.6,
-   628.5
+   330.93,
+   627.0
   ],
   "shot": [],
   "scratch": [
    [
-    7.36,
+    3.2,
     0.9
    ],
    [
-    211.9,
-    0.9
-   ],
-   [
-    382.3,
-    0.9
-   ],
-   [
-    512.2,
+    376.5,
     0.9
    ]
   ],
   "tension": [
-   98.88,
-   205.74,
-   305.6,
-   406.04,
-   511.25,
-   624.83,
-   740.48,
-   546.6
+   81.0,
+   174.72,
+   280.19,
+   373.84,
+   474.6,
+   570.39,
+   668.16,
+   417.25,
+   626.11,
+   683.12
   ]
  }
 }

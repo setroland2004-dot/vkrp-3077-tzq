@@ -1,122 +1,162 @@
-[
-  {
-    "filename": "bridego_bridge.jpg",
-    "shows": "Bridego Bridge (Mentmore Bridge), Ledburn \u2014 robbery site",
-    "source_page": "File:Train Robbers' Bridge.jpg",
-    "author": "Spborthwick",
-    "licence": "CC BY-SA 3.0",
-    "dimensions": "1872x2016"
-  },
-  {
-    "filename": "sears_crossing.jpg",
-    "shows": "Sears Crossing, where train was stopped",
-    "source_page": "File:Sears Crossing.JPG",
-    "author": "Sealman (talk)",
-    "licence": "CC BY-SA 3.0",
-    "dimensions": "2800x2128"
-  },
-  {
-    "filename": "leatherslade_farm.jpg",
-    "shows": "Leatherslade Farm buildings, near Oakley",
-    "source_page": "File:Leatherslade Farm buildings, near Oakley - geograph.org.uk - 185360.jpg",
-    "author": "David Hawgood",
-    "licence": "CC BY-SA 2.0",
-    "dimensions": "640x480"
-  },
-  {
-    "filename": "ronnie_biggs_mugshot.jpg",
-    "shows": "Ronnie Biggs \u2014 Buckinghamshire Constabulary mugshot",
-    "source_page": "File:Ronnie Biggs Buckingham Constabulary mugshot 1960s.jpg",
-    "author": "Buckingham Constabulary",
-    "licence": "Public domain",
-    "dimensions": "218x311"
-  },
-  {
-    "filename": "bruce_reynolds.jpg",
-    "shows": "Bruce Reynolds",
-    "source_page": "File:BruceReynolds crop.jpeg",
-    "author": "Already released to public domain by unknown author",
-    "licence": "Public domain",
-    "dimensions": "180x390"
-  },
-  {
-    "filename": "train_robbers_group.jpg",
-    "shows": "Group including Bruce Reynolds, John Daly and Charlie Wilson (right to left per Wikipedia caption)",
-    "source_page": "File:Terence hogan and group of train robbers. Terence is blonde at looking at camera. The wives sit opposite.jpg",
-    "author": "Karen Hogan",
-    "licence": "CC BY-SA 4.0",
-    "dimensions": "1725x794"
-  },
-  {
-    "filename": "travelling_post_office.jpg",
-    "shows": "Travelling Post Office train",
-    "source_page": "File:Travelling Post Office - geograph.org.uk - 910659.jpg",
-    "author": "Thomas Nugent",
-    "licence": "CC BY-SA 2.0",
-    "dimensions": "640x480"
-  },
-  {
-    "filename": "royal_mail_tpo.jpg",
-    "shows": "Royal Mail Travelling Post Office (TPO)",
-    "source_page": "File:Royal Mail Travelling Post Office (TPO) - geograph.org.uk - 1560871.jpg",
-    "author": "Evelyn Simak",
-    "licence": "CC BY-SA 2.0",
-    "dimensions": "480x640"
-  },
-  {
-    "filename": "wandsworth_prison.jpg",
-    "shows": "HM Prison Wandsworth",
-    "source_page": "File:HM Wandsworth.jpg",
-    "author": "Cycle~",
-    "licence": "CC BY-SA 3.0",
-    "dimensions": "1578x369"
-  },
-  {
-    "filename": "old_bailey.jpg",
-    "shows": "Central Criminal Court (Old Bailey), London",
-    "source_page": "File:Central Criminal Court, Old Bailey - geograph.org.uk - 2503473.jpg",
-    "author": "Stephen Richards",
-    "licence": "CC BY-SA 2.0",
-    "dimensions": "640x465"
-  },
-  {
-    "filename": "aylesbury_court.jpg",
-    "shows": "Aylesbury Crown Court / trial town",
-    "source_page": "File:Aylesbury Crown Court - geograph.org.uk - 3506941.jpg",
-    "author": "Des Blenkinsopp",
-    "licence": "CC BY-SA 2.0",
-    "dimensions": "2592x3888"
-  },
-  {
-    "filename": "rio_copacabana.jpg",
-    "shows": "Copacabana, Rio de Janeiro \u2014 Biggs exile",
-    "source_page": "File:Copacabana, Rio de Janeiro.jpg",
-    "author": "Wilfredor",
-    "licence": "CC0",
-    "dimensions": "8256x5504"
-  },
-  {
-    "filename": "monopoly_board.jpg",
-    "shows": "Monopoly board game of the kind used at Leatherslade Farm",
-    "source_page": "File:Monopoly.jpg",
-    "author": "James Petts from London, England",
-    "licence": "CC BY-SA 2.0",
-    "dimensions": "3840x2880"
-  },
-  {
-    "filename": "train_robbers_bridge_plaque.jpg",
-    "shows": "Network Rail plaque at Train Robbers Bridge",
-    "source_page": "File:Train Robbers Bridge Network Rail plaque.jpg",
-    "author": "Spborthwick",
-    "licence": "CC BY-SA 3.0",
-    "dimensions": "1880x1510"
-  },
-  {
-    "filename": "../build/map.png",
-    "shows": "Great Britain map (Glasgow\u2013London route area) \u2014 built with build/mapbuild.py from Natural Earth data",
-    "source_page": "Natural Earth (via engine/data)",
-    "author": "Natural Earth / Muse (mapbuild.py)",
-    "licence": "Public domain (Natural Earth)",
-    "dimensions": "1704x2200"
-  }
-]
+{
+ "manson_1971": {
+  "file": "manson_1971.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Charles Manson 1971.jpg",
+  "license": "Public domain",
+  "artist": "Uncredited prison photographer",
+  "aspect": 0.657
+ },
+ "manson_1968": {
+  "file": "manson_1968.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Manson1968.jpg",
+  "license": "Public domain",
+  "artist": "California Department of Corrections and Rehabilitation",
+  "aspect": 0.8
+ },
+ "manson_2017": {
+  "file": "manson_2017.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:MansonB33920 8-14-17.jpg",
+  "license": "Public domain",
+  "artist": "California Department of Corrections and Rehabilitation",
+  "aspect": 0.8
+ },
+ "tate": {
+  "file": "tate.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Sharon Tate, December 1968.png",
+  "license": "CC0",
+  "artist": "Unknown authorUnknown author",
+  "aspect": 0.558
+ },
+ "atkins": {
+  "file": "atkins.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Susan Atkins Los Angeles Times January 26 1971A.png",
+  "license": "Public domain",
+  "artist": "Bruce Cox",
+  "aspect": 0.625
+ },
+ "krenwinkel": {
+  "file": "krenwinkel.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Patricia Krenwinkel, 1973.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Fitzgerald Whitney, Los Angeles Times",
+  "aspect": 0.758
+ },
+ "vanhouten": {
+  "file": "vanhouten.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Leslie Van Houten arrives at courthouse.jpg",
+  "license": "CC BY 4.0",
+  "artist": "John Malmin, Los Angeles Times",
+  "aspect": 1.508
+ },
+ "watson": {
+  "file": "watson.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:TexWatsonMugshot1971.jpg",
+  "license": "Public domain",
+  "artist": "UniversalNation",
+  "aspect": 1.367
+ },
+ "beausoleil": {
+  "file": "beausoleil.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Bobby Beausoleil.png",
+  "license": "Public domain",
+  "artist": "California Department of Corrections and Rehabilitation",
+  "aspect": 0.865
+ },
+ "kasabian": {
+  "file": "kasabian.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Linda Kasabian.png",
+  "license": "Public domain",
+  "artist": "Associated Press (AP)",
+  "aspect": 0.69
+ },
+ "fromme": {
+  "file": "fromme.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Mugshot of Lynette \"Squeaky\" Fromme.png",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "aspect": 0.944
+ },
+ "bugliosi": {
+  "file": "bugliosi.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Vincent Bugliosi in 2009.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Damon D'Amato",
+  "aspect": 1.25
+ },
+ "cielo_house": {
+  "file": "cielo_house.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:10050 Cielo Drive, main house.jpg",
+  "license": "Public domain",
+  "artist": "Los Angeles Police Department (LAPD)",
+  "aspect": 1.472
+ },
+ "barker_ranch": {
+  "file": "barker_ranch.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Barker ranch (16100173519).jpg",
+  "license": "CC BY 2.0",
+  "artist": "el-toro",
+  "aspect": 1.457
+ },
+ "death_valley": {
+  "file": "death_valley.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Deathvalleysky nps big.jpg",
+  "license": "Public domain",
+  "artist": "Dan Duriscoe, for the en:U.S. National Park Service.",
+  "aspect": 3.107
+ },
+ "haight_sign": {
+  "file": "haight_sign.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Haight-Ashbury sign.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Another Believer",
+  "aspect": 0.75
+ },
+ "hall_justice": {
+  "file": "hall_justice.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Hall of Justice in Downtown Los Angeles DSF5470.jpg",
+  "license": "CC0",
+  "artist": "Levi Meir Clancy",
+  "aspect": 0.667
+ },
+ "santa_susana": {
+  "file": "santa_susana.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Old Stagecoach Trail Santa Susana3.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "PKM",
+  "aspect": 1.176
+ },
+ "killers_mugshots": {
+  "file": "killers_mugshots.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Tate murders killers mughshot.png",
+  "license": "Public domain",
+  "artist": "Rosa Mauro",
+  "aspect": 2.744
+ },
+ "map_california": {
+  "file": "map_california.jpg",
+  "source": "GENERATED \u2014 drawn from Natural Earth 10m (public domain) with the series map builder",
+  "commons_title": "",
+  "license": "Public domain base / generated",
+  "artist": "",
+  "aspect": 0.871
+ }
+}
