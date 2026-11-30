@@ -1,122 +1,90 @@
-[
- {
-  "filename": "berkeley_sather_gate.jpg",
-  "shows": "Sather Gate, University of California, Berkeley — the university Hearst attended when she was kidnapped from Berkeley (Mizzlbrd, own work)",
-  "source_page": "Wikimedia Commons: File:Sather gate berkeley.jpg",
-  "author": "Mizzlbrd",
-  "licence": "CC BY-SA 4.0",
-  "dimensions": "1920x1440"
+{
+ "tent": {
+  "file": "tent.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Dyatlov Pass incident 02.jpg",
+  "license": "Public domain",
+  "artist": "AnonymousUnknown author / Soviet investigators",
+  "aspect": 1.264
  },
- {
-  "filename": "bill_clinton_portrait.jpg",
-  "shows": "President Bill Clinton — official portrait (USAID Historical Archive / DVIDS)",
-  "source_page": "Wikimedia Commons: File:Bill Clinton official.jpg",
-  "author": "USAID, Historical Archive",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1920x2423"
+ "memorial": {
+  "file": "memorial.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:\u041f\u0430\u043c\u044f\u0442\u043d\u0438\u043a \u0434\u044f\u0442\u043b\u043e\u0432\u0446\u0430\u043c \u043d\u0430 \u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432\u0441\u043a\u043e\u043c \u043a\u043b\u0430\u0434\u0431\u0438\u0449\u0435.jpg",
+  "license": "Public domain",
+  "artist": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u041d\u0438\u043a\u0438\u0448\u0438\u043d.\n\nThe original uploader was Futball80 at Russian Wikipedia.",
+  "aspect": 1.333
  },
- {
-  "filename": "defreeze_mugshot.jpg",
-  "shows": "Donald David DeFreeze, SLA leader 'Cinque' — FBI photograph",
-  "source_page": "Wikimedia Commons: File:Donald David DeFreeze mugshot 1973.jpg",
-  "author": "FBI",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "866x878"
+ "otorten": {
+  "file": "otorten.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:\u0413\u043e\u0440\u0430 \u041e\u0442\u043e\u0440\u0442\u0435\u043d. \u0421\u0435\u0432\u0435\u0440\u043e\u0443\u0440\u0430\u043b\u044c\u0441\u043a\u0438\u0439 \u043c\u0438\u043d\u0438\u043c\u0430\u043b\u0438\u0437\u043c.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "\u041e\u043b\u0435\u0433 \u0427\u0435\u0433\u043e\u0434\u0430\u0435\u0432",
+  "aspect": 2.332
  },
- {
-  "filename": "defreeze_wanted_flyer.jpg",
-  "shows": "FBI Wanted Flyer 473 for Donald David DeFreeze, 17 April 1974",
-  "source_page": "Wikimedia Commons: File:FBI Wanted Flyer 473 - Donald David DeFreeze.jpg",
-  "author": "FBI",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1920x2872"
+ "urals_forest": {
+  "file": "urals_forest.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Ural Mountains Winter woods (31809057070).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Alex Alishevskikh",
+  "aspect": 1.501
  },
- {
-  "filename": "f_lee_bailey.jpg",
-  "shows": "F. Lee Bailey, Hearst's trial lawyer — later portrait photograph, 1993 (John Mathew Smith)",
-  "source_page": "Wikimedia Commons: File:F. Lee Bailey (headshot).jpg",
-  "author": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA",
-  "licence": "CC BY-SA 2.0",
-  "dimensions": "1105x1154"
+ "cemetery": {
+  "file": "cemetery.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Mikhailovskoe Cemetery in Yekaterinburg (June 2024) - 3.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Vyacheslav Bukharov",
+  "aspect": 0.603
  },
- {
-  "filename": "hearst_fbi_poster.jpg",
-  "shows": "FBI wanted poster for Patricia Campbell Hearst, alias 'Tania', Identification Order 4633, 24 September 1974",
-  "source_page": "Wikimedia Commons: File:Patty Hearst FBI poster.jpg",
-  "author": "Federal Bureau of Investigation",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "800x823"
+ "casefile": {
+  "file": "casefile.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:Dyatlov.Volume 1.Page 1.jpg",
+  "license": "Public domain",
+  "artist": "\u0412\u0430\u0441\u0438\u043b\u0438\u0439 \u0418\u0432\u0430\u043d\u043e\u0432\u0438\u0447 \u0422\u0435\u043c\u043f\u0430\u043b\u043e\u0432, \u043f\u0440\u043e\u043a\u0443\u0440\u043e\u0440 \u0433\u043e\u0440\u043e\u0434\u0430 \u0418\u0432\u0434\u0435\u043b\u044c",
+  "aspect": 0.611
  },
- {
-  "filename": "hearst_marshals.jpg",
-  "shows": "Patty Hearst, handcuffed, escorted by marshals into a Los Angeles courthouse for a pretrial hearing on the Mel's Sporting Goods case (John Malmin, Los Angeles Times, via UCLA Library)",
-  "source_page": "Wikimedia Commons: File:Patty Hearst escorted by marshals.jpg",
-  "author": "John Malmin, Los Angeles Times",
-  "licence": "CC BY 4.0",
-  "dimensions": "1920x1411"
+ "obelisk": {
+  "file": "obelisk.jpg",
+  "source": "Wikimedia Commons",
+  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+  "license": "Public domain",
+  "artist": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u041d\u0438\u043a\u0438\u0448\u0438\u043d",
+  "aspect": 1.333
  },
- {
-  "filename": "hearst_mugshot_1975.jpg",
-  "shows": "Patty Hearst booking photograph, San Mateo County Sheriff, 19 September 1975, after her arrest in San Francisco",
-  "source_page": "Wikimedia Commons: File:PattyHearstmug.jpg",
-  "author": "Unknown authorUnknown author",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1920x1280"
+ "dyatlov_portrait": {
+  "file": "dyatlov_portrait.jpg",
+  "source": "Wikimedia Commons (crop of the memorial medallion panel, PD)",
+  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "aspect": 0.769
  },
- {
-  "filename": "hibernia_bank_building.jpg",
-  "shows": "The Hibernia Bank headquarters building, 1 Jones Street, San Francisco — NOT the robbed Sunset branch at 1450 Noriega Street; label on the board as the Hibernia Bank building only (Dllu, own work)",
-  "source_page": "Wikimedia Commons: File:Hibernia Bank, San Francisco.jpg",
-  "author": "Dllu",
-  "licence": "CC BY-SA 4.0",
-  "dimensions": "1920x1080"
+ "dubinina_portrait": {
+  "file": "dubinina_portrait.jpg",
+  "source": "Wikimedia Commons (crop of the memorial medallion panel, PD)",
+  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "aspect": 0.769
  },
- {
-  "filename": "hibernia_hearst_portrait.jpg",
-  "shows": "Hibernia Bank security-camera close still — Patty Hearst holding a carbine during the 15 April 1974 robbery",
-  "source_page": "Wikimedia Commons: File:Patty Hearst- Hibernia bank robbery.jpg",
-  "author": "Closed circuit security camera",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1920x2849"
+ "kolmogorova_portrait": {
+  "file": "kolmogorova_portrait.jpg",
+  "source": "Wikimedia Commons (crop of the memorial medallion panel, PD)",
+  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "aspect": 0.769
  },
- {
-  "filename": "hibernia_yell.jpg",
-  "shows": "Hibernia Bank security-camera still, 15 April 1974 — Donald DeFreeze (left, in hat, with rifle) and Patty Hearst as 'Tania' (right, with carbine) inside the Sunset branch, San Francisco",
-  "source_page": "Wikimedia Commons: File:Hearst-hibernia-yell.jpg",
-  "author": "Hibernia Bank's security camera",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1400x932"
- },
- {
-  "filename": "jimmy_carter_portrait.jpg",
-  "shows": "President Jimmy Carter — official portrait, 31 January 1977 (The White House)",
-  "source_page": "Wikimedia Commons: File:Official Portrait of Jimmy Carter (1977).jpg",
-  "author": "The White House",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1920x2671"
- },
- {
-  "filename": "sla_wanted_poster.jpg",
-  "shows": "FBI wanted poster for SLA members William Taylor Harris, Emily Montague Harris and Patricia Campbell Hearst (warrants May–June 1974)",
-  "source_page": "Wikimedia Commons: File:Patti Hearst et. al. wanted poster 01.jpg",
-  "author": "United States Government Federal Bureau of Investigation",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1920x2530"
- },
- {
-  "filename": "william_randolph_hearst.jpg",
-  "shows": "William Randolph Hearst, newspaper publisher and Patty Hearst's grandfather — portrait by B. M. Clinedinst, 1904 (Library of Congress)",
-  "source_page": "Wikimedia Commons: File:William Randolph Hearst by Clinedinst cph.3b16391.jpg",
-  "author": "B. M. Clinedinst",
-  "licence": "Public domain (work of the US federal government / pre-1928 work, via Wikimedia Commons)",
-  "dimensions": "1053x1485"
- },
- {
-  "filename": "map_california.png",
-  "shows": "GENERATED map of California with story places — Berkeley, San Francisco, Oakland, Sacramento, Carmichael, Los Angeles, Inglewood (built from Natural Earth public-domain data, doc-series mapbuild; build/mapbuild_ca.py, markers in build/markers.json)",
-  "source_page": "Generated in production",
-  "author": "Muse (production)",
-  "licence": "GENERATED — base data public domain (Natural Earth)",
-  "dimensions": "1568x1800"
+ "map_urals": {
+  "file": "map_urals.jpg",
+  "source": "GENERATED \u2014 drawn from Natural Earth 10m (public domain) with the series map builder",
+  "commons_title": "",
+  "license": "Public domain base / generated",
+  "artist": "",
+  "aspect": 0.933
  }
-]
+}
