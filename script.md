@@ -1,145 +1,126 @@
-# Script — 12. The Great Train Robbery
+# Script — 13. The Kidnapping of Patty Hearst
 
-Format note: 8-part narration for an evidence-board documentary film. Liam voice. Short fragment sentences, present-tense cold open, attributed uncertainty in-line. Years are written as digits in the display copy; every digit-year below is deliberate and will need a year card. Facts are taken only from research/brief.md. No invented dialogue or scenes.
+Format: narration for Kokoro am_liam. First spoken line is the locked
+curiosity question (user rule 2026-11-30). Years are written as digits;
+each digit-year occurrence gets a year card at the board stage.
+Facts trace to research/brief.md only. The coercion/brainwashing question
+is presented throughout as the trial's central dispute, never as settled
+fact. Total narration: 2,689 words.
 
-## Part 1 — The Night Train
+## Part 1 — The knock at the door
 
-How do you stop a mail train in the middle of nowhere, in the middle of the night — and disappear with two point six million pounds before the country wakes up?
-A red light. In empty Buckinghamshire countryside. Just after three in the morning.
-The driver brakes. The train sighs to a stop where no train should stop.
-His second man climbs down to the lineside telephone. The wires are cut.
-Figures are already moving in the dark. Along the embankment. Towards the cab.
-Pull back. This is the night of 8 August 1963, on the West Coast Main Line, near Ledburn in Buckinghamshire, England.
-The train is the Up Special. A Travelling Post Office. Glasgow Central to London Euston.
-Twelve carriages. Seventy-two Post Office staff, sorting mail as they travel.
-Behind the engine sits the High Value Packages coach. Registered mail. Bank notes. Money being moved between banks.
-Usually, police and the Post Office say, that coach carried about three hundred thousand pounds.
-This night is different. A bank holiday weekend in Scotland has just ended. More cash is on the move.
-The figure most often given for what should be on board is between two and a half and three million pounds.
-And here is the human problem at the centre of it. The men in that coach have no guard. No police officer. No security escort.
-If the light is false, who protects them?
-The driver is Jack Mills, fifty-eight, from Crewe. In a moment, the whole plan will rest on him — a man who has done nothing except stop, correctly, at a red signal.
-Security had been considered. Some High Value Packages coaches had alarms, bars and bolts. But those secure carriages were out of service that night, and a reserve carriage without those features was used instead. Radios had been considered too, and set aside as too expensive. The system was strong in one place, thin in another.
+How does a kidnapped heiress end up robbing a bank for the very people who kidnapped her?
 
-## Part 2 — The Plan and the Ulsterman
+Berkeley, California. Night. The fourth of February, 1974. About nine o'clock, there is a knock at the door of apartment four, 2603 Benvenue Avenue. A college student opens it. Men and women burst in, guns drawn. They beat her fiancé where he stands. They seize the girl. Blindfolded, she is carried out into the street and put into the trunk of a car. And the car drives away into the dark.
 
-The plan was months in the making. Not one gang. Several, stitched together.
-At its centre, police believed, was Bruce Reynolds. Thirty-one. A London burglar and robber, later described as the leader, the man who pulled the job together.
-With him in the core group were Gordon Goody, Buster Edwards and Charlie Wilson.
-They had something most robbers do not. Inside information.
-A figure known only as the Ulsterman passed on knowledge of the money carried on the mail trains. His real identity has never been established.
-In 2014, Goody claimed the Ulsterman was Patrick McKenna, a postal worker. That identification is disputed, and it remains a claim, not a settled fact.
-Why trust a tip like that? Because the rest of the plan could be checked. Times. Carriages. Signals.
-For the signals, the gang brought in Roger Cordrey, a specialist in rigging trackside lights.
-For muscle and experience, another London group joined — the South Coast Raiders, including Tommy Wisbey, Bob Welch and Jim Hussey.
-Ronnie Biggs was added late, and his role was small. He was to bring a retired train driver who could move the train once it stopped.
-Others in the gang that night included Roy James, John Daly and Jimmy White, and men who were never publicly identified.
-Fifteen men attacked the train, by the usual count. Sixteen were present, including that retired driver.
-Their hideout was bought two months earlier. Leatherslade Farm. Twenty-seven miles away.
-A perfect plan? Only if every stranger in it does exactly what he promised, in the dark, first time.
-The core men knew burglary and robbery. What they did not know was trains. That gap mattered, so knowledge had to be recruited — a signal specialist here, a driver there, an informant at the start of the chain. Each new man solved a problem. Each new man also became a name that someone else knew. Seventeen full members were to share equally, counting the men at the robbery and two key informants. Seventeen shares. Seventeen chances to be seen.
+The girl is nineteen years old. Her name is Patricia Hearst. Patty Hearst. Her fiancé, Steven Weed, is left beaten on the floor of the apartment they share. Within hours, the kidnappers have a name for themselves and a claim of responsibility. Within days, the FBI has launched one of the largest searches in its history — thousands of leads, agents across the country, and a family waiting by the telephone for a voice, a tape, a price.
 
-## Part 3 — Fifteen Minutes at the Bridge
+Now pull back. Berkeley is a university town across the bay from San Francisco. The girl in the trunk is a sophomore at the University of California, studying art history. She is also the granddaughter of William Randolph Hearst, the newspaper magnate who built one of the great media empires of the century. Her father, Randolph Hearst, runs part of that empire still. The family is rich. The family is famous. And that, the police will soon understand, is exactly why she was taken.
 
-Just after three, Mills sees the red light at Sears Crossing, between Leighton Buzzard and Cheddington.
-The green light has been covered with a glove. The red is powered by a battery. A simple, false signal.
-David Whitby, twenty-six, the second man, climbs down to telephone the signalman. The cables are cut. On his way back, he is overpowered.
-Gang members enter the cab from both sides. Mills grapples with one of them. He is struck from behind with a cosh and left semi-conscious.
-Jack Mills was coshed during the robbery and never fully recovered.
-Now the plan breaks. The retired driver brought by Biggs cannot drive this locomotive. He knows small shunting engines, not this newer English Electric Type 4.
-So who moves the train? The injured driver.
-Mills is made to take the engine and the first two carriages forward, about half a mile, to Bridego Bridge. A white sheet marks the stopping point.
-At the bridge, the gang attacks the High Value Packages coach. The postal staff inside can offer no effective resistance. They are made to lie face down on the floor.
-Mills and Whitby are brought in, handcuffed together, and put down beside them.
-Then a human chain. Sack after sack, down to a waiting Austin Loadstar truck.
-All but eight of one hundred and twenty-eight sacks are taken. In about fifteen to twenty minutes, the money is gone.
-Thirty minutes, Reynolds is said to have allowed. What happens when the clock, not the police, is the enemy? You leave money behind — and go.
-Inside the coach, Frank Dewhurst was in charge of three other postal workers, and Thomas Kett, the assistant inspector in charge of the train, was also there.  The gang had cut the telephone lines nearby, but not every way out. A railwayman left on the rear of the train caught a passing goods train to Cheddington and raised the alarm at about twenty past four. Within minutes, the country was already awake.
+The men and women who took her call themselves the Symbionese Liberation Army. A tiny group. A dozen people, perhaps fewer. They want a revolution, and they want the whole country watching.
 
-## Part 4 — Leatherslade Farm
+So here is the dilemma her family wakes to. Somewhere in California, their daughter is blindfolded in the dark. The people holding her are armed, unknown, and making demands. Pay, and you fund them. Refuse, and you gamble with her life. And every newspaper in America — including their own — is waiting to print what they decide.
 
-Minor roads. A radio tuned to police broadcasts. Leatherslade Farm at about half past four.
-The farm sits between Oakley and Brill, twenty-seven miles from Bridego Bridge.
-Inside, the gang counts. Sacks are opened. Banknote wrappers. One-pound notes. Five-pound notes. Ten-shilling notes. Scottish and Irish notes too.
-The haul is divided into sixteen full shares, plus smaller sums — drinks — for associates.
-The full shares came to approximately one hundred and fifty thousand pounds each, though the precise split differs according to the source.
-Then the radio tells them something they do not want to hear.
-A gang member had told the postal staff not to move for half an hour. Police have turned that half hour into a circle on a map. A thirty-mile radius.
-The farm is inside it.
-So the timetable collapses. Leave on Friday, not Sunday. Find new vehicles. The vehicles used at the bridge have been seen.
-Brian Field, the solicitor's clerk who helped arrange the farm, was supposed to have the place cleaned and burned after they left.
-It was not burned.
-Is there a more dangerous loose end than the one you paid someone else to tie up?
-On 13 August, following a tip-off from a herdsman who worked a neighbouring field, police call at the farm. It is deserted.
-The truck is there, hastily painted yellow. The Land Rovers. Food. Bedding. Post Office sacks.
-And a Monopoly board. Played, after the robbery, with real money. Fingerprints were left on the board — and on a ketchup bottle.
-They had wiped the farm. They had missed the game.
-The split was not only money. It was trust, measured out in notes. Who could be trusted not to spend it loudly? When Charlie Wilson telephoned Brian Field on the Monday to check the farm had been burned, he did not believe the assurances he was given. At a meeting the next day, Field admitted it had not been done. By then, going back was its own risk — and the police were already there.
+## Part 2 — Cinque and his army
 
-## Part 5 — The Hunt
+Who takes a nineteen-year-old from her own front door? Start with the man who gave the orders.
 
-A ten-thousand-pound reward is offered by the Postmaster General. Ports are watched. The search fans out.
-In London, Detective Chief Superintendent Tommy Butler takes charge of the Flying Squad side of the hunt and forms a six-man Train Robbery Squad.
-Fingerprints from Leatherslade give police names to look for. Informants give them more.
-Roger Cordrey is the first caught, in Bournemouth. He is found with William Boal, who is helping him lie low.
-Money turns up too. On 16 August, walkers in woods near Dorking find bags containing one hundred thousand nine hundred pounds — and a hotel receipt that points back to Brian Field.
-One by one, addresses are raided. Prints are matched. Men who were untouchable a week earlier are in cells.
-But not all of them. Some are already abroad. Some will stay out for years.
-Butler's decision to publish photographs of the wanted men is disputed inside the investigation itself — it sent most of the robbers to ground, police accounts say.
-Which is faster, then? A photograph in every newspaper, or a quiet watch on a door?
-For the men still free, every friend is now a risk. Every phone call, a thread.
-For the men in custody, another question waits. What will a court do with a robbery this big, in which no gun was fired — but a train driver was beaten and never recovered?
-The answer would shock even some of the men who handed it down in commentary afterwards. First, though, the court has to be big enough to hold the case.
-The first senior officer at the scene is Chief Superintendent Malcolm Fewtrell, head of Buckinghamshire CID at Aylesbury. He arrives at five in the morning. Statements are taken at Cheddington station, from the driver and the postal workers. By lunchtime the next day, the scale is obvious, and Buckinghamshire refers the case to Scotland Yard. Two investigations, then. One around a bridge and a farm. One in London, around names and old convictions. The fingerprints join them together.
+His name is Donald DeFreeze. An escaped prisoner. In March 1973 he walked away from a work detail outside the fence at Soledad State Prison, where he was serving five years to life. Free, he took a new name. Cinque. General Field Marshal Cinque, after the leader of a slave-ship revolt. Around him he gathered a small band of young radicals — Patricia Soltysik, Nancy Ling Perry, Angela Atwood, Camilla Hall, Willie Wolfe, William and Emily Harris among them. They called their army the Symbionese Liberation Army, from symbiosis: different people, one body. Their symbol was a cobra with seven heads.
 
-## Part 6 — Thirty Years at Aylesbury
+An army of about a dozen. Against the United States. In its own declarations, the group promised guerrilla war against the American government and the destruction of the capitalist state. Soltysik and Perry wrote much of its theory; DeFreeze, after another early member walked away over the turn to violence, was its only Black member. Was it madness? Perhaps. But it was not harmless.
 
-The trial opens on 20 January 1964, at Aylesbury in Buckinghamshire.
-The ordinary court is too small. Council offices are converted for the case. Fifty-one days. Six hundred and thirteen exhibits. Two hundred and forty witnesses.
-Mr Justice Edmund Davies presides.
-On 11 February, John Daly is found to have no case to answer. The evidence against him rests on fingerprints on the Monopoly set — and on his having gone underground. The judge directs the jury to acquit him.
-The rest ends on 15 April. The judge calls the robbery a crime of sordid violence inspired by vast greed.
-Eleven men are sentenced.
-Seven receive thirty years each — among them Ronnie Biggs, Gordon Goody, Charlie Wilson, Tommy Wisbey, Bob Welch, Jim Hussey and Roy James.
-Roger Cordrey receives twenty years. Brian Field and Lennie Field receive twenty-five years. John Wheater, the solicitor, receives three years. William Boal receives twenty-four years.
-Thirty years. For robbery. Longer, contemporaries noted, than many sentences then given for murder.
-Were those sentences justice, or a message? The men themselves believed they were excessive, and appeals followed within months.
-In July, the conspiracy convictions of Cordrey and Boal are quashed, leaving only receiving charges. The Fields' conspiracy appeals are also allowed, reducing their effective terms.
-Boal, whom police later acknowledged was the victim of a miscarriage of justice, died in prison in 1970.
-The sentences stood for the seven. Or were meant to. Prison walls, it turned out, were not the end of this story.
-Each day, the defendants are brought from Aylesbury Prison in a compartmentalised van, out of view of the crowds. The jury retires to the Grange Youth Centre in Aylesbury, given the size of the case. Those gaps in role mattered on appeal. A man can be close to a crime, the court accepts, without being proved part of the conspiracy at its heart. But for the seven at the centre, there is no gap at all. Thirty years is what the appeal court leaves standing.
+In November 1973, in Oakland, the group killed Marcus Foster, the city's school superintendent, and badly wounded his deputy, Robert Blackburn, as the two men left a school board meeting. Foster was the first Black superintendent of a major American school system. The SLA condemned him over a plan for school identity cards. The killing horrified the very communities the group claimed to speak for.
 
-## Part 7 — Over the Wall
+In January 1974, police arrested two founding members, Russell Little and Joseph Remiro, and charged them with Foster's murder.
 
-Twelve August 1964. Charlie Wilson escapes from Winson Green Prison in Birmingham, in under three minutes. A team breaks in to get him out. That team is never caught.
-Wilson reaches Paris, then Mexico, then Canada. He lives outside Montreal under another name, joins a golf club, settles his family around him.
-In January 1968, Scotland Yard arrests him in Canada and brings him back.
-Eleven months after Wilson's escape, Ronnie Biggs goes over the wall at Wandsworth Prison. A furniture van waits beside it. A ladder comes over the thirty-foot wall during exercise time.
-Biggs has served fifteen months of thirty years.
-He reaches Paris, and plastic surgery. Then Australia — and, when police close in there, Rio de Janeiro, in Brazil.
-Brazil has no extradition treaty with Britain at that time. Biggs also becomes the father of a Brazilian son. He lives openly in Rio for many years.
-Buster Edwards had fled to Mexico. In 1966 he returns to England voluntarily, and is sentenced to fifteen years.
-Jimmy White holds out in England for three years, moving, hiding money, losing money, before his arrest in 1966. He receives eighteen years.
-And Bruce Reynolds? Still free. Mexico. Canada. France. Spending his share as he goes.
-How long can a man stay free when his face is the most famous face in the hunt?
-For Reynolds, the answer runs out in Torquay, in November 1968, where Tommy Butler arrests him. He receives twenty-five years, and is released ten years later.
-Exile, it turns out, is also a kind of sentence. It just has better weather — and no release date you can count on.
-Biggs's escape was planned by Paul Seaborne, a recently released prisoner. Two prisoners blocked the warders while Biggs and Eric Flower went over the wall. In Paris, Biggs paid for plastic surgery and new papers. Reynolds's exile spent the same way. He reached Mexico with his wife Angela, their son joining them later, and lived well on his share. When the money ran down, the family moved on — Canada, then France, under false identities.
+The rest of the group wanted their comrades back. And for that, they needed a hostage the country could not ignore. They needed a name. They found the biggest name in California newspapers — and in November 1973, a San Francisco newspaper had helpfully printed her address, in a story announcing her engagement.
 
-## Part 8 — The Long Return
+## Part 3 — The closet and the food trucks
 
-Time does the rest, slowly.
-Jack Mills never returns to main-line driving. He retires, and dies in 1970. His death was from an unrelated illness, the record says — but he never overcame the trauma of that night.
-Buster Edwards, after prison, sells flowers outside Waterloo station in London. He dies in November 1994.
-Bruce Reynolds dies on 28 February 2013, aged eighty-one. Ronnie Biggs dies the same year, on 18 December, aged eighty-four.
-Between those endings sits the strangest homecoming of all.
-In May 2001, Biggs — seventy-one, his health failing after strokes — returns to England voluntarily. He says he wants to walk into a Margate pub as an Englishman and buy a pint of bitter.
-He is arrested on landing and sent back to prison to serve the rest of his sentence.
-Parole is refused in July 2009, the Justice Secretary calling him wholly unrepentant. Weeks later, on 6 August that year, he is released on compassionate grounds, two days before turning eighty.
-Most of the money was never recovered. That is the plain, stubborn fact under all the legend.
-The bulk of two point six million pounds, in used notes, simply thins out into the world — spent, hidden, lost, taken by other hands.
-What remains? A bridge in Buckinghamshire that people still call the Train Robbers' Bridge. A farmhouse lane. A board game with fingerprints.
-And a question that has outlived every man who could answer it.
-How do you stop a mail train in the middle of nowhere, in the middle of the night — and disappear with two point six million pounds before the country wakes up?
-They did it in about thirty minutes. The country has been waking up to it ever since.
-Secure carriages were brought back into service at once, and radios were recommended as a priority. In later years, the surviving robbers mostly met again at funerals. Charlie Wilson, the last of the robbers released, was shot dead at his villa in Marbella, Spain, in April 1990. 
+First, the SLA demanded the impossible: free Little and Remiro. The state refused. So the group changed its price. Not money for itself. Food. Seventy dollars' worth of food for every needy Californian. An operation someone costed at four hundred million dollars.
+
+Was it a ransom, or was it theatre? With the SLA, the two were the same thing.
+
+Randolph Hearst borrowed money and moved fast. Two million dollars of food, given away free to the poor of the Bay Area, under a programme called People in Need. Trucks. Queues. Cameras. At some distribution points the crowds overwhelmed the trucks, and the giveaway descended into chaos. A second effort followed, run by a community coalition: one hundred thousand bags of groceries, at sixteen locations across four counties, through February and March 1974.
+
+And still the SLA would not release her. The food had never really been the point. The audience was the point. The group even announced, publicly, that it was holding its prisoner under the rules of the Geneva Conventions — a captive of war, in its telling, in a war it had declared itself. On the tapes it released, by the thirteenth day of her captivity, Hearst's voice could already be heard speaking the group's language back to the microphones.
+
+Meanwhile, where was Patty Hearst? On this, everything else in the story depends — and on this, the record will never fully agree.
+
+At her trial, two years later, she testified to this. A closet. Blindfolded. Her hands tied. A week in that darkness, then weeks more of confinement, let out blindfolded for meals. Threatened, again and again, with death. DeFreeze told her, she said, that the group was deciding whether to kill her or keep her — and that she had better start thinking about surviving. She was given their writings to learn. Their words to repeat.
+
+Her word for what happened in that house would later be simple. She was broken down. The prosecution's word would be just as simple. She was converted.
+
+Both sides cannot be wholly right. Keep both in mind. The bank cameras are next.
+
+## Part 4 — Tania at the Hibernia Bank
+
+On the third of April, 1974, the SLA released another tape. This time the voice announced that Patty Hearst had joined them. She had taken a fighter's name. Tania — after Tamara Bunke, who had fought beside Che Guevara. The heiress denounced her own family. America heard a kidnap victim declare herself a soldier.
+
+The announcement came with a photograph: Hearst posing with a weapon in front of the SLA's seven-headed cobra symbol. The prisoner had been given a uniform of words and images. Soldier or prop? Even the photograph could not tell you.
+
+Twelve days later, the country saw her.
+
+The fifteenth of April, 1974. About ten in the morning. The Sunset branch of the Hibernia Bank, on Noriega Street, in San Francisco. The group had chosen a bank with cameras — they wanted to be seen. The security film shows five armed figures burst in. And there, unmistakable, holding a carbine, shouting at the customers to get against the wall, is Patty Hearst. Tania. The film runs around the world within hours.
+
+The robbers took more than ten thousand dollars. As they fled, two men who had walked into the bank were shot and wounded.
+
+A photograph can prove where a person was standing. Can it prove why? That question now split the country. The Attorney General of the United States, William Saxbe, looked at the film and called Hearst a common criminal — not a reluctant participant. Her family looked at the same film and saw a girl with guns around her. Her defence would later produce photographs said to show SLA members pointing weapons at her inside that bank. And in her memoir, Hearst wrote that she went through the robbery expecting to be killed for a single mistake.
+
+In June 1974, a grand jury indicted her for the robbery. The victim on the wanted posters was now the accused beside her kidnappers' names. Which was she? The film could not say. It still cannot.
+
+## Part 5 — The house on 54th Street
+
+A month after the bank, the trail turned on a stolen bandolier.
+
+On the sixteenth of May, 1974, William and Emily Harris went shopping at Mel's Sporting Goods in Inglewood, in Los Angeles. A guard confronted William Harris over a shoplifted ammunition belt. There was a scuffle. A pistol fell. Across the street, in the group's van, sat Patty Hearst — and she opened fire on the storefront with an automatic carbine while the Harrises ran. The three escaped, hijacking cars as they fled. At her trial, Hearst testified that she had been drilled for exactly that emergency, and believed that if the Harrises had been taken, she would have been killed.
+
+The abandoned van gave the police what months of searching had not. A parking ticket inside it carried the address of the SLA's Los Angeles house.
+
+The next day, the seventeenth of May, 1974, more than four hundred police officers surrounded a house on East 54th Street. A bullhorn. A demand to surrender. Then gunfire — a battle of about two hours, reported afterwards at more than nine thousand rounds. The house caught fire, probably from a tear-gas canister, and burned with six SLA members inside. Donald DeFreeze died there; the coroner concluded he had shot himself. With him died Soltysik, Perry, Atwood, Hall and Wolfe — the heart of the group. No officer or bystander outside was killed. Television carried the fire live. It was the first shootout America watched as it happened.
+
+Before the fire, the police had learned the truth from a child who came out of the house: there were people inside, and they had guns and ammunition. The officers kept firing tear gas into the building, trying to force them out. Nineteen firearms were recovered afterwards from the ruins.
+
+And in a hotel room in Anaheim, three fugitives watched their comrades die on the screen. One of them was the heiress. The army was ashes. Why did she not walk out, then, and go home? That question would follow her into a courtroom.
+
+## Part 6 — Nineteen months a fugitive
+
+She did not go home. For nineteen months from the night of the kidnapping, Patty Hearst was a fugitive.
+
+She crossed the country with William and Emily Harris. A sports writer and activist, Jack Scott, sheltered them and drove them east, to a farmhouse in Pennsylvania. They drifted back to California. They gathered a few new faces, among them Wendy Yoshimura and the activist Kathleen Soliah and her circle. The hunt ran on in the background of American life — the wanted posters in the post offices, her face changing on them year by year, from schoolgirl photographs to the single word the posters now carried beside her name. Tania. The FBI search ran on — thousands of leads, one of the largest hunts in the Bureau's history — while the most recognisable young woman in America moved through safe houses under false names.
+
+Then, in April 1975, the story darkened past argument. On the twenty-first of April, 1975, the group robbed a Crocker National Bank branch in Carmichael, near Sacramento. Hearst drove the getaway car. Inside, Emily Harris's shotgun went off, and a customer, Myrna Opsahl, a mother of four, was killed. Harris later said the shot was accidental. Whatever Hearst had been in the beginning, she was now, in the eyes of the law, a driver in a robbery where a woman died. She was never charged over Carmichael — marked money found later linked her to it, and she would testify about it under immunity — but the shadow of that morning never left her case.
+
+In August 1975, she helped make explosive devices aimed at police officers. They failed to kill. The net was closing anyway.
+
+On the eighteenth of September, 1975, agents arrested her in a San Francisco apartment, with Yoshimura. The Harrises were taken the same day. At the booking desk, asked her occupation, the heiress answered with two words. Urban guerilla.
+
+She weighed eighty-seven pounds. Nineteen months after the trunk of that car, the hunt was over. The argument over what those months meant was about to begin.
+
+## Part 7 — The trial of Tania
+
+The trial opened on the fifteenth of January, 1976, in San Francisco. One defendant. One robbery. And one question no American jury had ever been asked in quite this form: can a kidnapped person be guilty of what she did with a gun in her hands?
+
+Her lawyer was F. Lee Bailey, the most famous defence attorney in the country. Her first lawyer, Terence Hallinan, had warned that brainwashing alone was no defence known to law. Bailey built the case as duress instead. And the woman at the centre of it cut a strange figure in court: thin, lethargic, a defendant who, on the stand, repeatedly declined to answer questions about the months after the robbery. His case was coercion. The closet. The blindfold. The threats of death. A young woman whose will had been dismantled piece by piece, who performed enthusiasm because the price of a mistake was her life. Experts supported the defence: psychiatrists described a classic case of coercive persuasion — a prisoner broken and rebuilt. Bailey showed the jury photographs said to show guns trained on Hearst during the robbery itself.
+
+The prosecution answered with the tapes. With the fugitive months. With everything she had said and done long after the bank, when no gun was at her head in that moment. Judge Oliver Carter allowed much of it in, ruling that her statements had been voluntary and that her later conduct could show her state of mind on the day. The prosecution's psychiatrists were blunt. Dr Harry Kozol called her a rebel in search of a cause, and the robbery an act of free will. Dr Joel Fort told the court she had not been in fear of death or injury inside that bank.
+
+Two stories. One girl. The jury had to choose which woman had walked into the Hibernia Bank: the prisoner, or the convert.
+
+On the twentieth of March, 1976, they chose. Guilty. Bank robbery, and using a firearm in a felony. The court first announced thirty-five years. The final sentence, set by a second judge after Judge Carter's death, was seven years.
+
+Was that justice, or was it a second verdict on her family name? America argued about it for years.
+
+## Part 8 — Two signatures
+
+She went to prison. Released on bail in November 1976 while her lawyers appealed, she was sent back when the appeals failed, in May 1978. The case might have ended there — a seven-year sentence, served in full, a famous name behind walls.
+
+Instead, it rose to the presidency. Twice.
+
+President Jimmy Carter commuted her federal sentence to the twenty-two months she had already served. On the first of February, 1979, Patty Hearst walked free, under strict conditions, still on probation for the Los Angeles case — to which she had pleaded no contest, before a judge who said he believed she had suffered coercion amounting to torture. Two months later she married Bernard Shaw, a policeman who had guarded her while she was on bail. She raised a family. She wrote her account of it all, insisting to the end on the closet, the blindfold, and the threats.
+
+And still one thing was missing: her name, cleared. A petition for a pardon was filed as early as 1987, and it passed from one presidency to the next without a signature. Then, on the twentieth of January, 2001, on his last day in office, President Bill Clinton granted her a full pardon. Her civil rights were restored. The file, at last, was closed.
+
+So the record ends in two signatures — a commutation and a pardon — laid over a question no court, no jury and no president ever truly settled. The prosecution said she chose. She said she survived. The photographs show a girl with a carbine in a bank, and they are silent about everything that matters most.
+
+How does a kidnapped heiress end up robbing a bank for the very people who kidnapped her? Perhaps the honest answer is the one the evidence has given all along. We can see exactly what she did. We have never been able to see, with the same certainty, why.
