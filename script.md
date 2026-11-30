@@ -1,233 +1,108 @@
-# Script v2 — The Golden State Killer: Caught by His Family Tree
+# Script — 11. El Chapo: The Tunnel Escape
 
-**Format:** Narration for Kokoro male voice (Liam). Short sentences. One idea per breath. All years and numbers spelled as spoken.
-**Facts:** Every claim traces to research/brief.md only. Crime counts are attributed where sources differ. The crimes are named only in the brief's plain clinical words — rape, murder — with no descriptive detail, per the Screen Standard.
-**Structure:** Cold open in the scene → question-hook → time/place pull-back → eight parts → closing echo of the opening image.
+Format: narration for Kokoro am_liam. First spoken line is the locked
+curiosity question (user rule 2026-11-30). Years are written as digits;
+each digit-year occurrence gets a year card at the board stage.
+Facts trace to research/brief.md only.
 
----
+## Part 1 — The shower
 
-## PART 1
+How does a man escape a maximum-security prison — through a mile-long tunnel that ends exactly under his shower?
 
-A quiet street. Sacramento. Night.
+The eleventh of July, 2015. Night, in the State of Mexico, ninety kilometres west of the capital. Cornfields up to the walls. The Altiplano federal prison — the most secure walls in the country, built for the men Mexico could not afford to lose. In cell twenty of the special section, a short, stocky prisoner is pacing. Joaquín Guzmán. El Chapo. The most wanted man in the world.
 
-The houses are dark. The porches are dark. One light burns. Then it does not.
+At eight o'clock he is given his daily medicine. The camera watches him cross the little cell. To the bed. To the latrine. To the shower. The shower sits behind a low wall, chest high — a privacy wall. It is the one corner of the cell the camera cannot see.
 
-Inside, a couple sleeps. The house is still. The street is still.
+At twenty fifty-two he walks to the shower, stoops behind the wall — and does not come back.
 
-Then a beam. A torch beam. Low. Slow. Moving across a dark room.
+The guards wait. Then they go in. The cell is empty. In the shower floor there is a hole, fifty centimetres square, cut clean through the concrete. Below it, a ladder drops ten metres into the dark. And at the bottom of the ladder — a tunnel. Lit. Ventilated. A motorcycle waiting on rails. One and a half kilometres of empty earth between the prisoner and a house on the other side of the walls.
 
-No voice. No name. Only the light. And the silence after it.
+Mexico had built him a fortress. It had one blind corner.
 
-That light moved through California for twelve years. Then it went out. For more than thirty years, nobody knew whose hand had held it.
+Altiplano had never lost a prisoner. Not one, in its whole history. By midnight the army had sealed the roads around it, helicopters were up, and the manhunt had begun. By morning, the most secure prison in Mexico was a crime scene — and the state was explaining to the world how a man can walk out of a locked cell without opening the door. It would take months to understand how completely it had been played: the cell watched around the clock, the guards on their posts — and the ground itself, hollow.
 
-So how do you catch a man who stopped? A man who left no name. No match. No face. A man who went home, and waited, and grew old in the suburbs?
+## Part 2 — The boy from La Tuna
 
-Sacramento, California. Nineteen seventy-six.
+To understand the tunnel, start with the man who thought in tunnels.
 
-That is where the public story begins. But the man himself began earlier. And the hunt would outlast careers. It would outlast the writer who named him.
+Joaquín Archivaldo Guzmán Loera was born in La Tuna, a village in the folds of the Sierra Madre, in the municipality of Badiraguato, Sinaloa. The records do not agree on the year. His official papers say 1957. Other documents say Christmas Day, 1954. What no one disputes is the poverty. A cattle-farming family that grew poppies on the side. A father who drank the harvest money and came home with nothing. A boy selling oranges at the roadside. A school a hundred kilometres away. He left in the third grade.
 
-Consider Paul Holes. A cold-case investigator in Contra Costa County. He works this case for years. He carries it to the edge of retirement. He retires in March, two thousand and eighteen. Weeks before the arrest. That is the dilemma at the heart of this story. Give years to one name you do not have. And still retire without it.
+At fifteen he was growing his own marijuana plot with his cousins. The mountains offered a boy two harvests: the legal one, which starved you, and the other one. He chose the other one. The poppy paid for food. Then it paid for a gun. Then it paid for men with guns.
 
-Between nineteen seventy-four and nineteen eighty-six, one offender terrorised California. Investigators would later attribute to him at least thirteen murders. And a series of rapes and burglaries across the state. Then he stopped.
+They called him El Chapo — Shorty. Five foot six. But the short boy from La Tuna had a gift the cartel came to prize above guns. He understood movement. Routes. Timing. Loads. His uncle, Pedro Avilés, had been one of the pioneers of the trade. In the nineteen eighties the nephew was running logistics for Miguel Ángel Félix Gallardo, the godfather of the Guadalajara Cartel — first a driver, then the man who made shipments arrive. He pressed his bosses for a bigger share, and got it. Men who cheated him, or were late with his loads, learned that the smiling logistics man kept accounts of a different kind. By his late twenties he was receiving planeloads — eight to ten tonnes of Colombian cocaine a month — and making every load disappear into America.
 
-He did not have one name in his own time. He had three. The Visalia Ransacker. The East Area Rapist. The Original Night Stalker. Three names. Three files. Three separate hunts.
+And even then, the signature was there. Where others saw a border, Guzmán saw a problem of engineering.
 
-In two thousand and one, DNA testing proved the northern and southern series were one man. But the profile matched nobody in the criminal DNA database. They had the man in code. They did not have his name.
+## Part 3 — The empire of tunnels
 
-In April, two thousand and eighteen, investigators found the name another way. Through a public genealogy website. Through distant cousins. Through a family tree built backwards, then forwards, across two centuries.
+In 1989 the godfather was arrested, and his empire was divided like an inheritance, at a summit in Acapulco. Tijuana went to the Arellano Félix brothers. Juárez went to the Carrillo Fuentes family. The Pacific coast — Sinaloa — went to Guzmán, Zambada and Palma. His own border crossings were Tecate and Mexicali, into California and Arizona. Guzmán's share became the Sinaloa Cartel.
 
-The name was Joseph James DeAngelo Junior. A former police officer. Aged seventy-two. Living in Citrus Heights.
+He built it into the largest drug organisation on earth. Cocaine from Colombia, moved by land, sea and air. Marijuana and heroin from the Sierra. Methamphetamine after that. And underneath it all, his invention: the border tunnel. Not a hole — a corridor. Air-conditioned, lit, railed, running beneath the border fence from Tijuana to San Diego, deep enough to defeat the sensors above it. Where tunnels could not go, cocaine travelled in tins of chilli peppers, in fire extinguishers, in anything.
 
-This is how a dark street in nineteen seventy-six leads to a family tree in two thousand and eighteen. And what that tree did, and did not, resolve.
+The money made him a celebrity of a strange kind. From 2009, Forbes magazine listed him among the billionaires of the world — his fortune estimated at a billion dollars, an estimate, but one no one in Mexico found absurd. The American drug enforcement agency said he had matched Pablo Escobar. The justice department in Washington called his organisation one of the most prolific and powerful cartels on the planet. The profits came home in suitcases — millions in cash, flown south and waved through Mexico City airport by customs men who knew better than to open them. American officials said, in the end, that no trafficker in history had moved more drugs into the United States.
 
-## PART 2
+Empires like this are paid for in other people's blood. Sinaloa fought the Tijuana Cartel street by street. On the twenty-fourth of May, 1993, gunmen hunting Guzmán at Guadalajara airport shot up the wrong car. Inside it was Cardinal Juan Jesús Posadas Ocampo. The cardinal and six others died for a mistaken licence plate.
 
-Visalia, California. Nineteen seventy-four.
+The state was already closing in.
 
-A farming town in the Central Valley. Quiet streets. Sleeping houses. And a burglar who does not stop.
+## Part 4 — The laundry cart
 
-The series is a burglary and ransacking series. That is what the record shows. Over some twenty months, the offender is linked to a minimum of about one hundred and twenty burglaries. About one hundred and twenty. In one town. In twenty months.
+On the ninth of June, 1993, Guzmán was arrested in Guatemala — taken at a hotel near the border — and handed to Mexico. Twenty years, the court said. Twenty years sounded like an ending. It was an intermission. He served them in the manner of a king in exile. Altiplano first, then Puente Grande in Jalisco — where the bribes were so complete that the prisoner effectively ran his wing, and ran his cartel through it. By all accounts there were telephones, visitors, drink, music. The sentence was real. The imprisonment was theatre. He celebrated birthdays inside. He gave his orders by telephone. The loads moved, the money moved, the war outside went on — the address had changed, and nothing else. And Puente Grande was teaching him the lesson his whole life would run on: a Mexican prison is not a wall. It is a market. Everything in it has a price. Including the door.
 
-Then the burglaries turn to murder.
+Then, on the nineteenth of January, 2001, the king vanished.
 
-September the eleventh, nineteen seventy-five. Claude Snelling is at home. He is a journalism professor. An intruder is trying to take his daughter from the house. Snelling confronts him. The intruder shoots him dead. And flees. It is the first murder.
+The official account is the famous one. A maintenance man named Javier Camberos pushed a laundry cart through the prison, and in the cart, under the sheets, was Joaquín Guzmán. The cart rolled past the guards, past the cameras, past the gates. One writer, Malcolm Beith, put the price of the escape at two and a half million dollars in bribes. Dozens of prison staff were arrested afterwards, the warden among them.
 
-December, nineteen seventy-five. A detective is on stakeout. The intruder shoots at him. And escapes. After that night, the Visalia series ends. Without a name.
+For thirteen years he was a ghost in his own mountains. The Sierra Madre hid him the way it had hidden his childhood — the high country where three states meet, poppy country, where the army's trucks could not climb and every village knew how to keep a secret. Ballads were sung about him in the villages — narcocorridos, the folk songs of the trade — and the ghost became a legend while the state searched the wrong valleys. In 2004 the United States put a price on him: five million dollars for the man himself. Mexico added its own. Together, the two governments priced him at eight point eight million dollars — and still the mountains kept him.
 
-But where was the man the police needed? That is the reversal inside this part. He was next door.
+## Part 5 — The Mazatlán morning
 
-Exeter, California. The town next to Visalia. From May, nineteen seventy-three, to August, nineteen seventy-six, Joseph James DeAngelo Junior serves there as a police officer. A burglary-unit officer. While the Visalia Ransacker crimes are under way.
+By February 2014, the ghost had grown careless. His own captured bodyguards talked. American wiretaps, officials said afterwards, had been listening to his security detail for months. For a week the marines kicked in doors across Culiacán, the cartel's capital. At one house — his former wife's — they battered at a steel-reinforced door, and the seconds it bought were enough. Behind a bathtub in that house was a hatch. Below the hatch, a tunnel. The tunnels of Culiacán linked six houses into one underground address, and by the time the marines were inside, Guzmán was gone through the floor of the city.
 
-Prosecutors would state it at sentencing, in two thousand and twenty. The crime spree began in nineteen seventy-five. While DeAngelo was an Exeter officer. On the record. At sentencing.
+He went south, to the beach. To Mazatlán, to see his twin daughters, the reports said.
 
-Hold his early life plainly, as the record gives it. Born November the eighth, nineteen forty-five, in Bath, New York. Raised partly in Rancho Cordova, California. Educated at Folsom High School. Service in the United States Navy during the Vietnam War. A damage controlman aboard the cruiser Canberra and the tender Piedmont. Then an associate degree in police science at Sierra College. Then a bachelor's degree in criminal justice at Sacramento State.
+On the twenty-second of February, at twenty minutes to seven in the morning, Mexican marines came through the door of a beachfront condominium on the Mazatlán seafront. The intelligence was Mexican, American — the drug enforcement agency, the marshals. His wife Emma was in the flat. There was no gunfire. No tunnel, this time. The most powerful trafficker in the world was taken in his holiday flat like a tourist overslept.
 
-A man trained in the work that would one day hunt him. So who was hunting whom in Visalia? For twenty months, the answer sat in the next town. In uniform. And no one knew.
+They flew him to Mexico City and paraded him before the cameras. And then they put him back in Altiplano — cell twenty, in the special section, in the prison with one blind corner. The same fortress that had held him in the nineties, in the first years of his first sentence. The president had given his word on the capture: this time, the state would keep him. On paper he was the most watched prisoner in the country — a camera in the cell, guards on the corridor, soldiers on the plateau outside.
 
-The Visalia link would stay hidden for decades. It was only announced publicly at his arrest, in two thousand and eighteen. And he pleaded guilty to the Snelling murder in two thousand and twenty.
+Mexico had its man. Now it had to keep him. That was the part it had never managed. They searched his cell. They counted his hours. They rotated his guards. What they could not rotate was the arithmetic of the place: every man in that building earned in a year what the prisoner in cell twenty could offer him in an afternoon.
 
-## PART 3
+## Part 6 — The engineering
 
-June, nineteen seventy-six. The terror moves north.
+A tunnel like the one under cell twenty is not dug on a guess.
 
-Sacramento County. Rancho Cordova. June the eighteenth, nineteen seventy-six. The first known attack in a new series. A series of rapes. That is the brief, clinical word the record uses. And it is the only word this film will use. No detail follows it.
+Somebody surveyed that ground. Somebody knew the prison's plans — officials said so themselves, afterwards: the builders must have had the drawings, and instruments precise enough to stop a one-and-a-half-kilometre bore exactly beneath a shower tray. Estimates of the earth they carried out ran to some three thousand two hundred and fifty tonnes. All of it invisible. All of it silent, under the feet of the guards.
 
-Police give the unknown man a second name. The East Area Rapist.
+Down there they built him a railway. A motorcycle on rails to haul the spoil away. Pipes breathing air along the whole length. Oxygen tanks. Electric light. Engineers who studied the work afterwards reckoned it had taken months to dig — months of shifts, of noise discipline, of earth vanishing into the fields around a house no one watched. And at the far end, in a half-built house in Santa Juanita, a generator the size of a small car, humming for a prisoner.
 
-The series spreads. Across Sacramento. Then to Stockton. To Modesto. And to Contra Costa County, in the East Bay. Nineteen seventy-six to nineteen seventy-nine.
+When it was over, the state detained eighteen prison employees for questioning, then more. The director lost his post. The president's government stood before the cameras and ate the humiliation whole. Peña Nieto had said, when they caught him, that a second escape would be unacceptable. The word came back for him now.
 
-How large was the northern series? The final attributed totals, from the case record, are at least fifty-one rapes. At least fifty-one. Attributed. Not rounded down. Not smoothed over.
+And the hunt began again. In October 2015 it nearly ended in the Sierra Madre. Guzmán had done something reckless: he had met two actors, Sean Penn and Kate del Castillo, to talk about a film of his life. Mexican officials confirmed the meeting helped them find him. Marines raided a ranch near Tamazula. Guzmán ran down a gully and was gone — the marines holding their fire, officials said, because there were women and a child beside him.
 
-February the second, nineteen seventy-eight. Rancho Cordova. Brian Maggiore and Katie Maggiore are walking their dog. A young couple. They are shot dead. Their names are in the district attorneys' plea release.
+## Part 7 — Black Swan
 
-And through these same years, where is Joseph DeAngelo? Again, inside the geography of the hunt.
+The last act of the hunt began with a complaint. Citizens in Los Mochis, in the north of Sinaloa, reported armed men in a house. The navy watched the house for a month. The wiretaps spoke of preparations for a visitor they called Grandma. And one night the watchers noted a detail that did not belong to any innocent household: a very large order of tacos, collected after midnight, in a white van.
 
-August, nineteen seventy-six. He becomes a police officer in Auburn. He serves there until nineteen seventy-nine.
+In the early hours of the eighth of January, 2016, seventeen marines of the navy's special forces went through the door. The operation had a name: Black Swan. Five of the gunmen inside were killed. Six were arrested. One marine was wounded. In the house the marines found armoured cars, sniper rifles, a loaded rocket launcher — a garrison, not a home. And Guzmán — again — was not there. He had gone down, through a tunnel into the storm drains, and come up a kilometre and a half away, where he stole a car at gunpoint and ran.
 
-Then the career ends. Not with the case solved. With a shoplifting arrest.
+Twenty kilometres south of the city, near Juan José Ríos, two federal police officers stopped the stolen car. The most wanted man on earth sat in front of them and offered them everything: cash, houses, jobs. They refused him. They held him at a roadside motel, against the warning that forty gunmen were coming to take him back, until the marines arrived.
 
-July, nineteen seventy-nine. DeAngelo is arrested for shoplifting. A hammer. And a can of dog repellent. He is fired that October. The record is plain. A hammer. Dog repellent. Dismissal.
+The president, Enrique Peña Nieto, announced it himself, in a tweet that became famous: mission accomplished — we have him. In Mexico City, the interior minister was receiving the country's ambassadors when the news reached him; he read it aloud, and the room broke into the national anthem.
 
-So a police career ends in a shop doorway. Does the offending end with it? No. The northern series ends in nineteen seventy-nine. But the offending moves south. And changes its name for a third time.
+They flew him back to Altiplano. To the same cell block. But Mexico had finally understood its own arithmetic. Twice, this man had walked out of Mexican prisons. There were no more Mexican prisons to put him in.
 
-After Auburn, the later record is quieter. For about twenty-seven years, DeAngelo works as a mechanic at a Save Mart distribution centre in Roseville. He retires in two thousand and seventeen. At his arrest, he is living in Citrus Heights, with a daughter and a granddaughter. A mechanic. A suburb. An ordinary address. The extraordinary file sat elsewhere, still without his name.
+## Part 8 — The mountain of concrete
 
-## PART 4
+On the nineteenth of January, 2017, Mexico put Joaquín Guzmán on a plane and gave him to the United States.
 
-October, nineteen seventy-nine. Southern California.
+He woke in a cell in Manhattan, in the Metropolitan Correctional Center, alone for twenty-three hours of every day, and pleaded not guilty to an indictment that ran to seventeen counts. The trial, when it came, was held in Brooklyn, before Judge Brian Cogan. The jurors were anonymous. Marshals drove them to court. Former cartel men — his own lieutenants, his own friends — sat in the witness box and described the empire from inside: the tunnels, the trains, the billions.
 
-Goleta. October the first, nineteen seventy-nine. The southern series opens with a failed attack. The targeted couple escapes. They alert neighbours. The intruder is gone.
+Jury selection had begun in November 2018. On the twelfth of February, 2019, the verdict came back: guilty. Guilty on all ten counts. That July, Guzmán stood and told the judge the trial had not been fair. The judge gave him the only sentence left to give: life in prison, plus thirty years. And a forfeiture — twelve point six billion dollars, the price the court put on the empire. Within two days he was on a plane to Colorado.
 
-What follows is a series of murders. In Santa Barbara County. In Ventura County. In Orange County. Victims killed in their homes. That is as far as this film goes. Place. Date. Name. The record carries the rest.
+His wife, Emma Coronel, was later arrested in the United States and jailed for her part in running the cartel, and in the tunnel escape. Even the family could not stay out of the story's gravity.
 
-December the thirtieth, nineteen seventy-nine. Goleta. Robert Offerman. And Debra Manning. Murdered.
+Guzmán is in Florence, Colorado now. ADX. The supermax they call the Alcatraz of the Rockies. A concrete mountain where a man spends his day alone in a cell of soundproofed stone, where the sky is a strip above a recreation cage, where no prisoner has ever escaped — because there is no down to escape to. No soil. No shower floor with a blind corner. No railway in the dark.
 
-March, nineteen eighty. Ventura. Lyman Smith. And Charlene Smith. Murdered.
+The cell in Almoloya is still there. The hole was filled. The tunnel sleeps under the cornfields, going nowhere, its rails rusting in the black — the road a short boy from La Tuna built out of the most secure prison in Mexico, to a house on the other side of the wall.
 
-August, nineteen eighty. Dana Point. Keith Harrington. And Patrice Harrington. Murdered.
-
-February, nineteen eighty-one. Irvine. Manuela Witthuhn. Murdered.
-
-July the twenty-seventh, nineteen eighty-one. Goleta again. Cheri Domingo. And Greg Sanchez. Murdered.
-
-These are the names in the plea. Named victims in the district attorneys' plea release and its factual basis. Each name was read into a court record in two thousand and twenty. On the record. Not as imagery. Never as imagery.
-
-Investigators in the south give their man a name. The Original Night Stalker.
-
-But is he a new man? The south cannot answer that. The north cannot answer it either. The two series are investigated as separate cases, under separate names. Some investigators suspect a link. Suspicion is not proof. And for more than twenty years, proof does not come.
-
-Then the murders stop. Almost.
-
-May the fourth, nineteen eighty-six. Irvine. Janelle Cruz. Aged eighteen. Murdered in her home. She is the last known victim, named in the factual basis.
-
-After that, nothing. No further crimes are attributed to him. He lives quietly in the Sacramento suburbs for more than three decades. Quietly. Thirteen murders will eventually be pleaded to in court. And between the last one and the arrest, there is a quiet suburban life. And silence.
-
-## PART 5
-
-Nineteen eighty-six to two thousand and one. Fifteen years. And the case is still not one case.
-
-It is files. In the north. In the south. In Visalia, a third file still unlinked in public. So when does one man become one case? The answer comes from a laboratory. Not a witness. Not a confession.
-
-Nineteen ninety-six to nineteen ninety-eight. Orange County's crime laboratory matches several Southern California murder cases to one another, by DNA.
-
-Two thousand and one. The decisive match. DNA matches the Southern California murders to rapes in Contra Costa County. The East Area Rapist and the Original Night Stalker are the same man. The combined case is sometimes shortened to EARONS. One offender. At last, one file.
-
-But proof of sameness is not a name. That is the turn. And it is a cruel one.
-
-Investigators search the profile against CODIS, the FBI's criminal DNA database. There is no match. He has never been convicted of an offence that put his DNA in the system. No conviction. No profile. No name.
-
-During the long investigation, several named suspects are cleared, by DNA, by alibis, or by other methods. And the case is also a factor in the establishment of California's DNA database for accused and convicted felons.
-
-June the fifteenth, two thousand and sixteen. The FBI and Sacramento-area agencies launch a national campaign. A fifty thousand dollar reward for information leading to arrest and conviction.
-
-And here the numbers need care. They change with the source, and with the date.
-
-The FBI's figures in June, two thousand and sixteen: twelve homicides, forty-five rapes, more than one hundred and twenty burglaries, framed from nineteen seventy-six to nineteen eighty-six, before the Visalia link was public.
-
-The final totals would be higher. Thirteen murders pleaded to in court. At least fifty-one rapes in the northern series alone, per the case record. The district attorneys' two thousand and twenty accounting: eighty-seven victims, fifty-three crime scenes, one hundred and sixty-one admitted uncharged crimes. This film keeps those counts apart, by source and by date.
-
-So by two thousand and sixteen: a proved single offender, a DNA profile, a national campaign, a reward. And still no name. What do you do when the database that should name a man cannot? You wait for a different database. Built for a different purpose entirely.
-
-## PART 6
-
-The case gets its best-known name from a writer. Not from a police file.
-
-Two thousand and thirteen. Los Angeles magazine. Crime writer Michelle McNamara coins a name. The Golden State Killer. Her argument is in the name itself. The crimes spanned the whole state. North and south. One state. One killer. One name at last.
-
-McNamara does not live to hear that name answered.
-
-April the twenty-first, two thousand and sixteen. Michelle McNamara dies, aged forty-six, with her book unfinished. Colleagues complete it. It is published on February the twenty-seventh, two thousand and eighteen, as I'll Be Gone in the Dark. Two months before the arrest. She never sees it.
-
-Let the record be exact about her role. Investigators credited the genealogy work for the identification. The book's role was awareness. This film claims no more than that.
-
-Now return to Paul Holes. The dilemma from the first minute, still unresolved.
-
-Holes is a Contra Costa County cold-case investigator. He has worked the case for years. He is central to the final push, as the case literature and arrest reporting describe him. And in March, two thousand and eighteen, he retires. Weeks before the arrest.
-
-So the man who helps push the case to its answer leaves before the answer arrives. Does the case end when its investigator retires? In two thousand and eighteen, the answer is no. The final push is already moving.
-
-In two thousand and seventeen, investigators turn to a different kind of expert. Not a detective. A genealogist.
-
-Barbara Rae-Venter. A retired patent attorney and genetic genealogist. She has previously helped law enforcement identify an abducted child and an unidentified serial killer. That prior work is in the peer-reviewed case literature. It is why she is brought in.
-
-Here is the reversal the whole case turns on. For decades, investigators asked criminal databases who this man was. The criminal databases said nothing. So investigators ask a family-history database instead. What if the killer's family has already given the answer away? Without knowing his name. Without knowing his crimes. Simply by looking for their ancestors.
-
-## PART 7
-
-Two thousand and seventeen into two thousand and eighteen. The identification, as the plea record and the peer-reviewed case literature establish it.
-
-First, a preserved sample. A crime-scene sample from Ventura County. A rape kit from the Smith case. From it, investigators build a new profile. A SNP profile. The ancestry-style format used by consumer genealogy services. Different from the STR profiles held in CODIS. That difference is the whole method.
-
-The profile is uploaded to GEDmatch, a free public website where people upload their own DNA results to find relatives.
-
-GEDmatch answers. But not with the killer. No match is the killer himself. The matches are distant relatives. Third cousins. Fourth cousins. And beyond.
-
-So how do third cousins name a murderer? Slowly. And by hand.
-
-Rae-Venter and the team build family trees. Backwards, from those cousins to common ancestors in the eighteen hundreds. Then forwards, down through the descendants. Narrowing by age, by sex, and by California geography.
-
-Contemporary accounts describe thousands of hours of genealogical work. And a final tree of roughly a thousand people. Roughly a thousand, attributed to case reporting. The accounts vary on the exact size, so this film says roughly, and no more.
-
-The tree narrows to two candidate men. One is eliminated after a relative's DNA test. One remains. Joseph James DeAngelo. But a family tree is a lead. It is not yet proof.
-
-Paul Holes surveys the Citrus Heights home shortly before retiring. He decides not to knock on the door. One knock could warn the man inside. He walks away. And lets the laboratory speak instead.
-
-Proof comes from what DeAngelo throws away.
-
-April the eighteenth, two thousand and eighteen. Investigators swab the handle of DeAngelo's car, in a store car park in Roseville. April the twenty-third. They collect a tissue from the trash can outside his home.
-
-The DNA from the discarded items matches the crime-scene profile. A genealogy lead, confirmed by discarded DNA.
-
-April the twenty-fourth, two thousand and eighteen. DeAngelo is arrested at his home in Citrus Heights, aged seventy-two. Charged initially with eight counts of first-degree murder.
-
-The next day, Sacramento County District Attorney Anne Marie Schubert announces the arrest. That announcement is also the first public announcement linking the Visalia Ransacker crimes to him.
-
-## PART 8
-
-June the twenty-ninth, two thousand and twenty. Sacramento.
-
-The hearing is moved to the Sacramento State University ballroom. A courtroom cannot hold the victims and families.
-
-Joseph James DeAngelo pleads guilty. To thirteen counts of first-degree murder, with special circumstances. And to thirteen counts of kidnapping to commit robbery. A joint prosecution by the district attorneys of six counties. Contra Costa. Orange. Sacramento. Santa Barbara. Tulare. And Ventura.
-
-He also admits one hundred and sixty-one further uncharged crimes, involving sixty-one further victims. Including rapes that could no longer be charged, because California's statute of limitations for pre-two thousand and seventeen rape cases had expired.
-
-In total, he admits crimes against eighty-seven victims, at fifty-three separate crime scenes. Those are the six-county district attorneys' figures, from the plea and sentencing releases of two thousand and twenty.
-
-The plea is made in consultation with victims and families. And it removes the death penalty. Victims and families are given unlimited time for impact statements at sentencing.
-
-The names are read. Claude Snelling. Brian Maggiore. Katie Maggiore. Robert Offerman. Debra Manning. Lyman Smith. Charlene Smith. Keith Harrington. Patrice Harrington. Manuela Witthuhn. Cheri Domingo. Greg Sanchez. Janelle Cruz. Thirteen names. The thirteen murder victims named in the plea.
-
-August the twenty-first, two thousand and twenty. Sentence. Eleven consecutive life terms without the possibility of parole, for the murders. A further consecutive life term, for the kidnappings. And eight additional years, for weapon enhancements. That breakdown is the Tulare County District Attorney's sentencing release, in its own terms.
-
-What did the plea resolve? A name. A guilty plea. Thirteen murders admitted in court. And what did it not resolve? Because DeAngelo pleaded guilty, the genealogy method itself was never tested before a jury in his case. Never tested, per post-plea legal commentary. The method that found him was not itself put on trial.
-
-The case is widely credited as the first major public use of investigative genetic genealogy to identify a violent offender. The technique has since been used in many other cold cases.
-
-And it opened a continuing debate about genetic privacy. The DNA that identified DeAngelo belonged, in part, to distant relatives who had uploaded their profiles for family-history purposes. Not for a murder investigation. Afterwards, genealogy databases tightened their law-enforcement access and their consent rules. The catch. And the question the catch left behind.
-
-So end where this film began.
-
-A quiet street. Sacramento. Night. The houses dark. One porch light burning.
-
-In nineteen seventy-six, a torch beam moved through a dark room on a street like this one. And no one could name the hand that held it. Now the street is just a street again. The light is just a light. The name is on the court record. Joseph James DeAngelo Junior. Guilty. And the porch light burns. Steady. Undisturbed. At last.
+It ends exactly where it began. Under a shower.
