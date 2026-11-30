@@ -1,6 +1,6 @@
 {
- "title": "MADELEINE McCANN",
- "duration": 663.36,
+ "title": "BOSTON \u2014 THE MANHUNT",
+ "duration": 623.62,
  "world": [
   10000,
   4100
@@ -18,256 +18,307 @@
   "serif": null
  },
  "assets": {
-  "tributes": "../assets/tributes_rothley.jpg",
-  "tributes2": "../assets/tributes2.jpg",
-  "church": "../assets/church_luz.jpg",
-  "map": "../assets/map_portugal.jpg",
-  "beach": "../assets/praia_beach.jpg",
-  "street": "../assets/praia_street.jpg",
-  "view": "../assets/praia_view.jpg",
-  "resort": "../assets/resort_grounds.jpg",
-  "arade": "../assets/arade_reservoir.jpg",
-  "shore": "../assets/arade_shore.jpg"
+  "still": "../assets/fbi_still.jpg",
+  "dzhokhar": "../assets/dzhokhar.jpg",
+  "tamerlan": "../assets/tamerlan.jpg",
+  "jttf": "../assets/fbi_jttf.jpg",
+  "finish": "../assets/finish_line.jpg",
+  "memorial1": "../assets/memorial1.jpg",
+  "memorial2": "../assets/memorial2.jpg",
+  "skyline": "../assets/skyline.jpg",
+  "mit": "../assets/mit.jpg",
+  "court": "../assets/courthouse.jpg",
+  "map": "../assets/map_boston.jpg"
  },
  "cards": [
   {
-   "img": "tributes",
+   "img": "still",
    "cx": 620,
-   "cy": 520,
-   "w": 700,
+   "cy": 540,
+   "w": 560,
    "rot": -1.0,
    "t": 0.0
   },
   {
-   "img": "map",
-   "cx": 620,
-   "cy": 1420,
-   "w": 560,
-   "rot": 1.2,
-   "t": 40.0
-  },
-  {
-   "img": "view",
-   "cx": 3150,
-   "cy": 560,
+   "img": "skyline",
+   "cx": 1850,
+   "cy": 480,
    "w": 700,
-   "rot": -1.0,
-   "t": 60.0
+   "rot": 1.0,
+   "t": 10.0
   },
   {
-   "img": "tributes2",
-   "cx": 4400,
-   "cy": 560,
+   "img": "memorial1",
+   "cx": 620,
+   "cy": 1450,
    "w": 520,
    "rot": 1.2,
-   "t": 66.0
+   "t": 38.0
   },
   {
-   "img": "resort",
+   "img": "finish",
    "cx": 3150,
-   "cy": 1460,
-   "w": 680,
-   "rot": -1.2,
-   "t": 80.0
-  },
-  {
-   "img": "street",
-   "cx": 5650,
-   "cy": 560,
-   "w": 700,
-   "rot": -1.0,
-   "t": 134.44
-  },
-  {
-   "img": "resort",
-   "cx": 6300,
-   "cy": 1780,
-   "w": 600,
-   "rot": 1.2,
-   "t": 172.0
-  },
-  {
-   "img": "church",
-   "cx": 5650,
-   "cy": 1470,
-   "w": 660,
-   "rot": -1.2,
-   "t": 180.0
-  },
-  {
-   "img": "beach",
-   "cx": 8150,
    "cy": 560,
    "w": 720,
    "rot": -1.0,
-   "t": 205.0
+   "t": 58.0
   },
   {
-   "img": "street",
-   "cx": 8150,
+   "img": "memorial2",
+   "cx": 4400,
+   "cy": 1440,
+   "w": 520,
+   "rot": 1.2,
+   "t": 125.0
+  },
+  {
+   "img": "jttf",
+   "cx": 5650,
+   "cy": 560,
+   "w": 560,
+   "rot": -1.0,
+   "t": 156.0
+  },
+  {
+   "img": "still",
+   "cx": 5650,
+   "cy": 1450,
+   "w": 540,
+   "rot": 1.2,
+   "t": 181.0
+  },
+  {
+   "img": "skyline",
+   "cx": 6950,
    "cy": 1450,
    "w": 680,
-   "rot": 1.2,
-   "t": 258.0
+   "rot": -1.2,
+   "t": 200.0
   },
   {
-   "img": "tributes",
-   "cx": 600,
-   "cy": 2580,
-   "w": 680,
+   "img": "tamerlan",
+   "cx": 8150,
+   "cy": 540,
+   "w": 500,
    "rot": -1.0,
-   "t": 283.0
+   "t": 224.0
   },
   {
-   "img": "view",
-   "cx": 1250,
-   "cy": 3520,
+   "img": "dzhokhar",
+   "cx": 9450,
+   "cy": 540,
+   "w": 520,
+   "rot": 1.2,
+   "t": 226.0
+  },
+  {
+   "img": "skyline",
+   "cx": 9450,
+   "cy": 1400,
+   "w": 680,
+   "rot": -1.2,
+   "t": 238.0
+  },
+  {
+   "img": "mit",
+   "cx": 8750,
+   "cy": 1780,
    "w": 620,
-   "rot": -1.2,
-   "t": 340.0
+   "rot": -1.0,
+   "t": 285.0
+  },
+  {
+   "img": "skyline",
+   "cx": 1850,
+   "cy": 2540,
+   "w": 700,
+   "rot": -1.0,
+   "t": 305.0
   },
   {
    "img": "map",
-   "cx": 2900,
-   "cy": 2580,
-   "w": 600,
-   "rot": -1.0,
-   "t": 368.0
-  },
-  {
-   "img": "resort",
-   "cx": 4650,
-   "cy": 2580,
-   "w": 560,
+   "cx": 620,
+   "cy": 2620,
+   "w": 620,
    "rot": 1.2,
-   "t": 425.0
+   "t": 330.0
   },
   {
-   "img": "view",
-   "cx": 3950,
+   "img": "dzhokhar",
+   "cx": 1250,
+   "cy": 3080,
+   "w": 500,
+   "rot": 1.2,
+   "t": 350.0
+  },
+  {
+   "img": "skyline",
+   "cx": 3150,
+   "cy": 2610,
+   "w": 700,
+   "rot": -1.0,
+   "t": 378.0
+  },
+  {
+   "img": "map",
+   "cx": 4400,
    "cy": 3500,
-   "w": 640,
-   "rot": -1.2,
-   "t": 437.0
+   "w": 620,
+   "rot": 1.2,
+   "t": 402.0
+  },
+  {
+   "img": "finish",
+   "cx": 3750,
+   "cy": 3880,
+   "w": 560,
+   "rot": 1.0,
+   "t": 415.0
   },
   {
    "img": "map",
    "cx": 5650,
    "cy": 2620,
-   "w": 560,
+   "w": 620,
    "rot": -1.0,
-   "t": 481.0
+   "t": 440.0
   },
   {
-   "img": "street",
-   "cx": 5650,
+   "img": "skyline",
+   "cx": 6950,
    "cy": 3520,
-   "w": 660,
-   "rot": 1.2,
-   "t": 496.0
-  },
-  {
-   "img": "beach",
-   "cx": 6300,
-   "cy": 2620,
    "w": 680,
    "rot": -1.2,
-   "t": 498.0
+   "t": 475.0
   },
   {
-   "img": "arade",
+   "img": "dzhokhar",
+   "cx": 5650,
+   "cy": 3520,
+   "w": 500,
+   "rot": 1.2,
+   "t": 500.0
+  },
+  {
+   "img": "court",
    "cx": 8150,
    "cy": 2620,
    "w": 700,
    "rot": -1.0,
-   "t": 560.0
+   "t": 518.0
   },
   {
-   "img": "shore",
-   "cx": 9450,
+   "img": "tamerlan",
+   "cx": 8150,
    "cy": 3520,
-   "w": 660,
-   "rot": 1.2,
-   "t": 575.5
-  },
-  {
-   "img": "map",
-   "cx": 8750,
-   "cy": 2620,
    "w": 480,
    "rot": 1.2,
-   "t": 610.0
+   "t": 534.0
+  },
+  {
+   "img": "finish",
+   "cx": 8750,
+   "cy": 3160,
+   "w": 680,
+   "rot": 1.0,
+   "t": 580.0
   }
  ],
  "papers": [
   {
    "lines": [
     [
-     "WHAT IS KNOWN",
+     "THE DAY BOSTON STOPPED",
      30
     ],
     [
-     "GONE FROM APARTMENT 5A",
+     "TRAINS, SCHOOLS, OFFICES \u2014 CLOSED",
      22
     ],
     [
-     "3 MAY 2007 \u2014 PRAIA DA LUZ",
+     "A MILLION PEOPLE TOLD",
      22
     ],
     [
-     "NO TRACE EVER FOUND",
-     22
-    ]
-   ],
-   "cx": 1850,
-   "cy": 480,
-   "w": 560,
-   "h": 360,
-   "rot": 1.0,
-   "t": 28.0
-  },
-  {
-   "lines": [
-    [
-     "THE NOISE AND THE FACTS",
-     30
-    ],
-    [
-     "THOUSANDS OF SIGHTINGS",
-     22
-    ],
-    [
-     "ON EVERY CONTINENT",
-     22
-    ],
-    [
-     "NOT ONE OF THEM HER",
+     "TO LOCK THEIR DOORS",
      22
     ]
    ],
    "cx": 1850,
    "cy": 1450,
    "w": 560,
-   "h": 340,
+   "h": 360,
    "rot": -0.8,
-   "t": 50.0
+   "t": 20.0
   },
   {
    "lines": [
     [
-     "THE FAMILY",
+     "PATRIOTS' DAY \u2014 2013",
      30
     ],
     [
-     "KATE AND GERRY \u2014 BOTH DOCTORS",
+     "THE 117TH MARATHON",
      22
     ],
     [
-     "MADELEINE, NEARLY FOUR",
+     "23,000 RUNNERS",
      22
     ],
     [
-     "THE TWINS, SEAN AND AMELIE, TWO",
+     "5,600 STILL ON THE COURSE",
+     22
+    ]
+   ],
+   "cx": 4400,
+   "cy": 480,
+   "w": 560,
+   "h": 360,
+   "rot": 1.0,
+   "t": 71.27
+  },
+  {
+   "lines": [
+    [
+     "2:49 PM \u2014 TWO BOMBS",
+     30
+    ],
+    [
+     "FOURTEEN SECONDS APART",
+     22
+    ],
+    [
+     "210 YARDS BETWEEN THEM",
+     22
+    ],
+    [
+     "PRESSURE COOKERS, IN BACKPACKS",
+     22
+    ]
+   ],
+   "cx": 3150,
+   "cy": 1450,
+   "w": 560,
+   "h": 360,
+   "rot": -0.8,
+   "t": 99.0
+  },
+  {
+   "lines": [
+    [
+     "THE THREE WHO DIED",
+     30
+    ],
+    [
+     "KRYSTLE CAMPBELL, 29",
+     22
+    ],
+    [
+     "LINGZI LU, 23",
+     22
+    ],
+    [
+     "MARTIN RICHARD, 8",
      22
     ]
    ],
@@ -276,50 +327,24 @@
    "w": 560,
    "h": 340,
    "rot": 0.8,
-   "t": 71.46
+   "t": 118.0
   },
   {
    "lines": [
     [
-     "THE LAST DAY",
+     "AN INVESTIGATION OF IMAGES",
      30
     ],
     [
-     "THE LAST KNOWN PHOTOGRAPH",
+     "MORE THAN 1,000 OFFICERS",
      22
     ],
     [
-     "2:29 PM \u2014 BY THE RESORT POOL",
+     "THOUSANDS OF CAMERAS",
      22
     ],
     [
-     "SMILING, IN A PINK SUN HAT",
-     22
-    ]
-   ],
-   "cx": 4400,
-   "cy": 1440,
-   "w": 560,
-   "h": 340,
-   "rot": 1.0,
-   "t": 105.0
-  },
-  {
-   "lines": [
-    [
-     "THE CHECKS",
-     30
-    ],
-    [
-     "EVERY HALF HOUR, IN TURNS",
-     22
-    ],
-    [
-     "THE PATIO DOORS LEFT UNLOCKED",
-     22
-    ],
-    [
-     "SO AS NOT TO WAKE THEM",
+     "MILLIONS OF FRAMES",
      22
     ]
    ],
@@ -328,50 +353,24 @@
    "w": 560,
    "h": 360,
    "rot": 1.0,
-   "t": 145.0
+   "t": 158.0
   },
   {
    "lines": [
     [
-     "THE SIGHTING \u2014 9:15 PM",
+     "NAMED WITHIN HOURS",
      30
     ],
     [
-     "A MAN CROSSING THE ROAD",
+     "THE BROTHERS KNEW",
      22
     ],
     [
-     "CARRYING A CHILD",
+     "THAT NIGHT, THEY WENT OUT",
      22
     ],
     [
-     "LATER JUDGED INNOCENT",
-     22
-    ]
-   ],
-   "cx": 6950,
-   "cy": 1450,
-   "w": 560,
-   "h": 360,
-   "rot": -0.8,
-   "t": 160.08
-  },
-  {
-   "lines": [
-    [
-     "10 PM \u2014 KATE'S CHECK",
-     30
-    ],
-    [
-     "THE WINDOW STANDING OPEN",
-     22
-    ],
-    [
-     "THE SHUTTERS RAISED",
-     22
-    ],
-    [
-     "MADELEINE'S BED EMPTY",
+     "INTO THE DARK",
      22
     ]
    ],
@@ -380,76 +379,24 @@
    "w": 560,
    "h": 340,
    "rot": 0.8,
-   "t": 188.12
+   "t": 210.0
   },
   {
    "lines": [
     [
-     "THE FIRST HOURS",
+     "THE BROTHERS",
      30
     ],
     [
-     "THE GNR AT 11:10 PM",
+     "FROM KYRGYZSTAN AND DAGESTAN",
      22
     ],
     [
-     "THE PJ IN CHARGE BY MIDNIGHT",
+     "SETTLED IN CAMBRIDGE",
      22
     ],
     [
-     "THE ROOM LEFT UNPROTECTED",
-     22
-    ]
-   ],
-   "cx": 9450,
-   "cy": 480,
-   "w": 560,
-   "h": 360,
-   "rot": 1.0,
-   "t": 215.0
-  },
-  {
-   "lines": [
-    [
-     "THE FIRST SUSPECT",
-     30
-    ],
-    [
-     "ROBERT MURAT \u2014 ARGUIDO",
-     22
-    ],
-    [
-     "15 MAY 2007",
-     22
-    ],
-    [
-     "NO EVIDENCE EVER PRODUCED",
-     22
-    ]
-   ],
-   "cx": 9450,
-   "cy": 1400,
-   "w": 560,
-   "h": 360,
-   "rot": -0.8,
-   "t": 245.91
-  },
-  {
-   "lines": [
-    [
-     "THE THEORY",
-     30
-    ],
-    [
-     "THAT SHE DIED IN THE FLAT",
-     22
-    ],
-    [
-     "AND HER PARENTS HID IT",
-     22
-    ],
-    [
-     "NO EVIDENCE \u2014 THEN OR SINCE",
+     "A DECADE BEFORE",
      22
     ]
    ],
@@ -458,206 +405,154 @@
    "w": 560,
    "h": 340,
    "rot": 0.8,
-   "t": 273.23
+   "t": 235.0
   },
   {
    "lines": [
     [
-     "SEPTEMBER 2007",
+     "THE FILE FROM 2011",
      30
     ],
     [
-     "THE PARENTS MADE ARGUIDOS",
+     "THE FBI HAD INTERVIEWED HIM",
      22
     ],
     [
-     "AND QUESTIONED",
+     "AT A FOREIGN GOVERNMENT'S ASKING",
      22
     ],
     [
-     "AMARAL REMOVED WITHIN WEEKS",
+     "ASSESSED. CLOSED.",
+     22
+    ]
+   ],
+   "cx": 8150,
+   "cy": 1450,
+   "w": 560,
+   "h": 340,
+   "rot": 1.0,
+   "t": 270.09
+  },
+  {
+   "lines": [
+    [
+     "THE CARJACKING",
+     30
+    ],
+    [
+     "A MERCEDES SUV, A HOSTAGE",
+     22
+    ],
+    [
+     "THEY SAID WHO THEY WERE",
+     22
+    ],
+    [
+     "HIS PHONE STAYED IN THE CAR",
      22
     ]
    ],
    "cx": 1850,
-   "cy": 2540,
+   "cy": 3500,
    "w": 560,
    "h": 360,
    "rot": 1.0,
-   "t": 285.0
+   "t": 310.0
   },
   {
    "lines": [
     [
-     "MARCH 2008",
+     "WATERTOWN \u2014 AFTER MIDNIGHT",
      30
     ],
     [
-     "FOUR NEWSPAPERS PAY",
+     "A RESIDENTIAL STREET",
      22
     ],
     [
-     "550,000 POUNDS IN DAMAGES",
+     "SHOTS AND EXPLOSIVES",
      22
     ],
     [
-     "AND APOLOGISE IN PRINT",
+     "AN OFFICER GRAVELY WOUNDED",
      22
     ]
    ],
-   "cx": 1850,
-   "cy": 3500,
-   "w": 560,
-   "h": 340,
-   "rot": -0.8,
-   "t": 307.81
-  },
-  {
-   "lines": [
-    [
-     "21 JULY 2008",
-     30
-    ],
-    [
-     "THE CASE ARCHIVED",
-     22
-    ],
-    [
-     "NO EVIDENCE AGAINST ANY OF THEM",
-     22
-    ],
-    [
-     "THE PARENTS FORMALLY CLEARED",
-     22
-    ]
-   ],
-   "cx": 600,
-   "cy": 3500,
+   "cx": 620,
+   "cy": 3520,
    "w": 560,
    "h": 360,
-   "rot": 1.2,
-   "t": 314.03
-  },
-  {
-   "lines": [
-    [
-     "MADELEINE'S FUND",
-     30
-    ],
-    [
-     "PRIVATE DETECTIVES, APPEALS",
-     22
-    ],
-    [
-     "AN AUDIENCE WITH THE POPE",
-     22
-    ],
-    [
-     "THE SEARCH WENT ON",
-     22
-    ]
-   ],
-   "cx": 1250,
-   "cy": 3080,
-   "w": 560,
-   "h": 340,
-   "rot": 0.8,
+   "rot": -0.8,
    "t": 345.0
   },
   {
    "lines": [
     [
-     "OPERATION GRANGE",
+     "THE SILENT CITY",
      30
     ],
     [
-     "SCOTLAND YARD'S OWN INQUIRY",
+     "A MILLION PEOPLE LOCKED IN",
      22
     ],
     [
-     "FROM 2013 \u2014 A FULL INVESTIGATION",
+     "TRANSPORT STOPPED. SCHOOLS SHUT",
      22
     ],
     [
-     "TREATED AS STRANGER ABDUCTION",
+     "SPRING SUNSHINE, EMPTY STREETS",
      22
     ]
    ],
-   "cx": 3950,
-   "cy": 2500,
+   "cx": 4400,
+   "cy": 2540,
    "w": 560,
    "h": 360,
    "rot": 1.0,
-   "t": 376.27
+   "t": 385.0
   },
   {
    "lines": [
     [
-     "THE SMITH SIGHTING",
+     "THE SEARCH",
      30
     ],
     [
-     "A MAN WALKING TO THE BEACH",
+     "DOOR TO DOOR, YARD TO YARD",
      22
     ],
     [
-     "CARRYING A CHILD \u2014 10 PM",
+     "EVERY HOUSE. EVERY GARAGE.",
      22
     ],
     [
-     "NEVER IDENTIFIED",
+     "AND IT DID NOT WORK",
      22
     ]
    ],
-   "cx": 2900,
-   "cy": 3500,
+   "cx": 3150,
+   "cy": 3520,
    "w": 560,
-   "h": 360,
-   "rot": -0.8,
-   "t": 417.0
-  },
-  {
-   "lines": [
-    [
-     "THE SEARCHES \u2014 2014",
-     30
-    ],
-    [
-     "SCRUBLAND AT THE TOWN'S EDGE",
-     22
-    ],
-    [
-     "DOGS AND RADAR",
-     22
-    ],
-    [
-     "NOTHING WAS FOUND",
-     22
-    ]
-   ],
-   "cx": 4720,
-   "cy": 3500,
-   "w": 500,
    "h": 340,
-   "rot": 0.8,
-   "t": 436.99
+   "rot": -0.8,
+   "t": 408.09
   },
   {
    "lines": [
     [
-     "JUNE 2020 \u2014 A SUSPECT",
+     "THE BOAT",
      30
     ],
     [
-     "PROSECUTORS IN BRAUNSCHWEIG",
+     "TWENTY-FOUR FEET, ON A TRAILER",
      22
     ],
     [
-     "INVESTIGATING A MURDER",
+     "ITS COVER LOOSE",
      22
     ],
     [
-     "THEY SAID SHE WAS DEAD",
+     "BLOOD ON THE TARP",
      22
     ]
    ],
@@ -666,102 +561,50 @@
    "w": 560,
    "h": 360,
    "rot": 1.0,
-   "t": 488.0
+   "t": 450.0
   },
   {
    "lines": [
     [
-     "HIS RECORD",
+     "IN CUSTODY \u2014 8:40 PM",
      30
     ],
     [
-     "CONVICTIONS FOR SERIOUS OFFENCES",
+     "NO WEAPON IN THE BOAT",
      22
     ],
     [
-     "INCLUDING SEXUAL OFFENCES",
+     "FOUND BY A CITIZEN",
      22
     ],
     [
-     "NONE OF THEM THIS CASE",
-     22
-    ]
-   ],
-   "cx": 6950,
-   "cy": 3520,
-   "w": 560,
-   "h": 340,
-   "rot": -0.8,
-   "t": 502.0
-  },
-  {
-   "lines": [
-    [
-     "THE PHONE",
-     30
-    ],
-    [
-     "A PHONE ATTRIBUTED TO HIM",
-     22
-    ],
-    [
-     "USED NEAR THE OCEAN CLUB",
-     22
-    ],
-    [
-     "ON THE NIGHT SHE VANISHED",
+     "NOT THE THOUSAND-OFFICER SEARCH",
      22
     ]
    ],
    "cx": 6250,
-   "cy": 3080,
-   "w": 560,
-   "h": 340,
-   "rot": 0.8,
-   "t": 520.0
-  },
-  {
-   "lines": [
-    [
-     "THE RECORD, EXACTLY",
-     30
-    ],
-    [
-     "NEVER CHARGED OVER MADELEINE",
-     22
-    ],
-    [
-     "HE DENIES ANY INVOLVEMENT",
-     22
-    ],
-    [
-     "HE IS PRESUMED INNOCENT",
-     22
-    ]
-   ],
-   "cx": 6320,
-   "cy": 3900,
+   "cy": 3075,
    "w": 560,
    "h": 360,
-   "rot": 1.0,
-   "t": 546.49
+   "rot": 0.8,
+   "t": 500.0
   },
   {
    "lines": [
     [
-     "THE SEARCHING GOES ON",
+     "THE TRIAL \u2014 2015",
      30
     ],
     [
-     "THE RESERVOIR SHORE \u2014 2023",
+     "HIS LAWYERS CONCEDED IT",
      22
     ],
     [
-     "SEARCHED AGAIN \u2014 JUNE 2025",
+     "THE QUESTION WAS WHY",
      22
     ],
     [
-     "NOTHING CONCLUSIVE",
+     "AND WHAT HE DESERVED",
      22
     ]
    ],
@@ -770,85 +613,90 @@
    "w": 560,
    "h": 360,
    "rot": 1.0,
-   "t": 563.0
+   "t": 525.0
   },
   {
    "lines": [
     [
-     "SEPTEMBER 2025",
+     "8 APRIL 2015",
      30
     ],
     [
-     "HE WALKS OUT A FREE MAN",
+     "GUILTY ON ALL THIRTY COUNTS",
      22
     ],
     [
-     "A SEVEN-YEAR SENTENCE SERVED",
+     "SENTENCED TO DEATH",
      22
     ],
     [
-     "FOR A DIFFERENT CRIME",
+     "THE SENTENCE FOUGHT OVER FOR YEARS",
      22
     ]
    ],
-   "cx": 8150,
+   "cx": 9450,
    "cy": 3520,
    "w": 560,
    "h": 360,
    "rot": -0.8,
-   "t": 589.0
+   "t": 543.16
   },
   {
    "lines": [
     [
-     "THREE POSITIONS",
+     "BOSTON STRONG",
      30
     ],
     [
-     "BRITAIN: A MISSING CHILD",
+     "NOT A SLOGAN ABOUT THE MANHUNT",
      22
     ],
     [
-     "GERMANY: A SUSPECT UNCHARGED",
+     "A DESCRIPTION OF",
      22
     ],
     [
-     "PORTUGAL: A REOPENED FILE",
+     "THE DAY AFTER",
      22
     ]
    ],
    "cx": 8750,
-   "cy": 3080,
+   "cy": 3900,
    "w": 560,
    "h": 340,
    "rot": 0.8,
-   "t": 615.0
+   "t": 585.0
   }
  ],
  "stamps": [
   {
-   "text": "CLEARED",
-   "cx": 600,
-   "cy": 3500,
+   "text": "GUILTY",
+   "cx": 9450,
+   "cy": 3520,
    "rot": -8,
-   "t": 320.0
-  },
-  {
-   "text": "NOT CHARGED",
-   "cx": 6320,
-   "cy": 3900,
-   "rot": -8,
-   "t": 546.49
+   "t": 545.0
   }
  ],
  "tags": [
   {
    "anchor": [
     620,
-    520
+    540
    ],
-   "text": "THE WORLD'S MISSING CHILD",
-   "t": 30.0,
+   "text": "BOSTON \u2014 19 APRIL 2013",
+   "t": 10.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    1850,
+    173.5
+   ],
+   "text": "THE CITY THAT STOPPED",
+   "t": 11.0,
    "off": [
     -320,
     -40
@@ -857,10 +705,10 @@
   {
    "anchor": [
     620,
-    1062.4
+    1059.3333333333333
    ],
-   "text": "PRAIA DA LUZ \u2014 PORTUGAL",
-   "t": 41.0,
+   "text": "BOYLSTON STREET \u2014 THE MEMORIAL",
+   "t": 39.0,
    "off": [
     -320,
     -40
@@ -869,10 +717,10 @@
   {
    "anchor": [
     3150,
-    253.68229166666663
+    276.0
    ],
-   "text": "PRAIA DA LUZ \u2014 THE ALGARVE COAST",
-   "t": 61.0,
+   "text": "BOYLSTON STREET \u2014 THE FINISH LINE",
+   "t": 59.0,
    "off": [
     -320,
     -40
@@ -881,22 +729,10 @@
   {
    "anchor": [
     4400,
-    202.65284974093265
+    1049.3333333333333
    ],
-   "text": "ROTHLEY \u2014 THEIR VILLAGE",
-   "t": 67.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    3150,
-    1194.7166666666667
-   ],
-   "text": "THE OCEAN CLUB \u2014 APARTMENT 5A",
-   "t": 81.0,
+   "text": "THE MEMORIAL \u2014 BOYLSTON STREET",
+   "t": 126.0,
    "off": [
     -320,
     -40
@@ -905,22 +741,10 @@
   {
    "anchor": [
     5650,
-    282.484375
+    367.49797570850205
    ],
-   "text": "THE RESORT \u2014 THAT NIGHT",
-   "t": 135.5,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    6300,
-    1540.75
-   ],
-   "text": "THE MAN \u2014 AN INNOCENT HOLIDAYMAKER",
-   "t": 173.0,
+   "text": "THE INVESTIGATION OF IMAGES",
+   "t": 157.0,
    "off": [
     -320,
     -40
@@ -929,10 +753,22 @@
   {
    "anchor": [
     5650,
-    1178.5
+    1241.107142857143
    ],
-   "text": "PRAIA DA LUZ \u2014 THE QUIET TOWN",
-   "t": 181.0,
+   "text": "BLACK CAP. WHITE CAP.",
+   "t": 190.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    6950,
+    1151.0
+   ],
+   "text": "THE PICTURES \u2014 RELEASED TO THE WORLD",
+   "t": 201.0,
    "off": [
     -320,
     -40
@@ -941,10 +777,10 @@
   {
    "anchor": [
     8150,
-    275.25
+    196.0
    ],
-   "text": "THE SEARCH \u2014 BEACH AND COASTLINE",
-   "t": 238.0,
+   "text": "TAMERLAN TSARNAEV \u2014 26",
+   "t": 225.0,
    "off": [
     -320,
     -40
@@ -952,11 +788,11 @@
   },
   {
    "anchor": [
-    8150,
-    1179.15625
+    9450,
+    311.02121640735504
    ],
-   "text": "THE HIRE CAR \u2014 THE DOGS' ALERT",
-   "t": 259.0,
+   "text": "DZHOKHAR TSARNAEV \u2014 19",
+   "t": 227.0,
    "off": [
     -320,
     -40
@@ -964,11 +800,47 @@
   },
   {
    "anchor": [
-    600,
-    2328.754303599374
+    9450,
+    1101.0
    ],
-   "text": "BACK TO ROTHLEY \u2014 UNDER A CLOUD",
-   "t": 292.0,
+   "text": "CAMBRIDGE \u2014 ACROSS THE RIVER",
+   "t": 239.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    8750,
+    1529.65625
+   ],
+   "text": "MIT \u2014 OFFICER SEAN COLLIER",
+   "t": 286.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    1850,
+    2233.5
+   ],
+   "text": "CAMBRIDGE \u2014 THE CARJACKING",
+   "t": 306.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    620,
+    2307.3333333333335
+   ],
+   "text": "THE PHONE \u2014 TRACKED TO WATERTOWN",
+   "t": 331.0,
    "off": [
     -320,
     -40
@@ -977,10 +849,10 @@
   {
    "anchor": [
     1250,
-    3243.6614583333335
+    2858.135785007072
    ],
-   "text": "HER FACE \u2014 ON POSTERS EVERYWHERE",
-   "t": 341.0,
+   "text": "HE RAN HIS OWN BROTHER OVER",
+   "t": 351.0,
    "off": [
     -320,
     -40
@@ -988,11 +860,11 @@
   },
   {
    "anchor": [
-    2900,
-    2200.0
+    3150,
+    2303.5
    ],
-   "text": "OPERATION GRANGE \u2014 LONDON AND LUZ",
-   "t": 376.27,
+   "text": "THE CITY \u2014 SILENT AT DAWN",
+   "t": 379.0,
    "off": [
     -320,
     -40
@@ -1000,11 +872,11 @@
   },
   {
    "anchor": [
-    4650,
-    2353.766666666667
+    4400,
+    3187.3333333333335
    ],
-   "text": "THE OCEAN CLUB \u2014 RE-EXAMINED",
-   "t": 426.0,
+   "text": "WATERTOWN \u2014 THE PERIMETER",
+   "t": 403.0,
    "off": [
     -320,
     -40
@@ -1012,23 +884,11 @@
   },
   {
    "anchor": [
-    3950,
-    3216.1666666666665
+    3750,
+    3649.3333333333335
    ],
-   "text": "LUZ \u2014 SEARCHED AGAIN, 2014",
-   "t": 438.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    5650,
-    2262.4
-   ],
-   "text": "PRAIA DA LUZ \u2014 WHERE HE HAD LIVED",
-   "t": 495.0,
+   "text": "THE FINISH LINE \u2014 FOUR DAYS ON",
+   "t": 416.0,
    "off": [
     -320,
     -40
@@ -1037,10 +897,10 @@
   {
    "anchor": [
     5650,
-    3255.828125
+    2307.3333333333335
    ],
-   "text": "HE HAD LIVED IN AND AROUND LUZ",
-   "t": 497.0,
+   "text": "67 FRANKLIN STREET \u2014 WATERTOWN",
+   "t": 441.0,
    "off": [
     -320,
     -40
@@ -1048,11 +908,23 @@
   },
   {
    "anchor": [
-    6300,
-    2348.625
+    6950,
+    3221.0
    ],
-   "text": "PRAIA DA LUZ \u2014 WHERE HE LIVED",
-   "t": 499.0,
+   "text": "FRANKLIN STREET \u2014 WITHIN MINUTES",
+   "t": 476.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    5650,
+    3298.135785007072
+   ],
+   "text": "DZHOKHAR TSARNAEV \u2014 IN CUSTODY",
+   "t": 501.0,
    "off": [
     -320,
     -40
@@ -1063,8 +935,8 @@
     8150,
     2342.6666666666665
    ],
-   "text": "THE ARADE RESERVOIR \u2014 MAY 2023",
-   "t": 563.0,
+   "text": "THE FEDERAL COURT \u2014 BOSTON",
+   "t": 519.0,
    "off": [
     -320,
     -40
@@ -1072,11 +944,11 @@
   },
   {
    "anchor": [
-    9450,
-    3256.0
+    8150,
+    3188.0
    ],
-   "text": "THE ALGARVE \u2014 SEARCHED AGAIN",
-   "t": 576.0,
+   "text": "THE DEFENCE: THE OLDER BROTHER",
+   "t": 535.0,
    "off": [
     -320,
     -40
@@ -1085,52 +957,52 @@
   {
    "anchor": [
     8750,
-    2307.2
+    2889.3333333333335
    ],
-   "text": "THREE COUNTRIES \u2014 ONE QUESTION",
-   "t": 616.0,
+   "text": "THE MARATHON RAN AGAIN \u2014 BIGGER",
+   "t": 581.0,
    "off": [
     -320,
     -40
    ]
   }
  ],
- "finale_t": 651.36,
+ "finale_t": 611.62,
  "lines": [
   {
    "a": [
     620,
-    520
+    540
    ],
    "b": [
     1850,
     480
    ],
-   "t": 28.0,
+   "t": 10.0,
    "dur": 0.9
   },
   {
    "a": [
-    620,
-    520
-   ],
-   "b": [
-    620,
-    1420
-   ],
-   "t": 40.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    620,
-    1420
+    1850,
+    480
    ],
    "b": [
     1850,
     1450
    ],
-   "t": 50.0,
+   "t": 20.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1850,
+    1450
+   ],
+   "b": [
+    620,
+    1450
+   ],
+   "t": 38.0,
    "dur": 0.9
   },
   {
@@ -1140,45 +1012,45 @@
    ],
    "b": [
     4400,
-    560
+    480
    ],
-   "t": 66.0,
+   "t": 71.27,
    "dur": 0.9
   },
   {
    "a": [
-    4400,
+    3150,
     560
+   ],
+   "b": [
+    3150,
+    1450
+   ],
+   "t": 99.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3150,
+    1450
    ],
    "b": [
     3750,
     1030
    ],
-   "t": 71.46,
+   "t": 118.0,
    "dur": 0.9
   },
   {
    "a": [
-    3150,
-    560
-   ],
-   "b": [
-    3150,
-    1460
-   ],
-   "t": 80.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3150,
-    1460
+    3750,
+    1030
    ],
    "b": [
     4400,
     1440
    ],
-   "t": 105.0,
+   "t": 125.0,
    "dur": 0.9
   },
   {
@@ -1190,7 +1062,7 @@
     6950,
     480
    ],
-   "t": 145.0,
+   "t": 158.0,
    "dur": 0.9
   },
   {
@@ -1199,82 +1071,82 @@
     480
    ],
    "b": [
-    6950,
-    1450
-   ],
-   "t": 160.08,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6950,
-    1450
-   ],
-   "b": [
-    6300,
-    1780
-   ],
-   "t": 172.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    6950,
-    1450
-   ],
-   "b": [
     5650,
-    1470
+    1450
    ],
-   "t": 180.0,
+   "t": 181.0,
    "dur": 0.9
   },
   {
    "a": [
     5650,
-    1470
+    1450
+   ],
+   "b": [
+    6950,
+    1450
+   ],
+   "t": 200.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6950,
+    1450
    ],
    "b": [
     6250,
     1030
    ],
-   "t": 188.12,
+   "t": 210.0,
    "dur": 0.9
   },
   {
    "a": [
     8150,
-    560
+    540
    ],
    "b": [
     9450,
-    480
+    540
    ],
-   "t": 215.0,
+   "t": 226.0,
    "dur": 0.9
   },
   {
    "a": [
     9450,
-    480
+    540
+   ],
+   "b": [
+    8750,
+    1030
+   ],
+   "t": 235.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8750,
+    1030
    ],
    "b": [
     9450,
     1400
    ],
-   "t": 245.91,
+   "t": 238.0,
    "dur": 0.9
   },
   {
    "a": [
-    9450,
-    1400
+    8150,
+    540
    ],
    "b": [
     8150,
     1450
    ],
-   "t": 258.0,
+   "t": 270.09,
    "dur": 0.9
   },
   {
@@ -1284,19 +1156,7 @@
    ],
    "b": [
     8750,
-    1030
-   ],
-   "t": 273.23,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    600,
-    2580
-   ],
-   "b": [
-    1850,
-    2540
+    1780
    ],
    "t": 285.0,
    "dur": 0.9
@@ -1310,7 +1170,7 @@
     1850,
     3500
    ],
-   "t": 307.81,
+   "t": 310.0,
    "dur": 0.9
   },
   {
@@ -1319,94 +1179,82 @@
     3500
    ],
    "b": [
-    600,
-    3500
+    620,
+    2620
    ],
-   "t": 314.03,
+   "t": 330.0,
    "dur": 0.9
   },
   {
    "a": [
-    600,
-    3500
+    620,
+    2620
    ],
    "b": [
-    1250,
+    620,
     3520
-   ],
-   "t": 340.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1250,
-    3520
-   ],
-   "b": [
-    1250,
-    3080
    ],
    "t": 345.0,
    "dur": 0.9
   },
   {
    "a": [
-    2900,
-    2580
+    620,
+    3520
    ],
    "b": [
-    3950,
-    2500
+    1250,
+    3080
    ],
-   "t": 376.27,
+   "t": 350.0,
    "dur": 0.9
   },
   {
    "a": [
-    3950,
-    2500
+    3150,
+    2610
    ],
    "b": [
-    2900,
-    3500
+    4400,
+    2540
    ],
-   "t": 417.0,
+   "t": 385.0,
    "dur": 0.9
   },
   {
    "a": [
-    3950,
-    2500
+    4400,
+    2540
    ],
    "b": [
-    4650,
-    2580
+    4400,
+    3500
    ],
-   "t": 425.0,
+   "t": 402.0,
    "dur": 0.9
   },
   {
    "a": [
-    2900,
+    4400,
     3500
    ],
    "b": [
-    3950,
-    3500
+    3150,
+    3520
    ],
-   "t": 437.0,
+   "t": 408.09,
    "dur": 0.9
   },
   {
    "a": [
-    4650,
-    2580
+    3150,
+    3520
    ],
    "b": [
-    4720,
-    3500
+    3750,
+    3880
    ],
-   "t": 436.99,
+   "t": 415.0,
    "dur": 0.9
   },
   {
@@ -1418,139 +1266,125 @@
     6950,
     2540
    ],
-   "t": 488.0,
+   "t": 450.0,
    "dur": 0.9
   },
   {
    "a": [
     6950,
     2540
+   ],
+   "b": [
+    6950,
+    3520
+   ],
+   "t": 475.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6950,
+    3520
+   ],
+   "b": [
+    6250,
+    3075
+   ],
+   "t": 500.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    6250,
+    3075
    ],
    "b": [
     5650,
     3520
    ],
-   "t": 496.0,
+   "t": 500.0,
    "dur": 0.9
   },
   {
    "a": [
-    6950,
-    2540
-   ],
-   "b": [
-    6300,
+    8150,
     2620
    ],
-   "t": 498.0,
+   "b": [
+    9450,
+    2540
+   ],
+   "t": 525.0,
    "dur": 0.9
   },
   {
    "a": [
-    5650,
-    3520
+    9450,
+    2540
    ],
    "b": [
-    6950,
+    8150,
     3520
    ],
-   "t": 502.0,
+   "t": 534.0,
    "dur": 0.9
   },
   {
    "a": [
-    6950,
+    8150,
     3520
    ],
    "b": [
-    6250,
-    3080
+    9450,
+    3520
    ],
-   "t": 520.0,
+   "t": 543.16,
    "dur": 0.9
   },
   {
    "a": [
-    6250,
-    3080
+    9450,
+    3520
    ],
    "b": [
-    6320,
+    8750,
+    3160
+   ],
+   "t": 580.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8750,
+    3160
+   ],
+   "b": [
+    8750,
     3900
    ],
-   "t": 546.49,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8150,
-    2620
-   ],
-   "b": [
-    9450,
-    2540
-   ],
-   "t": 563.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    9450,
-    2540
-   ],
-   "b": [
-    9450,
-    3520
-   ],
-   "t": 575.5,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    9450,
-    3520
-   ],
-   "b": [
-    8150,
-    3520
-   ],
-   "t": 589.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8150,
-    3520
-   ],
-   "b": [
-    8750,
-    2620
-   ],
-   "t": 610.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8750,
-    2620
-   ],
-   "b": [
-    8750,
-    3080
-   ],
-   "t": 615.0,
+   "t": 585.0,
    "dur": 0.9
   }
  ],
  "ells": [
   {
    "c": [
-    8150,
+    5650,
+    1450
+   ],
+   "rx": 290,
+   "ry": 380,
+   "t": 190.0,
+   "dur": 0.5
+  },
+  {
+   "c": [
+    5650,
     2620
    ],
-   "rx": 370,
-   "ry": 260,
-   "t": 563.0,
+   "rx": 330,
+   "ry": 370,
+   "t": 450.0,
    "dur": 0.5
   }
  ],
@@ -1559,163 +1393,102 @@
  "counters": [
   {
    "c": [
-    3950,
-    2500
+    3150,
+    560
    ],
-   "t": 390.93,
+   "t": 106.0,
    "dur": 2.5,
    "from": 0,
-   "to": 38,
-   "label": "PEOPLE OF INTEREST",
+   "to": 14,
+   "label": "SECONDS BETWEEN THE BOMBS",
    "size": 118
   },
   {
    "c": [
-    2900,
-    2580
+    5650,
+    560
    ],
-   "t": 460.97,
+   "t": 158.0,
    "dur": 2.5,
    "from": 0,
-   "to": 10,
-   "label": "MILLION POUNDS \u2014 THE COST BY 2015",
+   "to": 1000,
+   "label": "OFFICERS ASSIGNED",
+   "size": 118
+  },
+  {
+   "c": [
+    4400,
+    3500
+   ],
+   "t": 408.09,
+   "dur": 2.5,
+   "from": 0,
+   "to": 20,
+   "label": "BLOCKS \u2014 SEARCHED DOOR TO DOOR",
    "size": 118
   }
  ],
  "overlays": {
   "year_cards": [
    {
-    "t0": 18.14,
-    "t1": 22.14,
-    "top": "THE NIGHT SHE VANISHED",
-    "year": "2007"
-   },
-   {
-    "t0": 69.68,
-    "t1": 73.68,
-    "top": "THE HOLIDAY BEGINS",
-    "year": "2007"
-   },
-   {
-    "t0": 280.41,
-    "t1": 284.41,
-    "top": "THE PARENTS NAMED",
-    "year": "2007"
-   },
-   {
-    "t0": 300.03,
-    "t1": 304.03,
-    "top": "THE NEWSPAPERS PAY",
-    "year": "2008"
-   },
-   {
-    "t0": 312.29,
-    "t1": 316.29,
-    "top": "THE CASE ARCHIVED",
-    "year": "2008"
-   },
-   {
-    "t0": 353.75,
-    "t1": 357.75,
-    "top": "THE AGE-PROGRESSED PORTRAIT",
-    "year": "2012"
-   },
-   {
-    "t0": 366.11,
-    "t1": 370.11,
-    "top": "SCOTLAND YARD REVIEWS",
-    "year": "2011"
-   },
-   {
-    "t0": 395.23,
-    "t1": 399.23,
-    "top": "OPERATION GRANGE",
+    "t0": 5.4,
+    "t1": 9.4,
+    "top": "THE CITY STOPS",
     "year": "2013"
    },
    {
-    "t0": 415.65,
-    "t1": 419.65,
-    "top": "THE SMITHS' ACCOUNT",
-    "year": "2007"
+    "t0": 66.03,
+    "t1": 70.03,
+    "top": "THE 117TH MARATHON",
+    "year": "2013"
    },
    {
-    "t0": 434.99,
-    "t1": 438.99,
-    "top": "THE SEARCHES IN LUZ",
-    "year": "2014"
+    "t0": 268.09,
+    "t1": 272.09,
+    "top": "THE FBI INTERVIEWS TAMERLAN",
+    "year": "2011"
    },
    {
-    "t0": 453.87,
-    "t1": 457.87,
-    "top": "GRANGE SCALED BACK",
+    "t0": 532.84,
+    "t1": 536.84,
+    "top": "THE WALTHAM EVIDENCE",
+    "year": "2011"
+   },
+   {
+    "t0": 541.16,
+    "t1": 545.16,
+    "top": "THE VERDICT",
     "year": "2015"
    },
    {
-    "t0": 466.43,
-    "t1": 470.43,
-    "top": "STILL 'SIGNIFICANT' LINES",
-    "year": "2017"
-   },
-   {
-    "t0": 479.29,
-    "t1": 483.29,
-    "top": "A SUSPECT NAMED",
+    "t0": 548.02,
+    "t1": 552.02,
+    "top": "THE SENTENCE THROWN OUT",
     "year": "2020"
    },
    {
-    "t0": 561.0,
-    "t1": 565.0,
-    "top": "THE RESERVOIR SEARCH",
-    "year": "2023"
-   },
-   {
-    "t0": 573.5,
-    "t1": 577.5,
-    "top": "SEARCHED AGAIN",
-    "year": "2025"
-   },
-   {
-    "t0": 580.2,
-    "t1": 584.2,
-    "top": "ACQUITTED OF OTHER CHARGES",
-    "year": "2024"
-   },
-   {
-    "t0": 587.0,
-    "t1": 591.0,
-    "top": "RELEASED FROM PRISON",
-    "year": "2025"
-   },
-   {
-    "t0": 595.8,
-    "t1": 599.8,
-    "top": "THE EARLIER CRIME",
-    "year": "2005"
-   },
-   {
-    "t0": 640.98,
-    "t1": 644.98,
-    "top": "SINCE THAT NIGHT",
-    "year": "2007"
+    "t0": 559.26,
+    "t1": 563.26,
+    "top": "THE SUPREME COURT RULES",
+    "year": "2022"
    }
   ],
   "thesis": {
-   "t0": 651.36,
-   "t1": 658.36,
-   "line1": "NO TRACE OF HER WAS EVER FOUND.",
-   "strike_t": 654.86,
-   "line2": "AND NO ONE HAS BEEN CHARGED.",
-   "line2_t": 656.5
+   "t0": 611.62,
+   "t1": 618.62,
+   "line1": "A MILLION PEOPLE HID INSIDE.",
+   "strike_t": 615.12,
+   "line2": "A HOMEOWNER FOUND HIM.",
+   "line2_t": 616.75
   },
   "end_title": {
-   "t0": 659.36,
-   "title": "FIFTY METRES.",
-   "sub": "MADELEINE McCANN"
+   "t0": 619.62,
+   "title": "IN A BOAT.",
+   "sub": "BOSTON \u2014 THE MANHUNT"
   }
  },
  "shakes": [
-  320.0,
-  546.49
+  545.0
  ],
  "flashes": [],
  "captions": {
@@ -1726,31 +1499,31 @@
    },
    {
     "file": "../voice/part2_v2_words.json",
-    "offset": 58.54
+    "offset": 56.11
    },
    {
     "file": "../voice/part3_v2_words.json",
-    "offset": 133.48
+    "offset": 152.26
    },
    {
     "file": "../voice/part4_v2_words.json",
-    "offset": 202.05
+    "offset": 222.81
    },
    {
     "file": "../voice/part5_v2_words.json",
-    "offset": 282.05
+    "offset": 301.85
    },
    {
     "file": "../voice/part6_v2_words.json",
-    "offset": 367.87
+    "offset": 374.19
    },
    {
     "file": "../voice/part7_v2_words.json",
-    "offset": 480.61
+    "offset": 438.91
    },
    {
     "file": "../voice/part8_v2_words.json",
-    "offset": 559.42
+    "offset": 515.22
    }
   ],
   "style": "sans",
@@ -1763,461 +1536,538 @@
   [
    0.0,
    620,
-   520,
+   540,
    1.05,
    0
   ],
   [
    6.0,
    662,
-   546,
+   566,
    1.124,
    0
   ],
   [
-   19.54,
-   620,
-   520,
+   10.0,
+   1850,
+   480,
    1.0,
    0
   ],
   [
-   25.46,
-   662,
-   546,
+   16.0,
+   1892,
+   506,
    1.07,
    0
   ],
   [
-   28.0,
+   20.0,
    1250,
-   500,
-   0.88,
+   1450,
+   0.85,
    0
   ],
   [
-   34.0,
+   26.0,
    1292,
-   526,
-   0.942,
+   1476,
+   0.909,
    0
   ],
   [
-   40.0,
+   38.0,
    620,
-   1420,
+   1450,
    1.0,
+   0
+  ],
+  [
+   43.6,
+   662,
+   1476,
+   1.07,
    0
   ],
   [
    46.0,
-   662,
-   1446,
-   1.07,
-   0
-  ],
-  [
-   50.0,
    1250,
-   1440,
-   0.88,
+   1025,
+   0.72,
    0
   ],
   [
-   55.98,
-   1292,
-   1466,
-   0.942,
+   48.5,
+   1252,
+   1027,
+   0.715,
    0
   ],
   [
-   58.54,
+   51.0,
+   1255,
+   1030,
+   0.705,
+   0
+  ],
+  [
+   53.5,
+   1252,
+   1027,
+   0.695,
+   0
+  ],
+  [
+   56.11,
    3150,
    560,
    1.05,
    0
   ],
   [
-   60.0,
+   58.0,
    3150,
    560,
    1.02,
    0
   ],
   [
-   64.2,
+   64.0,
    3192,
    586,
    1.091,
    0
   ],
   [
-   66.0,
-   4400,
-   560,
-   1.0,
-   0
-  ],
-  [
-   69.82,
-   4442,
-   586,
-   1.07,
-   0
-  ],
-  [
-   71.46,
-   3900,
-   800,
+   71.27,
+   3750,
+   520,
    0.85,
    0
   ],
   [
-   77.44,
-   3942,
-   826,
+   77.27,
+   3792,
+   546,
    0.909,
    0
   ],
   [
-   80.0,
+   99.0,
    3150,
-   1460,
+   1450,
    1.0,
-   0
-  ],
-  [
-   86.0,
-   3192,
-   1486,
-   1.07,
    0
   ],
   [
    105.0,
-   3750,
-   1450,
-   0.85,
-   0
-  ],
-  [
-   109.9,
-   3792,
+   3192,
    1476,
-   0.909,
+   1.07,
    0
   ],
   [
-   112.0,
+   118.0,
+   3750,
+   1030,
+   0.88,
+   0
+  ],
+  [
+   122.9,
+   3792,
+   1056,
+   0.942,
+   0
+  ],
+  [
+   125.0,
+   4400,
+   1440,
+   1.0,
+   0
+  ],
+  [
+   130.6,
+   4442,
+   1466,
+   1.07,
+   0
+  ],
+  [
+   133.0,
    3750,
    1025,
    0.7,
    0
   ],
   [
-   114.5,
+   135.5,
    3753,
    1027,
-   0.696,
+   0.695,
    0
   ],
   [
-   117.0,
+   138.0,
    3747,
    1023,
-   0.691,
+   0.69,
    0
   ],
   [
-   119.5,
+   140.5,
    3753,
    1027,
-   0.687,
+   0.685,
    0
   ],
   [
-   122.0,
+   143.0,
    3747,
    1023,
-   0.682,
+   0.68,
    0
   ],
   [
-   124.5,
+   145.5,
    3753,
    1027,
-   0.678,
+   0.675,
    0
   ],
   [
-   127.0,
+   148.0,
    3747,
    1023,
-   0.674,
+   0.67,
    0
   ],
   [
-   129.5,
-   3753,
-   1027,
-   0.669,
+   150.98,
+   3789,
+   1049,
+   0.717,
    0
   ],
   [
-   132.29,
-   3795,
-   1053,
-   0.716,
-   0
-  ],
-  [
-   133.48,
+   152.26,
    5650,
    560,
    1.05,
    0
   ],
   [
-   134.44,
+   154.88,
+   5692,
+   586,
+   1.124,
+   0
+  ],
+  [
+   156.0,
    5650,
    560,
    1.02,
    0
   ],
   [
-   140.44,
-   5692,
-   586,
-   1.091,
-   0
-  ],
-  [
-   145.0,
+   158.0,
    6300,
    520,
    0.85,
    0
   ],
   [
-   151.0,
+   164.0,
    6342,
    546,
    0.909,
    0
   ],
   [
-   160.08,
-   6950,
-   1000,
-   0.85,
-   0
-  ],
-  [
-   166.08,
-   6992,
-   1026,
-   0.909,
-   0
-  ],
-  [
-   172.0,
-   6300,
-   1780,
-   1.0,
-   0
-  ],
-  [
-   177.6,
-   6342,
-   1806,
-   1.07,
-   0
-  ],
-  [
-   180.0,
+   181.0,
    5650,
-   1470,
+   1450,
    1.0,
    0
   ],
   [
-   185.68,
+   187.0,
    5692,
-   1496,
+   1476,
    1.07,
    0
   ],
   [
-   188.12,
-   6000,
-   1250,
-   0.85,
-   0
-  ],
-  [
-   193.64,
-   6042,
-   1276,
-   0.909,
+   190.0,
+   5650,
+   1450,
+   1.02,
    0
   ],
   [
    196.0,
-   6250,
-   1025,
-   0.72,
-   0
-  ],
-  [
-   200.24,
-   6292,
-   1051,
-   0.77,
-   0
-  ],
-  [
-   202.05,
-   8150,
-   560,
-   1.05,
-   0
-  ],
-  [
-   205.0,
-   8150,
-   560,
-   1.02,
-   0
-  ],
-  [
-   211.0,
-   8192,
-   586,
+   5692,
+   1476,
    1.091,
    0
   ],
   [
-   215.0,
-   8800,
-   520,
+   200.0,
+   6950,
+   1450,
+   1.0,
+   0
+  ],
+  [
+   206.0,
+   6992,
+   1476,
+   1.07,
+   0
+  ],
+  [
+   210.0,
+   6250,
+   1030,
+   0.88,
+   0
+  ],
+  [
+   216.0,
+   6292,
+   1056,
+   0.942,
+   0
+  ],
+  [
+   222.81,
+   8150,
+   540,
+   1.05,
+   0
+  ],
+  [
+   224.0,
+   8150,
+   540,
+   1.02,
+   0
+  ],
+  [
+   226.0,
+   9450,
+   540,
+   1.0,
+   0
+  ],
+  [
+   232.0,
+   9492,
+   566,
+   1.07,
+   0
+  ],
+  [
+   235.0,
+   8750,
+   800,
    0.85,
    0
   ],
   [
-   221.0,
-   8842,
-   546,
+   237.1,
+   8792,
+   826,
    0.909,
    0
   ],
   [
-   245.91,
-   9200,
-   1000,
-   0.85,
+   238.0,
+   9450,
+   1400,
+   1.0,
    0
   ],
   [
-   251.91,
-   9242,
-   1026,
-   0.909,
+   244.0,
+   9492,
+   1426,
+   1.07,
    0
   ],
   [
-   258.0,
+   255.0,
+   8750,
+   1030,
+   0.9,
+   0
+  ],
+  [
+   261.0,
+   8792,
+   1056,
+   0.963,
+   0
+  ],
+  [
+   270.09,
    8150,
    1450,
    1.0,
    0
   ],
   [
-   264.0,
-   8192,
-   1476,
-   1.07,
+   272.0,
+   8750,
+   1100,
+   0.7,
    0
   ],
   [
-   273.23,
-   8450,
-   1250,
-   0.85,
+   274.5,
+   8753,
+   1102,
+   0.697,
    0
   ],
   [
-   279.23,
-   8492,
-   1276,
-   0.909,
+   277.0,
+   8747,
+   1098,
+   0.694,
    0
   ],
   [
-   282.05,
-   600,
-   2580,
+   279.5,
+   8753,
+   1102,
+   0.691,
+   0
+  ],
+  [
+   282.0,
+   8747,
+   1098,
+   0.688,
+   0
+  ],
+  [
+   284.5,
+   8753,
+   1102,
+   0.685,
+   0
+  ],
+  [
+   287.0,
+   8747,
+   1098,
+   0.682,
+   0
+  ],
+  [
+   289.5,
+   8753,
+   1102,
+   0.68,
+   0
+  ],
+  [
+   292.0,
+   8747,
+   1098,
+   0.677,
+   0
+  ],
+  [
+   294.5,
+   8753,
+   1102,
+   0.674,
+   0
+  ],
+  [
+   297.0,
+   8747,
+   1098,
+   0.671,
+   0
+  ],
+  [
+   299.5,
+   8753,
+   1102,
+   0.668,
+   0
+  ],
+  [
+   301.85,
+   1850,
+   2540,
    1.05,
    0
   ],
   [
-   283.0,
-   600,
-   2580,
+   304.06,
+   1892,
+   2566,
+   1.124,
+   0
+  ],
+  [
+   305.0,
+   1850,
+   2540,
    1.02,
    0
   ],
   [
-   285.0,
-   1250,
-   2560,
-   0.88,
+   308.5,
+   1892,
+   2566,
+   1.091,
    0
   ],
   [
-   291.0,
-   1292,
-   2586,
-   0.942,
-   0
-  ],
-  [
-   307.81,
-   1250,
-   3500,
+   310.0,
+   1850,
+   3200,
    0.85,
    0
   ],
   [
-   312.16,
-   1292,
-   3526,
+   316.0,
+   1892,
+   3226,
    0.909,
    0
   ],
   [
-   314.03,
-   900,
-   3500,
-   0.88,
+   330.0,
+   620,
+   2620,
+   1.0,
    0
   ],
   [
-   320.03,
-   942,
-   3526,
-   0.942,
+   336.0,
+   662,
+   2646,
+   1.07,
    0
   ],
   [
-   340.0,
-   1250,
+   345.0,
+   620,
    3520,
    1.0,
    0
   ],
   [
-   345.6,
-   1292,
+   347.1,
+   662,
    3546,
    1.07,
    0
@@ -2226,599 +2076,501 @@
    348.0,
    1250,
    3075,
-   0.7,
+   0.72,
    0
   ],
   [
    350.5,
    1253,
    3077,
-   0.696,
+   0.715,
    0
   ],
   [
    353.0,
    1247,
    3073,
-   0.691,
+   0.709,
    0
   ],
   [
    355.5,
    1253,
    3077,
-   0.687,
+   0.704,
    0
   ],
   [
    358.0,
    1247,
    3073,
-   0.682,
+   0.698,
    0
   ],
   [
    360.5,
    1253,
    3077,
-   0.678,
+   0.693,
    0
   ],
   [
    363.0,
    1247,
    3073,
-   0.674,
+   0.687,
    0
   ],
   [
    365.5,
    1253,
    3077,
-   0.669,
-   0
-  ],
-  [
-   367.87,
-   2900,
-   2580,
-   1.05,
+   0.681,
    0
   ],
   [
    368.0,
-   2900,
-   2580,
+   1247,
+   3073,
+   0.676,
+   0
+  ],
+  [
+   370.5,
+   1253,
+   3077,
+   0.67,
+   0
+  ],
+  [
+   373.08,
+   1295,
+   3103,
+   0.717,
+   0
+  ],
+  [
+   374.19,
+   3150,
+   2610,
+   1.05,
+   0
+  ],
+  [
+   376.86,
+   3192,
+   2636,
+   1.124,
+   0
+  ],
+  [
+   378.0,
+   3150,
+   2610,
    1.02,
    0
   ],
   [
-   373.79,
-   2942,
-   2606,
+   382.9,
+   3192,
+   2636,
    1.091,
    0
   ],
   [
-   376.27,
-   3400,
-   2540,
-   0.85,
-   0
-  ],
-  [
-   382.27,
-   3442,
-   2566,
-   0.909,
-   0
-  ],
-  [
-   390.93,
-   3950,
-   2500,
-   1.0,
-   0
-  ],
-  [
-   396.93,
-   3992,
-   2526,
-   1.07,
-   0
-  ],
-  [
-   417.0,
-   2900,
-   3100,
-   0.85,
-   0
-  ],
-  [
-   422.6,
-   2942,
-   3126,
-   0.909,
-   0
-  ],
-  [
-   425.0,
-   4650,
+   385.0,
+   3750,
    2580,
-   1.0,
-   0
-  ],
-  [
-   431.0,
-   4692,
-   2606,
-   1.07,
-   0
-  ],
-  [
-   436.99,
-   4300,
-   3500,
    0.85,
    0
   ],
   [
-   442.99,
-   4342,
-   3526,
+   391.0,
+   3792,
+   2606,
    0.909,
    0
   ],
   [
-   452.0,
+   402.0,
+   4400,
+   3500,
+   1.0,
+   0
+  ],
+  [
+   406.26,
+   4442,
+   3526,
+   1.07,
+   0
+  ],
+  [
+   408.09,
+   3150,
+   3520,
+   1.0,
+   0
+  ],
+  [
+   410.83,
+   3192,
+   3546,
+   1.07,
+   0
+  ],
+  [
+   412.0,
    3750,
    3075,
    0.7,
    0
   ],
   [
-   454.5,
+   414.5,
    3753,
    3077,
    0.696,
    0
   ],
   [
-   457.0,
+   417.0,
    3747,
    3073,
    0.693,
    0
   ],
   [
-   459.5,
+   419.5,
    3753,
    3077,
    0.689,
    0
   ],
   [
-   462.0,
+   422.0,
    3747,
    3073,
    0.685,
    0
   ],
   [
-   464.5,
+   424.5,
    3753,
    3077,
    0.682,
    0
   ],
   [
-   467.0,
+   427.0,
    3747,
    3073,
    0.678,
    0
   ],
   [
-   469.5,
+   429.5,
    3753,
    3077,
    0.675,
    0
   ],
   [
-   472.0,
+   432.0,
    3747,
    3073,
    0.671,
    0
   ],
   [
-   474.5,
+   434.5,
    3753,
    3077,
    0.667,
    0
   ],
   [
-   477.0,
+   437.0,
    3747,
    3073,
    0.664,
    0
   ],
   [
-   479.53,
-   3789,
-   3099,
-   0.71,
-   0
-  ],
-  [
-   480.61,
+   438.91,
    5650,
    2620,
    1.05,
    0
   ],
   [
-   481.0,
+   440.0,
    5650,
    2620,
    1.02,
    0
   ],
   [
-   485.9,
+   446.0,
    5692,
    2646,
    1.091,
    0
   ],
   [
-   488.0,
+   450.0,
    6300,
-   2560,
+   2580,
    0.85,
    0
   ],
   [
-   493.6,
+   456.0,
    6342,
-   2586,
+   2606,
    0.909,
    0
   ],
   [
-   496.0,
+   465.0,
    5650,
+   2620,
+   1.0,
+   0
+  ],
+  [
+   471.0,
+   5692,
+   2646,
+   1.07,
+   0
+  ],
+  [
+   475.0,
+   6950,
    3520,
    1.0,
    0
   ],
   [
-   500.2,
-   5692,
+   481.0,
+   6992,
    3546,
    1.07,
    0
   ],
   [
-   502.0,
-   6300,
-   3520,
-   0.85,
+   485.0,
+   6250,
+   2000,
+   0.78,
    0
   ],
   [
-   504.1,
-   6342,
-   3546,
-   0.909,
+   491.0,
+   6292,
+   2026,
+   0.835,
    0
   ],
   [
-   505.0,
+   500.0,
    6250,
    3075,
-   0.7,
+   0.88,
    0
   ],
   [
-   507.5,
-   6253,
-   3077,
-   0.697,
+   505.6,
+   6292,
+   3101,
+   0.942,
    0
   ],
   [
-   510.0,
-   6247,
-   3073,
-   0.694,
-   0
-  ],
-  [
-   512.5,
-   6253,
-   3077,
-   0.692,
-   0
-  ],
-  [
-   515.0,
-   6247,
-   3073,
-   0.689,
-   0
-  ],
-  [
-   517.5,
-   6253,
-   3077,
-   0.686,
-   0
-  ],
-  [
-   520.0,
-   6247,
-   3073,
-   0.683,
-   0
-  ],
-  [
-   522.5,
-   6253,
-   3077,
-   0.681,
-   0
-  ],
-  [
-   525.0,
-   6247,
-   3073,
-   0.678,
-   0
-  ],
-  [
-   528.5,
-   6289,
-   3099,
-   0.725,
-   0
-  ],
-  [
-   530.0,
-   6600,
-   3300,
-   0.85,
-   0
-  ],
-  [
-   535.6,
-   6642,
-   3326,
-   0.909,
-   0
-  ],
-  [
-   538.0,
+   508.0,
    6300,
-   3400,
-   0.85,
+   3100,
+   0.72,
    0
   ],
   [
-   543.94,
+   513.05,
    6342,
-   3426,
-   0.909,
+   3126,
+   0.77,
    0
   ],
   [
-   546.49,
-   6300,
-   3500,
-   0.85,
-   0
-  ],
-  [
-   552.49,
-   6342,
-   3526,
-   0.909,
-   0
-  ],
-  [
-   559.42,
+   515.22,
    8150,
    2620,
    1.05,
    0
   ],
   [
-   560.0,
+   518.0,
    8150,
    2620,
    1.02,
    0
   ],
   [
-   562.1,
+   522.9,
    8192,
    2646,
    1.091,
    0
   ],
   [
-   563.0,
+   525.0,
    8800,
-   2560,
+   2580,
    0.85,
    0
   ],
   [
-   569.0,
+   531.0,
    8842,
-   2586,
+   2606,
    0.909,
    0
   ],
   [
-   575.5,
+   534.0,
+   8150,
+   3520,
+   1.0,
+   0
+  ],
+  [
+   540.0,
+   8192,
+   3546,
+   1.07,
+   0
+  ],
+  [
+   543.16,
    9450,
    3520,
    1.0,
    0
   ],
   [
-   581.5,
+   549.16,
    9492,
    3546,
    1.07,
    0
   ],
   [
-   589.0,
-   8150,
-   3100,
-   0.85,
-   0
-  ],
-  [
-   595.0,
-   8192,
-   3126,
-   0.909,
-   0
-  ],
-  [
-   610.0,
-   8750,
-   2620,
-   1.0,
-   0
-  ],
-  [
-   613.5,
-   8792,
-   2646,
-   1.07,
-   0
-  ],
-  [
-   615.0,
-   8750,
-   2900,
-   0.85,
-   0
-  ],
-  [
-   618.5,
-   8792,
-   2926,
-   0.909,
-   0
-  ],
-  [
-   620.0,
+   555.0,
    8750,
    3075,
+   0.78,
+   0
+  ],
+  [
+   561.0,
+   8792,
+   3101,
+   0.835,
+   0
+  ],
+  [
+   580.0,
+   8750,
+   3160,
+   0.95,
+   0
+  ],
+  [
+   585.6,
+   8792,
+   3186,
+   1.016,
+   0
+  ],
+  [
+   588.0,
+   8800,
+   3180,
    0.7,
    0
   ],
   [
-   622.5,
-   8753,
-   3077,
-   0.697,
+   590.5,
+   8803,
+   3182,
+   0.696,
    0
   ],
   [
-   625.0,
-   8747,
-   3073,
-   0.693,
+   593.0,
+   8797,
+   3178,
+   0.691,
    0
   ],
   [
-   627.5,
-   8753,
-   3077,
-   0.69,
-   0
-  ],
-  [
-   630.0,
-   8747,
-   3073,
+   595.5,
+   8803,
+   3182,
    0.687,
    0
   ],
   [
-   632.5,
-   8753,
-   3077,
-   0.683,
+   598.0,
+   8797,
+   3178,
+   0.682,
    0
   ],
   [
-   635.0,
-   8747,
-   3073,
-   0.68,
+   600.5,
+   8803,
+   3182,
+   0.678,
    0
   ],
   [
-   637.5,
-   8753,
-   3077,
-   0.677,
-   0
-  ],
-  [
-   640.0,
-   8747,
-   3073,
+   603.0,
+   8797,
+   3178,
    0.673,
    0
   ],
   [
-   642.5,
-   8753,
-   3077,
-   0.67,
+   605.5,
+   8803,
+   3182,
+   0.669,
    0
   ],
   [
-   645.0,
-   8747,
-   3073,
-   0.667,
+   608.0,
+   8797,
+   3178,
+   0.664,
    0
   ],
   [
-   647.5,
-   8753,
-   3077,
-   0.663,
-   0
-  ],
-  [
-   651.36,
+   611.62,
    5000,
    2050,
    0.19,
    0
   ],
   [
-   653.5,
-   8795,
-   3103,
-   0.709,
+   614.0,
+   8839,
+   3204,
+   0.71,
    0
   ],
   [
-   663.36,
+   623.62,
    4950,
    2030,
    0.165,
@@ -2826,125 +2578,140 @@
   ]
  ],
  "sound_cues": {
-  "duration": 663.36,
+  "duration": 623.62,
   "whoosh": [
-   58.54,
-   133.48,
-   202.05,
-   282.05,
-   367.87,
-   480.61,
-   559.42,
-   651.36
+   56.11,
+   152.26,
+   222.81,
+   301.85,
+   374.19,
+   438.91,
+   515.22,
+   611.62
   ],
   "type": [
    [
-    30.0,
-    25
+    10.0,
+    22
    ],
    [
-    41.0,
-    23
+    11.0,
+    21
    ],
    [
-    61.0,
-    32
-   ],
-   [
-    67.0,
-    23
-   ],
-   [
-    81.0,
-    29
-   ],
-   [
-    135.5,
-    23
-   ],
-   [
-    173.0,
-    34
-   ],
-   [
-    181.0,
-    29
-   ],
-   [
-    238.0,
-    32
-   ],
-   [
-    259.0,
+    39.0,
     30
    ],
    [
-    292.0,
-    31
-   ],
-   [
-    341.0,
-    32
-   ],
-   [
-    376.27,
+    59.0,
     33
    ],
    [
-    426.0,
+    126.0,
+    30
+   ],
+   [
+    157.0,
+    27
+   ],
+   [
+    190.0,
+    21
+   ],
+   [
+    201.0,
+    36
+   ],
+   [
+    225.0,
+    22
+   ],
+   [
+    227.0,
+    22
+   ],
+   [
+    239.0,
     28
    ],
    [
-    438.0,
+    286.0,
     26
    ],
    [
-    495.0,
-    33
+    306.0,
+    26
    ],
    [
-    497.0,
+    331.0,
+    32
+   ],
+   [
+    351.0,
+    27
+   ],
+   [
+    379.0,
+    25
+   ],
+   [
+    403.0,
+    25
+   ],
+   [
+    416.0,
     30
    ],
    [
-    499.0,
-    29
-   ],
-   [
-    563.0,
+    441.0,
     30
    ],
    [
-    576.0,
-    28
+    476.0,
+    32
    ],
    [
-    616.0,
+    501.0,
     30
+   ],
+   [
+    519.0,
+    26
+   ],
+   [
+    535.0,
+    30
+   ],
+   [
+    581.0,
+    31
    ]
   ],
   "thud": [
-   320.0,
-   546.49
+   545.0
   ],
   "shot": [],
   "scratch": [
    [
-    563.0,
+    190.0,
+    0.9
+   ],
+   [
+    450.0,
     0.9
    ]
   ],
   "tension": [
-   58.54,
-   133.48,
-   202.05,
-   282.05,
-   367.87,
-   480.61,
-   559.42,
-   188.12,
-   314.03,
-   546.49
+   56.11,
+   152.26,
+   222.81,
+   301.85,
+   374.19,
+   438.91,
+   515.22,
+   345.0,
+   450.0,
+   545.0
   ]
  }
 }

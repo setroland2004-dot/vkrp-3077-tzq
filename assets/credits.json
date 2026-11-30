@@ -1,50 +1,55 @@
 {
- "tributes_rothley.jpg": {
+ "fbi_still.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Tributes for Madeleine McCann, Rothley, 17 May 2007.jpg",
+  "file": "File:Video Surveillance Still Image of Tamerlan and Dzhokhar Tsarnaev.png",
   "license": "Public domain"
  },
- "tributes2.jpg": {
+ "dzhokhar.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:McCann Tributes1.jpg",
+  "file": "File:Dzhokhar Tsarnaev.jpg",
   "license": "Public domain"
  },
- "church_luz.jpg": {
+ "tamerlan.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Igreja da luz, Praia da luz.jpg",
-  "license": "CC BY-SA 3.0"
+  "file": "File:Tamerlan Tsarnaev.jpg",
+  "license": "Public domain"
  },
- "praia_view.jpg": {
+ "fbi_jttf.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Praia da Luz Portugal February 2015 07 (cropped).jpg",
-  "license": "CC BY-SA 4.0"
+  "file": "File:FBI and JTTF at Boston bombing.jpg",
+  "license": "Public domain"
  },
- "praia_beach.jpg": {
+ "finish_line.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Praia da Luz (4000954897).jpg",
-  "license": "CC BY-SA 2.0"
- },
- "praia_street.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Praia da Luz Portugal February 2015 12.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "arade_reservoir.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Albufeira da Barragem do Arade - Portugal (10428003835).jpg",
-  "license": "CC BY-SA 2.0"
- },
- "arade_shore.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Barragem do Arade (13411602663).jpg",
+  "file": "File:BOSTON MARATHON FINISH LINE (19640796408).jpg",
   "license": "CC BY 2.0"
  },
- "resort_grounds.jpg": {
+ "memorial1.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Ocean Country, Praia da Luz, Portugal.jpg",
+  "file": "File:Boston Marathon Bombing Memorial on Boylston Street 01.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "memorial2.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Boston Marathon Bombing Memorial on Boylston Street 03.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "skyline.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Boston Skyline Charles River.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "mit.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:MIT Killian Court.jpg",
   "license": "CC BY-SA 3.0"
  },
- "map_portugal.jpg": {
+ "courthouse.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:John Joseph Moakley United States Courthouse September 2024.jpg",
+  "license": "CC BY 4.0"
+ },
+ "map_boston.jpg": {
   "source": "GENERATED \u2014 series map builder on Natural Earth 10m (public domain)",
   "license": "PD base"
  }
