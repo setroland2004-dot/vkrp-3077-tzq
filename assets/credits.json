@@ -1,55 +1,55 @@
 {
- "fbi_still.jpg": {
+ "mugshot_1978.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Video Surveillance Still Image of Tamerlan and Dzhokhar Tsarnaev.png",
+  "file": "File:Ted Bundy Pensacola Police Department mugshot 1978.png",
   "license": "Public domain"
  },
- "dzhokhar.jpg": {
+ "mugshot_1979.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Dzhokhar Tsarnaev.jpg",
+  "file": "File:TedBundy1979MugshotFull.png",
   "license": "Public domain"
  },
- "tamerlan.jpg": {
+ "mugshot_1988.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Tamerlan Tsarnaev.jpg",
+  "file": "File:Ted Bundy 1988 mugshot.jpg",
   "license": "Public domain"
  },
- "fbi_jttf.jpg": {
+ "vw_beetle.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:FBI and JTTF at Boston bombing.jpg",
-  "license": "Public domain"
+  "file": "File:Ted Bundy Volkswagen Beetle.jpg",
+  "license": "CC BY-SA 2.0"
  },
- "finish_line.jpg": {
+ "lake_sammamish.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:BOSTON MARATHON FINISH LINE (19640796408).jpg",
-  "license": "CC BY 2.0"
+  "file": "File:Lake Sammamish State Park (198153623).jpeg",
+  "license": "CC0"
  },
- "memorial1.jpg": {
+ "aspen_courthouse.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Boston Marathon Bombing Memorial on Boylston Street 01.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "memorial2.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Boston Marathon Bombing Memorial on Boylston Street 03.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "skyline.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Boston Skyline Charles River.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "mit.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:MIT Killian Court.jpg",
+  "file": "File:Pitkin County Courthouse Aspen 2015.jpg",
   "license": "CC BY-SA 3.0"
  },
- "courthouse.jpg": {
+ "glenwood.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:John Joseph Moakley United States Courthouse September 2024.jpg",
+  "file": "File:Glenwood Springs city view.jpg",
   "license": "CC BY 4.0"
  },
- "map_boston.jpg": {
+ "fsu.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Westcott Building at Florida State University.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "uw.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:MK03217 University of Washington Suzzallo Library.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "electric_chair.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:FloridaStatePrisonElecchair.jpg",
+  "license": "Public domain"
+ },
+ "map_usa.jpg": {
   "source": "GENERATED \u2014 series map builder on Natural Earth 10m (public domain)",
   "license": "PD base"
  }
