@@ -1,55 +1,50 @@
 {
- "district_shops.jpg": {
+ "tributes_rothley.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Antwerp diamond district - shops.jpg",
+  "file": "File:Tributes for Madeleine McCann, Rothley, 17 May 2007.jpg",
+  "license": "Public domain"
+ },
+ "tributes2.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:McCann Tributes1.jpg",
+  "license": "Public domain"
+ },
+ "church_luz.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Igreja da luz, Praia da luz.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "praia_view.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Praia da Luz Portugal February 2015 07 (cropped).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "praia_beach.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Praia da Luz (4000954897).jpg",
   "license": "CC BY-SA 2.0"
  },
- "district_street.jpg": {
+ "praia_street.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Antwerp diamond district - street view.jpg",
-  "license": "CC BY 2.0"
- },
- "hoveniersstraat.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Antwerpen Hoveniersstraat.JPG",
-  "license": "Public domain"
- },
- "rough_diamonds.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Diamonds - cubic & octahedral - Africa (8457822945).jpg",
-  "license": "CC BY 2.0"
- },
- "rough_diamond_single.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Rough Diamond.jpg",
-  "license": "CC0"
- },
- "turin.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:Mole Antonelliana in Turin.jpg",
+  "file": "File:Praia da Luz Portugal February 2015 12.jpg",
   "license": "CC BY-SA 4.0"
  },
- "vault_door.jpg": {
+ "arade_reservoir.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:25 ton door, safe deposit vault, Main Office, Old Colony Trust Company (NBY 22150).jpg",
-  "license": "Public domain"
+  "file": "File:Albufeira da Barragem do Arade - Portugal (10428003835).jpg",
+  "license": "CC BY-SA 2.0"
  },
- "deposit_vault_1908.jpg": {
+ "arade_shore.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Safe deposit vault 1908.jpg",
-  "license": "Public domain"
+  "file": "File:Barragem do Arade (13411602663).jpg",
+  "license": "CC BY 2.0"
  },
- "station.jpg": {
+ "resort_grounds.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Antwerpen, centraal station oeg7051 IMG 1179 2017-08-27 14.34.jpg",
-  "license": "CC BY-SA 4.0"
+  "file": "File:Ocean Country, Praia da Luz, Portugal.jpg",
+  "license": "CC BY-SA 3.0"
  },
- "diamond_workshop.jpg": {
-  "source": "Wikimedia Commons",
-  "file": "File:007 Diamond workshop in Amsterdam.jpg",
-  "license": "CC BY 3.0"
- },
- "map_benelux.jpg": {
+ "map_portugal.jpg": {
   "source": "GENERATED \u2014 series map builder on Natural Earth 10m (public domain)",
   "license": "PD base"
  }
