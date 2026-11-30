@@ -1,90 +1,101 @@
 {
- "tent": {
-  "file": "tent.jpg",
+ "sketch_1987.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:Dyatlov Pass incident 02.jpg",
+  "file": "File:Unabomber - FBI Sketch 1987.jpg",
   "license": "Public domain",
-  "artist": "AnonymousUnknown author / Soviet investigators",
-  "aspect": 1.264
+  "artist": "Federal Bureau of Investigation"
  },
- "memorial": {
-  "file": "memorial.jpg",
+ "kaczynski_mugshot.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:\u041f\u0430\u043c\u044f\u0442\u043d\u0438\u043a \u0434\u044f\u0442\u043b\u043e\u0432\u0446\u0430\u043c \u043d\u0430 \u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432\u0441\u043a\u043e\u043c \u043a\u043b\u0430\u0434\u0431\u0438\u0449\u0435.jpg",
+  "file": "File:Ted Kaczynski full mugshot.jpg",
   "license": "Public domain",
-  "artist": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u041d\u0438\u043a\u0438\u0448\u0438\u043d.\n\nThe original uploader was Futball80 at Russian Wikipedia.",
-  "aspect": 1.333
+  "artist": "Federal Bureau of Investigation"
  },
- "otorten": {
-  "file": "otorten.jpg",
+ "kaczynski_young.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:\u0413\u043e\u0440\u0430 \u041e\u0442\u043e\u0440\u0442\u0435\u043d. \u0421\u0435\u0432\u0435\u0440\u043e\u0443\u0440\u0430\u043b\u044c\u0441\u043a\u0438\u0439 \u043c\u0438\u043d\u0438\u043c\u0430\u043b\u0438\u0437\u043c.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "\u041e\u043b\u0435\u0433 \u0427\u0435\u0433\u043e\u0434\u0430\u0435\u0432",
-  "aspect": 2.332
+  "file": "File:Young theodore kaczynski.jpeg",
+  "license": "GFDL 1.2",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:George_Bergman\" class=\"extiw\" title=\"w:en:George Bergman\"><span title=\"Am"
  },
- "urals_forest": {
-  "file": "urals_forest.jpg",
+ "brothers_father.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:Ural Mountains Winter woods (31809057070).jpg",
-  "license": "CC BY-SA 2.0",
-  "artist": "Alex Alishevskikh",
-  "aspect": 1.501
+  "file": "File:Kaczynski brothers and father.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Marshals (while listed on Flickr as CC-BY-SA-ND it's a work of the U.S. Federal Gov. so it's public domain)"
  },
- "cemetery": {
-  "file": "cemetery.jpg",
+ "cabin.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:Mikhailovskoe Cemetery in Yekaterinburg (June 2024) - 3.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Vyacheslav Bukharov",
-  "aspect": 0.603
+  "file": "File:Kaczynski cabin.jpg",
+  "license": "Public domain",
+  "artist": "Federal Bureau of Investigation"
  },
- "casefile": {
-  "file": "casefile.jpg",
+ "cabin_outside.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:Dyatlov.Volume 1.Page 1.jpg",
+  "file": "File:Cabin outside 1 0.jpg",
   "license": "Public domain",
-  "artist": "\u0412\u0430\u0441\u0438\u043b\u0438\u0439 \u0418\u0432\u0430\u043d\u043e\u0432\u0438\u0447 \u0422\u0435\u043c\u043f\u0430\u043b\u043e\u0432, \u043f\u0440\u043e\u043a\u0443\u0440\u043e\u0440 \u0433\u043e\u0440\u043e\u0434\u0430 \u0418\u0432\u0434\u0435\u043b\u044c",
-  "aspect": 0.611
+  "artist": "Federal Bureau of Investigation"
  },
- "obelisk": {
-  "file": "obelisk.jpg",
+ "cabin_books.jpg": {
   "source": "Wikimedia Commons",
-  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+  "file": "File:Tk inside cabin science books.jpg",
   "license": "Public domain",
-  "artist": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u041d\u0438\u043a\u0438\u0448\u0438\u043d",
-  "aspect": 1.333
+  "artist": "Federal Bureau of Investigation"
  },
- "dyatlov_portrait": {
-  "file": "dyatlov_portrait.jpg",
-  "source": "Wikimedia Commons (crop of the memorial medallion panel, PD)",
-  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+ "hoodie.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Ted Kaczynski's hoodie.jpg",
   "license": "Public domain",
-  "artist": "",
-  "aspect": 0.769
+  "artist": "Federal Bureau of Investigation agents"
  },
- "dubinina_portrait": {
-  "file": "dubinina_portrait.jpg",
-  "source": "Wikimedia Commons (crop of the memorial medallion panel, PD)",
-  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+ "kaczynski_prison.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Kaczynski in prison.jpg",
   "license": "Public domain",
-  "artist": "",
-  "aspect": 0.769
+  "artist": "Federal Bureau of Investigation"
  },
- "kolmogorova_portrait": {
-  "file": "kolmogorova_portrait.jpg",
-  "source": "Wikimedia Commons (crop of the memorial medallion panel, PD)",
-  "commons_title": "File:\u0424\u043e\u0442\u043e \u0447\u043b\u0435\u043d\u043e\u0432 \u0442\u0443\u0440\u0433\u0440\u0443\u043f\u043f\u044b \u0418\u0433\u043e\u0440\u044f \u0414\u044f\u0442\u043b\u043e\u0432\u0430.jpg",
+ "kaczynski_2.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Ted Kaczynski 2.jpg",
   "license": "Public domain",
-  "artist": "",
-  "aspect": 0.769
+  "artist": "Federal Bureau of Investigation"
  },
- "map_urals": {
-  "file": "map_urals.jpg",
-  "source": "GENERATED \u2014 drawn from Natural Earth 10m (public domain) with the series map builder",
-  "commons_title": "",
-  "license": "Public domain base / generated",
-  "artist": "",
-  "aspect": 0.933
+ "david_kaczynski.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:David Kaczynski in 2008.jpg",
+  "license": "CC BY-SA 2.0"
+ },
+ "reno.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Janet Reno-us-Portrait.jpg",
+  "license": "Public domain"
+ },
+ "freeh.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Louisfreeh.jpeg",
+  "license": "Public domain"
+ },
+ "adx_florence.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Florence ADMAX.jpg",
+  "license": "Public domain"
+ },
+ "harvard.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Widener Library, Harvard University.jpg",
+  "license": "CC BY 4.0"
+ },
+ "lincoln_montana.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Lincoln, Montana 01.JPG",
+  "license": "CC BY-SA 4.0"
+ },
+ "montana_wilderness.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Cabinet Mountain Wilderness, Kootenai National Forest (54000083968).jpg",
+  "license": "Public domain"
+ },
+ "map_usa.jpg": {
+  "source": "GENERATED \u2014 series map builder on Natural Earth 10m (public domain)",
+  "license": "PD base"
  }
 }

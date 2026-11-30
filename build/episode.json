@@ -1,6 +1,6 @@
 {
- "title": "DYATLOV PASS",
- "duration": 698.22,
+ "title": "THE UNABOMBER",
+ "duration": 689.29,
  "world": [
   10000,
   4100
@@ -18,753 +18,682 @@
   "serif": null
  },
  "assets": {
-  "tent": "../assets/tent.jpg",
-  "obelisk": "../assets/obelisk.jpg",
-  "memorial": "../assets/memorial.jpg",
-  "otorten": "../assets/otorten.jpg",
-  "forest": "../assets/urals_forest.jpg",
-  "cemetery": "../assets/cemetery.jpg",
-  "casefile": "../assets/casefile.jpg",
-  "dyatlov": "../assets/dyatlov_portrait.jpg",
-  "dubinina": "../assets/dubinina_portrait.jpg",
-  "kolmogorova": "../assets/kolmogorova_portrait.jpg",
-  "map": "../assets/map_urals.jpg"
+  "sketch": "../assets/sketch_1987.jpg",
+  "mugshot": "../assets/kaczynski_mugshot.jpg",
+  "young": "../assets/kaczynski_young.jpg",
+  "brothers": "../assets/brothers_father.jpg",
+  "cabin": "../assets/cabin.jpg",
+  "cabinout": "../assets/cabin_outside.jpg",
+  "books": "../assets/cabin_books.jpg",
+  "hoodie": "../assets/hoodie.jpg",
+  "david": "../assets/david_kaczynski.jpg",
+  "reno": "../assets/reno.jpg",
+  "freeh": "../assets/freeh.jpg",
+  "adx": "../assets/adx_florence.jpg",
+  "harvard": "../assets/harvard.jpg",
+  "lincoln": "../assets/lincoln_montana.jpg",
+  "wild": "../assets/montana_wilderness.jpg",
+  "map": "../assets/map_usa.jpg"
  },
  "cards": [
   {
-   "img": "tent",
+   "img": "sketch",
    "cx": 620,
    "cy": 520,
-   "w": 900,
+   "w": 620,
    "rot": -1.0,
    "t": 0.0
   },
   {
    "img": "map",
-   "cx": 1900,
-   "cy": 1300,
-   "w": 560,
-   "rot": 1.0,
-   "t": 6.48
-  },
-  {
-   "img": "obelisk",
-   "cx": 620,
-   "cy": 1620,
-   "w": 700,
-   "rot": 1.2,
-   "t": 45.0
-  },
-  {
-   "img": "map",
-   "cx": 3050,
-   "cy": 560,
-   "w": 600,
-   "rot": 1.0,
-   "t": 71.0
-  },
-  {
-   "img": "otorten",
-   "cx": 4450,
-   "cy": 540,
-   "w": 800,
-   "rot": -1.2,
-   "t": 91.0
-  },
-  {
-   "img": "dyatlov",
-   "cx": 3050,
-   "cy": 1330,
-   "w": 400,
-   "rot": 1.5,
-   "t": 95.56
-  },
-  {
-   "img": "obelisk",
-   "cx": 4450,
-   "cy": 1330,
-   "w": 760,
-   "rot": -1.0,
-   "t": 119.0
-  },
-  {
-   "img": "tent",
-   "cx": 5650,
-   "cy": 540,
+   "cx": 1800,
+   "cy": 1420,
    "w": 860,
-   "rot": -1.5,
-   "t": 163.47
+   "rot": 1.0,
+   "t": 17.7
+  },
+  {
+   "img": "cabin",
+   "cx": 650,
+   "cy": 1480,
+   "w": 680,
+   "rot": -1.2,
+   "t": 39.24
+  },
+  {
+   "img": "young",
+   "cx": 3150,
+   "cy": 560,
+   "w": 780,
+   "rot": -1.0,
+   "t": 74.38
+  },
+  {
+   "img": "harvard",
+   "cx": 4400,
+   "cy": 520,
+   "w": 700,
+   "rot": 1.0,
+   "t": 91.04
+  },
+  {
+   "img": "brothers",
+   "cx": 3200,
+   "cy": 1400,
+   "w": 720,
+   "rot": 1.2,
+   "t": 120.0
+  },
+  {
+   "img": "cabin",
+   "cx": 5650,
+   "cy": 560,
+   "w": 860,
+   "rot": -1.0,
+   "t": 144.83
+  },
+  {
+   "img": "wild",
+   "cx": 6950,
+   "cy": 540,
+   "w": 760,
+   "rot": 1.0,
+   "t": 150.0
+  },
+  {
+   "img": "books",
+   "cx": 5700,
+   "cy": 1420,
+   "w": 720,
+   "rot": 1.2,
+   "t": 167.65
   },
   {
    "img": "map",
-   "cx": 5650,
-   "cy": 1400,
-   "w": 560,
-   "rot": 1.2,
-   "t": 185.87
-  },
-  {
-   "img": "forest",
-   "cx": 6950,
-   "cy": 1400,
-   "w": 760,
+   "cx": 8300,
+   "cy": 600,
+   "w": 980,
    "rot": -1.0,
-   "t": 191.41
+   "t": 215.57
   },
   {
-   "img": "tent",
+   "img": "sketch",
    "cx": 8150,
-   "cy": 495,
-   "w": 900,
-   "rot": -1.0,
-   "t": 242.75
-  },
-  {
-   "img": "forest",
-   "cx": 9350,
-   "cy": 1400,
-   "w": 800,
+   "cy": 1500,
+   "w": 480,
    "rot": 1.2,
-   "t": 283.69
+   "t": 264.05
   },
   {
-   "img": "tent",
-   "cx": 620,
+   "img": "sketch",
+   "cx": 600,
    "cy": 2620,
-   "w": 800,
+   "w": 680,
    "rot": 1.0,
-   "t": 335.54
+   "t": 328.18
   },
   {
-   "img": "forest",
-   "cx": 1900,
-   "cy": 3350,
-   "w": 760,
-   "rot": 1.2,
-   "t": 348.16
+   "img": "hoodie",
+   "cx": 1750,
+   "cy": 2650,
+   "w": 620,
+   "rot": -1.2,
+   "t": 331.86
   },
   {
-   "img": "kolmogorova",
-   "cx": 1900,
-   "cy": 3880,
-   "w": 300,
+   "img": "map",
+   "cx": 1250,
+   "cy": 3250,
+   "w": 640,
    "rot": 0.8,
-   "t": 368.0
+   "t": 350.0
   },
   {
-   "img": "dubinina",
+   "img": "books",
    "cx": 3150,
    "cy": 2620,
-   "w": 340,
-   "rot": -1.0,
-   "t": 402.68
-  },
-  {
-   "img": "forest",
-   "cx": 4450,
-   "cy": 2560,
    "w": 800,
+   "rot": -1.0,
+   "t": 380.53
+  },
+  {
+   "img": "cabin",
+   "cx": 4400,
+   "cy": 3500,
+   "w": 700,
    "rot": 1.2,
-   "t": 402.68
+   "t": 436.55
   },
   {
-   "img": "casefile",
-   "cx": 4450,
-   "cy": 3380,
-   "w": 420,
-   "rot": 1.0,
-   "t": 468.0
-  },
-  {
-   "img": "otorten",
+   "img": "reno",
    "cx": 5650,
-   "cy": 2620,
-   "w": 900,
+   "cy": 2560,
+   "w": 460,
    "rot": -1.0,
-   "t": 507.55
+   "t": 483.87
   },
   {
-   "img": "tent",
+   "img": "freeh",
+   "cx": 6750,
+   "cy": 2560,
+   "w": 460,
+   "rot": 1.0,
+   "t": 486.35
+  },
+  {
+   "img": "david",
    "cx": 6250,
-   "cy": 3075,
-   "w": 560,
-   "rot": -1.0,
-   "t": 539.59
+   "cy": 2620,
+   "w": 400,
+   "rot": -1.2,
+   "t": 524.0
   },
   {
-   "img": "memorial",
+   "img": "brothers",
+   "cx": 5550,
+   "cy": 3500,
+   "w": 760,
+   "rot": 1.0,
+   "t": 516.71
+  },
+  {
+   "img": "cabinout",
    "cx": 8150,
-   "cy": 2620,
+   "cy": 2560,
    "w": 820,
    "rot": -1.0,
-   "t": 580.97
+   "t": 552.83
   },
   {
-   "img": "dyatlov",
-   "cx": 9350,
-   "cy": 3900,
-   "w": 280,
+   "img": "mugshot",
+   "cx": 8150,
+   "cy": 3500,
+   "w": 500,
    "rot": 1.2,
-   "t": 640.0
+   "t": 620.0
   },
   {
-   "img": "obelisk",
+   "img": "adx",
    "cx": 8750,
-   "cy": 3820,
+   "cy": 3900,
    "w": 640,
-   "rot": -1.2,
-   "t": 660.95
+   "rot": -1.0,
+   "t": 655.0
   }
  ],
  "papers": [
   {
    "lines": [
     [
-     "FOUND \u2014 26 FEBRUARY 1959",
+     "SIXTEEN BOMBS",
      30
     ],
     [
-     "THE TENT, HALF TORN DOWN, UNDER SNOW",
+     "3 KILLED. 23 INJURED.",
      22
     ],
     [
-     "FOOD. EQUIPMENT. BOOTS LEFT BEHIND.",
-     22
-    ]
-   ],
-   "cx": 1870,
-   "cy": 495,
-   "w": 560,
-   "h": 340,
-   "rot": 1.0,
-   "t": 12.14
-  },
-  {
-   "lines": [
-    [
-     "CUT FROM THE INSIDE",
-     30
-    ],
-    [
-     "THE CUTS WERE MADE FROM WITHIN",
+     "NO NAME. NO FINGERPRINT.",
      22
     ],
     [
-     "NINE PEOPLE LEFT ON FOOT",
-     22
-    ],
-    [
-     "IN SOCKS, ONE SHOE, OR BAREFOOT",
-     22
-    ]
-   ],
-   "cx": 1300,
-   "cy": 1150,
-   "w": 560,
-   "h": 360,
-   "rot": -0.8,
-   "t": 37.68
-  },
-  {
-   "lines": [
-    [
-     "TEN SET OUT \u2014 23 JANUARY 1959",
-     30
-    ],
-    [
-     "STUDENTS AND GRADUATES OF THE INSTITUTE",
-     22
-    ],
-    [
-     "ZOLOTARYOV, 38 \u2014 VETERAN, THE OLDEST",
-     22
-    ]
-   ],
-   "cx": 3050,
-   "cy": 1830,
-   "w": 560,
-   "h": 340,
-   "rot": 0.8,
-   "t": 128.22
-  },
-  {
-   "lines": [
-    [
-     "THE ONE WHO TURNED BACK",
-     30
-    ],
-    [
-     "YURI YUDIN \u2014 ILLNESS \u2014 28 JANUARY",
-     22
-    ],
-    [
-     "THE ONLY SURVIVOR. HE LIVED UNTIL 2013.",
-     22
-    ]
-   ],
-   "cx": 4450,
-   "cy": 1830,
-   "w": 560,
-   "h": 340,
-   "rot": -0.8,
-   "t": 133.4
-  },
-  {
-   "lines": [
-    [
-     "THE DIARY AND THE CAMERAS",
-     30
-    ],
-    [
-     "THEIR RECORD \u2014 LAUGHING IN THE SNOW",
-     22
-    ],
-    [
-     "NOTHING SUGGESTS FEAR, OR CONFLICT",
-     22
-    ]
-   ],
-   "cx": 6950,
-   "cy": 540,
-   "w": 560,
-   "h": 340,
-   "rot": 1.0,
-   "t": 163.47
-  },
-  {
-   "lines": [
-    [
-     "THE CHOICE",
-     30
-    ],
-    [
-     "GO BACK DOWN AND LOSE THE HEIGHT",
-     22
-    ],
-    [
-     "OR CAMP HIGH ON THE OPEN SLOPE",
-     22
-    ],
-    [
-     "DYATLOV CHOSE THE SLOPE",
-     22
-    ]
-   ],
-   "cx": 6250,
-   "cy": 1830,
-   "w": 560,
-   "h": 340,
-   "rot": 0.8,
-   "t": 204.91
-  },
-  {
-   "lines": [
-    [
-     "LEFT BEHIND",
-     30
-    ],
-    [
-     "THE SKIS, STANDING IN THE SNOW",
-     22
-    ],
-    [
-     "THE BOOTS, IN A ROW INSIDE THE TENT",
-     22
-    ],
-    [
-     "IN SOCKS, ONE SHOE, OR BAREFOOT",
-     22
-    ]
-   ],
-   "cx": 9350,
-   "cy": 540,
-   "w": 560,
-   "h": 380,
-   "rot": 1.0,
-   "t": 256.75
-  },
-  {
-   "lines": [
-    [
-     "THE FOOTPRINTS",
-     30
-    ],
-    [
-     "EIGHT OR NINE SETS \u2014 ALL THE GROUP'S",
-     22
-    ],
-    [
-     "NO ONE ELSE'S PRINTS WERE EVER FOUND",
-     22
-    ],
-    [
-     "AT FIRST THEY WALK \u2014 THEY DO NOT RUN",
-     22
-    ]
-   ],
-   "cx": 8150,
-   "cy": 1400,
-   "w": 560,
-   "h": 360,
-   "rot": -0.8,
-   "t": 269.31
-  },
-  {
-   "lines": [
-    [
-     "AT THE CEDAR",
-     30
-    ],
-    [
-     "A SMALL FIRE. BROKEN BRANCHES ABOVE.",
-     22
-    ],
-    [
-     "TWO NEVER LEFT THE TREE.",
-     22
-    ],
-    [
-     "THREE TURNED BACK UPHILL.",
-     22
-    ]
-   ],
-   "cx": 8680,
-   "cy": 1880,
-   "w": 560,
-   "h": 360,
-   "rot": 0.8,
-   "t": 289.23
-  },
-  {
-   "lines": [
-    [
-     "THE TELEGRAM THAT NEVER CAME",
-     30
-    ],
-    [
-     "EXPECTED BACK IN MID-FEBRUARY",
-     22
-    ],
-    [
-     "THE SEARCH BEGAN ON 20 FEBRUARY",
-     22
-    ],
-    [
-     "RELATIVES DEMANDED ANSWERS",
+     "NO FACE.",
      22
     ]
    ],
    "cx": 1900,
-   "cy": 2560,
+   "cy": 470,
    "w": 560,
    "h": 360,
+   "rot": 1.0,
+   "t": 9.26
+  },
+  {
+   "lines": [
+    [
+     "THE MANHUNT",
+     30
+    ],
+    [
+     "THE MOST EXPENSIVE IN FBI HISTORY",
+     22
+    ],
+    [
+     "A $1 MILLION REWARD \u2014 UNCLAIMED",
+     22
+    ]
+   ],
+   "cx": 1250,
+   "cy": 900,
+   "w": 560,
+   "h": 340,
    "rot": -0.8,
-   "t": 314.5
+   "t": 30.0
   },
   {
    "lines": [
     [
-     "THE FIRST FIVE",
+     "THE PRODIGY",
      30
     ],
     [
-     "KRIVONISCHENKO, DOROSHENKO \u2014 BY THE FIRE",
+     "HARVARD AT SIXTEEN",
      22
     ],
     [
-     "DYATLOV, KOLMOGOROVA, SLOBODIN",
+     "A DOCTORATE AT MICHIGAN",
      22
     ],
     [
-     "ON THE WAY BACK UP TO THE TENT",
-     22
-    ],
-    [
-     "ALL FIVE: HYPOTHERMIA",
+     "BERKELEY AT TWENTY-FIVE",
      22
     ]
    ],
-   "cx": 620,
-   "cy": 3650,
-   "w": 620,
-   "h": 400,
-   "rot": -1.0,
-   "t": 360.0
+   "cx": 4400,
+   "cy": 1300,
+   "w": 560,
+   "h": 380,
+   "rot": -0.8,
+   "t": 95.52
   },
   {
    "lines": [
     [
-     "THE INJURIES",
+     "JUNE 1969",
      30
     ],
     [
-     "THIBEAUX-BRIGNOLLE: FRACTURED SKULL",
+     "HE RESIGNED",
      22
     ],
     [
-     "DUBININA, ZOLOTARYOV: CHEST TRAUMA",
-     22
-    ],
-    [
-     "HER TONGUE WAS MISSING \u2014 NEVER EXPLAINED",
+     "NO SCANDAL. NO EXPLANATION.",
      22
     ]
    ],
-   "cx": 3750,
-   "cy": 3450,
+   "cx": 4400,
+   "cy": 1750,
+   "w": 560,
+   "h": 320,
+   "rot": 0.8,
+   "t": 122.5
+  },
+  {
+   "lines": [
+    [
+     "THE CABIN",
+     30
+    ],
+    [
+     "TEN FEET BY TWELVE",
+     22
+    ],
+    [
+     "NO HEAT. NO ELECTRICITY.",
+     22
+    ],
+    [
+     "NO RUNNING WATER.",
+     22
+    ]
+   ],
+   "cx": 6950,
+   "cy": 1330,
    "w": 580,
-   "h": 400,
-   "rot": 0.8,
-   "t": 426.2
-  },
-  {
-   "lines": [
-    [
-     "TRACES OF RADIOACTIVITY",
-     30
-    ],
-    [
-     "FOUND ON SOME ITEMS OF CLOTHING",
-     22
-    ],
-    [
-     "NO OTHER FOOTPRINTS. NO STRUGGLE.",
-     22
-    ]
-   ],
-   "cx": 4450,
-   "cy": 3930,
-   "w": 560,
-   "h": 340,
+   "h": 380,
    "rot": -0.8,
-   "t": 457.2
+   "t": 152.11
   },
   {
    "lines": [
     [
-     "THE OFFICIAL CONCLUSION",
+     "THE ARGUMENT",
      30
     ],
     [
-     "CLOSED 28 MAY 1959",
+     "TECHNOLOGY WAS DESTROYING",
      22
     ],
     [
-     "'A COMPELLING NATURAL FORCE WHICH",
+     "HUMAN FREEDOM \u2014 AND ONLY",
      22
     ],
     [
-     "THE HIKERS WERE NOT ABLE TO OVERCOME.'",
+     "VIOLENCE WOULD MAKE",
      22
     ],
     [
-     "THE AREA CLOSED FOR THREE YEARS",
-     22
-    ]
-   ],
-   "cx": 3750,
-   "cy": 3980,
-   "w": 560,
-   "h": 360,
-   "rot": 1.0,
-   "t": 481.86
-  },
-  {
-   "lines": [
-    [
-     "THE OBJECTION",
-     30
-    ],
-    [
-     "THE SLOPE IS GENTLE",
-     22
-    ],
-    [
-     "NO AVALANCHE DEBRIS WAS FOUND",
-     22
-    ],
-    [
-     "RAISED AGAINST THE THEORY EVER SINCE",
-     22
-    ]
-   ],
-   "cx": 6950,
-   "cy": 2560,
-   "w": 560,
-   "h": 340,
-   "rot": 1.0,
-   "t": 513.93
-  },
-  {
-   "lines": [
-    [
-     "THE LIGHTS IN THE SKY",
-     30
-    ],
-    [
-     "ORANGE SPHERES, REPORTED THAT WINTER",
-     22
-    ],
-    [
-     "A MILITARY TEST? NEVER DOCUMENTED",
-     22
-    ]
-   ],
-   "cx": 5650,
-   "cy": 3500,
-   "w": 560,
-   "h": 340,
-   "rot": -0.8,
-   "t": 527.83
-  },
-  {
-   "lines": [
-    [
-     "WIND AND SOUND",
-     30
-    ],
-    [
-     "KATABATIC WINDS \u2014 FALLING COLD AIR",
-     22
-    ],
-    [
-     "INFRASOUND \u2014 A PANIC WITH NO SOURCE",
-     22
-    ]
-   ],
-   "cx": 6950,
-   "cy": 3500,
-   "w": 560,
-   "h": 340,
-   "rot": 0.8,
-   "t": 546.17
-  },
-  {
-   "lines": [
-    [
-     "WHAT NO THEORY HAS PRODUCED",
-     30
-    ],
-    [
-     "A SECOND SET OF FOOTPRINTS",
-     22
-    ],
-    [
-     "IT DID NOT WALK TO THE TENT ON FEET",
+     "ANYONE LISTEN",
      22
     ]
    ],
    "cx": 6250,
-   "cy": 3920,
+   "cy": 1880,
    "w": 560,
-   "h": 340,
-   "rot": -1.0,
-   "t": 573.95
+   "h": 400,
+   "rot": 0.8,
+   "t": 178.0
   },
   {
    "lines": [
     [
-     "THE STATE'S ANSWER",
+     "THE FIRST BOMB \u2014 1978",
      30
     ],
     [
-     "11 JULY 2020",
+     "A PACKAGE ADDRESSED TO NO ONE",
      22
     ],
     [
-     "A SLAB AVALANCHE ABOVE THE TENT",
+     "BUCKLEY CRIST HAD NEVER SENT IT",
      22
     ],
     [
-     "THEY SHELTERED AT THE CEDAR",
-     22
-    ],
-    [
-     "AND COULD NOT FIND THE TENT AGAIN",
-     22
-    ],
-    [
-     "'THEY DID EVERYTHING RIGHT'",
-     22
-    ],
-    [
-     "\u2014 PROSECUTOR ANDREY KURYAKOV",
+     "OFFICER TERRY MARKER OPENED IT",
      22
     ]
    ],
-   "cx": 9350,
-   "cy": 2560,
+   "cx": 9450,
+   "cy": 560,
+   "w": 560,
+   "h": 360,
+   "rot": 1.0,
+   "t": 218.0
+  },
+  {
+   "lines": [
+    [
+     "UNABOM",
+     30
+    ],
+    [
+     "UNIVERSITY AND AIRLINE BOMBING",
+     22
+    ],
+    [
+     "EVERY PART COMMON SCRAP",
+     22
+    ],
+    [
+     "SANDED. FILED. POLISHED.",
+     22
+    ],
+    [
+     "THE CLUES INSIDE WERE LIES",
+     22
+    ]
+   ],
+   "cx": 9450,
+   "cy": 1400,
+   "w": 560,
+   "h": 400,
+   "rot": -0.8,
+   "t": 254.59
+  },
+  {
+   "lines": [
+    [
+     "THE FIRST DEATH",
+     30
+    ],
+    [
+     "JOHN HAUSER, MAIMED \u2014 1985",
+     22
+    ],
+    [
+     "HUGH SCRUTTON, KILLED",
+     22
+    ],
+    [
+     "11 DECEMBER 1985",
+     22
+    ]
+   ],
+   "cx": 650,
+   "cy": 3650,
+   "w": 560,
+   "h": 360,
+   "rot": -1.0,
+   "t": 297.02
+  },
+  {
+   "lines": [
+    [
+     "THE SILENCE",
+     30
+    ],
+    [
+     "SIX YEARS \u2014 NO BOMBS",
+     22
+    ],
+    [
+     "NO SIGHTINGS. NO LETTERS.",
+     22
+    ],
+    [
+     "THE TRAIL WENT COLD",
+     22
+    ]
+   ],
+   "cx": 1850,
+   "cy": 3650,
+   "w": 560,
+   "h": 340,
+   "rot": 1.0,
+   "t": 361.34
+  },
+  {
+   "lines": [
+    [
+     "THE BOMBS RETURN",
+     30
+    ],
+    [
+     "CHARLES EPSTEIN, MAIMED \u2014 1993",
+     22
+    ],
+    [
+     "DAVID GELERNTER, MAIMED",
+     22
+    ],
+    [
+     "THOMAS MOSSER, KILLED \u2014 1994",
+     22
+    ],
+    [
+     "GILBERT MURRAY, KILLED \u2014 1995",
+     22
+    ]
+   ],
+   "cx": 4350,
+   "cy": 2620,
    "w": 580,
    "h": 400,
    "rot": 1.0,
-   "t": 590.47
+   "t": 384.37
   },
   {
    "lines": [
     [
-     "THE SWISS STUDY \u2014 2021",
+     "THE BARGAIN \u2014 1995",
      30
     ],
     [
-     "GAUME AND PUZRIN MODELLED THE SLOPE",
+     "PRINT MY MANIFESTO IN FULL",
      22
     ],
     [
-     "A SLAB AVALANCHE WAS POSSIBLE",
+     "35,000 WORDS \u2014 OR THE",
      22
     ],
     [
-     "AND COULD HAVE CAUSED THE INJURIES",
+     "PARCELS RESUME",
      22
     ]
    ],
-   "cx": 8150,
+   "cx": 3200,
    "cy": 3500,
    "w": 560,
    "h": 380,
    "rot": -0.8,
-   "t": 625.85
+   "t": 411.0
   },
   {
    "lines": [
     [
-     "THE DOUBT REMAINS",
+     "THE GAMBLE",
      30
     ],
     [
-     "THE FOUNDATION STILL DISPUTES IT",
+     "PRINT IT \u2014 AS A TRAP",
      22
     ],
     [
-     "RADIATION. INJURIES. THE TONGUE.",
+     "SOMEONE WOULD KNOW THAT VOICE",
      22
     ]
    ],
-   "cx": 9350,
+   "cx": 6250,
+   "cy": 3450,
+   "w": 560,
+   "h": 360,
+   "rot": 0.8,
+   "t": 492.0
+  },
+  {
+   "lines": [
+    [
+     "PARAGRAPH 185",
+     30
+    ],
+    [
+     "'YOU CAN'T EAT YOUR CAKE",
+     22
+    ],
+    [
+     "AND HAVE IT TOO.'",
+     22
+    ],
+    [
+     "THE SAYING, BACKWARDS \u2014",
+     22
+    ],
+    [
+     "THE WAY THEIR MOTHER SAID IT",
+     22
+    ]
+   ],
+   "cx": 6950,
    "cy": 3500,
+   "w": 580,
+   "h": 400,
+   "rot": -0.8,
+   "t": 541.61
+  },
+  {
+   "lines": [
+    [
+     "THE WARRANT",
+     30
+    ],
+    [
+     "600 PHRASES. SHARED SPELLINGS.",
+     22
+    ],
+    [
+     "ONE UNMISTAKABLE MIND",
+     22
+    ]
+   ],
+   "cx": 9450,
+   "cy": 2560,
    "w": 560,
    "h": 340,
    "rot": 1.0,
-   "t": 640.0
+   "t": 578.0
+  },
+  {
+   "lines": [
+    [
+     "INSIDE THE CABIN",
+     30
+    ],
+    [
+     "BOMB PARTS. TWO TYPEWRITERS.",
+     22
+    ],
+    [
+     "TENS OF THOUSANDS OF PAGES",
+     22
+    ],
+    [
+     "AND ONE FINISHED BOMB",
+     22
+    ]
+   ],
+   "cx": 9450,
+   "cy": 3400,
+   "w": 580,
+   "h": 360,
+   "rot": -0.8,
+   "t": 600.0
+  },
+  {
+   "lines": [
+    [
+     "THE PLEA \u2014 1998",
+     30
+    ],
+    [
+     "GUILTY TO THIRTEEN COUNTS",
+     22
+    ],
+    [
+     "FOUR LIFE SENTENCES, PLUS 30 YEARS",
+     22
+    ],
+    [
+     "NO PAROLE. NO APPEAL.",
+     22
+    ]
+   ],
+   "cx": 9450,
+   "cy": 3880,
+   "w": 560,
+   "h": 340,
+   "rot": 0.8,
+   "t": 644.03
   }
  ],
  "stamps": [
   {
-   "text": "CASE CLOSED",
-   "cx": 4450,
-   "cy": 3490,
+   "text": "GUILTY",
+   "cx": 9450,
+   "cy": 3880,
    "rot": -8,
-   "t": 473.66
+   "t": 645.87
   }
  ],
  "tags": [
   {
    "anchor": [
-    1900,
-    956.0
+    1800,
+    1131.6818181818182
    ],
-   "text": "THE NORTHERN URALS \u2014 KHOLAT SYAKHL",
-   "t": 8.0,
+   "text": "SIXTEEN BOMBS \u2014 COAST TO COAST",
+   "t": 18.5,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    650,
+    1200.5904761904762
+   ],
+   "text": "THE CABIN \u2014 LINCOLN, MONTANA",
+   "t": 40.0,
    "off": [
     -320,
     -40
@@ -773,10 +702,10 @@
   {
    "anchor": [
     620,
-    1313.5
+    109.57250755287009
    ],
-   "text": "THE NINE",
-   "t": 47.0,
+   "text": "THE ONLY FACE \u2014 AN FBI SKETCH",
+   "t": 25.3,
    "off": [
     -320,
     -40
@@ -784,11 +713,11 @@
   },
   {
    "anchor": [
-    3050,
-    194.57142857142856
+    3150,
+    250.3125
    ],
-   "text": "FROM SVERDLOVSK TO MOUNT OTORTEN",
-   "t": 89.0,
+   "text": "THEODORE KACZYNSKI \u2014 BERKELEY, 1967",
+   "t": 75.0,
    "off": [
     -320,
     -40
@@ -796,11 +725,11 @@
   },
   {
    "anchor": [
-    4450,
-    324.5
+    4400,
+    250.86979166666663
    ],
-   "text": "MOUNT OTORTEN \u2014 THE GOAL",
-   "t": 93.0,
+   "text": "HARVARD \u2014 AT SIXTEEN",
+   "t": 92.0,
    "off": [
     -320,
     -40
@@ -808,22 +737,10 @@
   },
   {
    "anchor": [
-    3050,
-    1025.7590361445782
+    3200,
+    1087.974921630094
    ],
-   "text": "IGOR DYATLOV \u2014 23, THE LEADER",
-   "t": 97.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    4450,
-    1001.0
-   ],
-   "text": "THE NINE WHO DIED",
+   "text": "THE KACZYNSKI BROTHERS \u2014 WITH THEIR FATHER",
    "t": 121.0,
    "off": [
     -320,
@@ -833,22 +750,10 @@
   {
    "anchor": [
     5650,
-    155.82694684796047
+    218.2761904761905
    ],
-   "text": "THE LAST CAMP \u2014 1 FEBRUARY",
-   "t": 176.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    5650,
-    1056.0
-   ],
-   "text": "THEY DRIFTED WEST, CLIMBING",
-   "t": 188.0,
+   "text": "LINCOLN, MONTANA \u2014 1971",
+   "t": 146.0,
    "off": [
     -320,
     -40
@@ -857,10 +762,34 @@
   {
    "anchor": [
     6950,
-    1102.825
+    211.0
    ],
-   "text": "KHOLAT SYAKHL \u2014 'DEAD MOUNTAIN'",
-   "t": 193.0,
+   "text": "THE LAND \u2014 BOUGHT WITH HIS BROTHER",
+   "t": 151.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    5700,
+    1143.622950819672
+   ],
+   "text": "THE CABIN'S BOOKS \u2014 EVIDENCE PHOTOGRAPH",
+   "t": 169.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    8300,
+    277.59090909090907
+   ],
+   "text": "THE TARGETS \u2014 UNIVERSITIES, AIRLINES",
+   "t": 217.0,
    "off": [
     -320,
     -40
@@ -869,10 +798,10 @@
   {
    "anchor": [
     8150,
-    95.0049443757726
+    1172.3141993957704
    ],
-   "text": "THE TENT \u2014 CUT FROM THE INSIDE",
-   "t": 246.0,
+   "text": "NO FACE \u2014 ONLY A DRAWING",
+   "t": 266.0,
    "off": [
     -320,
     -40
@@ -880,11 +809,11 @@
   },
   {
    "anchor": [
-    9350,
-    1089.5
+    600,
+    2174.1117824773414
    ],
-   "text": "THE GREAT CEDAR \u2014 1.5 KILOMETRES DOWN",
-   "t": 286.0,
+   "text": "THE ONLY SIGHTING \u2014 SALT LAKE CITY, 1987",
+   "t": 330.0,
    "off": [
     -320,
     -40
@@ -892,35 +821,11 @@
   },
   {
    "anchor": [
-    620,
-    2259.5599505562423
+    1750,
+    2363.6363636363635
    ],
-   "text": "FOUND \u2014 26 FEBRUARY 1959",
-   "t": 337.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    1900,
-    3052.825
-   ],
-   "text": "THE CEDAR \u2014 THE FIRST TWO FOUND",
-   "t": 350.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    1900,
-    3640.8192771084337
-   ],
-   "text": "ZINAIDA KOLMOGOROVA \u2014 22",
-   "t": 370.0,
+   "text": "HIS HOOD AND GLASSES \u2014 FBI EXHIBIT",
+   "t": 334.0,
    "off": [
     -320,
     -40
@@ -929,10 +834,10 @@
   {
    "anchor": [
     3150,
-    2354.7951807228915
+    2317.8032786885246
    ],
-   "text": "LYUDMILA DUBININA \u2014 20",
-   "t": 405.0,
+   "text": "WHERE THE MANIFESTO WAS WRITTEN",
+   "t": 382.0,
    "off": [
     -320,
     -40
@@ -940,23 +845,11 @@
   },
   {
    "anchor": [
-    4450,
-    2249.5
+    4400,
+    3213.6666666666665
    ],
-   "text": "THE RAVINE FOUR \u2014 FOUND 4 MAY",
-   "t": 405.0,
-   "off": [
-    -320,
-    -40
-   ]
-  },
-  {
-   "anchor": [
-    4450,
-    2992.3875
-   ],
-   "text": "INVESTIGATOR LEV IVANOV",
-   "t": 470.0,
+   "text": "THE CABIN \u2014 EVERYTHING BY HAND",
+   "t": 438.0,
    "off": [
     -320,
     -40
@@ -965,10 +858,22 @@
   {
    "anchor": [
     5650,
-    2383.0625
+    2235.524886877828
    ],
-   "text": "THE AVALANCHE THEORY",
-   "t": 509.0,
+   "text": "JANET RENO \u2014 ATTORNEY GENERAL",
+   "t": 485.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    6750,
+    2240.7234273318873
+   ],
+   "text": "LOUIS FREEH \u2014 FBI DIRECTOR",
+   "t": 488.0,
    "off": [
     -320,
     -40
@@ -977,10 +882,22 @@
   {
    "anchor": [
     6250,
-    2809.4919653893694
+    2297.1458333333335
    ],
-   "text": "THE TENT \u2014 NO OUTSIDER EVER STOOD THERE",
-   "t": 541.0,
+   "text": "DAVID KACZYNSKI",
+   "t": 526.0,
+   "off": [
+    -320,
+    -40
+   ]
+  },
+  {
+   "anchor": [
+    5550,
+    3173.084639498433
+   ],
+   "text": "THE BROTHERS \u2014 WITH THEIR FATHER",
+   "t": 518.0,
    "off": [
     -320,
     -40
@@ -989,10 +906,10 @@
   {
    "anchor": [
     8150,
-    2313.5
+    2253.3502538071066
    ],
-   "text": "MIKHAILOVSKOYE CEMETERY \u2014 THE NINE TOGETHER",
-   "t": 583.0,
+   "text": "THE CABIN \u2014 3 APRIL 1996",
+   "t": 590.0,
    "off": [
     -320,
     -40
@@ -1000,11 +917,11 @@
   },
   {
    "anchor": [
-    9350,
-    3673.8313253012047
+    8150,
+    3078.5
    ],
-   "text": "THE DYATLOV FOUNDATION",
-   "t": 642.0,
+   "text": "THEODORE KACZYNSKI \u2014 IN CUSTODY",
+   "t": 622.0,
    "off": [
     -320,
     -40
@@ -1013,17 +930,17 @@
   {
    "anchor": [
     8750,
-    3536.0
+    3697.6666666666665
    ],
-   "text": "YURI YUDIN \u2014 THE ONE WHO TURNED BACK",
-   "t": 662.0,
+   "text": "ADX FLORENCE \u2014 THE SUPERMAX",
+   "t": 657.0,
    "off": [
     -320,
     -40
    ]
   }
  ],
- "finale_t": 686.2,
+ "finale_t": 677.3,
  "lines": [
   {
    "a": [
@@ -1032,261 +949,225 @@
    ],
    "b": [
     1900,
+    470
+   ],
+   "t": 9.26,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    620,
+    520
+   ],
+   "b": [
+    1800,
+    1420
+   ],
+   "t": 17.7,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    620,
+    520
+   ],
+   "b": [
+    1250,
+    900
+   ],
+   "t": 30.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1800,
+    1420
+   ],
+   "b": [
+    650,
+    1480
+   ],
+   "t": 39.24,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3150,
+    560
+   ],
+   "b": [
+    4400,
+    520
+   ],
+   "t": 91.04,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    4400,
+    520
+   ],
+   "b": [
+    4400,
     1300
    ],
-   "t": 6.48,
+   "t": 95.52,
    "dur": 0.9
   },
   {
    "a": [
-    620,
-    520
-   ],
-   "b": [
-    1870,
-    495
-   ],
-   "t": 12.14,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    620,
-    520
-   ],
-   "b": [
-    1300,
-    1150
-   ],
-   "t": 37.68,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    1300,
-    1150
-   ],
-   "b": [
-    620,
-    1620
-   ],
-   "t": 45.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3050,
+    3150,
     560
    ],
    "b": [
-    4450,
-    540
+    3200,
+    1400
    ],
-   "t": 91.0,
+   "t": 120.0,
    "dur": 0.9
   },
   {
    "a": [
-    3050,
+    3200,
+    1400
+   ],
+   "b": [
+    4400,
+    1750
+   ],
+   "t": 122.5,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
     560
    ],
    "b": [
-    3050,
-    1330
-   ],
-   "t": 95.56,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3050,
-    1330
-   ],
-   "b": [
-    4450,
-    1330
-   ],
-   "t": 119.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4450,
-    1330
-   ],
-   "b": [
-    3050,
-    1830
-   ],
-   "t": 128.22,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4450,
-    1330
-   ],
-   "b": [
-    4450,
-    1830
-   ],
-   "t": 133.4,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5650,
-    540
-   ],
-   "b": [
     6950,
     540
    ],
-   "t": 163.47,
+   "t": 150.0,
    "dur": 0.9
   },
   {
    "a": [
     5650,
-    540
-   ],
-   "b": [
-    5650,
-    1400
-   ],
-   "t": 185.87,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5650,
-    1400
+    560
    ],
    "b": [
     6950,
-    1400
+    1330
    ],
-   "t": 191.41,
+   "t": 152.11,
    "dur": 0.9
   },
   {
    "a": [
-    6950,
-    1400
+    5650,
+    560
+   ],
+   "b": [
+    5700,
+    1420
+   ],
+   "t": 167.65,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5700,
+    1420
    ],
    "b": [
     6250,
-    1830
-   ],
-   "t": 204.91,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5650,
-    540
-   ],
-   "b": [
-    6250,
-    1830
-   ],
-   "t": 220.39,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8150,
-    495
-   ],
-   "b": [
-    9350,
-    540
-   ],
-   "t": 256.75,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8150,
-    495
-   ],
-   "b": [
-    8150,
-    1400
-   ],
-   "t": 269.31,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    8150,
-    1400
-   ],
-   "b": [
-    9350,
-    1400
-   ],
-   "t": 283.69,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    9350,
-    1400
-   ],
-   "b": [
-    8680,
     1880
    ],
-   "t": 289.23,
+   "t": 178.0,
    "dur": 0.9
   },
   {
    "a": [
-    1900,
-    2560
+    8300,
+    600
    ],
    "b": [
-    620,
-    2620
+    9450,
+    560
    ],
-   "t": 335.54,
+   "t": 218.0,
    "dur": 0.9
   },
   {
    "a": [
-    620,
-    2620
+    8300,
+    600
    ],
    "b": [
-    1900,
-    3350
+    9450,
+    1400
    ],
-   "t": 348.16,
+   "t": 254.59,
    "dur": 0.9
   },
   {
    "a": [
-    1900,
-    3350
+    9450,
+    1400
    ],
    "b": [
-    620,
+    8150,
+    1500
+   ],
+   "t": 264.05,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    650,
     3650
    ],
-   "t": 360.0,
+   "b": [
+    600,
+    2620
+   ],
+   "t": 328.18,
    "dur": 0.9
   },
   {
    "a": [
-    620,
-    3650
+    600,
+    2620
    ],
    "b": [
-    1900,
-    3880
+    1750,
+    2650
    ],
-   "t": 368.0,
+   "t": 331.86,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    600,
+    2620
+   ],
+   "b": [
+    1250,
+    3250
+   ],
+   "t": 350.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    1250,
+    3250
+   ],
+   "b": [
+    1850,
+    3650
+   ],
+   "t": 361.34,
    "dur": 0.9
   },
   {
@@ -1295,142 +1176,130 @@
     2620
    ],
    "b": [
-    4450,
-    2560
+    4350,
+    2620
    ],
-   "t": 402.68,
+   "t": 384.37,
    "dur": 0.9
   },
   {
    "a": [
-    4450,
-    2560
-   ],
-   "b": [
-    3750,
-    3450
-   ],
-   "t": 426.2,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    3750,
-    3450
-   ],
-   "b": [
-    4450,
-    3930
-   ],
-   "t": 457.2,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4450,
-    3930
-   ],
-   "b": [
-    4450,
-    3380
-   ],
-   "t": 468.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    4450,
-    3380
-   ],
-   "b": [
-    3750,
-    3980
-   ],
-   "t": 481.86,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    5650,
+    4350,
     2620
    ],
    "b": [
-    6950,
+    3200,
+    3500
+   ],
+   "t": 411.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    3200,
+    3500
+   ],
+   "b": [
+    4400,
+    3500
+   ],
+   "t": 436.55,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    5650,
     2560
    ],
-   "t": 513.93,
+   "b": [
+    6750,
+    2560
+   ],
+   "t": 486.35,
    "dur": 0.9
   },
   {
    "a": [
     5650,
-    2620
+    2560
    ],
    "b": [
-    5650,
-    3500
+    6250,
+    3450
    ],
-   "t": 527.83,
+   "t": 492.0,
    "dur": 0.9
   },
   {
    "a": [
-    5650,
-    3500
+    6250,
+    3450
    ],
    "b": [
-    6950,
+    5550,
     3500
    ],
-   "t": 546.17,
+   "t": 516.71,
    "dur": 0.9
   },
   {
    "a": [
-    5650,
+    5550,
     3500
    ],
    "b": [
     6250,
-    3075
+    2620
    ],
-   "t": 539.59,
+   "t": 524.0,
    "dur": 0.9
   },
   {
    "a": [
+    5550,
+    3500
+   ],
+   "b": [
     6950,
     3500
    ],
-   "b": [
-    6250,
-    3920
-   ],
-   "t": 573.95,
+   "t": 541.61,
    "dur": 0.9
   },
   {
    "a": [
     8150,
-    2620
-   ],
-   "b": [
-    9350,
-    2560
-   ],
-   "t": 590.47,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    9350,
     2560
    ],
    "b": [
+    9450,
+    2560
+   ],
+   "t": 578.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    8150,
+    2560
+   ],
+   "b": [
+    9450,
+    3400
+   ],
+   "t": 600.0,
+   "dur": 0.9
+  },
+  {
+   "a": [
+    9450,
+    3400
+   ],
+   "b": [
     8150,
     3500
    ],
-   "t": 625.85,
+   "t": 620.0,
    "dur": 0.9
   },
   {
@@ -1439,34 +1308,22 @@
     3500
    ],
    "b": [
-    9350,
-    3500
+    9450,
+    3880
    ],
-   "t": 640.0,
+   "t": 644.03,
    "dur": 0.9
   },
   {
    "a": [
-    9350,
-    3500
-   ],
-   "b": [
-    9350,
-    3900
-   ],
-   "t": 640.0,
-   "dur": 0.9
-  },
-  {
-   "a": [
-    9350,
-    3500
+    9450,
+    3880
    ],
    "b": [
     8750,
-    3820
+    3900
    ],
-   "t": 660.95,
+   "t": 655.0,
    "dur": 0.9
   }
  ],
@@ -1476,19 +1333,19 @@
     620,
     520
    ],
-   "rx": 470,
-   "ry": 380,
-   "t": 3.0,
+   "rx": 330,
+   "ry": 410,
+   "t": 25.3,
    "dur": 0.5
   },
   {
    "c": [
-    8150,
-    495
+    600,
+    2620
    ],
-   "rx": 470,
-   "ry": 360,
-   "t": 244.0,
+   "rx": 360,
+   "ry": 445,
+   "t": 344.0,
    "dur": 0.5
   }
  ],
@@ -1500,111 +1357,195 @@
     620,
     520
    ],
-   "t": 44.0,
+   "t": 17.7,
    "dur": 2.5,
    "from": 0,
-   "to": 9,
-   "label": "SLEPT IN THE TENT",
+   "to": 17,
+   "label": "YEARS WITHOUT A NAME",
    "size": 118
   },
   {
    "c": [
-    620,
+    3150,
     2620
    ],
-   "t": 376.34,
+   "t": 408.0,
    "dur": 2.5,
    "from": 0,
-   "to": 5,
-   "label": "OF THE NINE \u2014 FOUND",
+   "to": 16,
+   "label": "BOMBS \u2014 THREE DEAD",
    "size": 118
   },
   {
    "c": [
     8150,
-    2620
+    2560
    ],
-   "t": 600.0,
+   "t": 578.0,
    "dur": 2.5,
-   "from": 6,
-   "to": 16,
-   "label": "METRES OF VISIBILITY",
+   "from": 0,
+   "to": 600,
+   "label": "DISTINCTIVE PHRASES \u2014 ONE MIND",
+   "size": 118
+  },
+  {
+   "c": [
+    8150,
+    3500
+   ],
+   "t": 620.0,
+   "dur": 2.5,
+   "from": 0,
+   "to": 50,
+   "label": "MILLION DOLLARS \u2014 THE COST OF THE HUNT",
    "size": 118
   }
  ],
  "overlays": {
   "year_cards": [
    {
-    "t0": 5.5,
-    "t1": 9.5,
-    "top": "DEAD MOUNTAIN \u2014 FEBRUARY",
-    "year": "1959"
+    "t0": 3.4,
+    "t1": 7.4,
+    "top": "THE BOMBS BEGIN",
+    "year": "1978"
    },
    {
-    "t0": 127.2,
-    "t1": 131.2,
-    "top": "THE TREK BEGINS \u2014 23 JANUARY",
-    "year": "1959"
+    "t0": 4.8,
+    "t1": 8.8,
+    "top": "SEVENTEEN YEARS",
+    "year": "1995"
    },
    {
-    "t0": 144.8,
-    "t1": 148.8,
-    "top": "THE ONLY SURVIVOR",
-    "year": "2013"
+    "t0": 72.4,
+    "t1": 76.4,
+    "top": "BORN IN CHICAGO",
+    "year": "1942"
    },
    {
-    "t0": 472.7,
-    "t1": 476.7,
-    "top": "THE CASE IS CLOSED \u2014 28 MAY",
-    "year": "1959"
+    "t0": 106.2,
+    "t1": 110.2,
+    "top": "BERKELEY'S YOUNGEST PROFESSOR",
+    "year": "1967"
    },
    {
-    "t0": 580.0,
-    "t1": 584.0,
-    "top": "THE CASE REOPENED",
-    "year": "2019"
+    "t0": 126.0,
+    "t1": 130.0,
+    "top": "HE WALKS AWAY",
+    "year": "1969"
    },
    {
-    "t0": 589.5,
-    "t1": 593.5,
-    "top": "THE STATE'S ANSWER \u2014 11 JULY",
-    "year": "2020"
+    "t0": 143.0,
+    "t1": 147.0,
+    "top": "THE MOVE TO MONTANA",
+    "year": "1971"
    },
    {
-    "t0": 624.9,
-    "t1": 628.9,
-    "top": "THE SWISS STUDY",
-    "year": "2021"
+    "t0": 205.3,
+    "t1": 209.3,
+    "top": "THE FACTORY \u2014 AND THE FIRST BOMB",
+    "year": "1978"
    },
    {
-    "t0": 657.65,
-    "t1": 661.4,
-    "top": "YUDIN IDENTIFIES THEIR BELONGINGS",
-    "year": "1959"
+    "t0": 216.0,
+    "t1": 220.0,
+    "top": "THE FIRST BOMB",
+    "year": "1978"
    },
    {
-    "t0": 661.6,
-    "t1": 665.6,
-    "top": "YUDIN DIES",
-    "year": "2013"
+    "t0": 236.0,
+    "t1": 240.0,
+    "top": "THE AIRCRAFT BOMB",
+    "year": "1979"
+   },
+   {
+    "t0": 243.0,
+    "t1": 247.0,
+    "top": "THE AIRLINE PRESIDENT",
+    "year": "1980"
+   },
+   {
+    "t0": 300.0,
+    "t1": 304.0,
+    "top": "THE FIRST DEATH",
+    "year": "1985"
+   },
+   {
+    "t0": 326.2,
+    "t1": 330.2,
+    "top": "SEEN \u2014 SALT LAKE CITY",
+    "year": "1987"
+   },
+   {
+    "t0": 359.3,
+    "t1": 363.3,
+    "top": "THE SKETCH, REDRAWN",
+    "year": "1994"
+   },
+   {
+    "t0": 378.5,
+    "t1": 382.5,
+    "top": "THE BOMBS RETURN",
+    "year": "1993"
+   },
+   {
+    "t0": 390.4,
+    "t1": 394.4,
+    "top": "MOSSER KILLED",
+    "year": "1994"
+   },
+   {
+    "t0": 398.9,
+    "t1": 402.9,
+    "top": "THE LAST BOMB \u2014 MURRAY",
+    "year": "1995"
+   },
+   {
+    "t0": 494.1,
+    "t1": 498.1,
+    "top": "THE MANIFESTO IS PUBLISHED",
+    "year": "1995"
+   },
+   {
+    "t0": 557.5,
+    "t1": 561.5,
+    "top": "DAVID GOES TO THE FBI",
+    "year": "1996"
+   },
+   {
+    "t0": 586.7,
+    "t1": 590.7,
+    "top": "THE ARREST \u2014 LINCOLN, MONTANA",
+    "year": "1996"
+   },
+   {
+    "t0": 642.0,
+    "t1": 646.0,
+    "top": "THE PLEA",
+    "year": "1998"
+   },
+   {
+    "t0": 657.7,
+    "t1": 661.7,
+    "top": "DEATH IN PRISON",
+    "year": "2023"
    }
   ],
   "thesis": {
-   "t0": 686.2,
-   "t1": 693.2,
-   "line1": "THEY DID EVERYTHING RIGHT.",
-   "strike_t": 689.7,
-   "line2": "AND IT WAS NOT ENOUGH.",
-   "line2_t": 691.4
+   "t0": 677.3,
+   "t1": 684.3,
+   "line1": "THE FBI COULD NOT FIND HIM.",
+   "strike_t": 680.8,
+   "line2": "HIS BROTHER READ HIM.",
+   "line2_t": 682.5
   },
   "end_title": {
-   "t0": 694.2,
-   "title": "THEY WALKED OUT.",
-   "sub": "DYATLOV PASS"
+   "t0": 685.3,
+   "title": "ONE SENTENCE.",
+   "sub": "THE UNABOMBER"
   }
  },
  "shakes": [
-  473.66
+  645.87
  ],
  "flashes": [],
  "captions": {
@@ -1615,31 +1556,31 @@
    },
    {
     "file": "../voice/part2_v2_words.json",
-    "offset": 70.34
+    "offset": 71.32
    },
    {
     "file": "../voice/part3_v2_words.json",
-    "offset": 158.87
+    "offset": 144.83
    },
    {
     "file": "../voice/part4_v2_words.json",
-    "offset": 233.79
+    "offset": 215.49
    },
    {
     "file": "../voice/part5_v2_words.json",
-    "offset": 313.53
+    "offset": 292.48
    },
    {
     "file": "../voice/part6_v2_words.json",
-    "offset": 402.6
+    "offset": 380.27
    },
    {
     "file": "../voice/part7_v2_words.json",
-    "offset": 498.77
+    "offset": 463.57
    },
    {
     "file": "../voice/part8_v2_words.json",
-    "offset": 580.97
+    "offset": 552.83
    }
   ],
   "style": "sans",
@@ -1653,1138 +1594,1096 @@
    0.0,
    620,
    520,
-   1.3,
-   0
-  ],
-  [
-   2.1,
-   662,
-   546,
-   1.391,
-   0
-  ],
-  [
-   3.0,
-   620,
-   520,
-   1.45,
-   0
-  ],
-  [
-   5.44,
-   662,
-   546,
-   1.552,
-   0
-  ],
-  [
-   6.48,
-   1900,
-   1300,
-   1.1,
-   0
-  ],
-  [
-   10.44,
-   1942,
-   1326,
-   1.177,
-   0
-  ],
-  [
-   12.14,
-   1500,
-   800,
-   0.85,
-   0
-  ],
-  [
-   18.14,
-   1542,
-   826,
-   0.909,
-   0
-  ],
-  [
-   25.0,
-   1250,
-   1025,
-   0.78,
-   0
-  ],
-  [
-   31.0,
-   1292,
-   1051,
-   0.835,
-   0
-  ],
-  [
-   37.68,
-   1300,
-   1150,
-   1.0,
-   0
-  ],
-  [
-   43.5,
-   1342,
-   1176,
-   1.07,
-   0
-  ],
-  [
-   46.0,
-   1250,
-   1025,
-   0.74,
-   0
-  ],
-  [
-   48.5,
-   1251,
-   1026,
-   0.72,
-   0
-  ],
-  [
-   51.0,
-   1252,
-   1027,
-   0.7,
-   0
-  ],
-  [
-   53.5,
-   1253,
-   1028,
-   0.68,
-   0
-  ],
-  [
-   56.0,
-   1253,
-   1028,
-   0.67,
-   0
-  ],
-  [
-   58.5,
-   1252,
-   1027,
-   0.665,
-   0
-  ],
-  [
-   61.0,
-   1251,
-   1026,
-   0.67,
-   0
-  ],
-  [
-   63.5,
-   1250,
-   1025,
-   0.69,
-   0
-  ],
-  [
-   66.0,
-   1250,
-   1025,
-   0.71,
-   0
-  ],
-  [
-   68.0,
-   1250,
-   1025,
-   0.72,
-   0
-  ],
-  [
-   69.8,
-   3050,
-   560,
-   1.15,
-   0
-  ],
-  [
-   72.0,
-   3750,
-   1025,
-   0.85,
-   0
-  ],
-  [
-   78.0,
-   3792,
-   1051,
-   0.909,
-   0
-  ],
-  [
-   86.88,
-   3050,
-   560,
-   1.15,
-   0
-  ],
-  [
-   89.76,
-   3092,
-   586,
-   1.23,
-   0
-  ],
-  [
-   91.0,
-   4450,
-   540,
-   1.1,
-   0
-  ],
-  [
-   94.19,
-   4492,
-   566,
-   1.177,
-   0
-  ],
-  [
-   95.56,
-   3050,
-   1330,
-   1.15,
-   0
-  ],
-  [
-   101.56,
-   3092,
-   1356,
-   1.23,
-   0
-  ],
-  [
-   108.0,
-   3750,
-   1100,
-   0.8,
-   0
-  ],
-  [
-   114.0,
-   3792,
-   1126,
-   0.856,
-   0
-  ],
-  [
-   119.0,
-   4450,
-   1330,
    1.05,
    0
   ],
   [
-   125.0,
-   4492,
-   1356,
+   6.0,
+   662,
+   546,
    1.124,
    0
   ],
   [
-   128.22,
-   3050,
-   1830,
-   1.0,
-   0
-  ],
-  [
-   131.85,
-   3092,
-   1856,
-   1.07,
-   0
-  ],
-  [
-   133.4,
-   4450,
-   1830,
-   1.0,
-   0
-  ],
-  [
-   136.0,
-   3750,
-   1025,
-   0.75,
-   0
-  ],
-  [
-   138.5,
-   3752,
-   1027,
-   0.72,
-   0
-  ],
-  [
-   141.0,
-   3755,
-   1030,
-   0.7,
-   0
-  ],
-  [
-   143.5,
-   3755,
-   1030,
-   0.685,
-   0
-  ],
-  [
-   146.0,
-   3752,
-   1027,
-   0.675,
-   0
-  ],
-  [
-   148.5,
-   3750,
-   1025,
-   0.67,
-   0
-  ],
-  [
-   151.0,
-   3750,
-   1025,
-   0.675,
-   0
-  ],
-  [
-   153.5,
-   3752,
-   1027,
-   0.685,
-   0
-  ],
-  [
-   156.0,
-   3755,
-   1030,
-   0.7,
-   0
-  ],
-  [
-   158.3,
-   5650,
-   540,
-   1.15,
-   0
-  ],
-  [
-   161.92,
-   5692,
-   566,
-   1.23,
-   0
-  ],
-  [
-   163.47,
-   5650,
-   540,
-   1.15,
-   0
-  ],
-  [
-   168.04,
-   5692,
-   566,
-   1.23,
-   0
-  ],
-  [
-   170.0,
-   6400,
-   700,
-   0.85,
-   0
-  ],
-  [
-   174.2,
-   6442,
-   726,
-   0.909,
-   0
-  ],
-  [
-   176.0,
-   5650,
-   540,
-   1.2,
-   0
-  ],
-  [
-   182.0,
-   5692,
-   566,
-   1.284,
-   0
-  ],
-  [
-   185.87,
-   5650,
-   1400,
-   1.1,
-   0
-  ],
-  [
-   189.75,
-   5692,
-   1426,
-   1.177,
-   0
-  ],
-  [
-   191.41,
-   6950,
-   1400,
-   1.1,
-   0
-  ],
-  [
-   197.41,
-   6992,
-   1426,
-   1.177,
-   0
-  ],
-  [
-   204.91,
-   6250,
-   1830,
-   1.0,
-   0
-  ],
-  [
-   210.57,
-   6292,
-   1856,
-   1.07,
-   0
-  ],
-  [
-   213.0,
-   6250,
-   1025,
-   0.78,
-   0
-  ],
-  [
-   218.17,
-   6292,
-   1051,
-   0.835,
-   0
-  ],
-  [
-   220.39,
-   5650,
-   540,
-   1.18,
-   0
-  ],
-  [
-   225.02,
-   5692,
-   566,
-   1.263,
-   0
-  ],
-  [
-   227.0,
-   6250,
-   1025,
-   0.8,
-   0
-  ],
-  [
-   231.41,
-   6292,
-   1051,
-   0.856,
-   0
-  ],
-  [
-   233.3,
-   8150,
-   495,
-   1.05,
-   0
-  ],
-  [
-   239.3,
-   8192,
-   521,
-   1.124,
-   0
-  ],
-  [
-   242.75,
-   8150,
-   495,
-   1.15,
-   0
-  ],
-  [
-   248.75,
-   8192,
-   521,
-   1.23,
-   0
-  ],
-  [
-   256.75,
-   8900,
-   700,
+   9.26,
+   1600,
+   500,
    0.9,
    0
   ],
   [
-   262.75,
-   8942,
-   726,
+   15.17,
+   1642,
+   526,
    0.963,
    0
   ],
   [
-   269.31,
-   8500,
-   1200,
-   0.85,
+   17.7,
+   1800,
+   1420,
+   0.95,
    0
   ],
   [
-   275.31,
-   8542,
-   1226,
-   0.909,
+   23.02,
+   1842,
+   1446,
+   1.016,
    0
   ],
   [
-   281.29,
-   8500,
-   1200,
-   0.85,
+   25.3,
+   620,
+   520,
+   1.02,
    0
   ],
   [
-   283.69,
-   9350,
-   1400,
-   1.1,
+   31.3,
+   662,
+   546,
+   1.091,
    0
   ],
   [
-   287.57,
-   9392,
-   1426,
-   1.177,
+   39.24,
+   650,
+   1480,
+   1.0,
    0
   ],
   [
-   289.23,
-   8900,
-   1650,
-   0.88,
+   44.67,
+   692,
+   1506,
+   1.07,
    0
   ],
   [
-   295.23,
-   8942,
-   1676,
-   0.942,
-   0
-  ],
-  [
-   300.0,
-   8750,
+   47.0,
+   1250,
    1025,
-   0.78,
+   0.7,
    0
   ],
   [
-   305.83,
-   8792,
-   1051,
-   0.835,
-   0
-  ],
-  [
-   308.33,
-   8750,
-   1300,
-   0.8,
-   0
-  ],
-  [
-   311.74,
-   8792,
-   1326,
-   0.856,
-   0
-  ],
-  [
-   313.2,
-   1900,
-   2560,
-   1.0,
-   0
-  ],
-  [
-   319.2,
-   1942,
-   2586,
-   1.07,
-   0
-  ],
-  [
-   326.58,
-   1900,
-   2560,
-   1.0,
-   0
-  ],
-  [
-   332.58,
-   1942,
-   2586,
-   1.07,
-   0
-  ],
-  [
-   335.54,
-   620,
-   2620,
-   1.15,
-   0
-  ],
-  [
-   341.54,
-   662,
-   2646,
-   1.23,
-   0
-  ],
-  [
-   348.16,
-   1900,
-   3350,
-   1.05,
-   0
-  ],
-  [
-   354.16,
-   1942,
-   3376,
-   1.124,
-   0
-  ],
-  [
-   360.0,
-   1150,
-   3350,
-   0.82,
-   0
-  ],
-  [
-   366.0,
-   1192,
-   3376,
-   0.877,
-   0
-  ],
-  [
-   376.34,
-   620,
-   3650,
-   1.05,
-   0
-  ],
-  [
-   382.34,
-   662,
-   3676,
-   1.124,
-   0
-  ],
-  [
-   389.0,
-   1100,
-   3200,
-   0.85,
-   0
-  ],
-  [
-   395.0,
-   1142,
-   3226,
-   0.909,
-   0
-  ],
-  [
-   402.2,
-   3150,
-   2620,
-   1.1,
-   0
-  ],
-  [
-   402.68,
-   3150,
-   2620,
-   1.1,
-   0
-  ],
-  [
-   407.8,
-   3192,
-   2646,
-   1.177,
-   0
-  ],
-  [
-   410.0,
-   3750,
-   2900,
-   0.85,
-   0
-  ],
-  [
-   416.0,
-   3792,
-   2926,
-   0.909,
-   0
-  ],
-  [
-   426.2,
-   3800,
-   3200,
-   0.82,
-   0
-  ],
-  [
-   432.2,
-   3842,
-   3226,
-   0.877,
-   0
-  ],
-  [
-   440.0,
-   3800,
-   3250,
-   0.85,
-   0
-  ],
-  [
-   446.0,
-   3842,
-   3276,
-   0.909,
-   0
-  ],
-  [
-   457.2,
-   4450,
-   3930,
-   1.0,
-   0
-  ],
-  [
-   463.2,
-   4492,
-   3956,
-   1.07,
-   0
-  ],
-  [
-   468.0,
-   4450,
-   3380,
-   1.05,
-   0
-  ],
-  [
-   471.96,
-   4492,
-   3406,
-   1.124,
-   0
-  ],
-  [
-   473.66,
-   4450,
-   3380,
-   1.12,
-   0
-  ],
-  [
-   476.0,
-   3750,
-   3250,
-   0.75,
-   0
-  ],
-  [
-   478.5,
-   3752,
-   3252,
+   49.5,
+   1252,
+   1027,
    0.715,
    0
   ],
   [
-   481.0,
-   3755,
-   3255,
-   0.7,
+   52.0,
+   1255,
+   1030,
+   0.705,
    0
   ],
   [
-   483.5,
-   3755,
-   3255,
-   0.69,
-   0
-  ],
-  [
-   486.0,
-   3752,
-   3252,
-   0.685,
-   0
-  ],
-  [
-   488.5,
-   3750,
-   3250,
-   0.685,
-   0
-  ],
-  [
-   491.0,
-   3750,
-   3250,
-   0.69,
-   0
-  ],
-  [
-   493.5,
-   3752,
-   3252,
+   54.5,
+   1252,
+   1027,
    0.695,
    0
   ],
   [
-   495.5,
-   3752,
-   3252,
+   57.0,
+   1250,
+   1025,
+   0.69,
+   0
+  ],
+  [
+   59.5,
+   1252,
+   1027,
+   0.685,
+   0
+  ],
+  [
+   62.0,
+   1250,
+   1025,
+   0.68,
+   0
+  ],
+  [
+   64.5,
+   1250,
+   1025,
+   0.675,
+   0
+  ],
+  [
+   67.0,
+   1250,
+   1025,
+   0.67,
+   0
+  ],
+  [
+   70.02,
+   1292,
+   1051,
+   0.717,
+   0
+  ],
+  [
+   71.32,
+   3150,
+   560,
+   1.05,
+   0
+  ],
+  [
+   73.46,
+   3192,
+   586,
+   1.124,
+   0
+  ],
+  [
+   74.38,
+   3150,
+   560,
+   1.0,
+   0
+  ],
+  [
+   80.38,
+   3192,
+   586,
+   1.07,
+   0
+  ],
+  [
+   91.04,
+   4400,
+   520,
+   1.0,
+   0
+  ],
+  [
+   94.18,
+   4442,
+   546,
+   1.07,
+   0
+  ],
+  [
+   95.52,
+   3950,
+   950,
+   0.85,
+   0
+  ],
+  [
+   101.52,
+   3992,
+   976,
+   0.909,
+   0
+  ],
+  [
+   108.18,
+   3150,
+   560,
+   1.02,
+   0
+  ],
+  [
+   114.18,
+   3192,
+   586,
+   1.091,
+   0
+  ],
+  [
+   118.5,
+   3200,
+   1400,
+   1.0,
+   0
+  ],
+  [
+   120.6,
+   3242,
+   1426,
+   1.07,
+   0
+  ],
+  [
+   121.5,
+   3750,
+   1025,
    0.7,
    0
   ],
   [
-   497.5,
+   124.65,
+   3792,
+   1051,
+   0.749,
+   0
+  ],
+  [
+   126.0,
+   3752,
+   1027,
+   0.715,
+   0
+  ],
+  [
+   128.5,
+   3755,
+   1030,
+   0.705,
+   0
+  ],
+  [
+   131.0,
+   3752,
+   1027,
+   0.695,
+   0
+  ],
+  [
+   133.5,
    3750,
-   3250,
-   0.71,
+   1025,
+   0.69,
    0
   ],
   [
-   498.4,
+   136.0,
+   3752,
+   1027,
+   0.685,
+   0
+  ],
+  [
+   138.5,
+   3750,
+   1025,
+   0.68,
+   0
+  ],
+  [
+   141.0,
+   3750,
+   1025,
+   0.675,
+   0
+  ],
+  [
+   143.5,
+   3750,
+   1025,
+   0.67,
+   0
+  ],
+  [
+   144.83,
    5650,
-   2620,
-   1.1,
+   560,
+   1.05,
    0
   ],
   [
-   504.4,
+   148.45,
    5692,
-   2646,
-   1.177,
+   586,
+   1.124,
    0
   ],
   [
-   507.55,
-   5650,
-   2620,
-   1.1,
+   150.0,
+   6950,
+   540,
+   1.0,
    0
   ],
   [
-   512.02,
-   5692,
-   2646,
-   1.177,
-   0
-  ],
-  [
-   513.93,
+   152.11,
    6600,
-   2620,
-   0.88,
+   1000,
+   0.85,
    0
   ],
   [
-   519.93,
+   158.11,
    6642,
-   2646,
-   0.942,
-   0
-  ],
-  [
-   527.83,
-   5900,
-   3300,
-   0.88,
-   0
-  ],
-  [
-   533.83,
-   5942,
-   3326,
-   0.942,
-   0
-  ],
-  [
-   539.59,
-   6250,
-   3075,
-   0.8,
-   0
-  ],
-  [
-   544.2,
-   6292,
-   3101,
-   0.856,
-   0
-  ],
-  [
-   546.17,
-   6700,
-   3300,
-   0.88,
-   0
-  ],
-  [
-   552.17,
-   6742,
-   3326,
-   0.942,
-   0
-  ],
-  [
-   560.0,
-   6250,
-   3075,
-   0.78,
-   0
-  ],
-  [
-   566.0,
-   6292,
-   3101,
-   0.835,
-   0
-  ],
-  [
-   573.95,
-   6250,
-   3600,
-   0.85,
-   0
-  ],
-  [
-   578.53,
-   6292,
-   3626,
+   1026,
    0.909,
    0
   ],
   [
-   580.5,
-   8150,
-   2620,
-   1.1,
+   167.65,
+   5700,
+   1420,
+   1.0,
    0
   ],
   [
-   580.97,
-   8150,
-   2620,
-   1.1,
+   173.65,
+   5742,
+   1446,
+   1.07,
    0
   ],
   [
-   586.97,
-   8192,
-   2646,
-   1.177,
+   178.0,
+   6250,
+   1880,
+   0.92,
    0
   ],
   [
-   590.47,
+   184.0,
+   6292,
+   1906,
+   0.984,
+   0
+  ],
+  [
+   190.0,
+   6250,
+   1150,
+   0.7,
+   0
+  ],
+  [
+   192.5,
+   6252,
+   1152,
+   0.715,
+   0
+  ],
+  [
+   195.0,
+   6255,
+   1155,
+   0.705,
+   0
+  ],
+  [
+   197.5,
+   6252,
+   1152,
+   0.695,
+   0
+  ],
+  [
+   200.0,
+   6250,
+   1150,
+   0.69,
+   0
+  ],
+  [
+   202.5,
+   6252,
+   1152,
+   0.685,
+   0
+  ],
+  [
+   205.0,
+   6250,
+   1150,
+   0.68,
+   0
+  ],
+  [
+   207.5,
+   6250,
+   1150,
+   0.675,
+   0
+  ],
+  [
+   210.0,
+   6250,
+   1150,
+   0.67,
+   0
+  ],
+  [
+   212.5,
+   6250,
+   1150,
+   0.665,
+   0
+  ],
+  [
+   215.49,
+   8300,
+   600,
+   1.05,
+   0
+  ],
+  [
+   218.0,
    8900,
+   580,
+   0.85,
+   0
+  ],
+  [
+   224.0,
+   8942,
+   606,
+   0.909,
+   0
+  ],
+  [
+   237.83,
+   8300,
+   600,
+   0.92,
+   0
+  ],
+  [
+   243.83,
+   8342,
+   626,
+   0.984,
+   0
+  ],
+  [
+   248.79,
+   8900,
+   1300,
+   0.85,
+   0
+  ],
+  [
+   252.85,
+   8942,
+   1326,
+   0.909,
+   0
+  ],
+  [
+   254.59,
+   8900,
+   1300,
+   0.88,
+   0
+  ],
+  [
+   260.59,
+   8942,
+   1326,
+   0.942,
+   0
+  ],
+  [
+   264.05,
+   8150,
+   1500,
+   1.0,
+   0
+  ],
+  [
+   270.05,
+   8192,
+   1526,
+   1.07,
+   0
+  ],
+  [
+   280.0,
+   8750,
+   1025,
+   0.85,
+   0
+  ],
+  [
+   286.0,
+   8792,
+   1051,
+   0.909,
+   0
+  ],
+  [
+   292.48,
+   650,
+   3650,
+   1.0,
+   0
+  ],
+  [
+   295.66,
+   692,
+   3676,
+   1.07,
+   0
+  ],
+  [
+   297.02,
+   1250,
+   3400,
+   0.85,
+   0
+  ],
+  [
+   303.02,
+   1292,
+   3426,
+   0.909,
+   0
+  ],
+  [
+   308.08,
+   1250,
+   3400,
+   0.88,
+   0
+  ],
+  [
+   314.08,
+   1292,
+   3426,
+   0.942,
+   0
+  ],
+  [
+   328.18,
+   600,
+   2620,
+   1.02,
+   0
+  ],
+  [
+   330.76,
+   642,
+   2646,
+   1.091,
+   0
+  ],
+  [
+   331.86,
+   1750,
+   2650,
+   1.0,
+   0
+  ],
+  [
+   337.86,
+   1792,
+   2676,
+   1.07,
+   0
+  ],
+  [
+   344.0,
+   600,
+   2620,
+   0.95,
+   0
+  ],
+  [
+   349.6,
+   642,
+   2646,
+   1.016,
+   0
+  ],
+  [
+   352.0,
+   1250,
+   3075,
+   0.72,
+   0
+  ],
+  [
+   354.5,
+   1252,
+   3077,
+   0.715,
+   0
+  ],
+  [
+   357.0,
+   1255,
+   3080,
+   0.705,
+   0
+  ],
+  [
+   359.5,
+   1252,
+   3077,
+   0.7,
+   0
+  ],
+  [
+   362.0,
+   1250,
+   3075,
+   0.695,
+   0
+  ],
+  [
+   364.5,
+   1252,
+   3077,
+   0.69,
+   0
+  ],
+  [
+   367.0,
+   1250,
+   3075,
+   0.685,
+   0
+  ],
+  [
+   369.5,
+   1250,
+   3075,
+   0.68,
+   0
+  ],
+  [
+   372.0,
+   1250,
+   3075,
+   0.675,
+   0
+  ],
+  [
+   374.5,
+   1250,
+   3075,
+   0.67,
+   0
+  ],
+  [
+   377.0,
+   1250,
+   3075,
+   0.665,
+   0
+  ],
+  [
+   379.29,
+   1292,
+   3101,
+   0.712,
+   0
+  ],
+  [
+   380.27,
+   3150,
+   2620,
+   1.05,
+   0
+  ],
+  [
+   383.14,
+   3192,
+   2646,
+   1.124,
+   0
+  ],
+  [
+   384.37,
+   3750,
    2620,
    0.85,
    0
   ],
   [
-   596.47,
-   8942,
+   390.37,
+   3792,
    2646,
    0.909,
+   0
+  ],
+  [
+   400.93,
+   3750,
+   2620,
+   0.88,
+   0
+  ],
+  [
+   406.93,
+   3792,
+   2646,
+   0.942,
+   0
+  ],
+  [
+   411.0,
+   3500,
+   3200,
+   0.82,
+   0
+  ],
+  [
+   417.0,
+   3542,
+   3226,
+   0.877,
+   0
+  ],
+  [
+   424.0,
+   3500,
+   3200,
+   0.85,
+   0
+  ],
+  [
+   430.0,
+   3542,
+   3226,
+   0.909,
+   0
+  ],
+  [
+   436.55,
+   4400,
+   3500,
+   1.0,
+   0
+  ],
+  [
+   442.55,
+   4442,
+   3526,
+   1.07,
+   0
+  ],
+  [
+   450.0,
+   3750,
+   3075,
+   0.82,
+   0
+  ],
+  [
+   456.0,
+   3792,
+   3101,
+   0.877,
+   0
+  ],
+  [
+   463.57,
+   6250,
+   2560,
+   0.9,
+   0
+  ],
+  [
+   468.07,
+   6292,
+   2586,
+   0.963,
+   0
+  ],
+  [
+   470.0,
+   6250,
+   2560,
+   0.9,
+   0
+  ],
+  [
+   476.0,
+   6292,
+   2586,
+   0.963,
+   0
+  ],
+  [
+   483.87,
+   5650,
+   2560,
+   1.05,
+   0
+  ],
+  [
+   486.35,
+   6750,
+   2560,
+   1.05,
+   0
+  ],
+  [
+   490.31,
+   6792,
+   2586,
+   1.124,
+   0
+  ],
+  [
+   492.0,
+   6050,
+   3050,
+   0.82,
+   0
+  ],
+  [
+   498.0,
+   6092,
+   3076,
+   0.877,
+   0
+  ],
+  [
+   500.85,
+   6050,
+   3050,
+   0.85,
+   0
+  ],
+  [
+   506.85,
+   6092,
+   3076,
+   0.909,
+   0
+  ],
+  [
+   516.71,
+   5550,
+   3500,
+   1.02,
+   0
+  ],
+  [
+   521.81,
+   5592,
+   3526,
+   1.091,
+   0
+  ],
+  [
+   524.0,
+   6250,
+   2620,
+   1.02,
+   0
+  ],
+  [
+   530.0,
+   6292,
+   2646,
+   1.091,
+   0
+  ],
+  [
+   541.61,
+   6400,
+   3400,
+   0.85,
+   0
+  ],
+  [
+   547.61,
+   6442,
+   3426,
+   0.909,
+   0
+  ],
+  [
+   552.83,
+   8150,
+   2560,
+   1.02,
+   0
+  ],
+  [
+   558.83,
+   8192,
+   2586,
+   1.091,
+   0
+  ],
+  [
+   578.0,
+   8750,
+   2560,
+   0.88,
+   0
+  ],
+  [
+   584.0,
+   8792,
+   2586,
+   0.942,
+   0
+  ],
+  [
+   588.73,
+   8150,
+   2560,
+   1.05,
+   0
+  ],
+  [
+   594.73,
+   8192,
+   2586,
+   1.124,
    0
   ],
   [
    600.0,
    8750,
-   2900,
+   3200,
    0.85,
    0
   ],
   [
    606.0,
    8792,
-   2926,
+   3226,
    0.909,
    0
   ],
   [
-   620.93,
-   8950,
-   2620,
-   0.9,
+   620.0,
+   8150,
+   3500,
+   1.0,
    0
   ],
   [
-   624.37,
-   8992,
-   2646,
-   0.963,
+   626.0,
+   8192,
+   3526,
+   1.07,
    0
   ],
   [
-   625.85,
-   8300,
-   3300,
-   0.88,
+   631.49,
+   8150,
+   3500,
+   0.92,
    0
   ],
   [
-   631.85,
-   8342,
-   3326,
-   0.942,
+   637.49,
+   8192,
+   3526,
+   0.984,
    0
   ],
   [
-   640.0,
-   9000,
-   3400,
-   0.88,
+   644.03,
+   9450,
+   3880,
+   1.0,
    0
   ],
   [
-   646.0,
-   9042,
-   3426,
-   0.942,
+   646.81,
+   9492,
+   3906,
+   1.07,
    0
   ],
   [
-   660.95,
-   8750,
-   3820,
-   1.05,
-   0
-  ],
-  [
-   665.88,
-   8792,
-   3846,
-   1.124,
-   0
-  ],
-  [
-   668.0,
+   648.0,
    8750,
    3075,
-   0.74,
+   0.7,
    0
   ],
   [
-   670.5,
+   650.5,
    8752,
    3077,
-   0.72,
+   0.715,
    0
   ],
   [
-   673.0,
+   653.0,
    8755,
    3080,
    0.705,
    0
   ],
   [
-   675.5,
-   8755,
-   3080,
+   655.5,
+   8752,
+   3077,
    0.695,
    0
   ],
   [
-   678.0,
-   8752,
-   3077,
+   658.0,
+   8750,
+   3075,
    0.69,
    0
   ],
   [
-   680.5,
-   8750,
-   3075,
+   660.5,
+   8752,
+   3077,
    0.685,
    0
   ],
   [
-   683.0,
+   663.0,
    8750,
    3075,
    0.68,
    0
   ],
   [
-   686.2,
+   665.5,
+   8750,
+   3075,
+   0.675,
+   0
+  ],
+  [
+   668.0,
+   8750,
+   3075,
+   0.67,
+   0
+  ],
+  [
+   670.5,
+   8750,
+   3075,
+   0.665,
+   0
+  ],
+  [
+   673.0,
+   8750,
+   3075,
+   0.66,
+   0
+  ],
+  [
+   677.3,
    5000,
    2050,
    0.19,
    0
   ],
   [
-   689.0,
+   679.0,
    8792,
    3101,
-   0.728,
+   0.706,
    0
   ],
   [
-   698.22,
+   689.29,
    4950,
    2030,
    0.165,
@@ -2792,139 +2691,132 @@
   ]
  ],
  "sound_cues": {
-  "duration": 698.22,
+  "duration": 689.29,
   "whoosh": [
-   69.8,
-   70.34,
-   158.3,
-   158.87,
-   233.3,
-   233.79,
-   313.2,
-   313.53,
-   402.2,
-   402.6,
-   498.4,
-   498.77,
-   580.5,
-   580.97,
-   686.2
+   71.32,
+   144.83,
+   215.49,
+   292.48,
+   380.27,
+   463.57,
+   552.83,
+   677.3
   ],
   "type": [
    [
-    8.0,
-    34
-   ],
-   [
-    47.0,
-    8
-   ],
-   [
-    89.0,
-    32
-   ],
-   [
-    93.0,
-    24
-   ],
-   [
-    97.0,
-    29
-   ],
-   [
-    121.0,
-    17
-   ],
-   [
-    176.0,
-    26
-   ],
-   [
-    188.0,
-    27
-   ],
-   [
-    193.0,
-    31
-   ],
-   [
-    246.0,
+    18.5,
     30
    ],
    [
-    286.0,
-    37
+    40.0,
+    28
    ],
    [
-    337.0,
-    24
-   ],
-   [
-    350.0,
-    31
-   ],
-   [
-    370.0,
-    24
-   ],
-   [
-    405.0,
-    22
-   ],
-   [
-    405.0,
+    25.3,
     29
    ],
    [
-    470.0,
-    23
+    75.0,
+    35
    ],
    [
-    509.0,
+    92.0,
     20
    ],
    [
-    541.0,
+    121.0,
+    42
+   ],
+   [
+    146.0,
+    23
+   ],
+   [
+    151.0,
+    34
+   ],
+   [
+    169.0,
     39
    ],
    [
-    583.0,
-    43
-   ],
-   [
-    642.0,
-    22
-   ],
-   [
-    662.0,
+    217.0,
     36
+   ],
+   [
+    266.0,
+    24
+   ],
+   [
+    330.0,
+    40
+   ],
+   [
+    334.0,
+    34
+   ],
+   [
+    382.0,
+    31
+   ],
+   [
+    438.0,
+    30
+   ],
+   [
+    485.0,
+    29
+   ],
+   [
+    488.0,
+    26
+   ],
+   [
+    526.0,
+    15
+   ],
+   [
+    518.0,
+    32
+   ],
+   [
+    590.0,
+    24
+   ],
+   [
+    622.0,
+    31
+   ],
+   [
+    657.0,
+    27
    ]
   ],
   "thud": [
-   473.66
+   645.87
   ],
   "shot": [],
   "scratch": [
    [
-    3.0,
+    25.3,
     0.9
    ],
    [
-    244.0,
+    344.0,
     0.9
    ]
   ],
   "tension": [
-   70.34,
-   158.87,
-   233.79,
-   313.53,
-   402.6,
-   498.77,
-   580.97,
-   440.0,
-   473.66,
-   620.93
+   71.32,
+   144.83,
+   215.49,
+   292.48,
+   380.27,
+   463.57,
+   552.83,
+   344.0,
+   588.73,
+   645.87
   ]
  }
 }
