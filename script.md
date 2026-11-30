@@ -1,108 +1,145 @@
-# Script — 11. El Chapo: The Tunnel Escape
+# Script — 12. The Great Train Robbery
 
-Format: narration for Kokoro am_liam. First spoken line is the locked
-curiosity question (user rule 2026-11-30). Years are written as digits;
-each digit-year occurrence gets a year card at the board stage.
-Facts trace to research/brief.md only.
+Format note: 8-part narration for an evidence-board documentary film. Liam voice. Short fragment sentences, present-tense cold open, attributed uncertainty in-line. Years are written as digits in the display copy; every digit-year below is deliberate and will need a year card. Facts are taken only from research/brief.md. No invented dialogue or scenes.
 
-## Part 1 — The shower
+## Part 1 — The Night Train
 
-How does a man escape a maximum-security prison — through a mile-long tunnel that ends exactly under his shower?
+How do you stop a mail train in the middle of nowhere, in the middle of the night — and disappear with two point six million pounds before the country wakes up?
+A red light. In empty Buckinghamshire countryside. Just after three in the morning.
+The driver brakes. The train sighs to a stop where no train should stop.
+His second man climbs down to the lineside telephone. The wires are cut.
+Figures are already moving in the dark. Along the embankment. Towards the cab.
+Pull back. This is the night of 8 August 1963, on the West Coast Main Line, near Ledburn in Buckinghamshire, England.
+The train is the Up Special. A Travelling Post Office. Glasgow Central to London Euston.
+Twelve carriages. Seventy-two Post Office staff, sorting mail as they travel.
+Behind the engine sits the High Value Packages coach. Registered mail. Bank notes. Money being moved between banks.
+Usually, police and the Post Office say, that coach carried about three hundred thousand pounds.
+This night is different. A bank holiday weekend in Scotland has just ended. More cash is on the move.
+The figure most often given for what should be on board is between two and a half and three million pounds.
+And here is the human problem at the centre of it. The men in that coach have no guard. No police officer. No security escort.
+If the light is false, who protects them?
+The driver is Jack Mills, fifty-eight, from Crewe. In a moment, the whole plan will rest on him — a man who has done nothing except stop, correctly, at a red signal.
+Security had been considered. Some High Value Packages coaches had alarms, bars and bolts. But those secure carriages were out of service that night, and a reserve carriage without those features was used instead. Radios had been considered too, and set aside as too expensive. The system was strong in one place, thin in another.
 
-The eleventh of July, 2015. Night, in the State of Mexico, ninety kilometres west of the capital. Cornfields up to the walls. The Altiplano federal prison — the most secure walls in the country, built for the men Mexico could not afford to lose. In cell twenty of the special section, a short, stocky prisoner is pacing. Joaquín Guzmán. El Chapo. The most wanted man in the world.
+## Part 2 — The Plan and the Ulsterman
 
-At eight o'clock he is given his daily medicine. The camera watches him cross the little cell. To the bed. To the latrine. To the shower. The shower sits behind a low wall, chest high — a privacy wall. It is the one corner of the cell the camera cannot see.
+The plan was months in the making. Not one gang. Several, stitched together.
+At its centre, police believed, was Bruce Reynolds. Thirty-one. A London burglar and robber, later described as the leader, the man who pulled the job together.
+With him in the core group were Gordon Goody, Buster Edwards and Charlie Wilson.
+They had something most robbers do not. Inside information.
+A figure known only as the Ulsterman passed on knowledge of the money carried on the mail trains. His real identity has never been established.
+In 2014, Goody claimed the Ulsterman was Patrick McKenna, a postal worker. That identification is disputed, and it remains a claim, not a settled fact.
+Why trust a tip like that? Because the rest of the plan could be checked. Times. Carriages. Signals.
+For the signals, the gang brought in Roger Cordrey, a specialist in rigging trackside lights.
+For muscle and experience, another London group joined — the South Coast Raiders, including Tommy Wisbey, Bob Welch and Jim Hussey.
+Ronnie Biggs was added late, and his role was small. He was to bring a retired train driver who could move the train once it stopped.
+Others in the gang that night included Roy James, John Daly and Jimmy White, and men who were never publicly identified.
+Fifteen men attacked the train, by the usual count. Sixteen were present, including that retired driver.
+Their hideout was bought two months earlier. Leatherslade Farm. Twenty-seven miles away.
+A perfect plan? Only if every stranger in it does exactly what he promised, in the dark, first time.
+The core men knew burglary and robbery. What they did not know was trains. That gap mattered, so knowledge had to be recruited — a signal specialist here, a driver there, an informant at the start of the chain. Each new man solved a problem. Each new man also became a name that someone else knew. Seventeen full members were to share equally, counting the men at the robbery and two key informants. Seventeen shares. Seventeen chances to be seen.
 
-At twenty fifty-two he walks to the shower, stoops behind the wall — and does not come back.
+## Part 3 — Fifteen Minutes at the Bridge
 
-The guards wait. Then they go in. The cell is empty. In the shower floor there is a hole, fifty centimetres square, cut clean through the concrete. Below it, a ladder drops ten metres into the dark. And at the bottom of the ladder — a tunnel. Lit. Ventilated. A motorcycle waiting on rails. One and a half kilometres of empty earth between the prisoner and a house on the other side of the walls.
+Just after three, Mills sees the red light at Sears Crossing, between Leighton Buzzard and Cheddington.
+The green light has been covered with a glove. The red is powered by a battery. A simple, false signal.
+David Whitby, twenty-six, the second man, climbs down to telephone the signalman. The cables are cut. On his way back, he is overpowered.
+Gang members enter the cab from both sides. Mills grapples with one of them. He is struck from behind with a cosh and left semi-conscious.
+Jack Mills was coshed during the robbery and never fully recovered.
+Now the plan breaks. The retired driver brought by Biggs cannot drive this locomotive. He knows small shunting engines, not this newer English Electric Type 4.
+So who moves the train? The injured driver.
+Mills is made to take the engine and the first two carriages forward, about half a mile, to Bridego Bridge. A white sheet marks the stopping point.
+At the bridge, the gang attacks the High Value Packages coach. The postal staff inside can offer no effective resistance. They are made to lie face down on the floor.
+Mills and Whitby are brought in, handcuffed together, and put down beside them.
+Then a human chain. Sack after sack, down to a waiting Austin Loadstar truck.
+All but eight of one hundred and twenty-eight sacks are taken. In about fifteen to twenty minutes, the money is gone.
+Thirty minutes, Reynolds is said to have allowed. What happens when the clock, not the police, is the enemy? You leave money behind — and go.
+Inside the coach, Frank Dewhurst was in charge of three other postal workers, and Thomas Kett, the assistant inspector in charge of the train, was also there.  The gang had cut the telephone lines nearby, but not every way out. A railwayman left on the rear of the train caught a passing goods train to Cheddington and raised the alarm at about twenty past four. Within minutes, the country was already awake.
 
-Mexico had built him a fortress. It had one blind corner.
+## Part 4 — Leatherslade Farm
 
-Altiplano had never lost a prisoner. Not one, in its whole history. By midnight the army had sealed the roads around it, helicopters were up, and the manhunt had begun. By morning, the most secure prison in Mexico was a crime scene — and the state was explaining to the world how a man can walk out of a locked cell without opening the door. It would take months to understand how completely it had been played: the cell watched around the clock, the guards on their posts — and the ground itself, hollow.
+Minor roads. A radio tuned to police broadcasts. Leatherslade Farm at about half past four.
+The farm sits between Oakley and Brill, twenty-seven miles from Bridego Bridge.
+Inside, the gang counts. Sacks are opened. Banknote wrappers. One-pound notes. Five-pound notes. Ten-shilling notes. Scottish and Irish notes too.
+The haul is divided into sixteen full shares, plus smaller sums — drinks — for associates.
+The full shares came to approximately one hundred and fifty thousand pounds each, though the precise split differs according to the source.
+Then the radio tells them something they do not want to hear.
+A gang member had told the postal staff not to move for half an hour. Police have turned that half hour into a circle on a map. A thirty-mile radius.
+The farm is inside it.
+So the timetable collapses. Leave on Friday, not Sunday. Find new vehicles. The vehicles used at the bridge have been seen.
+Brian Field, the solicitor's clerk who helped arrange the farm, was supposed to have the place cleaned and burned after they left.
+It was not burned.
+Is there a more dangerous loose end than the one you paid someone else to tie up?
+On 13 August, following a tip-off from a herdsman who worked a neighbouring field, police call at the farm. It is deserted.
+The truck is there, hastily painted yellow. The Land Rovers. Food. Bedding. Post Office sacks.
+And a Monopoly board. Played, after the robbery, with real money. Fingerprints were left on the board — and on a ketchup bottle.
+They had wiped the farm. They had missed the game.
+The split was not only money. It was trust, measured out in notes. Who could be trusted not to spend it loudly? When Charlie Wilson telephoned Brian Field on the Monday to check the farm had been burned, he did not believe the assurances he was given. At a meeting the next day, Field admitted it had not been done. By then, going back was its own risk — and the police were already there.
 
-## Part 2 — The boy from La Tuna
+## Part 5 — The Hunt
 
-To understand the tunnel, start with the man who thought in tunnels.
+A ten-thousand-pound reward is offered by the Postmaster General. Ports are watched. The search fans out.
+In London, Detective Chief Superintendent Tommy Butler takes charge of the Flying Squad side of the hunt and forms a six-man Train Robbery Squad.
+Fingerprints from Leatherslade give police names to look for. Informants give them more.
+Roger Cordrey is the first caught, in Bournemouth. He is found with William Boal, who is helping him lie low.
+Money turns up too. On 16 August, walkers in woods near Dorking find bags containing one hundred thousand nine hundred pounds — and a hotel receipt that points back to Brian Field.
+One by one, addresses are raided. Prints are matched. Men who were untouchable a week earlier are in cells.
+But not all of them. Some are already abroad. Some will stay out for years.
+Butler's decision to publish photographs of the wanted men is disputed inside the investigation itself — it sent most of the robbers to ground, police accounts say.
+Which is faster, then? A photograph in every newspaper, or a quiet watch on a door?
+For the men still free, every friend is now a risk. Every phone call, a thread.
+For the men in custody, another question waits. What will a court do with a robbery this big, in which no gun was fired — but a train driver was beaten and never recovered?
+The answer would shock even some of the men who handed it down in commentary afterwards. First, though, the court has to be big enough to hold the case.
+The first senior officer at the scene is Chief Superintendent Malcolm Fewtrell, head of Buckinghamshire CID at Aylesbury. He arrives at five in the morning. Statements are taken at Cheddington station, from the driver and the postal workers. By lunchtime the next day, the scale is obvious, and Buckinghamshire refers the case to Scotland Yard. Two investigations, then. One around a bridge and a farm. One in London, around names and old convictions. The fingerprints join them together.
 
-Joaquín Archivaldo Guzmán Loera was born in La Tuna, a village in the folds of the Sierra Madre, in the municipality of Badiraguato, Sinaloa. The records do not agree on the year. His official papers say 1957. Other documents say Christmas Day, 1954. What no one disputes is the poverty. A cattle-farming family that grew poppies on the side. A father who drank the harvest money and came home with nothing. A boy selling oranges at the roadside. A school a hundred kilometres away. He left in the third grade.
+## Part 6 — Thirty Years at Aylesbury
 
-At fifteen he was growing his own marijuana plot with his cousins. The mountains offered a boy two harvests: the legal one, which starved you, and the other one. He chose the other one. The poppy paid for food. Then it paid for a gun. Then it paid for men with guns.
+The trial opens on 20 January 1964, at Aylesbury in Buckinghamshire.
+The ordinary court is too small. Council offices are converted for the case. Fifty-one days. Six hundred and thirteen exhibits. Two hundred and forty witnesses.
+Mr Justice Edmund Davies presides.
+On 11 February, John Daly is found to have no case to answer. The evidence against him rests on fingerprints on the Monopoly set — and on his having gone underground. The judge directs the jury to acquit him.
+The rest ends on 15 April. The judge calls the robbery a crime of sordid violence inspired by vast greed.
+Eleven men are sentenced.
+Seven receive thirty years each — among them Ronnie Biggs, Gordon Goody, Charlie Wilson, Tommy Wisbey, Bob Welch, Jim Hussey and Roy James.
+Roger Cordrey receives twenty years. Brian Field and Lennie Field receive twenty-five years. John Wheater, the solicitor, receives three years. William Boal receives twenty-four years.
+Thirty years. For robbery. Longer, contemporaries noted, than many sentences then given for murder.
+Were those sentences justice, or a message? The men themselves believed they were excessive, and appeals followed within months.
+In July, the conspiracy convictions of Cordrey and Boal are quashed, leaving only receiving charges. The Fields' conspiracy appeals are also allowed, reducing their effective terms.
+Boal, whom police later acknowledged was the victim of a miscarriage of justice, died in prison in 1970.
+The sentences stood for the seven. Or were meant to. Prison walls, it turned out, were not the end of this story.
+Each day, the defendants are brought from Aylesbury Prison in a compartmentalised van, out of view of the crowds. The jury retires to the Grange Youth Centre in Aylesbury, given the size of the case. Those gaps in role mattered on appeal. A man can be close to a crime, the court accepts, without being proved part of the conspiracy at its heart. But for the seven at the centre, there is no gap at all. Thirty years is what the appeal court leaves standing.
 
-They called him El Chapo — Shorty. Five foot six. But the short boy from La Tuna had a gift the cartel came to prize above guns. He understood movement. Routes. Timing. Loads. His uncle, Pedro Avilés, had been one of the pioneers of the trade. In the nineteen eighties the nephew was running logistics for Miguel Ángel Félix Gallardo, the godfather of the Guadalajara Cartel — first a driver, then the man who made shipments arrive. He pressed his bosses for a bigger share, and got it. Men who cheated him, or were late with his loads, learned that the smiling logistics man kept accounts of a different kind. By his late twenties he was receiving planeloads — eight to ten tonnes of Colombian cocaine a month — and making every load disappear into America.
+## Part 7 — Over the Wall
 
-And even then, the signature was there. Where others saw a border, Guzmán saw a problem of engineering.
+Twelve August 1964. Charlie Wilson escapes from Winson Green Prison in Birmingham, in under three minutes. A team breaks in to get him out. That team is never caught.
+Wilson reaches Paris, then Mexico, then Canada. He lives outside Montreal under another name, joins a golf club, settles his family around him.
+In January 1968, Scotland Yard arrests him in Canada and brings him back.
+Eleven months after Wilson's escape, Ronnie Biggs goes over the wall at Wandsworth Prison. A furniture van waits beside it. A ladder comes over the thirty-foot wall during exercise time.
+Biggs has served fifteen months of thirty years.
+He reaches Paris, and plastic surgery. Then Australia — and, when police close in there, Rio de Janeiro, in Brazil.
+Brazil has no extradition treaty with Britain at that time. Biggs also becomes the father of a Brazilian son. He lives openly in Rio for many years.
+Buster Edwards had fled to Mexico. In 1966 he returns to England voluntarily, and is sentenced to fifteen years.
+Jimmy White holds out in England for three years, moving, hiding money, losing money, before his arrest in 1966. He receives eighteen years.
+And Bruce Reynolds? Still free. Mexico. Canada. France. Spending his share as he goes.
+How long can a man stay free when his face is the most famous face in the hunt?
+For Reynolds, the answer runs out in Torquay, in November 1968, where Tommy Butler arrests him. He receives twenty-five years, and is released ten years later.
+Exile, it turns out, is also a kind of sentence. It just has better weather — and no release date you can count on.
+Biggs's escape was planned by Paul Seaborne, a recently released prisoner. Two prisoners blocked the warders while Biggs and Eric Flower went over the wall. In Paris, Biggs paid for plastic surgery and new papers. Reynolds's exile spent the same way. He reached Mexico with his wife Angela, their son joining them later, and lived well on his share. When the money ran down, the family moved on — Canada, then France, under false identities.
 
-## Part 3 — The empire of tunnels
+## Part 8 — The Long Return
 
-In 1989 the godfather was arrested, and his empire was divided like an inheritance, at a summit in Acapulco. Tijuana went to the Arellano Félix brothers. Juárez went to the Carrillo Fuentes family. The Pacific coast — Sinaloa — went to Guzmán, Zambada and Palma. His own border crossings were Tecate and Mexicali, into California and Arizona. Guzmán's share became the Sinaloa Cartel.
-
-He built it into the largest drug organisation on earth. Cocaine from Colombia, moved by land, sea and air. Marijuana and heroin from the Sierra. Methamphetamine after that. And underneath it all, his invention: the border tunnel. Not a hole — a corridor. Air-conditioned, lit, railed, running beneath the border fence from Tijuana to San Diego, deep enough to defeat the sensors above it. Where tunnels could not go, cocaine travelled in tins of chilli peppers, in fire extinguishers, in anything.
-
-The money made him a celebrity of a strange kind. From 2009, Forbes magazine listed him among the billionaires of the world — his fortune estimated at a billion dollars, an estimate, but one no one in Mexico found absurd. The American drug enforcement agency said he had matched Pablo Escobar. The justice department in Washington called his organisation one of the most prolific and powerful cartels on the planet. The profits came home in suitcases — millions in cash, flown south and waved through Mexico City airport by customs men who knew better than to open them. American officials said, in the end, that no trafficker in history had moved more drugs into the United States.
-
-Empires like this are paid for in other people's blood. Sinaloa fought the Tijuana Cartel street by street. On the twenty-fourth of May, 1993, gunmen hunting Guzmán at Guadalajara airport shot up the wrong car. Inside it was Cardinal Juan Jesús Posadas Ocampo. The cardinal and six others died for a mistaken licence plate.
-
-The state was already closing in.
-
-## Part 4 — The laundry cart
-
-On the ninth of June, 1993, Guzmán was arrested in Guatemala — taken at a hotel near the border — and handed to Mexico. Twenty years, the court said. Twenty years sounded like an ending. It was an intermission. He served them in the manner of a king in exile. Altiplano first, then Puente Grande in Jalisco — where the bribes were so complete that the prisoner effectively ran his wing, and ran his cartel through it. By all accounts there were telephones, visitors, drink, music. The sentence was real. The imprisonment was theatre. He celebrated birthdays inside. He gave his orders by telephone. The loads moved, the money moved, the war outside went on — the address had changed, and nothing else. And Puente Grande was teaching him the lesson his whole life would run on: a Mexican prison is not a wall. It is a market. Everything in it has a price. Including the door.
-
-Then, on the nineteenth of January, 2001, the king vanished.
-
-The official account is the famous one. A maintenance man named Javier Camberos pushed a laundry cart through the prison, and in the cart, under the sheets, was Joaquín Guzmán. The cart rolled past the guards, past the cameras, past the gates. One writer, Malcolm Beith, put the price of the escape at two and a half million dollars in bribes. Dozens of prison staff were arrested afterwards, the warden among them.
-
-For thirteen years he was a ghost in his own mountains. The Sierra Madre hid him the way it had hidden his childhood — the high country where three states meet, poppy country, where the army's trucks could not climb and every village knew how to keep a secret. Ballads were sung about him in the villages — narcocorridos, the folk songs of the trade — and the ghost became a legend while the state searched the wrong valleys. In 2004 the United States put a price on him: five million dollars for the man himself. Mexico added its own. Together, the two governments priced him at eight point eight million dollars — and still the mountains kept him.
-
-## Part 5 — The Mazatlán morning
-
-By February 2014, the ghost had grown careless. His own captured bodyguards talked. American wiretaps, officials said afterwards, had been listening to his security detail for months. For a week the marines kicked in doors across Culiacán, the cartel's capital. At one house — his former wife's — they battered at a steel-reinforced door, and the seconds it bought were enough. Behind a bathtub in that house was a hatch. Below the hatch, a tunnel. The tunnels of Culiacán linked six houses into one underground address, and by the time the marines were inside, Guzmán was gone through the floor of the city.
-
-He went south, to the beach. To Mazatlán, to see his twin daughters, the reports said.
-
-On the twenty-second of February, at twenty minutes to seven in the morning, Mexican marines came through the door of a beachfront condominium on the Mazatlán seafront. The intelligence was Mexican, American — the drug enforcement agency, the marshals. His wife Emma was in the flat. There was no gunfire. No tunnel, this time. The most powerful trafficker in the world was taken in his holiday flat like a tourist overslept.
-
-They flew him to Mexico City and paraded him before the cameras. And then they put him back in Altiplano — cell twenty, in the special section, in the prison with one blind corner. The same fortress that had held him in the nineties, in the first years of his first sentence. The president had given his word on the capture: this time, the state would keep him. On paper he was the most watched prisoner in the country — a camera in the cell, guards on the corridor, soldiers on the plateau outside.
-
-Mexico had its man. Now it had to keep him. That was the part it had never managed. They searched his cell. They counted his hours. They rotated his guards. What they could not rotate was the arithmetic of the place: every man in that building earned in a year what the prisoner in cell twenty could offer him in an afternoon.
-
-## Part 6 — The engineering
-
-A tunnel like the one under cell twenty is not dug on a guess.
-
-Somebody surveyed that ground. Somebody knew the prison's plans — officials said so themselves, afterwards: the builders must have had the drawings, and instruments precise enough to stop a one-and-a-half-kilometre bore exactly beneath a shower tray. Estimates of the earth they carried out ran to some three thousand two hundred and fifty tonnes. All of it invisible. All of it silent, under the feet of the guards.
-
-Down there they built him a railway. A motorcycle on rails to haul the spoil away. Pipes breathing air along the whole length. Oxygen tanks. Electric light. Engineers who studied the work afterwards reckoned it had taken months to dig — months of shifts, of noise discipline, of earth vanishing into the fields around a house no one watched. And at the far end, in a half-built house in Santa Juanita, a generator the size of a small car, humming for a prisoner.
-
-When it was over, the state detained eighteen prison employees for questioning, then more. The director lost his post. The president's government stood before the cameras and ate the humiliation whole. Peña Nieto had said, when they caught him, that a second escape would be unacceptable. The word came back for him now.
-
-And the hunt began again. In October 2015 it nearly ended in the Sierra Madre. Guzmán had done something reckless: he had met two actors, Sean Penn and Kate del Castillo, to talk about a film of his life. Mexican officials confirmed the meeting helped them find him. Marines raided a ranch near Tamazula. Guzmán ran down a gully and was gone — the marines holding their fire, officials said, because there were women and a child beside him.
-
-## Part 7 — Black Swan
-
-The last act of the hunt began with a complaint. Citizens in Los Mochis, in the north of Sinaloa, reported armed men in a house. The navy watched the house for a month. The wiretaps spoke of preparations for a visitor they called Grandma. And one night the watchers noted a detail that did not belong to any innocent household: a very large order of tacos, collected after midnight, in a white van.
-
-In the early hours of the eighth of January, 2016, seventeen marines of the navy's special forces went through the door. The operation had a name: Black Swan. Five of the gunmen inside were killed. Six were arrested. One marine was wounded. In the house the marines found armoured cars, sniper rifles, a loaded rocket launcher — a garrison, not a home. And Guzmán — again — was not there. He had gone down, through a tunnel into the storm drains, and come up a kilometre and a half away, where he stole a car at gunpoint and ran.
-
-Twenty kilometres south of the city, near Juan José Ríos, two federal police officers stopped the stolen car. The most wanted man on earth sat in front of them and offered them everything: cash, houses, jobs. They refused him. They held him at a roadside motel, against the warning that forty gunmen were coming to take him back, until the marines arrived.
-
-The president, Enrique Peña Nieto, announced it himself, in a tweet that became famous: mission accomplished — we have him. In Mexico City, the interior minister was receiving the country's ambassadors when the news reached him; he read it aloud, and the room broke into the national anthem.
-
-They flew him back to Altiplano. To the same cell block. But Mexico had finally understood its own arithmetic. Twice, this man had walked out of Mexican prisons. There were no more Mexican prisons to put him in.
-
-## Part 8 — The mountain of concrete
-
-On the nineteenth of January, 2017, Mexico put Joaquín Guzmán on a plane and gave him to the United States.
-
-He woke in a cell in Manhattan, in the Metropolitan Correctional Center, alone for twenty-three hours of every day, and pleaded not guilty to an indictment that ran to seventeen counts. The trial, when it came, was held in Brooklyn, before Judge Brian Cogan. The jurors were anonymous. Marshals drove them to court. Former cartel men — his own lieutenants, his own friends — sat in the witness box and described the empire from inside: the tunnels, the trains, the billions.
-
-Jury selection had begun in November 2018. On the twelfth of February, 2019, the verdict came back: guilty. Guilty on all ten counts. That July, Guzmán stood and told the judge the trial had not been fair. The judge gave him the only sentence left to give: life in prison, plus thirty years. And a forfeiture — twelve point six billion dollars, the price the court put on the empire. Within two days he was on a plane to Colorado.
-
-His wife, Emma Coronel, was later arrested in the United States and jailed for her part in running the cartel, and in the tunnel escape. Even the family could not stay out of the story's gravity.
-
-Guzmán is in Florence, Colorado now. ADX. The supermax they call the Alcatraz of the Rockies. A concrete mountain where a man spends his day alone in a cell of soundproofed stone, where the sky is a strip above a recreation cage, where no prisoner has ever escaped — because there is no down to escape to. No soil. No shower floor with a blind corner. No railway in the dark.
-
-The cell in Almoloya is still there. The hole was filled. The tunnel sleeps under the cornfields, going nowhere, its rails rusting in the black — the road a short boy from La Tuna built out of the most secure prison in Mexico, to a house on the other side of the wall.
-
-It ends exactly where it began. Under a shower.
+Time does the rest, slowly.
+Jack Mills never returns to main-line driving. He retires, and dies in 1970. His death was from an unrelated illness, the record says — but he never overcame the trauma of that night.
+Buster Edwards, after prison, sells flowers outside Waterloo station in London. He dies in November 1994.
+Bruce Reynolds dies on 28 February 2013, aged eighty-one. Ronnie Biggs dies the same year, on 18 December, aged eighty-four.
+Between those endings sits the strangest homecoming of all.
+In May 2001, Biggs — seventy-one, his health failing after strokes — returns to England voluntarily. He says he wants to walk into a Margate pub as an Englishman and buy a pint of bitter.
+He is arrested on landing and sent back to prison to serve the rest of his sentence.
+Parole is refused in July 2009, the Justice Secretary calling him wholly unrepentant. Weeks later, on 6 August that year, he is released on compassionate grounds, two days before turning eighty.
+Most of the money was never recovered. That is the plain, stubborn fact under all the legend.
+The bulk of two point six million pounds, in used notes, simply thins out into the world — spent, hidden, lost, taken by other hands.
+What remains? A bridge in Buckinghamshire that people still call the Train Robbers' Bridge. A farmhouse lane. A board game with fingerprints.
+And a question that has outlived every man who could answer it.
+How do you stop a mail train in the middle of nowhere, in the middle of the night — and disappear with two point six million pounds before the country wakes up?
+They did it in about thirty minutes. The country has been waking up to it ever since.
+Secure carriages were brought back into service at once, and radios were recommended as a priority. In later years, the surviving robbers mostly met again at funerals. Charlie Wilson, the last of the robbers released, was shot dead at his villa in Marbella, Spain, in April 1990. 
