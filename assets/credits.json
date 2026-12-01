@@ -1,56 +1,104 @@
 {
- "mugshot_1978.jpg": {
+ "clipper.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Ted Bundy Pensacola Police Department mugshot 1978.png",
-  "license": "Public domain"
+  "file": "File:Pan American World Airways - Pan Am Boeing 747-121 N739PA \"Clipper Maid of the Seas\" (25017912834).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Kambui"
  },
- "mugshot_1979.jpg": {
+ "nose.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:TedBundy1979MugshotFull.png",
-  "license": "Public domain"
+  "file": "File:Pan Am Flight 103. Crashed Lockerbie, Scotland, 21 December 1988.jpg",
+  "license": "OGL 2",
+  "artist": "Air Accident Investigation Branch"
  },
- "mugshot_1988.jpg": {
+ "wreckage.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Ted Bundy 1988 mugshot.jpg",
-  "license": "Public domain"
+  "file": "File:Pan Am 103 wreckage.jpg",
+  "license": "OGL 2",
+  "artist": "Air Accident Investigation Branch"
  },
- "vw_beetle.jpg": {
+ "recon.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Ted Bundy Volkswagen Beetle.jpg",
-  "license": "CC BY-SA 2.0"
+  "file": "File:Pan Am Flight 103 (1990) N739PA - Figure B-17 Fuselage three-dimensional reconstruction.jpg",
+  "license": "OGL 2",
+  "artist": "Air Accident Investigation Branch"
  },
- "lake_sammamish.jpg": {
+ "megrahi.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Lake Sammamish State Park (198153623).jpeg",
-  "license": "CC0"
+  "file": "File:Abdel Bassett Ali Al-Megrahi.jpg",
+  "license": "Public domain",
+  "artist": "Federal Bureau of Investigation"
  },
- "aspen_courthouse.jpg": {
+ "gaddafi.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Pitkin County Courthouse Aspen 2015.jpg",
-  "license": "CC BY-SA 3.0"
+  "file": "File:Moamer el Gadafi (cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Stevan Kragujevi\u0107"
  },
- "glenwood.jpg": {
+ "memorial.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Glenwood Springs city view.jpg",
-  "license": "CC BY 4.0"
+  "file": "File:Lockerbie, The Lockerbie Air Disaster Memorial Garden - geograph.org.uk - 8301159.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Michael Garlick"
  },
- "fsu.jpg": {
+ "cairn.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:Westcott Building at Florida State University.jpg",
-  "license": "CC BY-SA 4.0"
+  "file": "File:Pan Am Cairn for the 270 people killed in the terrorist bombing of Pan American Airways flight 103 over Lockerbie, Scotland on Dec. 21, 1988 at Arlington National Cemetery, Virginia, November 30, 2018 - 1.jpg",
+  "license": "Public domain",
+  "artist": "Arlington National Cemetery"
  },
- "uw.jpg": {
+ "tundergarth.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:MK03217 University of Washington Suzzallo Library.jpg",
-  "license": "CC BY-SA 3.0"
+  "file": "File:Tundergarth churchyard and Pan Am 103 memorial building, Lockerbie.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Rosser1954"
  },
- "electric_chair.jpg": {
+ "sherwood_site.jpg": {
   "source": "Wikimedia Commons",
-  "file": "File:FloridaStatePrisonElecchair.jpg",
-  "license": "Public domain"
+  "file": "File:PanAm 103 main crash site. Sherwood Crescent, Lockerbie. (46391159451).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Mike McBey"
  },
- "map_usa.jpg": {
-  "source": "GENERATED \u2014 series map builder on Natural Earth 10m (public domain)",
-  "license": "PD base"
+ "sherwood_now.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Sherwood Crescent, Lockerbie - geograph.org.uk - 3380605.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Richard Dorrell"
+ },
+ "sliema.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Malta - Sliema - Triq Ix-Xatt - Sliema Harbour 05.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Txllxt TxllxT"
+ },
+ "frankfurt.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Aerial View of Frankfurt Airport 1.jpg",
+  "license": "CC0",
+  "artist": "Br\u00fccke-Osteuropa"
+ },
+ "syracuse.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Syracuse University Aerial view.jpg",
+  "license": "CC BY 2.0",
+  "artist": "John Marino"
+ },
+ "heathrow.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:London UK Heathrow-Airport LHR Boeing-727 JAT YU-AKG 1988.jpg",
+  "license": "CC BY 2.0",
+  "artist": "foundin_a_attic"
+ },
+ "high_street.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Lockerbie High Street - geograph.org.uk - 1364320.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Walter Baxter"
+ },
+ "map_route.jpg": {
+  "source": "Wikimedia Commons",
+  "file": "File:Europe and North Atlantic map.png",
+  "license": "CC BY-SA 3.0",
+  "artist": ""
  }
 }
