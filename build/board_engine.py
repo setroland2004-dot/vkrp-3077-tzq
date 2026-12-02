@@ -494,7 +494,7 @@ def screen_overlays(ep, img, t):
         pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8),
                                            cv2.COLOR_BGR2RGB))
         d = ImageDraw.Draw(pil, "RGBA")
-        _text_center(d, 420, et["title"], font(ep.serif, int(et.get("size", 140))), RED + (int(255 * a),))
+        _text_center(d, 420, et["title"], font(ep.serif, 140), RED + (int(255 * a),))
         if et.get("sub"):
             _text_center(d, 600, et["sub"], font(ep.mono, 40),
                          (220, 220, 212, int(255 * a)))

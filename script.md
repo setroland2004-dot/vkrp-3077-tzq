@@ -1,95 +1,156 @@
-# #26 THE LUFTHANSA HEIST — script (locked narration)
-# Title: THE LUFTHANSA HEIST
-# First spoken line is the curiosity question, over Burke's portrait.
+# WACO — Film #27 — Locked Narration Script
 
-## PART 1 — THE QUESTION
-How do six men walk into an airport cargo building, take nearly six million dollars, and nobody fires a shot?
-No alarm. No chase. No one hurt. They walk in as thieves, and they walk out as millionaires.
-It is three o'clock in the morning, on the eleventh of December, 1978. The place is Building 261, the Lufthansa cargo terminal at John F. Kennedy International Airport in New York. Outside, the runways are quiet. Inside, the vault holds the money of two continents.
-Six men in ski masks. A black van. Ninety minutes, by the clock on the wall. And then the building is empty again, and the money is gone.
-Kennedy Airport, 1978. The busiest airport in the world. Cargo City, they called the north side. Freighters landing all night from Frankfurt and London and Tokyo. Millions of dollars of goods moving through warehouses in the dark, guarded by men who were paid to look the other way.
-And this was the perfect crime. That was the problem. A perfect crime leaves a perfect secret. And a secret worth six million dollars is a secret nobody can afford to keep.
-This is the story of the night the money vanished, and of what the money did to the men who took it.
+Narrator: Liam. Target ≈190 wpm. Opening line locked (Candidate 2, verbatim).
 
-## PART 2 — THE TIP
-Every great robbery begins with a whisper. This one began with a gambler who could not pay his debts.
-Louis Werner worked for Lufthansa at Kennedy Airport. He was a cargo agent. He knew the vault. He knew the flights. And he owed his bookmaker money he did not have.
-The bookmaker was Martin Krugman. A wig salesman from Queens. A man who advertised his shop on late-night television. Krugman listened to Werner, and he heard something worth more than a debt. Once a month, Lufthansa flew in American currency from Frankfurt. Dollars changed in Germany by American servicemen and tourists. The money sat in the vault overnight. Millions of dollars, waiting for the morning trucks.
-Werner knew the routine because he had already stolen from it. In 1976, he and a co-worker named Peter Gruenwald had taken foreign currency from Lufthansa, and nobody had noticed. That was the proof of concept. The vault could be robbed.
-Krugman took the tip to Henry Hill. Hill was a Lucchese family associate. He had been running errands for the mob since he was thirteen years old. He knew who to call.
-He called James Burke. Jimmy the Gent. A Lucchese associate who ran his crew from a bar in South Ozone Park, in Queens. Robert's Lounge. The crew drank there. They planned there. The FBI would spend years listening to that bar.
-Burke was fifty-seven years old, and he had been a criminal since he was a boy. Born in 1931, raised in foster homes, in and out of prison from his teens. He was not a made man. The Lucchese family would never make an Irishman. But he was a big earner, and a man other men were afraid of. He had mentored Hill, and DeSimone, and Sepe, since they were young. They were his boys. They did what he said.
-Burke had robbed this airport before. In 1967, eleven years earlier, his circle had taken nearly half a million dollars from Air France at the same airport, by Hill's account. DeSimone and McMahon were there for that one too. The airport was their hunting ground. The planes brought the money to them.
-So Burke listened. And Burke said yes.
+---
 
-## PART 3 — THE PLAN
-Burke picked six men. Tommy DeSimone. Angelo Sepe. Louis Cafora. Joe Manri. Paolo LiCastri. Robert McMahon. Hard men, all of them. Men who had done this kind of work before.
-His son Frank would drive one of the backup cars. Parnell Edwards, known as Stacks, would drive the getaway van, and then he would destroy it.
-The plan was simple. That was its strength. Cut the padlock. Go in through the east tower. Hold the night shift. Make the manager open the vault. Load the van. Drive to Canarsie, in Brooklyn, and split the money between two cars.
-The vault had a trick. A double door. One door had to shut before the other would open, or the alarm would go to the Port Authority Police. The crew knew the trick, because Werner had told them. They knew the names of the men on duty. They knew when the meal break was. They knew the vault room itself, ten feet by twenty, and the high-value cage inside it.
-The money was the problem. Burke told the crew to expect about two million dollars. The cuts would be ten thousand to fifty thousand dollars each, depending on the job. Werner would take a flat ten per cent.
-Nobody told them the truth. The vault held nearly three times that. Five million dollars in cash. And nearly nine hundred thousand dollars in jewellery, in a silver box.
-A two-million-dollar robbery is a big crime. A six-million-dollar robbery is a manhunt. That difference would kill them.
-Above Burke stood Paul Vario, the Lucchese capo. Burke's boss. The family's share had to be paid. And the Gambino family had a man watching too. LiCastri, the Sicilian, was there to see the Gambinos got their cut.
-Every family had a hand in the plan. Every hand wanted paying.
+## PART 1
 
-## PART 4 — THE NIGHT
-Three o'clock in the morning. Monday, the eleventh of December, 1978.
-The black van pulls up to Building 261. The men cut the padlock at the gate with bolt cutters. They climb the stairs of the east tower. Masks on. Gloves on. Guns out.
-The first man they meet is John Murray, a senior cargo agent. They take him to the lunchroom. Five other employees are on their meal break. They are ordered to lie flat on the floor, with their eyes closed.
-Murray is asked who else is in the building. He names them. Rudi Eirich, the night shift manager. Kerry Whalen, a cargo transfer agent.
-Murray is made to call Eirich upstairs. Eirich joins the others on the floor.
-Outside, Whalen drives past the loading ramp. He sees two unmasked men sitting in a black van. He walks over. One of them tells him to get in. Whalen runs. He screams for help. He is pistol-whipped, thrown into the van, and carried inside to join the others.
-Another man, Rolf Rebmann, hears a noise at the ramp. He goes to look. He is captured too.
-Then the crew takes Eirich to the vault, at gunpoint. They know the double door. They know the alarm. Eirich opens the first door. The second stays shut, exactly as it must.
-Carton after carton comes out of the vault. Fifteen pounds each. Untraceable cash, in bundles. The money had flown in from Frankfurt, the savings of American soldiers and tourists, changed into dollars in Germany and flown across the Atlantic. The jewellery box goes with them. The men load the van in the dark, in silence, while nine hostages lie on a lunchroom floor with their eyes closed.
-At twenty-one minutes past four, the van pulls to the front of the building. A Buick crash car pulls in behind it. Two gunmen climb into the van. The rest climb into the car.
-The employees are told not to call the Port Authority Police until half past four. The first emergency call is recorded at half past four.
-The van drives to an auto repair shop in Canarsie, in Brooklyn. The boxes are moved into the trunks of two cars. Burke and his son drive away in one. Manri, McMahon, DeSimone and Sepe drive away in the other.
-Ninety minutes. Six men. Nearly six million dollars. And not one shot fired.
+How do fifty-one days of talking end with the building on fire in a single morning — and both sides still swearing the other one lit it?
 
-## PART 5 — THE VAN
-The perfect crime lasted two days.
-Edwards had one job after the robbery. Drive the van to New Jersey. Destroy it in a junkyard. The yard belonged to John Gotti, then a captain in the Gambino family. Burn the van, and burn the evidence with it.
-Edwards did not do it. He parked the van in front of a fire hydrant, outside his girlfriend's apartment. Two days after the heist, the police found it. The plates were stolen. The van was impounded. And inside it were Edwards' fingerprints.
-One parked van. That was all it took.
-Within three days, the Federal Bureau of Investigation had identified the Burke crew as the likely robbers. The van led to Edwards. Edwards led to Robert's Lounge. Robert's Lounge led to Burke.
-The FBI went to war with the crew. Helicopters followed them. Agents bugged their cars. They bugged the phones at Robert's Lounge, and the payphones nearest the bar. They listened for months.
-They heard almost nothing they could use. Sepe, talking to an unidentified man, mentioned a brown case and a bag from Lufthansa. Sepe, talking to his girlfriend, said he wanted to see where the money was at, and to dig a hole in the cellar. It was tantalising. It was not enough. No search warrants were issued.
-But the crew knew they were being watched. And Burke, by Henry Hill's account, drew the only conclusion a man like Burke could draw. The van had pointed the police at his crew. Anyone who could point the police further had to go.
-The robbery had been bloodless. The cover-up would not be.
+Nineteen April, 1993. Just after noon. A wooden building in the Texas countryside is burning so fast the wind is doing half the work. Armoured vehicles sit in front of it. Nobody is coming out. Seventy-six people are still inside.
 
-## PART 6 — THE AFTERMATH
-Seven days after the heist, the first man died.
-Parnell Edwards. Shot in his own apartment, on the eighteenth of December, 1978. DeSimone and Sepe did it, by the account given. The order came from Paul Vario. Edwards had failed to destroy the van, and failure was a death sentence.
-Then the money began to kill the men who had taken it.
-Martin Krugman, the bookmaker who had started it all, demanded his cut. Five hundred thousand dollars. He grew nervous. He grew angry. He talked too loudly. On the sixth of January, 1979, he was murdered and dismembered, by the account. His body was never found. In 1986, he was declared legally dead.
-Tommy DeSimone vanished on the fourteenth of January, 1979. He is presumed murdered. DeSimone had killed two Gambino men, and the Gambinos collected. His death is not laid at Burke's door. It is laid at his own.
-Richard Eaton, a Florida con man, was tortured and murdered on the seventeenth of January, 1979, after a fake cocaine deal and skimming from the laundered money. Burke was convicted of Eaton's murder in 1985. It is the only one of these killings the law ever proved against him.
-Theresa Ferrara disappeared on the tenth of February, 1979. Her body was found in Barnegat Inlet, in New Jersey, in May.
-Tom Monteleone was killed in March, 1979. So were Louis Cafora and his wife Joanna. Cafora had bought his wife a pink Cadillac with his cut, days after the heist, and driven it to a meeting near the airport while the FBI was still there. Neither body was ever found.
-Joe Manri and Robert McMahon were found dead in a parked car in May, 1979, five months after the heist. Both had been offered the chance to turn state's evidence and enter Witness Protection. Both had refused.
-Paolo LiCastri, the Gambino liaison, was found on a burning trash heap in June, 1979.
-Angelo Sepe, the man who had done so much of the killing, was murdered with his girlfriend Joanne Lombardo in July, 1984, by a Lucchese hit squad, by the account.
-Eleven people, dead or vanished, in the six months after the robbery. By Henry Hill's account, Burke ordered most of it. By the law's account, almost none of it was ever proved. The money never came back. The witnesses never came back either.
+Now pull back. Fifty-one days earlier, this was not a fortress under siege. It was a church.
 
-## PART 7 — THE LAW
-Only one man was ever convicted of the Lufthansa heist. And he was the man who had given the tip.
-Louis Werner was convicted in 1979, on six charges, and sentenced to fifteen years in prison. He cooperated. His sentence was cut to five. His girlfriend Janet Barbieri had testified against him before a grand jury. They married. They disappeared into Witness Protection.
-The rest of the crew was gone. Dead, vanished, or silent.
-Then, in April, 1980, Henry Hill was arrested on narcotics charges. He was convinced his old associates meant to kill him. Vario, for the drugs. Burke, to stop him talking about Lufthansa. With a long sentence hanging over him, Hill did the one thing no man in Burke's world was supposed to do.
-He talked.
-Hill became an FBI informant. He entered Witness Protection with his wife Karen and their two children. His testimony produced fifty convictions. He gave the government its cases. He gave up his name, his home, and his old life. He spent the rest of his years looking over his shoulder, and telling the story to anyone who would listen. Paul Vario went down. Jimmy Burke went down. But not for the heist. Never for the heist.
-Burke was convicted in 1982 of conspiracy in the Boston College basketball point-shaving scandal, and sentenced to twelve years. In 1985, on Hill's testimony, he was convicted of the murder of Richard Eaton, and sentenced to life.
-He died of cancer in prison, on the thirteenth of April, 1996. Sixty-four years old. He had never been charged with the Lufthansa heist. Not once.
-Henry Hill died on the twelfth of June, 2012. Sixty-nine years old. The informant outlived the man he had betrayed by sixteen years. And he took the last of the secrets with him.
+The Mount Carmel Center stood on seventy-seven acres in unincorporated McLennan County, near the small community of Elk — about thirteen miles northeast of Waco, and not, despite the name the world learned, inside Waco at all.
 
-## PART 8 — THE LAST TRIAL
-The law was not finished. Not quite.
-On the twenty-third of January, 2014, federal agents arrested Vincent Asaro. A captain in the Bonanno family. Seventy-eight years old. The indictment charged him with the Lufthansa heist, among other crimes. His cousin, Gaspare Valenti, testified against him. Joseph Massino, a former Bonanno boss turned witness, cooperated. The prosecution said Asaro had been in on the robbery, and had expected three quarters of a million dollars for it.
-The trial opened in Brooklyn in the autumn of 2015. Thirty-seven years after the night at Building 261. Witnesses were old men. Memories were old. The jury heard the story of the van, and the vault, and the dead.
-On the twelfth of November, 2015, the jury acquitted Vincent Asaro of all charges connected to the heist. Not guilty. The last trial of the Lufthansa heist ended the way the first investigation had. With no one convicted.
-The money was never recovered. Almost none of it ever surfaced again. Five million dollars in cash. Nearly a million in jewellery. Gone, somewhere, into houses and cars and graves and silence.
-The ground kept the secret too. In 2013, thirty-five years after the heist, the FBI dug up the land around Burke's old house in Queens, looking for bodies. They found bones. The bones were never identified as anyone from the robbery. The house had kept its own counsel, the way Burke had taught it to.
-But the story survived. Nicholas Pileggi wrote it in his book, Wiseguy. Martin Scorsese filmed it in Goodfellas, in 1990. Burke became Jimmy Conway. Hill became the man who told the tale. The world learned the heist as a movie, and the movie was true enough to hurt.
-How do six men walk into an airport cargo building, take nearly six million dollars, and nobody fires a shot? They did it in ninety minutes, on a December night in 1978. The shots came later. The money never came back. And the only man the law ever convicted was the man who whispered the idea in the first place.
+They were the Branch Davidians — an offshoot of the Davidian Seventh-day Adventists, a movement founded by Victor Houteff, with the Branch itself founded by Ben Roden in 1959. They believed the Second Coming was close, and studied Revelation like a weather map — watching for the storm.
+
+And according to the Department of Justice report that followed, they had armed themselves for it. In their leader's teaching, the United States government was cast as the "Babylonians" of Revelation — the enemy at the end of the world.
+
+Hold that fact. When the government finally came up that driveway, the people inside had been expecting it — in scripture — for years.
+
+## PART 2
+
+His name, when he was born in Houston in 1959, was Vernon Wayne Howell — son of a fourteen-year-old single mother, a boy who struggled at school and found, in the Bible, the one text he could master.
+
+Howell joined the group in 1981 and attached himself to its prophetess, Lois Roden. After her death in 1986 came a power struggle with her son, George Roden — and in late 1987, Howell and seven armed followers fought a gun battle over Mount Carmel. George Roden was shot. The men were tried for attempted murder. The followers were acquitted. Howell's trial ended in a mistrial. By 1990, the mountain was his.
+
+That year he changed his name, legally, to David Koresh — the Hebrew form of Cyrus, the Persian king named in scripture. He taught that he was the Lamb of Revelation, the one figure who could open the Seven Seals and read the end of the world aloud.
+
+He taught that all the women of the group were spiritually his wives, and that he would father children who would rule the world. DNA evidence after his death confirmed at least thirteen children, with seven mothers, inside that building.
+
+And there were allegations — the word matters, and this film will keep it attached — from former members and a 1992 custody case, that some of those so-called spiritual wives were girls as young as eleven to fourteen, and that children inside were harshly punished. Koresh was never tried on any of it. But they were part of the public case against him, and the Attorney General would cite them in April 1993.
+
+So which was he — a prophet cornered by Babylon, or a fraud hiding behind scripture? His followers would die rather than answer that question the government's way. That is the dilemma at the centre of everything that follows: a man who could not be argued out of a book he believed he had been sent to open.
+
+## PART 3
+
+The file opened quietly. In June 1992, the Bureau of Alcohol, Tobacco and Firearms began a formal investigation of Mount Carmel. The trigger, at first, was paper: the McLennan County Sheriff's office reported suspicious shipments arriving at the compound — firearms components. Inert grenades. Black powder. Former members added accounts of what was being built inside.
+
+The ATF did not knock. It moved in across the road.
+
+Agents took over a house facing Mount Carmel and watched around the clock. And one of them went inside. Agent Robert Rodriguez posed as a student, sat in Koresh's Bible studies, listened to the Lamb explain the Seals — and reported back on the weapons he had seen.
+
+On 25 February 1993, the ATF had its paper: an arrest warrant for David Koresh, for unlawful possession of a destructive device, and a search warrant for the compound, for evidence of unregistered fully automatic machine guns and destructive devices. Both signed by a United States Magistrate Judge.
+
+Lawful paper. A lawful plan. The plan had a code name — "Showtime" — and it depended on exactly one thing.
+
+Surprise.
+
+Agents would arrive hidden in cattle trailers, surround the building, and serve the warrants before anyone inside could reach a gun. National Guard helicopters would stage a diversion at the rear. Seventy-six agents against a building full of believers who had preached, for years, that this exact morning was prophesied.
+
+What happens to a plan like that when the one man it is built to surprise finds out first? Texas was about to learn.
+
+## PART 4
+
+Sunday, 28 February 1993. The surprise died before breakfast — killed, of all things, by a man asking for directions.
+
+A local television cameraman, tipped that a raid was likely, got lost near Mount Carmel and asked a postal carrier the way. The carrier was David Jones — also a Branch Davidian, and Koresh's brother-in-law. Jones drove straight home and warned the compound.
+
+At about eight o'clock that morning, Robert Rodriguez was inside, with Koresh, when the warning arrived. Koresh, visibly shaken, told him — in words later recorded by the Fifth Circuit Court of Appeals: "Robert, neither the ATF or National Guard will ever get me. They're coming, Robert. The time has come."
+
+Rodriguez got out, went to the raid commanders, Phillip Chojnacki and Charles Sarabyn, and told them plainly: Koresh knows. Roughly forty-five minutes before the raid.
+
+The raid went ahead anyway.
+
+The Treasury Department's review would call that the fatal error, in its own words: "Despite knowing in advance that the element of surprise was lost, the raid commanders made the decision to go forward." The same review found the two commanders altered the written raid plan afterwards, and made false public statements denying they had known.
+
+At about nine thirty, two cattle trailers rolled up the drive. Some seventy-six ATF agents. The helicopters arrived late. And then — gunfire.
+
+Who fired the first shot? It has never been settled. The ATF position: the Davidians fired first, on agents serving lawful warrants. The survivor position: the ATF fired first. Official reviews never resolved it, and the 1994 jury acquitted the Davidians of murder. Both claims stand, unreconciled.
+
+The battle lasted about two hours — the largest gunfight in American law-enforcement history to that date. It ended not with a surrender but with a telephone: a ceasefire negotiated mid-battle, Koresh himself, wounded, on the line.
+
+The cost, counted with sources. Four ATF agents dead — Conway LeBleu, Todd McKeehan, Robert J. Williams, and Steven Willis. At least fifteen more wounded, on the Justice Department's most conservative count; its summary says sixteen, the ATF's fallen-agent record twenty. Six Branch Davidians were dead inside.
+
+That afternoon, the ATF handed the mountain to the FBI. The negotiators moved in. The clock started on fifty-one days.
+
+## PART 5
+
+A siege is two wars at once — one fought with weapons, the other with a telephone line.
+
+The FBI's own reports count roughly two hundred and fifteen hours of conversation with about fifty-four people inside. The scale around it was enormous: the Justice Department counts some six hundred and sixty-eight FBI personnel committed across the siege — Britannica puts total law enforcement at nearly nine hundred. Inside, at the start, were an estimated one hundred and twenty-six Davidians, including forty-six children.
+
+The voices on the line became the cast. For the FBI: negotiation coordinator Gary Noesner in the first half, chief negotiator Byron Sage, later Clint Van Zandt — and spokesman Bob Ricks, facing the press. Inside: Koresh himself, and his lieutenant, Steve Schneider, the calm voice between the prophet and the phones.
+
+And at first, the talking worked. Between 28 February and 23 March, thirty-five Davidians walked out — fourteen adults and twenty-one children, on the Justice Department's count.
+
+Then came the moment the negotiators never got back. Early in the siege, Koresh promised: broadcast a recorded message of his, nationally, and he would surrender. The message aired, on Christian Broadcasting Network radio, on 2 March. The building did not open. Koresh said God had told him to wait.
+
+Trust, once spent like that, does not refill. After 23 March, nobody else came out. Not one person. For twenty-seven more days.
+
+So picture the negotiator's dilemma, the human heart of this film: every day you keep talking, you may be saving the children still inside — or giving a man who believes he is scripture's Lamb exactly what his scripture says he needs. Time. Which was true? The men on the phones and the men with the rifles were about to stop agreeing.
+
+## PART 6
+
+Because while one half of the FBI talked, the other half tightened.
+
+Armoured vehicles ringed the building. The electricity was cut. Floodlights blazed through the night, and loudspeakers played a soundtrack designed to break sleep — Tibetan chants, sirens, the sounds of animals dying. The HRT commander was Richard Rogers, serving on-site commander SAC Jeffrey Jamar.
+
+The negotiators objected — on the record. Outside religious scholars objected too: every tank, they warned, was confirming Koresh's prophecy of a Babylonian assault, word for word. Gary Noesner later said, publicly, that tactical pressure had undercut negotiations by mid-March. Two arms of the same bureau, pulling in opposite directions — a disagreement the Justice Department's own report documents, without settling which side was right.
+
+Late in the siege, Koresh offered one more door: he was writing his interpretation of the Seven Seals, and when it was finished, he would come out. Survivor David Thibodeau maintains to this day that, given time, Koresh would have surrendered. The FBI side did not believe it. That claim is Thibodeau's, and contested — and now untestable, because the government chose not to wait and see.
+
+On 12 April, the FBI brought Attorney General Janet Reno a plan: Combat Engineer Vehicles would punch holes in the building and insert CS gas, section by section, over up to forty-eight hours, while loudspeakers told the Davidians this was not an attack — come out. Reno sought military advice, and had her deputy, Webster Hubbell, sound out the negotiators through Byron Sage on 15 April. President Clinton was informed, and backed her. On 17 April, Reno approved the plan for 19 April, citing, among her reasons, reports that children inside were being abused — reports critics later noted rested on older allegations, not new evidence from inside the siege. That timing, too, remains disputed.
+
+One clause mattered more than the rest. If the Davidians fired on the vehicles, the gas would go into the whole building at once. It took minutes to trigger.
+
+## PART 7
+
+Monday, 19 April 1993. Just before six in the morning, the loudspeakers made the announcement one last time. Then the Combat Engineer Vehicles rolled forward and began punching holes in Mount Carmel, spraying CS gas inside.
+
+Overhead, the FBI's own infrared camera watched the roof — a silent grey picture, the date burned into the corner: 04/19/93. That tape would later be argued over frame by frame, in Congress and in court — remember it.
+
+The Davidians opened fire on the vehicles — the finding of both the Justice Department and the Danforth inquiry. The FBI states it fired no shots that day; the Justice Department states no officer fired any weapon after 28 February. Over the following hours, the vehicles delivered some four hundred tear-gas canisters, on Britannica's count, and dismantled the building piece by piece, including the gymnasium, to force an exit that did not come.
+
+At about noon — six hours in — fire appeared. Aerial footage later showed ignition at three separate points, almost simultaneously. The arson investigators' finding. Danforth's finding. The survivors' answer is different.
+
+The wind took it. A wooden building, fully engulfed in minutes. Fire engines were held back — the risk of gunfire, the FBI said.
+
+Nine people escaped. Nine. Among them David Thibodeau, Clive Doyle, Ruth Riddle. Koresh died of a gunshot wound to the head, Steve Schneider beside him, also shot. Danforth concluded Davidians shot at least twenty of their own people, including five children, as the fire took hold.
+
+The count for 19 April, attributed and never blended: seventy-six Branch Davidians died, including Koresh — the Justice Department and Danforth figure. Investigators recovered seventy-five bodies, on Britannica's count; History says seventy-six. Of the dead, at least twenty-five were children — Britannica and History say twenty-five; other counts run to twenty-eight, one scholarly count to twenty-three, the spread coming from different age cut-offs.
+
+Add 28 February: eighty-two Davidians and four federal agents. Eighty-six dead.
+
+And the fire's first spark? Officially: set deliberately, by Davidians, in several places — surveillance audio captured talk of spreading fuel, and survivor Graeme Craddock gave evidence supporting it. The survivors and critics answer: the gas operation itself — vehicles knocking the building apart, lanterns and fuel stores overturned — caused or spread it. Both accounts stand in the record. Only one carries the word "official."
+
+## PART 8
+
+Then came the reckoning — six years of it, and one more inquiry after that.
+
+In 1993, the Treasury review savaged the ATF's raid decisions; senior officials were disciplined or removed. The Justice Department's review broadly defended the siege. In 1994, eleven Davidians stood trial in San Antonio — and the jury acquitted every one of them of the murder and manslaughter charges arising from the agents' deaths. Several were convicted of lesser counts and served long sentences; all were released by 2013. The 1996 House report was sharply critical of both agencies.
+
+And still, one question would not die — because in August 1999, six years late, the government admitted something. The FBI had fired pyrotechnic tear-gas rounds on 19 April. Flammable rounds. After years of official denials. They had simply never been disclosed. It was the non-disclosure that detonated.
+
+Reno appointed former Senator John C. Danforth as Special Counsel. His inquiry read some two point three million pages, interviewed over a thousand witnesses, and re-flew the infrared tape in a full-scale re-enactment. In 2000, Danforth concluded — his words — "with 100 percent certainty": government agents did not start the fire; Davidians set it, deliberately, in several locations. Agents did not shoot at the Davidians on 19 April — the flashes critics read as gunfire on that tape were, his re-enactment found, sunlight glinting off debris. The three pyrotechnic rounds were real — fired at a concrete pit seventy-five feet from the living quarters, about four hours before the fire; they neither caused it nor fed it. No massive conspiracy, no cover-up — only officials criticised for the silence. Responsibility, Danforth said, rested with Koresh and certain Davidians.
+
+The fire's shadow reached further than Texas. Timothy McVeigh had stood at the siege perimeter as a spectator. On 19 April 1995 — the second anniversary, chosen — he bombed the federal building in Oklahoma City and killed one hundred and sixty-eight people, citing Waco as a motive.
+
+The site itself went quiet. The ruins were bulldozed about two weeks after the fire; nothing of the original building stands above its foundations. In 1999, survivors including Clive Doyle built a small chapel there. Today the seventy-seven acres hold that chapel, memorial stones for the Davidians who died, a memorial to the four ATF agents, the old foundations, and the pool shell. Visitors still come; every 19 April, people gather. Doyle led the remaining Davidians until his death in June 2022. A handful of believers remain, still regarding Koresh as a prophet, still waiting. Thibodeau still gives interviews, still contests the official account of the fire.
+
+Fifty-one days of talking ended in a single morning of fire. The inquiries have closed. The verdicts are written. And still, on a quiet piece of Texas grass, the two sides of that driveway have never agreed on the question that was asked first: who lit it?
+
+---
+
+## SCRIPT FACT MAP
+
+- PART 1 — Brief §1 (place and group; 77 acres, Elk/McLennan County, 13 miles from Waco; Davidian origins; "Babylonians" teaching per DOJ); §7 (19 April fire, wind, 76 dead) for the cold-open scene.
+- PART 2 — Brief §2 (Howell/Koresh biography, 1987 gunfight and trials, 1990 name change and Seven Seals teaching, 13 children/DNA, allegations stated as allegations).
+- PART 3 — Brief §3 (June 1992 ATF investigation, sheriff's reports, undercover house, Robert Rodriguez, 25 Feb 1993 warrants).
+- PART 4 — Brief §4 (lost surprise via David Jones; Rodriguez warning and quoted words per U.S. v. Branch; Treasury verdict quoted; ~9:30 raid, ~76 agents; first-shot dispute per §9.1; two-hour battle; ceasefire; 4 ATF dead named, wounded given as attributed range, 6 Davidians dead; FBI takeover).
+- PART 5 — Brief §5 (51 days; ~215 negotiation hours/~54 people; ~668 FBI personnel per DOJ, ~900 total per Britannica; ~126 inside incl. 46 children as published estimate; Noesner/Sage/Van Zandt/Ricks/Schneider; 35 released — 14 adults, 21 children; 2 March broadcast and broken promise; no releases after 23 March).
+- PART 6 — Brief §5 (pressure tactics, Rogers/Jamar, Noesner's on-record objection, scholars' warning — presented as documented disagreement); §5 (Seven Seals manuscript; Thibodeau claim attributed and contested); §6 (12 April plan to Reno, Hubbell–Sage call 15 April, Clinton backing, 17 April approval for 19 April, 48-hour plan, contingency clause); §9.6 (child-abuse rationale timing, disputed).
+- PART 7 — Brief §7 (~6:00 a.m. gas insertion; Davidians fired on CEVs per DOJ/Danforth; FBI no-shots position; ~400 canisters per Britannica; ~12:07 fire, three ignition points per arson investigators/Danforth; fire engines held back; nine named-class survivors; Koresh and Schneider gunshot deaths; Danforth finding on Davidians shooting their own; death figures attributed — 76 dead, 75/76 bodies, children "at least 25" per script rule); §9.2 (fire-origin dispute, both sides, Craddock evidence); totals 82 + 4 = 86 per §7.
+- PART 8 — Brief §8 (1993 reviews; 1994 trial acquittals and releases by 2013; 1995–96 House report; August 1999 pyrotechnic admission; Danforth appointment, method, and six conclusions incl. "100 percent certainty," pit 75 ft / ~4 hrs; McVeigh/Oklahoma City legacy); §9.3 (FLIR flashes — Danforth re-enactment vs survivor dispute); §11 (site bulldozed, 1999 chapel, memorials, foundations and pool shell, anniversary gatherings, Doyle d. June 2022, Thibodeau still contesting, remaining believers).
