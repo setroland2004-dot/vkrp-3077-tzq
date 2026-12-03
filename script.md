@@ -1,49 +1,213 @@
-# Film #28 — MARY CELESTE — Locked Narration Script
-Narrator: Liam (one voice throughout). Quotes are read by the narrator with spoken attribution.
-Date convention: 4 December 1872 (land time) throughout.
+# Film #29 — BTK (Dennis Rader)
+## Locked narration script — narrator: Liam
 
-## PART 1 — THE DISCOVERY
+---
 
-How does a sound ship, with her cargo untouched, her boats' worth of food still aboard and no mark of violence anywhere on her, sail four hundred miles across the Atlantic with nobody on board at all?
+## PART 1 — THE DISK
 
-It is about one o'clock in the afternoon. The 4th of December, 1872. Midway between the Azores and Portugal, a brigantine is coming unsteadily toward the Dei Gratia. Her sails are oddly set, and she answers no signal. Morehouse watches her — and nobody, nobody at all, can be seen on her deck. Morehouse sends his first mate, Oliver Deveau, and second mate John Wright, across in a boat. They climb aboard. No one. Below, the cabins are wet and untidy, but otherwise in reasonable order. Belongings undisturbed. A sheathed sword under the captain's bed. Her cargo of alcohol is intact. Food and water for six months aboard. The detail is the story. Sails partly set, in poor condition, some missing. Rigging damaged. The main hatch secure — but the fore and lazarette hatches open, covers lying beside them. The binnacle, the compass housing, shifted, its glass broken. One of her two pumps taken apart. A sounding rod — for measuring water in the hold — abandoned on deck. Water in the hold: three and a half feet. Significant, Deveau will testify — but not alarming, and not enough to sink her. And her only boat — a small yawl — is gone. So are most of her papers, and the captain's chronometer and sextant. Belongings left. Cargo left. Navigation instruments taken. Does that read like a massacre? Or like people who meant to come back? Morehouse splits his crew of eight: Deveau and two seamen will sail her six hundred nautical miles to Gibraltar. Three men, on a ship ten people had left. And she lets them sail her.
+He asked the police, in writing, whether a floppy disk could be traced to the computer that made it — so why did the disk he sent them nine days before his arrest carry his own first name, and the name of his church?
 
-## PART 2 — THE SHIP
+Hold on that question. Because the answer is sitting in a television station's mail.
 
-What ship was this, that three strangers could work her into port? She begins at Spencers Island, Nova Scotia, in the yard of Joshua Dewis. Launched on the 18th of May, 1861, registered at Parrsboro under her first name. Amazon. A brigantine, ninety-nine feet long. From the start she collects mishaps. On her maiden voyage her first captain, Robert McLellan, falls ill with pneumonia and dies, on the 19th of June, 1861. Parker takes command. She collides with fishing gear off Maine, and later runs into and sinks a brig in the English Channel. In November 1861 she is painted entering Marseilles — the only contemporary picture of her that survives. Years under her next captains are recalled as uneventful. Hold that word. Then, in October 1867, a storm drives her ashore at Cape Breton Island, so badly damaged her owners abandon her as a wreck. In November 1868 the American mariner Richard Haines buys her for one thousand, seven hundred and fifty dollars, spends eight thousand, eight hundred and twenty-five restoring her, and in December registers her in New York under a new name. Mary Celeste. Is a renamed wreck a cursed ship — or one that has already survived the worst the sea usually does? Seized by Haines's creditors in 1869, she passes to a consortium headed by James Winchester. Early in 1872 comes a ten-thousand-dollar refit: lengthened to a hundred and three feet, a second deck added, tonnage up to two hundred and eighty-two. On the 29th of October, 1872, Winchester holds six of her twelve shares — and four belong to her new captain.
+It is 16 February 2005, in Wichita, Kansas. A package arrives at KSAS-TV, the Fox station. Inside: a letter. A gold-coloured necklace. A photocopy of a novel's cover. And a purple floppy disk — one point four four megabytes, the kind the world had already stopped using.
 
-## PART 3 — THE PEOPLE
+A forensic examiner opens the disk. There is a Word document on it. And in the properties of a Word document on the disk — a document the disk still carried — there are two names. Who last saved it: "Dennis." And the organisation: "Christ Lutheran Church."
 
-Benjamin Spooner Briggs. Thirty-seven. Born on the 24th of April, 1835, at Wareham, Massachusetts, son of a sea captain. An observant Christian, highly regarded in his profession. Anne MacGregor, interviewing his descendants a century later, found, in her words, there was never a question that he would do something irrational. Yet consider his position. He has thought of leaving the sea. Instead, he and his brother Oliver each put their savings into a ship. His money is in this hull. This is his first voyage in her command, her first since the refit — and he must judge her sound, or sinking, with his family aboard. For his wife, Sarah Elizabeth Briggs, sails with him — and this time they bring their daughter, Sophia Matilda. Two years old. Their son Arthur, seven, stays home in Marion, to attend school. One child aboard. One child ashore. Remember that, when theories start spending these lives cheaply. Before sailing, Briggs writes home that he is eminently satisfied with ship and crew, adding on the 3rd of November, in his own words: "our vessel is in beautiful trim and I hope we shall have a fine passage." A fine passage. His crew of seven he chose, the sources say, with care: first mate Albert Richardson, described as capable enough to command a ship of his own; second mate Andrew Gilling; steward Edward Head; and four German seamen from the Frisian Islands — Volkert Lorenzen, his brother, Arian Martens and Gottlieb Goudschaal — called in a later testimonial, quote, "peaceable and first-class sailors." Ten people in all. The eleventh figure never sails on her: David Morehouse, of the Dei Gratia. Did the two captains know each other? Careful sources say they likely knew each other casually. The stronger story — close friends who dined together the night before — rests on Morehouse's widow's recollection, fifty years later. Likely acquainted. That is as far as evidence goes.
+A search follows. The church is real. Its council president is real. His name is Dennis Rader.
 
-## PART 4 — THE VOYAGE AND THE LAST ENTRY
+But a name is not proof. The men hunting this killer know it — because for thirty-one years, every letter he sent them was two things at once. Evidence. And a taunt.
 
-On the 20th of October, Briggs is at Pier 50, New York, supervising the loading. The cargo: one thousand, seven hundred and one barrels of denatured industrial alcohol, consigned to Genoa. On Tuesday the 5th of November she leaves Pier 50, and anchors off Staten Island, the weather uncertain. There Sarah sends a last letter to her mother-in-law, writing of the boy at home: "Tell Arthur, I make great dependence on the letters I shall get from him." Letters she will never get. On the 7th of November the weather eases, and Mary Celeste enters the Atlantic. Eight days later the Dei Gratia follows her east. It is a hard crossing — two weeks of heavy weather to the Azores. Then — the log, found in the mate's cabin. Its final entry is dated the 25th of November. It places her off Santa Maria Island, in the Azores — within sight of it, about six miles off. Land, right there. And the entry records — nothing unusual. No alarm. No damage. Just a position, on an ordinary morning, six miles from land. After that — silence. No further entry, and no message anywhere aboard. Nine days later she is found, four hundred nautical miles east, empty. Whatever happened, happened at, or after, a morning when a captain could see land — and chose, or was forced, to put ten people into one open boat. What makes a man do that, with his wife and two-year-old beside him? Hold the question. First, the ship must face a court.
+That was the dilemma, in the first minute of this case and in its last: the killer who writes gives you the rope — and chooses, every time, how much rope to give.
 
-## PART 5 — THE GIBRALTAR INQUIRY
+So how did a man careful enough to survive three decades of hunting come to post the police his own name? The answer starts where he started. In 1974.
 
-Dei Gratia reaches Gibraltar on the 12th of December. Mary Celeste arrives the next morning, impounded by the Vice-Admiralty Court. Deveau, who brought her in, writes to his wife: "I shall be well paid for the Mary Celeste." Hearings open on the 17th of December, before Chief Justice Sir James Cochrane. But Frederick Solly-Flood, Attorney General of Gibraltar, who conducts it, becomes convinced — unalterably, the record says — that a crime has been committed. On the 23rd of December the ship is examined. John Austin, Surveyor of Shipping, with diver Ricardo Portunato, reports bow cuts believed made by a sharp instrument; apparent blood traces on the captain's sword; and no sign of storm-battering — a vial of sewing-machine oil still stands upright. No trace of fire or explosion. No evidence of collision or grounding. Royal Navy captains support Austin, reporting rail stains that might be blood and a mark possibly made by an axe. Might be. Possibly. Notice those words. On the 22nd of January, 1873, Flood sends London his conclusion: the crew got at the alcohol, murdered the Briggs family and officers in a drunken frenzy, cut the bows to fake a collision, and fled in the yawl. Winchester, arriving to seek his ship's release, finds himself suspected of hiring a crew to kill Briggs — and on the 29th of January testifies to Briggs's high character. Then the evidence turns. Scientific analysis shows the stains were not blood. Not blood. A report by Captain Robert Shufeldt, United States Navy, concludes the bow marks were not man-made, but the sea's natural action on the timbers. And the cargo was denatured alcohol — poisonous to drink. Flood's frenzy needs men drinking poison. With nothing left, Flood reluctantly releases the ship on the 25th of February, 1873. No finding of foul play. No one charged. She sails for Genoa on the 8th of March. The salvage award, decided on the 8th of April, is one thousand, seven hundred pounds — framed in the court summary as about one-fifth of the value of ship and cargo, and by Smithsonian Magazine as one-sixth of the forty-six thousand dollars for which they were insured. Two bases. Two fractions. Never blended. It was far less than expected, and the judge's harsh closing words on Morehouse carried, Brian Hicks has written, an implication of wrongdoing — leaving his crew under suspicion in public opinion forever. An implication, not a finding. This story lives in that difference.
+---
 
-## PART 6 — THE THEORIES, WITH THEIR EVIDENCE
+## PART 2 — WICHITA, 1974
 
-So — what happened? Every theory here carries its evidence status, spoken aloud. Foul play first. Mutiny. Status: no supporting evidence, its props removed — the blood was not blood, the alcohol was poison, no signs of violence were found aboard. Piracy. Status: unsupported, effectively ruled out by her condition. Pirates loot. Nothing was looted. A salvage or insurance conspiracy. Status: no evidence — no partnership beyond likely acquaintance, the over-insurance allegation refuted. In 1925 John Gilbert Lockhart proposed that Briggs himself, in religious mania, killed everyone, then himself. Status: withdrawn by its proposer, after he apologised to Briggs's descendants. Now turn it around. What if the abandonment was a decision — and the disaster came after, in the boat? Deveau offered the first version: a false sounding. Status: plausible, unproven — the best-supported family of explanations in the record. The pieces sit where testimony put them: a sounding rod abandoned, a pump taken apart, three and a half feet of water in a hold packed too full of barrels to judge by eye. Britannica develops the same line — a faulty reading, an ineffective pump, a captain who believes his ship is foundering; a mishap in the boat then kills all ten. No proof survives. The leading modern reconstruction builds on it. In 2007 Anne MacGregor, with oceanographer Phil Richardson, proposed fouled pumps; a faulty chronometer leaving Briggs a hundred and twenty miles west of where he believed he was; and drift modelling showing she could have sailed herself from Santa Maria to where she was found. Status: a reconstruction, not a finding. The cargo theory next. Alcohol vapour — a scare, or a traceless explosion. Briggs's cousin Oliver Cobb proposed it early. In 2006 Dr Andrea Sella, of University College London, exploded gas in a model hold on television — a pressure wave and flame ball, with no soot or scorching. Status: physically possible, not evidenced as the event. Against it: the main hatch was secured, no fumes were reported, no trace of explosion was found, and the nine barrels empty at Genoa were porous red oak, not white oak. The rest, quickly, labelled honestly. A waterspout: speculative, no direct evidence. A seaquake: speculative, nothing recorded. An iceberg: improbable on the hydrographical evidence. Drifting onto the Dollabarat reef while becalmed: speculative — Begg notes its weakness: becalmed, every sail would be set; many were furled. Cobb's addition — the yawl towed astern on a line, until the line parted? Status: a guess, layered on a guess. No tow-line was found, or testified to. The fringe, finally. A giant squid, proposed in 1904: fiction-grade speculation. Atlantis, the Bermuda Triangle, alien abduction: no evidence — and, for the Triangle, the wrong ocean. That is the whole board. Not one theory proven.
+Wichita, Kansas. January 1974.
 
-## PART 7 — THE LEGEND-MAKERS
+On the morning of 15 January, at 803 North Edgemoor Street, Joseph Otero, thirty-eight, and his wife Julie Otero, thirty-three, are killed in their own home. With them, their son, Joseph Otero the second, aged nine. And their daughter, Josephine Otero, aged eleven.
 
-If the evidence is that thin — why does everyone know this ship? Because the legend was manufactured, and its makers can be named. Even her name was changed by fiction. The "Marie" the world uses comes from a story: "J. Habakuk Jephson's Statement," published anonymously in the Cornhill Magazine in January 1884. Its author is a twenty-five-year-old ship's surgeon, Arthur Conan Doyle — years before Sherlock Holmes. In his story the captain is Tibbs, the voyage 1873, with invented passengers and a fanatic engineering murders and a diversion to West Africa. None of it is testimony. Doyle did not expect to be taken seriously — yet Horatio Sprague, the American consul at Gibraltar, inquired whether any of it might be true. An official, looking for a fiction's facts. The newspapers had already begun. In June 1883 a Los Angeles Times retelling has, quote, "the fire was burning in the galley" and "the dinner was standing untasted and scarcely cold." Neither is in the testimony. From it grow the half-eaten meals, the still-warm tea, the pipe mid-smoke — and the ghost ship with every sail perfectly set. Testimony says the opposite: sails torn and missing, cabins wet, the log nine days cold. Then come the survivors who never existed. In 1913 the Strand Magazine carries Abel Fosdyk, claiming a platform collapse and sharks — getting Briggs's name, Sophia's age and the crew's number all wrong. In the nineteen-twenties Laurence Keating, as "John Pemberton," sells another survivor tale, believed by a great newspaper. A hoax. In 1924 a Captain Lucy's tale of gold on a derelict names an informant in no crew list. Because every invented survivor pushed the real ten people out of their own story. The legend did not fill the silence. It replaced them.
+The family's three older children find them, coming home from school.
 
-## PART 8 — HER LATER FATE, AND THE EMPTY SHIP
+This film will not linger on the scene. What matters for the investigation is what it left behind. The telephone line had been cut. And biological evidence was recovered — evidence police kept, carefully, for thirty years. Hold that fact. In 2005, it is the thread this whole case is pulled in by.
 
-And the ship? The legend says she vanished in 1872. She did not. She delivers her cargo at Genoa, and reaches New York on the 19th of September, 1873. The bloodshed stories make her unpopular, and in February 1874 she is sold at a considerable loss. She works West Indian and Indian Ocean routes, losing money. In 1880 she is sold to a Boston partnership. And then, at last, a real crime. In November 1884 her captain, Gilman Parker, conspires with Boston shippers: a worthless cargo, manifested as valuable, insured for thirty thousand dollars. He sails for Port-au-Prince on the 16th of December, and on the 3rd of January, 1885, deliberately runs her onto the well-charted Rochelois Bank reef, by Gonâve Island, ripping her bottom out. He rows ashore, sells the salvageable cargo to the American consul for five hundred dollars, and claims. The consul reports it almost worthless. The insurers investigate. In July 1885, in Boston, they are tried for conspiracy to commit insurance fraud; Parker is also charged with barratry — wilfully casting away the ship — then a capital offence. The jury cannot agree. The claims are withdrawn, the barratry charge deferred, and Parker goes free — to die in poverty three months later. The ship stays on the reef — or does she? In August 2001 an expedition led by Clive Cussler, for the National Underwater and Marine Agency, announces her remains found in that reef, identified by archaeologist James Delgado on dimensions, fastenings and sheathing. Then come the tree rings. Tree-ring tests by Scott St George, of the Geological Survey of Canada, show its wood came from trees still growing in 1894. That timber cannot have been part of her. Status of the 2001 identification: disputed, not sustained on the tree-ring evidence. Even her grave will not certify itself. So the record ends where it began. Ten people. A sound ship. A boat never found. No bodies, no message, no sighting, ever. The court found no crime; the analysis removed the blood. The theories remain theories — labelled, none proven. What is left is the fact the sea delivered in December 1872: a ship that kept her cargo, provisions and belongings — and sailed on, four hundred miles, with nobody on board at all.
+A quadruple murder. A family. Two children.
+
+Then, in April, it happens again. Kathryn Bright, twenty-one, is attacked in her home on East 13th Street. Her brother Kevin, nineteen, is shot — and survives. He escapes.
+
+Kathryn Bright dies of her wounds in hospital.
+
+And then — the letter.
+
+In October 1974, a tip directs the *Wichita Eagle* to a letter hidden inside an engineering textbook in the Wichita Public Library. The letter gives details of the Otero murders that only the killer could know. It threatens more killings. And it gives him the name he will demand for the rest of his life.
+
+"The code words for me will be… bind them, torture them, kill them, B.T.K."
+
+Bind. Torture. Kill. His words. His coinage. His signature.
+
+A killer has introduced himself to a city — in writing, in a library book. Why write at all? Because from the very beginning, the writing was not a mistake he kept making. The writing was the point.
+
+---
+
+## PART 3 — THE NAME HE GAVE HIMSELF
+
+Nearly three years pass. No credited letter. No confirmed killing. Then the bursts begin again — because the pattern of this case was never continuous. It was bursts, then silence.
+
+On 17 March 1977, Shirley Vian, twenty-four, is killed in her home on South Hydraulic Street. Her three young children are in the house, locked in a bathroom. They are not physically harmed. They get out, and raise the alarm, after he has gone.
+
+On 8 December 1977, Nancy Fox, twenty-five, is killed in her home on South Pershing Street. The telephone line is cut.
+
+Then the killer does something no investigator forgets. He telephones the police himself — from a pay phone — and reports Nancy Fox's murder. He gives the address. He directs them to the body. The call is recorded. In 1979, police will release that recording, hoping someone recognises the voice. No one credibly does.
+
+In January 1978, a poem about Shirley Vian arrives at the *Eagle*, printed with a child's rubber-stamp set. Through a newspaper error, it is mishandled — and that, in the standard account, pushes him to write to television instead.
+
+In February 1978, the letter reaches KAKE-TV. He claims the Oteros. Shirley Vian. Nancy Fox. And one further victim, unnamed — understood to be Kathryn Bright, whom he does not name, plausibly, investigators have suggested, because her brother survived to contradict him. That explanation is offered, not proven.
+
+And in that letter is the sentence that explains the whole campaign: "How many people do I have to kill before I get a name in the paper or some national attention."
+
+After it, Wichita's police chief confirms publicly what the city already fears. There is a serial killer, claiming seven murders.
+
+He has his name in the paper now. So why, within two years, does the voice go silent for a quarter of a century?
+
+---
+
+## PART 4 — THE LONG SILENCE
+
+In 1979, he waits inside the home of Anna Williams, sixty-three, intending to kill her. She comes home far later than he expects. He leaves. Afterwards, packages arrive — for her, and for KAKE — with a poem about the night she did not appear.
+
+After 1979, the credited communications stop. But the killing, the record shows, had not stopped.
+
+In 1984, a hand-picked Wichita team — eight investigators, working in secret, known by the nickname "the Ghostbusters" — reworks the entire file. The murders cluster within roughly three and a half to four miles of each other. This killer is local, operating on home ground. A letter was photocopied at the Wichita State University library. Blood and saliva are collected from more than two hundred suspects; all but a handful are cleared. A detective named Ken Landwehr works that case. Remember his name. He will still be on it twenty years later.
+
+On 27 April 1985, Marine Hedge, fifty-three, is killed. She is his neighbour in Park City. Her body is found days later, away from her home. At the time, no one publicly connects her death to BTK.
+
+On 16 September 1986, Vicki Wegerle, twenty-eight, is killed in her home. Her young son is in the house, and is not physically harmed. Her husband will live for years under a cloud of suspicion in her unsolved murder.
+
+On 19 January 1991, Dolores Davis, sixty-two, is killed. Her body is found on 1 February, under a bridge.
+
+Dolores Davis is the last confirmed murder. After her: thirteen years without a confirmed killing. Through most of that time, one disputed item only — a letter in January 1988, in BTK's name, denying a different family's murders. Whether it was really from him has never been settled. It is counted in neither campaign, and this film counts it in neither.
+
+Why did he stop? That is not established. After his arrest he offered explanations — family, work, age.
+
+By the late nineteen-nineties, the case is cold. Many in Wichita assume the killer is dead, or in prison, or gone. They are wrong about one thing only. He is still there — hiding inside the most ordinary life in Kansas.
+
+---
+
+## PART 5 — THE ORDINARY LIFE
+
+Dennis Lynn Rader is born on 9 March 1945, in Pittsburg, Kansas, and raised in Wichita.
+
+From 1966 to 1970 he serves in the United States Air Force — a mechanic, an antenna installer, posted across America and overseas. He comes home a staff sergeant. In 1971 he marries Paula Dietz, at Christ Lutheran Church. They have two children, a son and a daughter.
+
+He works in a supermarket meat department. He assembles camping equipment at the Coleman Company — and investigators later note a plain overlap: Julie Otero and Kathryn Bright also worked for Coleman. A noted connection. Not a proven method of choosing anyone.
+
+He studies while he offends. An associate degree in electronics in 1973. And in 1979 — the year the letters stop — he graduates from Wichita State University with a degree in the administration of justice.
+
+From 1974 to 1988, he works for ADT Security Services, installing home alarms across the Wichita area — in many cases, documented, for householders frightened by the BTK murders themselves.
+
+From 1991, he is a compliance officer for Park City — animal control, housing, ordinances. Residents describe him as rigid. Sometimes overzealous.
+
+And all the while: the church. A member of Christ Lutheran Church for about thirty years. Elected president of its congregation council. A Cub Scout leader. His son becomes an Eagle Scout.
+
+Rader later said that from his youth he had violent fantasies, and that he had harmed animals. His claims about himself, made after his arrest — not verified biography, reported here only as what investigators were told.
+
+Was the ordinary life the cover for the crimes — or were the crimes the secret the ordinary life was built to carry? The record shows both lives, in parallel, in the same streets, for thirty years. It does not show a moment where one becomes the other.
+
+The cover holds until January 2004. Then a newspaper, meaning no harm at all, knocks on it.
+
+---
+
+## PART 6 — THE RETURN
+
+January 2004. Thirty years since the Otero murders.
+
+The *Wichita Eagle* publishes a retrospective. The case is unsolved; the article speculates the killer might be dead, or in prison. By Rader's own later account, that coverage stirred him to respond. The sequence is verified. The provocation is his account of it.
+
+On 19 March 2004, a letter reaches the *Eagle*. The return name reads "Bill Thomas Killman." B. T. K.
+
+Inside: a photocopy of Vicki Wegerle's driver's licence — taken from her home in 1986 — and photographs only her killer could hold. In one envelope, an eighteen-year-old unsolved murder is proved to be his, by him.
+
+A new task force forms, under Lieutenant Ken Landwehr — the same officer who worked the Ghostbusters file in the nineteen-eighties. Over eleven months it will follow more than five thousand six hundred tips, and collect around fifteen hundred DNA samples.
+
+Eleven communications arrive in eleven months. A word-search puzzle, and a chapter list for a book he calls "The BTK Story." A package taped to a stop sign, with a written account of the Otero murders. A package in the library drop box, carrying a claim about a young man's death that investigators examine — and do not credit. A claim by Rader is not a victim.
+
+An envelope in a delivery drop box: an autobiography with many true details of his life and a poem threatening Landwehr himself.
+
+And packages this film will describe, and never show. In Murdock Park, in December: Nancy Fox's driver's licence, kept since 1977 — and a doll, arranged as a mock-up of her murder. In February, in a cereal box at a rural location: another doll, representing Josephine Otero, a child of eleven. These were police exhibits.
+
+In January 2005, he leaves a cereal box in the bed of a pickup truck in a Home Depot car park. The owner, thinking it rubbish, throws it away. Police recover it from the trash. Car-park cameras have caught a distant figure, and a black Jeep Cherokee.
+
+The task force now knows what he drives.
+
+---
+
+## PART 7 — THE TRAP
+
+He asks it in writing, and plainly: "Can I communicate with a floppy and not be traced to a computer? Be honest."
+
+He sets the method of reply himself. If it is safe, police are to place a classified advertisement in the *Wichita Eagle*, reading: "Rex, it will be OK."
+
+Landwehr's task force places the ad. "Rex, it will be ok."
+
+He later tells Landwehr he trusted that answer. His reported words for the disk are five: "The floppy did me in."
+
+On 16 February 2005, the package reaches KSAS-TV. The letter. The necklace. The novel cover. And the purple floppy disk.
+
+The examiner reads the disk. A Word document. Its properties. Last saved by "Dennis." Organisation: "Christ Lutheran Church."
+
+A search on the church and the name produces the president of the church council. Dennis Rader.
+
+The vehicle first. At Rader's Park City home, there is a black Jeep Cherokee — the vehicle type the Home Depot cameras caught.
+
+Surveillance next. For days, between the disk and the arrest, he is watched.
+
+Then the step that closes the case. Under a court order, investigators obtain a DNA sample from the medical records of Rader's daughter, Kerri — held from her time at Kansas State University. She does not know. She will learn who her father is from a federal agent at her own door, on the day of the arrest.
+
+The sample is compared against the biological evidence recovered from the Otero home in 1974 — kept, labelled, and waited with for thirty-one years. The result is a familial match. The DNA from 1974 comes from a close biological relative of Kerri Rawson. Her father.
+
+On 25 February 2005, shortly after noon, Dennis Rader drives home for lunch. He does not get there.
+
+---
+
+## PART 8 — THE ACCOUNTING
+
+He is arrested in a traffic stop near his Park City home. Wichita police, the Kansas Bureau of Investigation, the FBI and the ATF search his home and vehicles, and seize his computers and the kept evidence of his crimes.
+
+He talks to investigators for more than thirty hours. He confesses to ten murders. "How come you lied to me?"
+
+He is charged with ten counts of first-degree murder. There can be no death penalty: Kansas had none in force during the years of these murders, and the law cannot be applied backwards. Life imprisonment is the maximum.
+
+On 27 June 2005 — the day his trial is to begin — he changes his plea. Guilty, on all ten counts.
+
+Kansas law requires a factual basis for such a plea. So, before Judge Gregory Waller, he must account for each murder in his own words. He does. His accounts match details never publicly released. That colloquy stands in the public record — noted here for its legal role, and not quoted.
+
+Sentencing follows on 18 August 2005. And there, at last, the centre of the room changes. The victims' families speak — impact statements about the years of not knowing, the years of suspecting the wrong people, and the knock that finally came in 2005.
+
+Then Judge Waller sentences him: ten consecutive life terms — nine with parole eligibility after fifteen years, one, the Davis count, after forty. A minimum of one hundred and seventy-five years before eligibility. Earliest possible release: 26 February 2180.
+
+He is taken to El Dorado Correctional Facility. He is there still.
+
+His daughter Kerri Rawson becomes a victims' advocate and an author. And the questions do not entirely end. In 2023, an Oklahoma sheriff names Rader his prime suspect in the 1976 disappearance of Cynthia Dawn Kinney, sixteen, of Pawhuska, whose body has never been found. District Attorney Mike Fisher states publicly that the evidence shared with him does not support a charge — nothing rising even to reasonable suspicion. Rader denies involvement. No charge has been filed. An investigation is not a finding; this film leaves that case where the record leaves it: open, and unproven.
+
+Ten murders are proven. Ten names are known. Joseph Otero. Julie Otero. Kathryn Bright. Shirley Vian. Nancy Fox. Marine Hedge. Vicki Wegerle. Dolores Davis. And Joseph and Josephine Otero, nine and eleven — named last, so the film ends, as it should, on the victims and not on him.
+
+He asked whether a disk could be traced. It could. And the name it carried was not only his.
+
+It carried the name of his church — where he married, where he worshipped for thirty years, where he led the council that trusted him. In two small fields of a document's properties, the disk read out the whole double life at once: Dennis. And Christ Lutheran Church.
+
+He wrote his own name on the evidence. And posted it.
+
+---
 
 ## SCRIPT FACT MAP
 
-- PART 1 — Brief §4: discovery 4 Dec, Dei Gratia/Deveau/Wright, exact testified condition, missing yawl/papers/chronometer/sextant, salvage run to Gibraltar.
-- PART 2 — Brief §1: Spencers Island, Amazon 1861, McLellan, Parker/Thompson, 1867 wreck, Haines purchase/1868 rename, 1869 seizure, 1872 refit, 29 Oct 1872 shares.
-- PART 3 — Brief §2: Briggs, MacGregor quote, Sarah/Sophia/Arthur, 3 Nov letter quote, crew + testimonial, Morehouse ("likely knew each other, if only casually"; dinner = widow's ~50-years-later recollection only).
-- PART 4 — Brief §3–§4: Pier 50, 1,701 barrels denatured alcohol for Genoa, 5 Nov/Staten Island/Sarah's letter quote, 7 Nov sailing, Dei Gratia 15 Nov, last log entry 25 Nov off Santa Maria ~6 miles, nothing unusual. Entry hour NOT narrated (§10.1 disputed).
-- PART 5 — Brief §5: impounding, Deveau letter quote, 17 Dec hearings, Cochrane, Solly-Flood, press quote, Austin/Portunato 23 Dec, Navy captains, Flood 22 Jan 1873 conclusion, Winchester, stains NOT blood, Shufeldt report, release 25 Feb 1873, no finding; award 8 Apr 1873 stated BOTH ways attributed (£1,700 ≈ one-fifth of ship+cargo value, court summary; one-sixth of $46,000 insured value, Smithsonian), never blended; Hicks.
-- PART 6 — Brief §7 A–D, each theory's status spoken (mutiny: no supporting evidence; piracy: unsupported/effectively ruled out; conspiracy: no evidence; Lockhart: withdrawn by proposer; false sounding: plausible, unproven, best-supported family; MacGregor/Richardson: reconstruction, not a finding; vapour/Sella 2006: physically possible, not evidenced; waterspout/seaquake: speculative; iceberg: improbable; Dollabarat: speculative, Begg's weakness noted; tow-line: guess on guess; squid/fringe: fiction-grade/no evidence, Triangle wrong ocean) + §4 nine red-oak barrels empty at Genoa.
-- PART 7 — Brief §8, framed explicitly as later invention: Doyle 1884 "Marie"/Jephson, Sprague inquiry, 1883 Los Angeles Times warm-food invention, fully-set-sails myth vs testimony, Fosdyk 1913, Keating/"Pemberton" hoax, Lucy 1924.
-- PART 8 — Brief §6: Genoa/New York 1873, 1874 sale, Tuthill 1879, 1880 sale, Parker fraud and 3 Jan 1885 Rochelois wreck, Boston trial, Parker death; 2001 Cussler/NUMA claim as DISPUTED (St George dendrochronology) + §10.8 fate of the ten unknown.
-- NOT narrated, per brief: stopped-clock time (§10.4 unverified); last-entry hour (§10.1); spelling variants (§10.5 — narration uses "the Lorenzen brothers" grouping plus single attested forms without asserting uniformity).
+- **Part 1** — Brief §6 items 13–16 (cereal box, the question, the "Rex" ad), §7 (metadata — script-safe wording per Warning 4). Opening line: OPENING_CANDIDATES Candidate 1, verbatim, locked.
+- **Part 2** — Brief §3 items 1–5 (Otero family, ages per Warning 2; Bright, Kevin Bright survivor), §6 item 1 (October 1974 library-book letter, name coinage quotation).
+- **Part 3** — Brief §3 items 6–7 (Vian, Fox, the 1977 call and 1979 release — transcript/document treatment only, no audio), §6 items 2–3 (Shirley Locks poem, KAKE letter, attention quotation), §1 (the name).
+- **Part 4** — Brief §3 (Anna Williams attempt; Hedge; Wegerle, husband's suspicion; Davis), §5 (Ghostbusters, 3½–4-mile cluster, WSU library photocopy, 200+ samples, Landwehr), §6 disputed item (1988 Fager letter — counted in neither campaign), §4 (claims rule).
+- **Part 5** — Brief §2 (birth, USAF 1966–70, marriage at Christ Lutheran, Coleman overlap as noted connection only, education 1973/1979, ADT 1974–88, Park City from 1991, church council presidency, Cub Scouts, self-described inner life attributed as his claims).
+- **Part 6** — Brief §6 second campaign (January 2004 Eagle retrospective with causation wording as briefed; 19 March 2004 Killman letter and Wegerle proof — licence fact in narration only, image never shown; task-force scale per NLEOMF; puzzle; stop-sign package; library drop and uncredited Jake Allen claim; October envelope and threat to Landwehr; Murdock Park and February doll packages described as exhibits in words only, never shown; Home Depot cereal box, surveillance, black Jeep Cherokee). Collage cards excluded entirely per coordinator ruling — not described beyond the package's existence.
+- **Part 7** — Brief §6 item 15 / §7 (the question verbatim as carried in brief; "Rex, it will be ok" ad; "The floppy did me in" attributed via ABA Journal; 16 February 2005 KSAS package contents; corroboration order — vehicle, surveillance, familial DNA via Kerri Rawson's KSU medical sample without her knowledge; arrest 25 February 2005 per Warning 1).
+- **Part 8** — Brief §7 (arrest, searches, 30+ hour interrogation, "How come you lied to me?" via ABA Journal), §8 (no death penalty — not in force 1974–91; guilty plea 27 June 2005; factual-basis colloquy summarised, never quoted at length, per brief §8 and coordinator ruling; sentencing 18 August 2005; families' statements; ten consecutive life terms, 175-year minimum eligibility, earliest release 26 February 2180 per Warning 3; El Dorado), §9 (Kerri Rawson advocacy; 2023 Osage County / Cynthia Dawn Kinney investigation with DA Mike Fisher's pushback attributed, no charges; the unverified name in Warning 5 appears nowhere in this script).
