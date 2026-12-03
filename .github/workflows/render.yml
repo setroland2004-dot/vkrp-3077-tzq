@@ -73,7 +73,7 @@ jobs:
         run: |
           read -r START END <<< "$(python3 -c "
           import os
-          total, n, i = 26584, int(os.environ['NCH']), int(os.environ['CHUNK'])
+          total, n, i = 26932, int(os.environ['NCH']), int(os.environ['CHUNK'])
           base, rem = divmod(total, n)
           start = i * base + min(i, rem)
           end = start + base + (1 if i < rem else 0)

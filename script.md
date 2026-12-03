@@ -1,213 +1,193 @@
-# Film #29 — BTK (Dennis Rader)
-## Locked narration script — narrator: Liam
+# SCRIPT — Film #30: ENTEBBE (1976)
+
+**Series:** Evidence-board documentary slate, film #30 of 50
+**Voice:** Liam (single narrator; all quotes read by the narrator with spoken attribution)
+**Status:** LOCKED — narration script, asset/clip stage. Facts from research/FACT_BRIEF.md only; unsettled items use the brief's §13 script-safe wordings.
+**Length:** 2698 words of narration ≈ 14.2 min at ≈190 wpm.
+**Opening image:** the actual black Mercedes on the C-130 ramp (assets/01_mercedes_commandos.jpg, CC BY-SA 3.0).
 
 ---
 
-## PART 1 — THE DISK
+## PART 1 — THE QUESTION, AND A SUNDAY FLIGHT
 
-He asked the police, in writing, whether a floppy disk could be traced to the computer that made it — so why did the disk he sent them nine days before his arrest carry his own first name, and the name of his church?
+How do you rescue a hundred hostages from an airport 4,000 kilometres away — in a country whose president is helping the men who took them?
 
-Hold on that question. Because the answer is sitting in a television station's mail.
+And what do you do when the hijackers let almost everyone go — and keep only the Jews?
 
-It is 16 February 2005, in Wichita, Kansas. A package arrives at KSAS-TV, the Fox station. Inside: a letter. A gold-coloured necklace. A photocopy of a novel's cover. And a purple floppy disk — one point four four megabytes, the kind the world had already stopped using.
+Night. The old terminal at Entebbe airport, on Lake Victoria. Inside, more than a hundred people lie on the floor, in the heat, as they have for days. Armed men watch the doors; Ugandan soldiers stand outside in the dark. Nobody in that hall knows that four transport planes are already in the air.
 
-A forensic examiner opens the disk. There is a Word document on it. And in the properties of a Word document on the disk — a document the disk still carried — there are two names. Who last saved it: "Dennis." And the organisation: "Christ Lutheran Church."
+Four thousand kilometres north, the crews flying those planes are watching a clock. So is a cabinet in Jerusalem: negotiate, and buy time — or send soldiers further than soldiers have ever been sent, on a plan built from memory and a construction firm's blueprints.
 
-A search follows. The church is real. Its council president is real. His name is Dennis Rader.
+Seven days earlier: Sunday, 27 June 1976.
 
-But a name is not proof. The men hunting this killer know it — because for thirty-one years, every letter he sent them was two things at once. Evidence. And a taunt.
+Air France Flight 139 leaves Tel Aviv for Paris, with a stop in Athens. The aircraft is an Airbus A300, registration F-BVGG; the captain is Michel Bacos. Aboard are some 250 passengers and a crew of twelve.
 
-That was the dilemma, in the first minute of this case and in its last: the killer who writes gives you the rope — and chooses, every time, how much rope to give.
+At Athens, fifty-eight more passengers board — four of them carrying handguns and grenades.
 
-So how did a man careful enough to survive three decades of hunting come to post the police his own name? The answer starts where he started. In 1974.
+Athens airport security was, by later accounts, barely security — an unmanned metal detector, an X-ray screen no one was watching. The four walk through. Two are Palestinians of the Popular Front for the Liberation of Palestine – External Operations, Wadie Haddad's faction: Jayel al-Arja and Fayez Abdul-Rahim al Jaber. Two are West Germans of the Revolutionary Cells: Wilfried Böse and Brigitte Kuhlmann.
 
----
+The aircraft leaves Athens at about half past twelve. Minutes later, in Greek airspace, the four stand up — and Flight 139 is no longer going to Paris.
 
-## PART 2 — WICHITA, 1974
+## PART 2 — SOUTH
 
-Wichita, Kansas. January 1974.
+The hijackers order Captain Bacos south. Not to Beirut. Not to Damascus. South, across the Mediterranean, to Benghazi, in Libya.
 
-On the morning of 15 January, at 803 North Edgemoor Street, Joseph Otero, thirty-eight, and his wife Julie Otero, thirty-three, are killed in their own home. With them, their son, Joseph Otero the second, aged nine. And their daughter, Josephine Otero, aged eleven.
+At Benghazi the aircraft sits for seven hours, refuelling. And there, one passenger gets off. Patricia Martell, a British-born Israeli nurse, feigns a medical emergency — a miscarriage. They release her. She reaches London, and gives British and Israeli intelligence the first first-hand account of the hijackers.
 
-The family's three older children find them, coming home from school.
+Then the aircraft flies on — across the Sahara, across the equator — and at 3:15 in the afternoon on 28 June, more than a day after leaving Tel Aviv, it lands at Entebbe International Airport, in Uganda.
 
-This film will not linger on the scene. What matters for the investigation is what it left behind. The telephone line had been cut. And biological evidence was recovered — evidence police kept, carefully, for thirty years. Hold that fact. In 2005, it is the thread this whole case is pulled in by.
+This was no emergency landing. Entebbe was chosen.
 
-A quadruple murder. A family. Two children.
+Uganda's president, Idi Amin, had been informed of the hijacking. He came to the airport, personally welcomed the hijackers, and placed more than a hundred of his soldiers around it to guard the hostages alongside them. Then he began visiting the hostages almost daily, presenting himself as the mediator working for their release.
 
-Then, in April, it happens again. Kathryn Bright, twenty-one, is attacked in her home on East 13th Street. Her brother Kevin, nineteen, is shot — and survives. He escapes.
+A mediator. With his soldiers on the door.
 
-Kathryn Bright dies of her wounds in hospital.
+Amin welcomed them — whether he had known the plane was coming before it was seized, the record does not prove. What it does show is support, from the first day, in the open.
 
-And then — the letter.
+On 28 June the demands are broadcast: release fifty-three Palestinian and pro-Palestinian prisoners — forty held in Israel, thirteen held in Kenya, France, Switzerland and West Germany — and pay five million dollars for the aircraft. If the demands are not met, the hijackers will begin killing hostages on 1 July.
 
-In October 1974, a tip directs the *Wichita Eagle* to a letter hidden inside an engineering textbook in the Wichita Public Library. The letter gives details of the Otero murders that only the killer could know. It threatens more killings. And it gives him the name he will demand for the rest of his life.
+A deadline, three days away — and a planeload of people in a disused terminal, guarded by the army of the man claiming to be saving them.
 
-"The code words for me will be… bind them, torture them, kill them, B.T.K."
+## PART 3 — THE SELECTION
 
-Bind. Torture. Kill. His words. His coinage. His signature.
+On 29 June, Ugandan soldiers break through a wall of the old terminal, opening a room beside the hall.
 
-A killer has introduced himself to a city — in writing, in a library book. Why write at all? Because from the very beginning, the writing was not a mistake he kept making. The writing was the point.
+Then the hijackers begin reading names.
 
----
+From the passports. One by one. The Israelis — including passengers who hold dual citizenship — are called forward into the adjoining room. Five non-Israeli passengers are forced to join them: two ultra-Orthodox Jewish couples, from the US and Belgium, and a French resident of Israel. At least one Israeli, travelling on another passport, is never identified, and walks free with the wrong group.
 
-## PART 3 — THE NAME HE GAVE HIMSELF
+Jews in one room. Everyone else in the other. Thirty-one years after the Holocaust, the selection is made by, among others, two Germans.
 
-Nearly three years pass. No credited letter. No confirmed killing. Then the bursts begin again — because the pattern of this case was never continuous. It was bursts, then silence.
+Hostage testimony records one moment from that day: as the Israelis filed into the adjoining room, a Holocaust survivor showed Wilfried Böse the camp registration number tattooed on his arm. Böse protested — in the survivor's account, his words were: "I'm no Nazi. I am an idealist."
 
-On 17 March 1977, Shirley Vian, twenty-four, is killed in her home on South Hydraulic Street. Her three young children are in the house, locked in a bathroom. They are not physically harmed. They get out, and raise the alarm, after he has gone.
+The words change nothing. The room is divided — and everyone in both rooms understands what the division means.
 
-On 8 December 1977, Nancy Fox, twenty-five, is killed in her home on South Pershing Street. The telephone line is cut.
+Then, the releases. On 30 June, forty-eight hostages are freed from the non-Israeli group — mainly women with children, the elderly, the sick. Forty-seven are flown to Paris. On 1 July, one hundred more are released and flown to Paris — one hundred and forty-eight people let go, by the standard account.
 
-Then the killer does something no investigator forgets. He telephones the police himself — from a pay phone — and reports Nancy Fox's murder. He gives the address. He directs them to the body. The call is recorded. In 1979, police will release that recording, hoping someone recognises the voice. No one credibly does.
+And on 1 July, as the first deadline arrives, Israel's cabinet announces it will negotiate. The hijackers — with Amin also asking, so he can travel to Mauritius on African Union business — extend the deadline: noon, 4 July.
 
-In January 1978, a poem about Shirley Vian arrives at the *Eagle*, printed with a child's rubber-stamp set. Through a newspaper error, it is mishandled — and that, in the standard account, pushes him to write to television instead.
+Three more days. Nobody says so, but three days is not a detail. Three days is the whole story.
 
-In February 1978, the letter reaches KAKE-TV. He claims the Oteros. Shirley Vian. Nancy Fox. And one further victim, unnamed — understood to be Kathryn Bright, whom he does not name, plausibly, investigators have suggested, because her brother survived to contradict him. That explanation is offered, not proven.
+## PART 4 — THE ONES WHO STAYED
 
-And in that letter is the sentence that explains the whole campaign: "How many people do I have to kill before I get a name in the paper or some national attention."
+When the releases end, 106 people remain in the old terminal — the Israeli and Jewish passengers, and the twelve crew who refused to leave.
 
-After it, Wichita's police chief confirms publicly what the city already fears. There is a serial killer, claiming seven murders.
+The crew refused to leave: they were free to board the aircraft to Paris with everyone else. Captain Michel Bacos insisted on staying while any of his passengers were held — and all twelve of his crew stayed with him. 
 
-He has his name in the paper now. So why, within two years, does the voice go silent for a quarter of a century?
+Among the passengers was Ilan Hartuv, travelling with his mother — in the terminal, an informal go-between, keeping the record that would later testify to everything. His mother was Dora Bloch, an Israeli who also held British citizenship, travelling to a family wedding in New York — in her seventies, by every account.
 
----
+On 2 July, Dora Bloch choked on food lodged in her throat, and was taken to Mulago Hospital in Kampala. It saved her from nothing: she was not at the terminal on the night of the raid, and no plan reaches a hospital bed in Kampala.
 
-## PART 4 — THE LONG SILENCE
+On the evening of 4 July, after the raid, a British official, Peter Chandley, visited her and found her alive. That night she was taken from her bed and murdered, on Idi Amin's orders. Henry Kyemba, Amin's former health minister, later testified she was dragged from her bed by two army officers acting on those orders; declassified British documents name four men, among them Farouk Minawa, head of Amin's secret police. On 12 July the British government told Parliament there was, in its words, "little doubt" she had been taken that night and was no longer alive.
 
-In 1979, he waits inside the home of Anna Williams, sixty-three, intending to kill her. She comes home far later than he expects. He leaves. Afterwards, packages arrive — for her, and for KAKE — with a poem about the night she did not appear.
+Her remains were found in 1979, after Amin fell, near a sugar plantation outside Kampala; she was buried in Jerusalem.
 
-After 1979, the credited communications stop. But the killing, the record shows, had not stopped.
+The rescue, when it came, would be counted a triumph. Her name is the reason it can never be counted a complete one.
 
-In 1984, a hand-picked Wichita team — eight investigators, working in secret, known by the nickname "the Ghostbusters" — reworks the entire file. The murders cluster within roughly three and a half to four miles of each other. This killer is local, operating on home ground. A letter was photocopied at the Wichita State University library. Blood and saliva are collected from more than two hundred suspects; all but a handful are cleared. A detective named Ken Landwehr works that case. Remember his name. He will still be on it twenty years later.
+## PART 5 — THE DECISION IN JERUSALEM
 
-On 27 April 1985, Marine Hedge, fifty-three, is killed. She is his neighbour in Park City. Her body is found days later, away from her home. At the time, no one publicly connects her death to BTK.
+For most of that week, there was no rescue plan.
 
-On 16 September 1986, Vicki Wegerle, twenty-eight, is killed in her home. Her young son is in the house, and is not physically harmed. Her husband will live for years under a cloud of suspicion in her unsolved murder.
+In 2026, Israel released the cabinet protocols of that week. They show a government that began with doubt.
 
-On 19 January 1991, Dolores Davis, sixty-two, is killed. Her body is found on 1 February, under a bridge.
+On 1 July, Chief of Staff Lieutenant General Mordechai Gur told the ministers plainly: the army was not built for an operation at Entebbe — it lacked the intelligence, and the reach. Prime Minister Rabin doubted any military option existed. Rabin compared the idea, unfavourably, to the Bay of Pigs. The hostages' families pressed for negotiation; Defence Minister Shimon Peres, for the military track and no concessions.
 
-Dolores Davis is the last confirmed murder. After her: thirteen years without a confirmed killing. Through most of that time, one disputed item only — a letter in January 1988, in BTK's name, denying a different family's murders. Whether it was really from him has never been settled. It is counted in neither campaign, and this film counts it in neither.
+So on 1 July the cabinet decided to negotiate — including, if it came to it, releasing the forty prisoners in Israel. Rabin later told the Knesset it was unanimous, and genuine — the protocols support him. And they show the talks were also the clock: every day of negotiation was a day the planners did not have.
 
-Why did he stop? That is not established. After his arrest he offered explanations — family, work, age.
+Israel agreed to negotiate — a real decision, the prime minister insisted, and also the one thing that bought the rescuers their extra three days.
 
-By the late nineteen-nineties, the case is cold. Many in Wichita assume the killer is dead, or in prison, or gone. They are wrong about one thing only. He is still there — hiding inside the most ordinary life in Kansas.
+Diplomacy failed in every direction. Bar-Lev, a retired officer who had known Amin for years, telephoned him repeatedly. Nothing. Sadat was asked to press him. Nothing. Arafat's envoy was refused even a meeting.
 
----
+What changed the cabinet's mind was not argument. It was information.
 
-## PART 5 — THE ORDINARY LIFE
+In Paris, Mossad officers debriefed the 148 released hostages: where they were held, how many hijackers, what weapons, where the soldiers stood. One released passenger, a French Jew with a military background, gave planner Major Muki Betser a description Betser later called the work of "a phenomenal memory." Memory became a floor plan.
 
-Dennis Lynn Rader is born on 9 March 1945, in Pittsburg, Kansas, and raised in Wichita.
+And the old terminal had been built by an Israeli firm, Solel Boneh: the army took the firm's knowledge of the building, erected a partial replica in Israel, and rehearsed — room by room, against the clock.
 
-From 1966 to 1970 he serves in the United States Air Force — a mechanic, an antenna installer, posted across America and overseas. He comes home a staff sergeant. In 1971 he marries Paula Dietz, at Christ Lutheran Church. They have two children, a son and a daughter.
+Still unknown, the planners admitted: the airport beyond the terminal, the hostages' position, whether the building was rigged with explosives. The plan was built anyway.
 
-He works in a supermarket meat department. He assembles camping equipment at the Coleman Company — and investigators later note a plain overlap: Julie Otero and Kathryn Bright also worked for Coleman. A noted connection. Not a proven method of choosing anyone.
+On 2 July, Gur told a small group of ministers a plan existed; on 3 July, that it had high chances of success. That evening, at half past six, the cabinet approved it — unanimously. Peres framed it as a choice between two duties; Rabin warned that some hostages might be harmed.
 
-He studies while he offends. An associate degree in electronics in 1973. And in 1979 — the year the letters stop — he graduates from Wichita State University with a degree in the administration of justice.
+## PART 6 — FIFTY-THREE MINUTES
 
-From 1974 to 1988, he works for ADT Security Services, installing home alarms across the Wichita area — in many cases, documented, for householders frightened by the BTK murders themselves.
+The force is about a hundred men, under Brigadier General Dan Shomron, in four Hercules transports. A Boeing 707 circles as airborne command post, under Major General Yekutiel Adam; a second, a hospital aircraft, waits at Nairobi.
 
-From 1991, he is a compliance officer for Park City — animal control, housing, ordinances. Residents describe him as rigid. Sometimes overzealous.
+The terminal belongs to twenty-nine men of Sayeret Matkal under Lieutenant Colonel Yonatan Netanyahu. Paratroopers secure the airfield; Golani troops load the hostages; a second force destroys the MiGs and blocks the road from town.
 
-And all the while: the church. A member of Christ Lutheran Church for about thirty years. Elected president of its congregation council. A Cub Scout leader. His son becomes an Eagle Scout.
+That afternoon, they take off from Sharm el-Sheikh. Four thousand kilometres to go: down the Red Sea at a hundred feet, by some accounts, under Egyptian, Sudanese and Saudi radar; past Djibouti; across Ethiopia; west over Lake Victoria.
 
-Rader later said that from his youth he had violent fantasies, and that he had harmed animals. His claims about himself, made after his arrest — not verified biography, reported here only as what investigators were told.
+At about eleven that night, local time, the first Hercules lands at Entebbe — unannounced, undetected, cargo doors already open.
 
-Was the ordinary life the cover for the crimes — or were the crimes the secret the ordinary life was built to carry? The record shows both lives, in parallel, in the same streets, for thirty years. It does not show a moment where one becomes the other.
+Out of it comes a black Mercedes saloon, and two Land Rovers.
 
-The cover holds until January 2004. Then a newspaper, meaning no harm at all, knocks on it.
+The convoy is dressed as Idi Amin's motorcade — to drive the mile to the old terminal as if the president himself were returning, and get close unchallenged. The car obtained was not even black — white, or grey, by participants' accounts, hastily repainted in the final days.
 
----
+And the ruse failed. At the sentry point, two Ugandan soldiers challenged the convoy and ordered it to stop: they knew what the planners did not — Amin had recently changed his car, to a white Mercedes. The commandos shot the sentries: silenced pistols first, then, against the plan, one unsuppressed rifle shot from a Land Rover.
 
-## PART 6 — THE RETURN
+A shot in the night, a mile from the terminal — and still, silence from the building. The hijackers did not understand what was coming until the doors opened.
 
-January 2004. Thirty years since the Otero murders.
+The commandos went in shouting through a megaphone, in Hebrew and English: "Stay down! Stay down! We are Israeli soldiers."
 
-The *Wichita Eagle* publishes a retrospective. The case is unsolved; the article speculates the killer might be dead, or in prison. By Rader's own later account, that coverage stirred him to respond. The sequence is verified. The provocation is his account of it.
+The hijackers in the hall were killed within minutes; behind a connecting door the hostages pointed out, the rest were killed after grenades were thrown in.
 
-On 19 March 2004, a letter reaches the *Eagle*. The return name reads "Bill Thomas Killman." B. T. K.
+More gunmen had joined the four at Entebbe — seven hijackers were in and around the terminal when the raid came, and all seven were killed.
 
-Inside: a photocopy of Vicki Wegerle's driver's licence — taken from her home in 1986 — and photographs only her killer could hold. In one envelope, an eighteen-year-old unsolved murder is proved to be his, by him.
+Outside: eleven of Uganda's MiG fighters destroyed on the ground — about a quarter of its air force; the runways held; the road blocked. But Ugandan soldiers in the old control tower fired down at the loading hostages — and a shot from the tower struck Yonatan Netanyahu.
 
-A new task force forms, under Lieutenant Ken Landwehr — the same officer who worked the Ghostbusters file in the nineteen-eighties. Over eleven months it will follow more than five thousand six hundred tips, and collect around fifteen hundred DNA samples.
+Fifty-three minutes on the ground, about thirty of them the assault: that is the whole of it. The hostages were loaded under fire; Netanyahu's body was carried aboard; and the Hercules lifted off, north — for Nairobi, and home.
 
-Eleven communications arrive in eleven months. A word-search puzzle, and a chapter list for a book he calls "The BTK Story." A package taped to a stop sign, with a written account of the Otero murders. A package in the library drop box, carrying a claim about a young man's death that investigators examine — and do not credit. A claim by Rader is not a victim.
+## PART 7 — THE ACCOUNTING, AND THE WAY HOME
 
-An envelope in a delivery drop box: an autobiography with many true details of his life and a poem threatening Landwehr himself.
+Count it honestly.
 
-And packages this film will describe, and never show. In Murdock Park, in December: Nancy Fox's driver's licence, kept since 1977 — and a doll, arranged as a mock-up of her murder. In February, in a cereal box at a rural location: another doll, representing Josephine Otero, a child of eleven. These were police exhibits.
+Of the 106 people held in the terminal, 102 came home.
 
-In January 2005, he leaves a cereal box in the bed of a pickup truck in a Home Depot car park. The owner, thinking it rubbish, throws it away. Police recover it from the trash. Car-park cameras have caught a distant figure, and a black Jeep Cherokee.
+Three hostages were killed in the hall. Jean-Jacques Maimoni, nineteen, stood up as the commandos entered and was shot by Major Betser and another commando who mistook him for a hijacker — Betser has acknowledged it on the record. Pasco Cohen, fifty-two, was fatally wounded by commando fire — by the captain's account, also mistaken for a hijacker — and died of his wounds. Ida Borochovitch, fifty-six, a Russian-Jewish immigrant, was killed by a hijacker in the crossfire, again by Bacos's account. Several other hostages were wounded. And Dora Bloch, in Kampala, makes four hostages dead — though her killing belongs to the aftermath, and to Amin.
 
-The task force now knows what he drives.
+One Israeli soldier was killed: Yonatan Netanyahu, shot from the control tower during the loading. Five commandos were wounded. The operation codenamed Thunderbolt was renamed for him: Operation Yonatan.
 
----
+The Ugandan dead cannot be given as one number, because no honest number exists: Israeli accounts put them at forty-five; other accounts say nearer twenty. Uganda never gave a number.
 
-## PART 7 — THE TRAP
+The planes stopped at Nairobi — with Kenyan permission obtained, Israeli accounts say, before the raid ever launched. Kenya denied knowing anything in advance. Both statements are on the record. There the aircraft refuelled, the wounded were treated, and the last leg north began — to Ben Gurion Airport.
 
-He asks it in writing, and plainly: "Can I communicate with a floppy and not be traced to a computer? Be honest."
+They came down the steps of the Hercules into a crowd that had waited all night. Rabin and Peres received them — the two men who had argued across the cabinet table for seven days, together at the end of the argument.
 
-He sets the method of reply himself. If it is safe, police are to place a classified advertisement in the *Wichita Eagle*, reading: "Rex, it will be OK."
+A hundred and two people, home. Four thousand kilometres, each way. And one black car, unloaded in the dark at the far end of Africa, that had carried the whole deception — and nearly given it away.
 
-Landwehr's task force places the ad. "Rex, it will be ok."
+## PART 8 — THE VERDICT THAT NEVER CAME
 
-He later tells Landwehr he trusted that answer. His reported words for the disk are five: "The floppy did me in."
+The United Nations argued about Entebbe first.
 
-On 16 February 2005, the package reaches KSAS-TV. The letter. The necklace. The novel cover. And the purple floppy disk.
+On 9 July the Security Council met on a complaint charging Israel with aggression. Secretary-General Kurt Waldheim told the Council the raid was — his words — "a serious violation of the sovereignty of a Member State of the United Nations." And in the same statement he added the half quoted far less often: he was "fully aware that this is not the only element involved," in a world now required to deal with "unprecedented problems arising from international terrorism." Both halves, or neither.
 
-The examiner reads the disk. A Word document. Its properties. Last saved by "Dennis." Organisation: "Christ Lutheran Church."
+Israel's ambassador, Chaim Herzog, answered that Uganda had been complicit — its president had welcomed the hijackers and guarded them with his soldiers. Uganda's foreign minister denied it: the aircraft, he said, had landed only because it was low on fuel.
 
-A search on the church and the name produces the president of the church council. Dennis Rader.
+And then — nothing. The Council passed no resolution. A draft from the United States and Britain, condemning hijacking and deploring the loss of life, won six votes on 14 July — short of the number required. A second draft, condemning Israel, was never put to a vote. Herzog's summary stands as the accurate one: "The Security Council was convened to condemn Israel. Israel was not condemned."
 
-The vehicle first. At Rader's Park City home, there is a black Jeep Cherokee — the vehicle type the Home Depot cameras caught.
+In Uganda, Amin answered. Dora Bloch was already dead by his order. Then he turned on the Kenyans living in Uganda: reports put the Kenyan dead at two hundred and forty-five, among them Entebbe airport staff; some three thousand Kenyans fled.
 
-Surveillance next. For days, between the disk and the arrest, he is watched.
+In May 1978, Bruce MacKenzie — the Kenyan minister said, in Israeli and British accounts, to have persuaded President Kenyatta to open Nairobi to the Israelis — was killed by a bomb aboard his aircraft. That Amin ordered it, in revenge for Entebbe, is asserted by many accounts. It has never been proven.
 
-Then the step that closes the case. Under a court order, investigators obtain a DNA sample from the medical records of Rader's daughter, Kerri — held from her time at Kansas State University. She does not know. She will learn who her father is from a federal agent at her own door, on the day of the arrest.
+What remains: a terminal by a lake, its bullet holes still in the walls; a captain who would not leave his passengers; a commander whose name the operation now carries.
 
-The sample is compared against the biological evidence recovered from the Otero home in 1974 — kept, labelled, and waited with for thirty-one years. The result is a familial match. The DNA from 1974 comes from a close biological relative of Kerri Rawson. Her father.
+It began with a car. A black Mercedes, repainted in haste, rolled down the ramp of a Hercules in the dark — a president's motorcade that was not a president's motorcade, at the end of an impossible flight. The sentries saw through it in seconds. It did not matter: the distance had already been beaten — and the distance was the whole impossibility.
 
-On 25 February 2005, shortly after noon, Dennis Rader drives home for lunch. He does not get there.
+Four thousand kilometres away turned out to be close enough.
 
----
-
-## PART 8 — THE ACCOUNTING
-
-He is arrested in a traffic stop near his Park City home. Wichita police, the Kansas Bureau of Investigation, the FBI and the ATF search his home and vehicles, and seize his computers and the kept evidence of his crimes.
-
-He talks to investigators for more than thirty hours. He confesses to ten murders. "How come you lied to me?"
-
-He is charged with ten counts of first-degree murder. There can be no death penalty: Kansas had none in force during the years of these murders, and the law cannot be applied backwards. Life imprisonment is the maximum.
-
-On 27 June 2005 — the day his trial is to begin — he changes his plea. Guilty, on all ten counts.
-
-Kansas law requires a factual basis for such a plea. So, before Judge Gregory Waller, he must account for each murder in his own words. He does. His accounts match details never publicly released. That colloquy stands in the public record — noted here for its legal role, and not quoted.
-
-Sentencing follows on 18 August 2005. And there, at last, the centre of the room changes. The victims' families speak — impact statements about the years of not knowing, the years of suspecting the wrong people, and the knock that finally came in 2005.
-
-Then Judge Waller sentences him: ten consecutive life terms — nine with parole eligibility after fifteen years, one, the Davis count, after forty. A minimum of one hundred and seventy-five years before eligibility. Earliest possible release: 26 February 2180.
-
-He is taken to El Dorado Correctional Facility. He is there still.
-
-His daughter Kerri Rawson becomes a victims' advocate and an author. And the questions do not entirely end. In 2023, an Oklahoma sheriff names Rader his prime suspect in the 1976 disappearance of Cynthia Dawn Kinney, sixteen, of Pawhuska, whose body has never been found. District Attorney Mike Fisher states publicly that the evidence shared with him does not support a charge — nothing rising even to reasonable suspicion. Rader denies involvement. No charge has been filed. An investigation is not a finding; this film leaves that case where the record leaves it: open, and unproven.
-
-Ten murders are proven. Ten names are known. Joseph Otero. Julie Otero. Kathryn Bright. Shirley Vian. Nancy Fox. Marine Hedge. Vicki Wegerle. Dolores Davis. And Joseph and Josephine Otero, nine and eleven — named last, so the film ends, as it should, on the victims and not on him.
-
-He asked whether a disk could be traced. It could. And the name it carried was not only his.
-
-It carried the name of his church — where he married, where he worshipped for thirty years, where he led the council that trusted him. In two small fields of a document's properties, the disk read out the whole double life at once: Dennis. And Christ Lutheran Church.
-
-He wrote his own name on the evidence. And posted it.
 
 ---
 
 ## SCRIPT FACT MAP
 
-- **Part 1** — Brief §6 items 13–16 (cereal box, the question, the "Rex" ad), §7 (metadata — script-safe wording per Warning 4). Opening line: OPENING_CANDIDATES Candidate 1, verbatim, locked.
-- **Part 2** — Brief §3 items 1–5 (Otero family, ages per Warning 2; Bright, Kevin Bright survivor), §6 item 1 (October 1974 library-book letter, name coinage quotation).
-- **Part 3** — Brief §3 items 6–7 (Vian, Fox, the 1977 call and 1979 release — transcript/document treatment only, no audio), §6 items 2–3 (Shirley Locks poem, KAKE letter, attention quotation), §1 (the name).
-- **Part 4** — Brief §3 (Anna Williams attempt; Hedge; Wegerle, husband's suspicion; Davis), §5 (Ghostbusters, 3½–4-mile cluster, WSU library photocopy, 200+ samples, Landwehr), §6 disputed item (1988 Fager letter — counted in neither campaign), §4 (claims rule).
-- **Part 5** — Brief §2 (birth, USAF 1966–70, marriage at Christ Lutheran, Coleman overlap as noted connection only, education 1973/1979, ADT 1974–88, Park City from 1991, church council presidency, Cub Scouts, self-described inner life attributed as his claims).
-- **Part 6** — Brief §6 second campaign (January 2004 Eagle retrospective with causation wording as briefed; 19 March 2004 Killman letter and Wegerle proof — licence fact in narration only, image never shown; task-force scale per NLEOMF; puzzle; stop-sign package; library drop and uncredited Jake Allen claim; October envelope and threat to Landwehr; Murdock Park and February doll packages described as exhibits in words only, never shown; Home Depot cereal box, surveillance, black Jeep Cherokee). Collage cards excluded entirely per coordinator ruling — not described beyond the package's existence.
-- **Part 7** — Brief §6 item 15 / §7 (the question verbatim as carried in brief; "Rex, it will be ok" ad; "The floppy did me in" attributed via ABA Journal; 16 February 2005 KSAS package contents; corroboration order — vehicle, surveillance, familial DNA via Kerri Rawson's KSU medical sample without her knowledge; arrest 25 February 2005 per Warning 1).
-- **Part 8** — Brief §7 (arrest, searches, 30+ hour interrogation, "How come you lied to me?" via ABA Journal), §8 (no death penalty — not in force 1974–91; guilty plea 27 June 2005; factual-basis colloquy summarised, never quoted at length, per brief §8 and coordinator ruling; sentencing 18 August 2005; families' statements; ten consecutive life terms, 175-year minimum eligibility, earliest release 26 February 2180 per Warning 3; El Dorado), §9 (Kerri Rawson advocacy; 2023 Osage County / Cynthia Dawn Kinney investigation with DA Mike Fisher's pushback attributed, no charges; the unverified name in Warning 5 appears nowhere in this script).
+| Part | Brief sections used |
+|---|---|
+| PART 1 — The Question, and a Sunday Flight | §1 (flight, aircraft, Bacos, script-safe aboard figure), §2 (hijackers, names, affiliations, Athens security failure), §9 (distance 4,000 km), §8 (cabinet dilemma, blueprints — forward reference), OPENING_CANDIDATES Candidate 1 (verbatim) + Candidate 2 (second line) |
+| PART 2 — South | §1 (departure/hijack timing), §3 (Benghazi ~7 hrs; Martell release; Entebbe landing 28 June 15:15; Amin informed/welcomed/100+ soldiers/mediator pose; §13.8 foreknowledge script-safe wording), §4 (demands 53 = 40 + 13 in Kenya/France/Switzerland/West Germany; $5M; first deadline 1 July) |
+| PART 3 — The Selection | §5 (29 June separation; five non-Israelis forced into the Israeli group; unidentified Israeli released with the other group; Böse tattoo moment, attributed to hostage testimony; release waves 30 June 48/47 to Paris, 1 July 100, total 148), §4 (deadline extended to noon 4 July; Amin's Mauritius/OAU reason) |
+| PART 4 — The Ones Who Stayed | §6 (106 script-safe wording §13.3; Bacos and the 12 crew staying), §5/§7 (Hartuv as intermediary; Bloch: Mulago Hospital 2 July after choking; Chandley visit 4 July; murder on Amin's orders; Kyemba testimony; declassified documents naming Minawa; Hansard 12 July "little doubt"; remains found 1979; buried Jerusalem; age script-safe §13.7 "in her seventies") |
+| PART 5 — The Decision in Jerusalem | §8 (2026 protocols; Rabin doubt; Gur 1 July; Bay of Pigs comparison; families pressing; Peres; 1 July negotiate decision incl. the 40, genuine + time-buying, §13.10 script-safe wording; Bar-Lev calls; Sadat approach; Arafat envoy refused; Paris debriefs of the 148; Betser "phenomenal memory"; Solel Boneh replica; Biran's admitted unknowns; 2 July plan exists; 3 July presentation; approval 3 July 18:30 unanimous; Peres two duties; Rabin warning) |
+| PART 6 — Fifty-Three Minutes | §9 (codename Thunderbolt; ~100 personnel; Shomron; Adam airborne 707; hospital 707 at Nairobi; four C-130s; Sharm el-Sheikh departure; ~4,000 km; low-level Red Sea route; landing ~23:00 3 July; Mercedes verified core — repainted white/grey car, ruse FAILED at the sentry because Amin had switched to a white Mercedes, silenced pistols + one unsuppressed shot; megaphone line; assault sequence; §13.2 script-safe hijacker wording — seven present, all killed; 11 MiGs §13.6 wording; Netanyahu shot from the old control tower; 53 minutes on the ground, ~30 the assault) |
+| PART 7 — The Accounting, and the Way Home | §10 casualty table with attributions (102 rescued; Maimoni 19 / Cohen 52 / Borochovitch 56 with §13.11 attribution for the allocation; hostages wounded script-safe §13.4 "several"; Netanyahu the one soldier killed; five commandos wounded; Ugandan dead §13.5 script-safe wording), §11 (renamed Operation Yonatan), §9 (via Nairobi), §13.9 (Kenya script-safe wording, both statements on the record), §12 (Rabin/Peres), stills 06–11/15 (homecoming) |
+| PART 8 — The Verdict That Never Came | §11 (UN debate 9–14 July; Waldheim quote WITH qualifying half, S/PV.1939; Herzog complicity argument; Abdalla denial/low-fuel claim; NO resolution passed; US/UK draft S/12138 six votes, not adopted; Benin/Libya/Tanzania draft never voted; Herzog summary quote), §11/§13.12 (Kenyan reprisals — 245 attributed as "reports put…", ~3,000 fled), §12/§11 (MacKenzie killed May 1978; Amin's responsibility asserted, never proven), §11 legacy framing; closing echo of the opening image (Mercedes / ramp / distance) |
+
+*Unsettled items are carried ONLY in the brief's §13 script-safe wordings. No number from two different sources has been blended anywhere in this script.*
